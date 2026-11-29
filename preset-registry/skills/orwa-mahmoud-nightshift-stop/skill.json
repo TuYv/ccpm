@@ -1,7 +1,7 @@
 {
   "id": "orwa-mahmoud-nightshift-stop",
   "name": "stop",
-  "description": "Issue a stop-work order that pauses the shift now and leaves unfinished items open.",
+  "description": "Issue a stop-work order and stand down recovery while keeping unfinished items open.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/orwa-mahmoud/nightshift/blob/main/plugins/nightshift/skills/stop/SKILL.md",
     "path": "plugins/nightshift/skills/stop/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-11-29T05:43:32.520Z",
-    "stars": 508,
+    "discovered_at": "2026-11-29T15:19:10.172Z",
+    "stars": 510,
     "language": "Shell",
-    "pushed_at": "2026-11-29T04:10:31Z",
+    "pushed_at": "2026-11-29T14:58:05Z",
     "license": "MIT"
   }
 }

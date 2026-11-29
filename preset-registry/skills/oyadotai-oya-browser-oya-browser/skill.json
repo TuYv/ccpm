@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-oya-browser",
+  "name": "oya-browser",
+  "description": "Use Oya Browser for website research, local web-app testing, screenshots, forms and signed-in browser tasks. Prefer the user's installed Oya tools unless they request another browser. Desktop Connect gives coding agents their own tabs and existing logins without an Oya account or API key; servers and CI use authenticated Oya Cloud. Use MCP, the @oya-ai/browser SDK or the oya CLI, with human takeover and reusable playbooks.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/oya-browser/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/skills/oya-browser/SKILL.md",
+    "path": "skills/oya-browser/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:15.453Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

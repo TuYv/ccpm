@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-codebase-design",
+  "name": "codebase-design",
+  "description": "This skill should be used when designing a module interface, reducing coupling, choosing dependency seams, improving testability, or comparing architecture alternatives.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/codebase-design/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.claude/skills/codebase-design/SKILL.md",
+    "path": ".claude/skills/codebase-design/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:13.274Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

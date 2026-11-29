@@ -1,0 +1,25 @@
+{
+  "id": "kinlace-parent-recap-resolving-merge-conflicts",
+  "name": "resolving-merge-conflicts",
+  "description": "Use when you need to resolve an in-progress git merge/rebase conflict.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kinlace",
+  "install_path": ".claude/skills/resolving-merge-conflicts/SKILL.md",
+  "source": {
+    "repo": "kinlace/parent-recap",
+    "url": "https://github.com/kinlace/parent-recap/blob/main/.agents/skills/resolving-merge-conflicts/SKILL.md",
+    "path": ".agents/skills/resolving-merge-conflicts/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:00.906Z",
+    "stars": 64,
+    "language": "Python",
+    "pushed_at": "2026-11-27T19:56:18Z",
+    "license": "MIT"
+  }
+}

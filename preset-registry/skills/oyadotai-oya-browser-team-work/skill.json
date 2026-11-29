@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-team-work",
+  "name": "team-work",
+  "description": "This skill should be used when scoping a feature, designing a surface, planning architecture, reviewing a diff, investigating security or reliability, or testing a change as a Keel team member. Provides specialist playbooks and evidence-based handoff assets.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/team-work/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.claude/skills/team-work/SKILL.md",
+    "path": ".claude/skills/team-work/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:14.375Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

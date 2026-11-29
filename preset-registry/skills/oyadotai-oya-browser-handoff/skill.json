@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-handoff",
+  "name": "handoff",
+  "description": "Summarize the current work so another session can continue it.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/handoff/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.claude/skills/handoff/SKILL.md",
+    "path": ".claude/skills/handoff/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:13.797Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

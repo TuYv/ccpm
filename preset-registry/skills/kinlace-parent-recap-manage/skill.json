@@ -1,0 +1,25 @@
+{
+  "id": "kinlace-parent-recap-manage",
+  "name": "manage",
+  "description": "Manage an installed Parent Recap: check how it's running, troubleshoot \"no Brief arrived / summary failed / calendar not written / WhatsApp group missing\", change Kid details, move up a grade, switch groups, connect a Source skipped in setup (MyClub, Wilma), add recipients, change someone's language, turn Weekend Picks on or off, re-remind to-dos every evening or only the evening before they're due, turn a WhatsApp group's digest (a few lines on its other talk) on or off, turn Local Files (messa",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kinlace",
+  "install_path": ".claude/skills/manage/SKILL.md",
+  "source": {
+    "repo": "kinlace/parent-recap",
+    "url": "https://github.com/kinlace/parent-recap/blob/main/skills/manage/SKILL.md",
+    "path": "skills/manage/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:03.311Z",
+    "stars": 64,
+    "language": "Python",
+    "pushed_at": "2026-11-27T19:56:18Z",
+    "license": "MIT"
+  }
+}

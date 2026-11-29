@@ -1,0 +1,25 @@
+{
+  "id": "selfishprimate-seekter-seekter-report",
+  "name": "seekter-report",
+  "description": "Summarise the job search from the markdown tracker - funnel, response rate, what's working, where applications come from, what's pending on the user. Use when the user runs /seekter-report or asks how the search is going, for weekly numbers, or what to change.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "selfishprimate",
+  "install_path": ".claude/skills/seekter-report/SKILL.md",
+  "source": {
+    "repo": "selfishprimate/seekter",
+    "url": "https://github.com/selfishprimate/seekter/blob/main/.claude/skills/seekter-report/SKILL.md",
+    "path": ".claude/skills/seekter-report/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:04.937Z",
+    "stars": 87,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-12T11:02:23Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kinlace-parent-recap-prototype",
+  "name": "prototype",
+  "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kinlace",
+  "install_path": ".claude/skills/prototype/SKILL.md",
+  "source": {
+    "repo": "kinlace/parent-recap",
+    "url": "https://github.com/kinlace/parent-recap/blob/main/.agents/skills/prototype/SKILL.md",
+    "path": ".agents/skills/prototype/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:00.556Z",
+    "stars": 64,
+    "language": "Python",
+    "pushed_at": "2026-11-27T19:56:18Z",
+    "license": "MIT"
+  }
+}

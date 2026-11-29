@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-writing-for-agents",
+  "name": "writing-for-agents",
+  "description": "This skill should be used when creating or editing skills, agent definitions, AGENTS.md, CLAUDE.md, or reference documents intended for agents.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/writing-for-agents/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.claude/skills/writing-for-agents/SKILL.md",
+    "path": ".claude/skills/writing-for-agents/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:14.905Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

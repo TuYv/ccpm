@@ -1,0 +1,25 @@
+{
+  "id": "kinlace-parent-recap-wait-what",
+  "name": "wait-what",
+  "description": "Stop. That last message did not land: re-pitch it.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kinlace",
+  "install_path": ".claude/skills/wait-what/SKILL.md",
+  "source": {
+    "repo": "kinlace/parent-recap",
+    "url": "https://github.com/kinlace/parent-recap/blob/main/.agents/skills/wait-what/SKILL.md",
+    "path": ".agents/skills/wait-what/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:02.410Z",
+    "stars": 64,
+    "language": "Python",
+    "pushed_at": "2026-11-27T19:56:18Z",
+    "license": "MIT"
+  }
+}

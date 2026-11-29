@@ -1,0 +1,25 @@
+{
+  "id": "selfishprimate-seekter-seekter-git",
+  "name": "seekter-git",
+  "description": "Ship the Seekter kit to git. Branch, commit and push the tracked, person-independent files (skills, references, scripts, templates) after a run has taught the kit something. Use when the user runs /seekter-git or asks to commit, push, or open a PR for the changes made to Seekter itself.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "selfishprimate",
+  "install_path": ".claude/skills/seekter-git/SKILL.md",
+  "source": {
+    "repo": "selfishprimate/seekter",
+    "url": "https://github.com/selfishprimate/seekter/blob/main/.claude/skills/seekter-git/SKILL.md",
+    "path": ".claude/skills/seekter-git/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:04.197Z",
+    "stars": 87,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-12T11:02:23Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kinlace-parent-recap-triage",
+  "name": "triage",
+  "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kinlace",
+  "install_path": ".claude/skills/triage/SKILL.md",
+  "source": {
+    "repo": "kinlace/parent-recap",
+    "url": "https://github.com/kinlace/parent-recap/blob/main/.agents/skills/triage/SKILL.md",
+    "path": ".agents/skills/triage/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:02.240Z",
+    "stars": 64,
+    "language": "Python",
+    "pushed_at": "2026-11-27T19:56:18Z",
+    "license": "MIT"
+  }
+}

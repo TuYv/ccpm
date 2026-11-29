@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-code-review",
+  "name": "code-review",
+  "description": "This skill should be used when reviewing a branch, pull request, working tree, or changes since a commit for repository standards and the user's requested behavior.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/code-review/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.claude/skills/code-review/SKILL.md",
+    "path": ".claude/skills/code-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:13.111Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

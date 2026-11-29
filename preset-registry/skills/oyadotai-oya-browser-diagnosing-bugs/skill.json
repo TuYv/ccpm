@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-diagnosing-bugs",
+  "name": "diagnosing-bugs",
+  "description": "This skill should be used when diagnosing a reported bug, intermittent failure, stuck operation, or performance regression and isolating its cause with reproducible evidence.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/diagnosing-bugs/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.claude/skills/diagnosing-bugs/SKILL.md",
+    "path": ".claude/skills/diagnosing-bugs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:13.436Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

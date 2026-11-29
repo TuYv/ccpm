@@ -1,0 +1,25 @@
+{
+  "id": "selfishprimate-seekter-seekter-log",
+  "name": "seekter-log",
+  "description": "Update the application tracker. Record replies (rejection, screening, interview, offer), log an application the user made by hand, or sweep the inbox for replies. Use when the user runs /seekter-log, says a company replied or rejected them, or asks to check emails for responses.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "selfishprimate",
+  "install_path": ".claude/skills/seekter-log/SKILL.md",
+  "source": {
+    "repo": "selfishprimate/seekter",
+    "url": "https://github.com/selfishprimate/seekter/blob/main/.claude/skills/seekter-log/SKILL.md",
+    "path": ".claude/skills/seekter-log/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:04.755Z",
+    "stars": 87,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-12T11:02:23Z",
+    "license": "MIT"
+  }
+}

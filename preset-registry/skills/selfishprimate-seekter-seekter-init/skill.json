@@ -1,0 +1,25 @@
+{
+  "id": "selfishprimate-seekter-seekter-init",
+  "name": "seekter-init",
+  "description": "Set up Seekter for a new candidate. Interviews the user one question at a time and writes profile/profile.md, profile/settings.json and profile/documents/. Use when the user runs /seekter-init, says \"set up seekter\", or when profile/profile.md is missing.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "selfishprimate",
+  "install_path": ".claude/skills/seekter-init/SKILL.md",
+  "source": {
+    "repo": "selfishprimate/seekter",
+    "url": "https://github.com/selfishprimate/seekter/blob/main/.claude/skills/seekter-init/SKILL.md",
+    "path": ".claude/skills/seekter-init/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:04.398Z",
+    "stars": 87,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-12T11:02:23Z",
+    "license": "MIT"
+  }
+}

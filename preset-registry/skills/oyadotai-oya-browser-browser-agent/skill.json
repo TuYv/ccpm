@@ -1,0 +1,25 @@
+{
+  "id": "oyadotai-oya-browser-browser-agent",
+  "name": "browser-agent",
+  "description": "Control a real browser via Oya Browser MCP tools. Use this skill when the user asks you to browse the web, interact with websites, fill forms, scrape data, or automate browser tasks. Provides the mental model and strategies for effective browser automation through structured markdown and numbered element IDs.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OyadotAI",
+  "install_path": ".claude/skills/browser-agent/SKILL.md",
+  "source": {
+    "repo": "OyadotAI/oya-browser",
+    "url": "https://github.com/OyadotAI/oya-browser/blob/main/.agents/skills/browser-agent/SKILL.md",
+    "path": ".agents/skills/browser-agent/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:19:11.028Z",
+    "stars": 418,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-29T12:34:27Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "obendidi-trackflow-onnx-vision-deploy",
+  "name": "onnx-vision-deploy",
+  "description": "Practical checklist for deploying and debugging ONNX computer-vision models (RT-DETR, RF-DETR, YOLO, Re-ID, CLIP/SigLIP) across CPU, CUDA, Apple Silicon CoreML, and browser WebGPU/WASM. Use when exporting vision models to ONNX, wiring ONNX Runtime execution providers, fixing box/accuracy mismatches across devices, or keeping Python and browser pipelines in parity.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "obendidi",
+  "install_path": ".claude/skills/onnx-vision-deploy/SKILL.md",
+  "source": {
+    "repo": "obendidi/trackflow",
+    "url": "https://github.com/obendidi/trackflow/blob/main/skills/onnx-vision-deploy/SKILL.md",
+    "path": "skills/onnx-vision-deploy/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T15:20:06.193Z",
+    "stars": 525,
+    "language": "Python",
+    "pushed_at": "2026-11-29T11:44:18Z",
+    "license": "Apache-2.0"
+  }
+}

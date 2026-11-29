@@ -1,0 +1,25 @@
+{
+  "id": "selfishprimate-seekter-seekter-interview",
+  "name": "seekter-interview",
+  "description": "Prepare the candidate for an interview stage at a company they applied to - screening call, hiring-manager round, portfolio review, design or take-home test, async video, final round. Reads the tracker record, the posting, what the application said, the company's own site and the candidate's story bank, and writes a prep file in profile/interviews/. Use when the user runs /seekter-interview, says they have a call or interview with a company, or asks for help preparing for one.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "selfishprimate",
+  "install_path": ".claude/skills/seekter-interview/SKILL.md",
+  "source": {
+    "repo": "selfishprimate/seekter",
+    "url": "https://github.com/selfishprimate/seekter/blob/main/.claude/skills/seekter-interview/SKILL.md",
+    "path": ".claude/skills/seekter-interview/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:04.584Z",
+    "stars": 87,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-12T11:02:23Z",
+    "license": "MIT"
+  }
+}

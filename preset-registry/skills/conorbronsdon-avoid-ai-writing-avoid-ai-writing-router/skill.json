@@ -1,14 +1,14 @@
 {
   "id": "conorbronsdon-avoid-ai-writing-avoid-ai-writing-router",
   "name": "avoid-ai-writing-router",
-  "description": "Use when a request combines AI-writing audit, rewrite, file editing, voice preservation, false-positive interpretation, verification, or when the user invokes Avoid AI Writing without naming a mode.",
+  "description": "Use when a request combines AI-writing audit, structure audit, rewrite, file editing, voice preservation, false-positive interpretation, verification, or when the user invokes Avoid AI Writing without naming a mode.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "3.39.1",
+  "version": "3.40.0",
   "author": "conorbronsdon",
   "install_path": ".claude/skills/avoid-ai-writing-router/SKILL.md",
   "source": {
@@ -16,11 +16,10 @@
     "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/main/skills/avoid-ai-writing-router/SKILL.md",
     "path": "skills/avoid-ai-writing-router/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-11-29T04:00:16.042Z",
-    "stars": 6408,
+    "discovered_at": "2026-11-29T13:39:10.761Z",
+    "stars": 6415,
     "language": "JavaScript",
-    "pushed_at": "2026-11-29T03:23:42Z",
+    "pushed_at": "2026-11-29T12:21:35Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于审查和改写疑似 AI 生成的文字，支持文件编辑、保留原有语气、解读误判并验证结果，适合未指定模式时统一处理。"
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "selfishprimate-seekter-seekter-run",
+  "name": "seekter-run",
+  "description": "Run a daily job search and auto-apply session for the candidate in profile/profile.md. Use when the user runs /seekter-run or asks to start applications, search for jobs, run today's scan, or apply to postings.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "selfishprimate",
+  "install_path": ".claude/skills/seekter-run/SKILL.md",
+  "source": {
+    "repo": "selfishprimate/seekter",
+    "url": "https://github.com/selfishprimate/seekter/blob/main/.claude/skills/seekter-run/SKILL.md",
+    "path": ".claude/skills/seekter-run/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T14:33:05.119Z",
+    "stars": 87,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-12T11:02:23Z",
+    "license": "MIT"
+  }
+}
