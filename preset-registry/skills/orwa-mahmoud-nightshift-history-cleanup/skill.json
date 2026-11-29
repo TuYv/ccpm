@@ -1,0 +1,25 @@
+{
+  "id": "orwa-mahmoud-nightshift-history-cleanup",
+  "name": "history-cleanup",
+  "description": "Condense the project's Nightshift history into a short summary and detail files that keep every decision, rejection and open question still in force, then delete the condensed originals on the owner's yes.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "orwa-mahmoud",
+  "install_path": ".claude/skills/history-cleanup/SKILL.md",
+  "source": {
+    "repo": "orwa-mahmoud/nightshift",
+    "url": "https://github.com/orwa-mahmoud/nightshift/blob/main/plugins/nightshift/skills/history-cleanup/SKILL.md",
+    "path": "plugins/nightshift/skills/history-cleanup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T00:46:14.922Z",
+    "stars": 507,
+    "language": "Shell",
+    "pushed_at": "2026-11-29T00:27:48Z",
+    "license": "MIT"
+  }
+}
