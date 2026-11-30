@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-3dsmax-scene",
+  "name": "scenario-3dsmax-scene",
+  "description": "Use when setting up, cleaning or organizing a 3ds Max scene: system units and scale, wrong scale after import or merge, Units Mismatch dialog, objects far from the origin, camera jitter or flipped normals, layers and naming, Box001 and Object237 names, nested groups, Scene Explorer, instance versus copy versus reference, XRef scenes and XRef objects, containers, proxies, missing maps or missing textures, Asset Tracking, relink or collect files, the file is too big, scene is slow or the viewport ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-3dsmax-scene/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md",
+    "path": "skills/dcc/3dsmax/scenario-3dsmax-scene/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:24:56.345Z",
+    "stars": 4300,
+    "language": "Python",
+    "pushed_at": "2026-11-30T08:43:50Z",
+    "license": "MIT"
+  }
+}

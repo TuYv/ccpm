@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-odui-apply",
+  "name": "odui-apply",
+  "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/odui-apply/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/odui-apply/SKILL.md",
+    "path": ".agents/skills/odui-apply/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:21.468Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

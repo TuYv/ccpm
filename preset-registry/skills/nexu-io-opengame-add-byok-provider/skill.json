@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-add-byok-provider",
+  "name": "add-byok-provider",
+  "description": "Add or maintain a built-in BYOK media provider in the OpenMotion repository, including official API research, credentials, model discovery, generation adapters, editor configuration, provider references and verification. Use for contributor requests to integrate a supplier; ordinary media generation uses the openmotion-media Skill.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/add-byok-provider/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/add-byok-provider/SKILL.md",
+    "path": ".agents/skills/add-byok-provider/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:21.302Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

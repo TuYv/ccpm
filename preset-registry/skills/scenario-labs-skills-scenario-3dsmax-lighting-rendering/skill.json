@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-3dsmax-lighting-rendering",
+  "name": "scenario-3dsmax-lighting-rendering",
+  "description": "Use when lighting or rendering in 3ds Max with Arnold, V-Ray 7 or Corona: \\\"my render is noisy\\\", fireflies, blotches, flicker in an animation, a render that takes too long, washed-out, crushed or yellow renders, blown-out windows, ACES or OCIO looking wrong, double tone mapping, HDRI or sun and sky setup, interior day or night lighting, studio or product lighting, LightMix or light groups, render elements and AOVs, Cryptomatte masks, which denoiser, rendering big and downscaling, render setting",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-3dsmax-lighting-rendering/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md",
+    "path": "skills/dcc/3dsmax/scenario-3dsmax-lighting-rendering/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:24:55.823Z",
+    "stars": 4300,
+    "language": "Python",
+    "pushed_at": "2026-11-30T08:43:50Z",
+    "license": "MIT"
+  }
+}

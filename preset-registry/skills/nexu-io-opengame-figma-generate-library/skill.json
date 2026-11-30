@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-figma-generate-library",
+  "name": "figma-generate-library",
+  "description": "| Build or update a professional-grade design system library in Figma from a codebase. Useful for keeping the Figma source of truth in sync with shipped components.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/figma-generate-library/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/figma-generate-library/SKILL.md",
+    "path": "library/design/skills/figma-generate-library/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:31.458Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

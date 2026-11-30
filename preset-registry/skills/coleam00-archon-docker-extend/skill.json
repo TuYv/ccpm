@@ -1,0 +1,25 @@
+{
+  "id": "coleam00-archon-docker-extend",
+  "name": "docker-extend",
+  "description": "| Use when: User wants to extend Docker with custom tools, personalize the Docker environment, or set up user-specific Docker customization. Triggers: 'extend docker', 'docker-extend', 'add tools to docker', 'customize docker', 'add my tools to the container', 'personalize docker setup', 'docker user setup', 'install tools in docker'. Does: Interactively sets up Dockerfile.user and docker-compose.override.yml so users can add personal tools to their Docker environment without affecting maintaine",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "coleam00",
+  "install_path": ".claude/skills/docker-extend/SKILL.md",
+  "source": {
+    "repo": "coleam00/Archon",
+    "url": "https://github.com/coleam00/Archon/blob/dev/.claude/skills/docker-extend/SKILL.md",
+    "path": ".claude/skills/docker-extend/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-11-30T16:19:48.064Z",
+    "stars": 24031,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T14:26:23Z",
+    "license": "MIT"
+  }
+}

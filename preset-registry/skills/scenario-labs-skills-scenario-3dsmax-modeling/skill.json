@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-3dsmax-modeling",
+  "name": "scenario-3dsmax-modeling",
+  "description": "Use when modeling in 3ds Max: Editable Poly, the modifier stack, hard-surface cuts with the Boolean modifier, chamfer or Smart Bevel pinching after a boolean, OpenVDB merges, OpenSubdiv or TurboSmooth stretching, creases and crease sets, support loops, the Retopology modifier failing or giving messy quads, cleaning CAD or scan meshes into quads, Symmetry, Array, Conform, Displace wrinkles, splines with Loft, Sweep, Lathe or pipes, or furniture and product models from reference photos (chair, sof",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-3dsmax-modeling/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md",
+    "path": "skills/dcc/3dsmax/scenario-3dsmax-modeling/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:24:56.187Z",
+    "stars": 4300,
+    "language": "Python",
+    "pushed_at": "2026-11-30T08:43:50Z",
+    "license": "MIT"
+  }
+}

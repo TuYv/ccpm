@@ -1,0 +1,25 @@
+{
+  "id": "coleam00-archon-release",
+  "name": "release",
+  "description": "| Create a release from dev branch. Generates changelog entries from commits, bumps version, and creates a PR to main.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "coleam00",
+  "install_path": ".claude/skills/release/SKILL.md",
+  "source": {
+    "repo": "coleam00/Archon",
+    "url": "https://github.com/coleam00/Archon/blob/dev/.claude/skills/release/SKILL.md",
+    "path": ".claude/skills/release/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-11-30T16:19:48.466Z",
+    "stars": 24031,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T14:26:23Z",
+    "license": "MIT"
+  }
+}

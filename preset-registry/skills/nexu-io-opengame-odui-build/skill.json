@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-odui-build",
+  "name": "odui-build",
+  "description": "Create or evolve an Open Design UI component and its catalogue entry. Use when a designer or developer adds a control, changes its API, states, tokens, examples or adoption status.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/odui-build/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/odui-build/SKILL.md",
+    "path": ".agents/skills/odui-build/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:21.646Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

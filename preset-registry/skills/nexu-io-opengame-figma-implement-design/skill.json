@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-figma-implement-design",
+  "name": "figma-implement-design",
+  "description": "| Translate Figma designs into production-ready code with 1:1 visual fidelity. Useful for handing off Figma frames straight to a frontend agent.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/figma-implement-design/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/figma-implement-design/SKILL.md",
+    "path": "library/design/skills/figma-implement-design/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:31.633Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

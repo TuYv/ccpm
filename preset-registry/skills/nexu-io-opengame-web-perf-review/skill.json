@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-web-perf-review",
+  "name": "web-perf-review",
+  "description": ">- Audit and optimize frontend page, modal, motion, and bundle performance for a PR, branch, or URL with restrained, evidence-backed recommendations and before/after measurements. Use when reviewing or optimizing page load speed, LCP, CLS, TBT, modal or animation jank, idle rAF or CPU usage, media weight, or initial bundle size.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/web-perf-review/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/web-perf-review/SKILL.md",
+    "path": ".agents/skills/web-perf-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:22.344Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

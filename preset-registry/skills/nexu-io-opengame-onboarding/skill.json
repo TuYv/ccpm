@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-onboarding",
+  "name": "openmotion-onboarding",
+  "description": "Show the welcome and three embedded project-preview cards; accept automatic MCP activation separately.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/onboarding/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.codex-plugin/onboarding/SKILL.md",
+    "path": ".codex-plugin/onboarding/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:22.559Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

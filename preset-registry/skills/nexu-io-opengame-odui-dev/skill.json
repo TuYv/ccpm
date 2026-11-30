@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-odui-dev",
+  "name": "odui-dev",
+  "description": "Run and use the local Open Design UI catalogue while designing or reviewing components. Use when a designer or developer needs live previews, tokens, states, examples, code, HMR or screenshots.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/odui-dev/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/odui-dev/SKILL.md",
+    "path": ".agents/skills/odui-dev/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:22.021Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

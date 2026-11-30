@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-design-review",
+  "name": "design-review",
+  "description": "| Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots. Useful for tightening shipped UI before launch.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/design-review/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/design-review/SKILL.md",
+    "path": "library/design/skills/design-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:28.305Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

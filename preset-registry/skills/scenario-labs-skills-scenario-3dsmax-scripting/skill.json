@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-3dsmax-scripting",
+  "name": "scenario-3dsmax-scripting",
+  "description": "Use when writing, fixing or shipping pymxs or MAXScript code for 3ds Max: a script fails with \\\"runtime object has no attribute\\\", an index is off by one, a name value or by-reference argument will not translate, a tool freezes 3ds Max or crashes from a thread, a PySide6 or qtmax dock panel, callbacks that fire twice, 3dsmaxbatch jobs over many .max files and their exit codes, import or export by script (FBX, OBJ, glTF, GLB, USD, PLY) without dialogs, viewport capture or render to file, pre-rend",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-3dsmax-scripting/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md",
+    "path": "skills/dcc/3dsmax/scenario-3dsmax-scripting/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:24:56.561Z",
+    "stars": 4300,
+    "language": "Python",
+    "pushed_at": "2026-11-30T08:43:50Z",
+    "license": "MIT"
+  }
+}

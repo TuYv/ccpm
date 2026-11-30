@@ -1,0 +1,25 @@
+{
+  "id": "hoangnguyen0403-agent-skills-standard-common-mobile-store-release",
+  "name": "common-mobile-store-release",
+  "description": "Sets up Android and iOS store CI/CD: maps dev and prod app identities, isolates signing and store credentials, verifies signed artifacts, routes TestFlight and Google Play internal testing, and gates public promotion. Use for mobile store release, mobile CI/CD, Fastlane setup, or TestFlight and Google Play release automation in Flutter, React Native, or native apps.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HoangNguyen0403",
+  "install_path": ".claude/skills/common-mobile-store-release/SKILL.md",
+  "source": {
+    "repo": "HoangNguyen0403/agent-skills-standard",
+    "url": "https://github.com/HoangNguyen0403/agent-skills-standard/blob/develop/.agents/skills/common/common-mobile-store-release/SKILL.md",
+    "path": ".agents/skills/common/common-mobile-store-release/SKILL.md",
+    "branch": "develop",
+    "discovered_at": "2026-11-30T16:29:28.454Z",
+    "stars": 598,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T13:19:04Z",
+    "license": "MIT"
+  }
+}

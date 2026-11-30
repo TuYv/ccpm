@@ -1,0 +1,25 @@
+{
+  "id": "coleam00-archon-triage",
+  "name": "triage",
+  "description": "| Triage GitHub issues by applying type, effort, priority, and area labels. Runs in an isolated context to avoid polluting the main conversation with issue details. Delegates to a specialized triage agent with label validation hooks.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "coleam00",
+  "install_path": ".claude/skills/triage/SKILL.md",
+  "source": {
+    "repo": "coleam00/Archon",
+    "url": "https://github.com/coleam00/Archon/blob/dev/.claude/skills/triage/SKILL.md",
+    "path": ".claude/skills/triage/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-11-30T16:19:49.092Z",
+    "stars": 24031,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T14:26:23Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "coleam00-archon-test-release",
+  "name": "test-release",
+  "description": "| Verify a released archon binary works end-to-end via a specific install path. Use when: cutting a new release, reproducing a user bug report on the released version, or validating that a hotfix binary actually works after a re-tag. Triggers: \"test the release\", \"test 0.3.1 via brew\", \"verify the curl install\", \"smoke test the binary\", \"did the release binary work\", \"run /test-release\", \"verify the release\". NOT for: testing dev work (use bun link directly), testing unreleased changes (build lo",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "coleam00",
+  "install_path": ".claude/skills/test-release/SKILL.md",
+  "source": {
+    "repo": "coleam00/Archon",
+    "url": "https://github.com/coleam00/Archon/blob/dev/.claude/skills/test-release/SKILL.md",
+    "path": ".claude/skills/test-release/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-11-30T16:19:48.891Z",
+    "stars": 24031,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T14:26:23Z",
+    "license": "MIT"
+  }
+}

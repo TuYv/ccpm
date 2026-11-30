@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-3dsmax-uv-baking",
+  "name": "scenario-3dsmax-uv-baking",
+  "description": "Use when UVs, mapping or baking in 3ds Max are the task or the problem: unwrap a model, Unwrap UVW seams, Peel, Quick Peel, Reset Peel, relax, stitch, pack UVs, texel density, padding, UV coverage, a lightmap UV channel, map channels, UVW Map and real-world map size, texture looks stretched or blurry, texture repeats or tiles visibly, triplanar or UVW randomizer in V-Ray or Corona, bake high to low, Bake to Texture or Render to Texture, Projection modifier and cage, ray misses, normal map looks ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-3dsmax-uv-baking/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md",
+    "path": "skills/dcc/3dsmax/scenario-3dsmax-uv-baking/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:24:56.768Z",
+    "stars": 4300,
+    "language": "Python",
+    "pushed_at": "2026-11-30T08:43:50Z",
+    "license": "MIT"
+  }
+}

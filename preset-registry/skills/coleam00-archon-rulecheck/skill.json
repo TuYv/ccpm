@@ -1,0 +1,25 @@
+{
+  "id": "coleam00-archon-rulecheck",
+  "name": "rulecheck",
+  "description": "| Autonomous rule adherence checker. Scans the codebase for rule violations, fixes the highest-impact ones in an isolated worktree, runs full validation, creates a PR. Uses memory to track progress across runs.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "coleam00",
+  "install_path": ".claude/skills/rulecheck/SKILL.md",
+  "source": {
+    "repo": "coleam00/Archon",
+    "url": "https://github.com/coleam00/Archon/blob/dev/.claude/skills/rulecheck/SKILL.md",
+    "path": ".claude/skills/rulecheck/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-11-30T16:19:48.698Z",
+    "stars": 24031,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T14:26:23Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-3dsmax-materials",
+  "name": "scenario-3dsmax-materials",
+  "description": "Use when creating, fixing or judging materials in 3ds Max: OpenPBR, Physical, glTF Material, VRayMtl or Corona Physical; building a material from a downloaded or generated PBR texture set; color space, OCIO, ACEScg, sRGB versus Raw maps; 'roughness looks wrong', 'material looks flat or CG', 'too shiny', 'texture is the wrong size', 'normal map looks inverted', 'glass renders black'; wear, dirt, dust, edge wear, curvature, VRayDirt, falloff masks; layered or blend materials, VRayBlendMtl, Corona ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-3dsmax-materials/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md",
+    "path": "skills/dcc/3dsmax/scenario-3dsmax-materials/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:24:56.002Z",
+    "stars": 4300,
+    "language": "Python",
+    "pushed_at": "2026-11-30T08:43:50Z",
+    "license": "MIT"
+  }
+}

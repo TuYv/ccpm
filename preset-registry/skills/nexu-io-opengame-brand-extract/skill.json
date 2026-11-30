@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-brand-extract",
+  "name": "brand-extract",
+  "description": "| Extract a complete Brand Kit from a live website by driving the in-app browser. Use when a brand-extraction project opens with a site in the Browser tab, or when the user asks to \"extract a brand\", \"pull the brand from <url>\", \"get the colors/fonts/logo from this site\", or build a brand/design system from a reference website. Pairs with the agent-browser tool for measurement and pauses for the user when an anti-bot wall blocks the page.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/brand-extract/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/brand-extract/SKILL.md",
+    "path": "library/design/skills/brand-extract/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:24.659Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}

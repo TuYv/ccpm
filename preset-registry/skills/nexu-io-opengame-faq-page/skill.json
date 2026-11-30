@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-faq-page",
+  "name": "faq-page",
+  "description": "| A Frequently Asked Questions (FAQ) page with collapsible accordion sections, search functionality, and category filtering. Use when the brief asks for \"FAQ\", \"help center\", \"questions\", or \"support page\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/faq-page/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/faq-page/SKILL.md",
+    "path": "library/design/skills/faq-page/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-30T16:31:30.481Z",
+    "stars": 4037,
+    "language": "TypeScript",
+    "pushed_at": "2026-11-30T16:28:59Z",
+    "license": "Apache-2.0"
+  }
+}
