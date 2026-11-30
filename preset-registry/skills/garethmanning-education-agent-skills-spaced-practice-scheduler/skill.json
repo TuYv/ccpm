@@ -1,0 +1,25 @@
+{
+  "id": "garethmanning-education-agent-skills-spaced-practice-scheduler",
+  "name": "spaced-practice-scheduler",
+  "description": "Design a spaced retrieval schedule for any topic list and timeline. Use when planning units, term sequences, or revision programmes.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0",
+  "author": "GarethManning",
+  "install_path": ".claude/skills/spaced-practice-scheduler/SKILL.md",
+  "source": {
+    "repo": "GarethManning/education-agent-skills",
+    "url": "https://github.com/GarethManning/education-agent-skills/blob/main/plugins/edu-core/skills/spaced-practice-scheduler/SKILL.md",
+    "path": "plugins/edu-core/skills/spaced-practice-scheduler/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T23:44:53.733Z",
+    "stars": 1051,
+    "language": "Python",
+    "pushed_at": "2026-11-29T22:11:59Z",
+    "license": null
+  }
+}

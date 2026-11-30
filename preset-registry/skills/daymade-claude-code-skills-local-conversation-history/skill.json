@@ -1,7 +1,7 @@
 {
   "id": "daymade-claude-code-skills-local-conversation-history",
   "name": "local-conversation-history",
-  "description": ">- Entry point for local AI conversation history across Claude Code, Codex, Kimi CLI, and Antigravity (agy): routes each request to its owning reader or continuation skill and keeps cross-provider scope. Use when the platform is unknown or plural (\"what was I working on\", \"we discussed this once\") or for Kimi/Antigravity history. Load the owning skill directly when clear.",
+  "description": ">- Entry point for local AI conversation history across Claude Code, Codex, Kimi CLI, and Antigravity (agy): routes each request to its owning reader or continuation skill and keeps cross-provider scope. Use when the platform is unknown or plural (\"what was I working on\", \"we discussed this once\"), Kimi/Antigravity history, or taking over Antigravity work in the current agent. Load the owning skill directly when clear.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/local-conversation-history/SKILL.md",
     "path": "daymade-claude-code/local-conversation-history/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-11-29T14:26:03.909Z",
+    "discovered_at": "2026-11-29T22:50:21.647Z",
     "stars": 1553,
     "language": "Python",
-    "pushed_at": "2026-11-29T09:55:47Z",
+    "pushed_at": "2026-11-29T22:41:45Z",
     "license": "MIT"
   }
 }

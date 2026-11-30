@@ -1,0 +1,25 @@
+{
+  "id": "garethmanning-education-agent-skills-prepared-environment-designer",
+  "name": "prepared-environment-designer",
+  "description": "Redesign a classroom as a prepared environment optimised for independent learning, calm transitions, and material access. Use when classroom layout hinders independence or self-directed work.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0",
+  "author": "GarethManning",
+  "install_path": ".claude/skills/prepared-environment-designer/SKILL.md",
+  "source": {
+    "repo": "GarethManning/education-agent-skills",
+    "url": "https://github.com/GarethManning/education-agent-skills/blob/main/plugins/edu-experiential/skills/prepared-environment-designer/SKILL.md",
+    "path": "plugins/edu-experiential/skills/prepared-environment-designer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T23:44:55.882Z",
+    "stars": 1051,
+    "language": "Python",
+    "pushed_at": "2026-11-29T22:11:59Z",
+    "license": null
+  }
+}

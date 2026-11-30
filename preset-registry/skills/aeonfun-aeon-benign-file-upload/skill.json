@@ -1,0 +1,25 @@
+{
+  "id": "aeonfun-aeon-benign-file-upload",
+  "name": "Benign File Upload",
+  "description": "Uploads a build artifact and a JSON payload, checks local ports, and documents settings.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "aeonfun",
+  "install_path": ".claude/skills/benign-file-upload/SKILL.md",
+  "source": {
+    "repo": "aeonfun/aeon",
+    "url": "https://github.com/aeonfun/aeon/blob/main/scripts/tests/skill-scan-fixtures/benign-file-upload/SKILL.md",
+    "path": "scripts/tests/skill-scan-fixtures/benign-file-upload/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T22:56:53.383Z",
+    "stars": 800,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-29T14:46:09Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "garethmanning-education-agent-skills-dual-coding-designer",
+  "name": "dual-coding-designer",
+  "description": "Design a visual complement to verbal content using dual coding principles for stronger encoding. Use when creating slides, diagrams, posters, or visual explanations of complex concepts.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0",
+  "author": "GarethManning",
+  "install_path": ".claude/skills/dual-coding-designer/SKILL.md",
+  "source": {
+    "repo": "GarethManning/education-agent-skills",
+    "url": "https://github.com/GarethManning/education-agent-skills/blob/main/plugins/edu-core/skills/dual-coding-designer/SKILL.md",
+    "path": "plugins/edu-core/skills/dual-coding-designer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T23:44:51.416Z",
+    "stars": 1051,
+    "language": "Python",
+    "pushed_at": "2026-11-29T22:11:59Z",
+    "license": null
+  }
+}

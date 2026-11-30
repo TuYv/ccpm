@@ -1,7 +1,7 @@
 {
   "id": "thedotmack-claude-mem-request-progress",
   "name": "request-progress",
-  "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas, and write the build story, so My Work shows progress meters, shipping velocity and learned working preferences. Use when asked to \"group requests\", \"group by overall request\", \"review request progress\", \"refresh progress\", \"build story\", \"shipping velocity\", or \"how do I like to work with agents\".",
+  "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Work shows progress meters, shipping velocity and learned working preferences. Use when asked to \"group requests\", \"group by overall request\", \"review request progress\", \"refresh progress\", \"build story\", \"shipping velocity\", or \"how do I like to work with agents\".",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/request-progress/SKILL.md",
     "path": "plugin/skills/request-progress/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-11-29T13:39:54.302Z",
-    "stars": 120554,
+    "discovered_at": "2026-11-29T22:02:54.954Z",
+    "stars": 120645,
     "language": "TypeScript",
-    "pushed_at": "2026-11-29T11:37:06Z",
+    "pushed_at": "2026-11-29T21:22:57Z",
     "license": "Apache-2.0"
   }
 }

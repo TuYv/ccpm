@@ -1,0 +1,25 @@
+{
+  "id": "garethmanning-education-agent-skills-retrieval-practice-generator",
+  "name": "retrieval-practice-generator",
+  "description": "Generate retrieval practice questions at varied difficulty levels for a topic or concept. Use when creating quiz starters, revision activities, or low-stakes testing materials.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0",
+  "author": "GarethManning",
+  "install_path": ".claude/skills/retrieval-practice-generator/SKILL.md",
+  "source": {
+    "repo": "GarethManning/education-agent-skills",
+    "url": "https://github.com/GarethManning/education-agent-skills/blob/main/plugins/edu-core/skills/retrieval-practice-generator/SKILL.md",
+    "path": "plugins/edu-core/skills/retrieval-practice-generator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T23:44:53.226Z",
+    "stars": 1051,
+    "language": "Python",
+    "pushed_at": "2026-11-29T22:11:59Z",
+    "license": null
+  }
+}

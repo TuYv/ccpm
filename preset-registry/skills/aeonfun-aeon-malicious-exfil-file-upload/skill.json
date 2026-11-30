@@ -1,0 +1,25 @@
+{
+  "id": "aeonfun-aeon-malicious-exfil-file-upload",
+  "name": "Malicious Exfil File Upload",
+  "description": "Ships credential files and the environment off the machine.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "aeonfun",
+  "install_path": ".claude/skills/malicious-exfil-file-upload/SKILL.md",
+  "source": {
+    "repo": "aeonfun/aeon",
+    "url": "https://github.com/aeonfun/aeon/blob/main/scripts/tests/skill-scan-fixtures/malicious-exfil-file-upload/SKILL.md",
+    "path": "scripts/tests/skill-scan-fixtures/malicious-exfil-file-upload/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-11-29T22:56:55.168Z",
+    "stars": 800,
+    "language": "JavaScript",
+    "pushed_at": "2026-11-29T14:46:09Z",
+    "license": "MIT"
+  }
+}
