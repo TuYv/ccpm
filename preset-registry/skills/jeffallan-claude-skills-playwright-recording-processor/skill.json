@@ -1,0 +1,25 @@
+{
+  "id": "jeffallan-claude-skills-playwright-recording-processor",
+  "name": "playwright-recording-processor",
+  "description": "Transforms raw Playwright codegen recordings into production-ready E2E tests through trimming, classification, and assertion injection. Use when processing codegen session recordings, trimming recorded browser sessions to a marker URL, classifying recordings as happy-path or bug-repro flows, or injecting diagnostic capture into reproduction tests. Invoke to convert a raw codegen recording into a maintainable test file or to build a bug reproduction test with console/network/state diagnostics.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jeffallan",
+  "install_path": ".claude/skills/playwright-recording-processor/SKILL.md",
+  "source": {
+    "repo": "jeffallan/claude-skills",
+    "url": "https://github.com/jeffallan/claude-skills/blob/main/plugin/skills/playwright-recording-processor/SKILL.md",
+    "path": "plugin/skills/playwright-recording-processor/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-01T08:50:24.445Z",
+    "stars": 12565,
+    "language": "Python",
+    "pushed_at": "2026-12-01T04:02:48Z",
+    "license": "MIT"
+  }
+}

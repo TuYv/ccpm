@@ -1,0 +1,25 @@
+{
+  "id": "composiohq-composio-migrate-browser-use-to-browserbase",
+  "name": "migrate-browser-use-to-browserbase",
+  "description": "Migrate an app from Browser Use to Browserbase running on Composio Instant (toolkit `browserbase_tool`, tools `BROWSERBASE_TOOL_*`). Covers apps that call Composio's `BROWSER_USE_*` tools, Browser Use Cloud (REST or SDK), Browser Use browsers over CDP, the open-source `browser-use` library, and Browser Use MCP or n8n setups. Use when asked to move a browser agent, live view or sign-in hand-off off Browser Use onto Browserbase through Composio, with no Browserbase account of your own.",
+  "category": "自动化集成",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ComposioHQ",
+  "install_path": ".claude/skills/migrate-browser-use-to-browserbase/SKILL.md",
+  "source": {
+    "repo": "ComposioHQ/composio",
+    "url": "https://github.com/ComposioHQ/composio/blob/next/docs/public/assets/skills/migrate-browser-use-to-browserbase/SKILL.md",
+    "path": "docs/public/assets/skills/migrate-browser-use-to-browserbase/SKILL.md",
+    "branch": "next",
+    "discovered_at": "2026-12-01T07:09:39.962Z",
+    "stars": 31389,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-01T06:38:41Z",
+    "license": "MIT"
+  }
+}

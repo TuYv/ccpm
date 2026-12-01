@@ -1,0 +1,25 @@
+{
+  "id": "hoangnguyen0403-agent-skills-standard-common-firebase-push-setup",
+  "name": "common-firebase-push-setup",
+  "description": "Sets up first-time server-side push for one mobile app: inventories existing Firebase and APNs assets, isolates dev and prod with distinct projects and credentials, verifies the signed artifact package or bundle, signing team and APNs environment against the exact registration, controls owner upload and project-scoped sender access, and gates one approved single-device send across validated, accepted and observed states. Use for Firebase push setup, FCM or APNs credentials, or server notificatio",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HoangNguyen0403",
+  "install_path": ".claude/skills/common-firebase-push-setup/SKILL.md",
+  "source": {
+    "repo": "HoangNguyen0403/agent-skills-standard",
+    "url": "https://github.com/HoangNguyen0403/agent-skills-standard/blob/develop/.agents/skills/common/common-firebase-push-setup/SKILL.md",
+    "path": ".agents/skills/common/common-firebase-push-setup/SKILL.md",
+    "branch": "develop",
+    "discovered_at": "2026-12-01T07:55:41.817Z",
+    "stars": 598,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-01T07:24:29Z",
+    "license": "MIT"
+  }
+}

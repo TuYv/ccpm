@@ -1,7 +1,7 @@
 {
   "id": "jeffallan-claude-skills-nextjs-developer",
   "name": "nextjs-developer",
-  "description": "Use when building Next.js 14+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement middleware, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers on: Next.js, Next.js 14, App Router, RSC, use server, Server Components, Server Actions, React Server Components, generateMetadata, loading.tsx, Next.js deployment, Vercel, Next.js performance.",
+  "description": "Use when building Next.js 15+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement middleware, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers on: Next.js, Next.js 15, Next.js 16, App Router, RSC, use server, Server Components, Server Actions, React Server Components, generateMetadata, loading.tsx, Next.js deployment, Vercel, Next.js performa",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/jeffallan/claude-skills/blob/main/plugin/skills/nextjs-developer/SKILL.md",
     "path": "plugin/skills/nextjs-developer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-11-30T17:21:49.913Z",
-    "stars": 12561,
+    "discovered_at": "2026-12-01T08:50:23.699Z",
+    "stars": 12565,
     "language": "Python",
-    "pushed_at": "2026-11-30T15:39:54Z",
+    "pushed_at": "2026-12-01T04:02:48Z",
     "license": "MIT"
-  },
-  "summary_zh": "专为 Next.js 14+ 打造的开发助手，能帮你快速搞定 App Router 和服务端组件的配置与代码生成，省去写样板代码的麻烦，适合需要快速搭建高性能现代 Web 应用的场景。"
+  }
 }

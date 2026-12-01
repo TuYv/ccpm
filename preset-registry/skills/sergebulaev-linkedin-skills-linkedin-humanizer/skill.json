@@ -1,7 +1,7 @@
 {
   "id": "sergebulaev-linkedin-skills-linkedin-humanizer",
   "name": "linkedin-humanizer",
-  "description": "Remove AI tells from LinkedIn posts/comments: 2026 vocabulary density, reveal bridges, staccato fragments, stacked triads, performed sincerity. Tiered rewriter plus `--mode audit` LinkedIn post auditor and `--mode profile` voice builder. Not for drafting from scratch (use linkedin-post-writer) or beating AI detectors. Keywords: humanize, de-AI, post audit, post auditor, audit before posting.",
+  "description": "Remove AI tells from LinkedIn posts/comments: AI vocab density, reveal bridges, staccato, stacked triads. Modes: `--mode audit` post auditor, `profile` voice builder, `rubric-setup` your rules, `judge` clean-context check, `learn` rules from your edits. Not for drafting from scratch (use linkedin-post-writer) or beating AI detectors. Keywords: humanize, de-AI, post audit, post auditor, judge.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/sergebulaev/linkedin-skills/blob/main/skills/linkedin-humanizer/SKILL.md",
     "path": "skills/linkedin-humanizer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-11-30T15:41:05.338Z",
-    "stars": 6302,
+    "discovered_at": "2026-12-01T07:06:12.379Z",
+    "stars": 6317,
     "language": "Python",
-    "pushed_at": "2026-11-24T11:05:37Z",
+    "pushed_at": "2026-11-30T19:28:53Z",
     "license": "MIT"
   }
 }
