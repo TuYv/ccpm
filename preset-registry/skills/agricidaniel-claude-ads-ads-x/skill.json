@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-x",
   "name": "ads-x",
-  "description": "Audit X Ads measurement, X Pixel and Conversions API, campaign objectives, keyword and conversation targeting, creative, budgets, brand safety, app measurement, and reporting. Use for X Ads, Twitter Ads, promoted posts, X Pixel, X Conversions API, conversation targeting, or paid campaigns on X.",
+  "description": "Audit X Ads (Twitter Ads) promoted posts, conversation targeting, X Pixel, keyword targeting, brand safety, and reporting. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-x/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-x/SKILL.md",
-    "path": "skills/ads-x/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-x/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-x/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:17.562Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:45.051Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于审计和优化 X 广告投放，覆盖转化追踪、受众定位、预算、品牌安全及效果报告。"
+  }
 }

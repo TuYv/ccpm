@@ -1,8 +1,8 @@
 {
   "id": "agricidaniel-claude-ads-ads-attribution",
   "name": "ads-attribution",
-  "description": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices and AdAttributionKit, MMPs, browser and server events, offline conversions, and platform reconciliation. Use for attribution audit, attribution models, conversion windows, requests to add or total Meta and Google conversions, incompatible reporting-window aggregation, GA4 attribution, MMP review, AppsFlyer, Adjust, Branch, Singular, or cross-platform discrepancies.",
-  "category": "浏览器自动化",
+  "description": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices, MMPs, and discrepancies. Refuses incompatible conversion totals.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-attribution/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-attribution/SKILL.md",
-    "path": "skills/ads-attribution/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-attribution/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-attribution/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:12.916Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.379Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套跨平台广告归因审计工具，用于核对转化口径、归因窗口和多平台数据，排查GA4、MMP与广告平台间的统计差异。"
+  }
 }

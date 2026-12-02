@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-snapchat",
   "name": "ads-snapchat",
-  "description": "Audit Snapchat Ads measurement, Snap Pixel and Conversions API, mobile and app campaigns, creative, AR and catalog formats, audiences, budgets, brand safety, and reporting. Use for Snapchat Ads, Snap Ads, Snap Pixel, Snapchat Conversions API, AR Lens ads, app-install campaigns, or Snapchat dynamic product ads.",
+  "description": "Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog formats, mobile creative, and brand safety. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-snapchat/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-snapchat/SKILL.md",
-    "path": "skills/ads-snapchat/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-snapchat/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-snapchat/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:17.002Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:44.572Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于审计 Snapchat 广告投放与转化追踪，适合排查像素、API、受众、预算、素材及报告问题。"
+  }
 }

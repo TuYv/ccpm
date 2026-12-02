@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-monitor",
   "name": "ads-monitor",
-  "description": "Monitor paid-ad account pacing, delivery, performance, creative fatigue, tracking, policy, and data quality across supported platforms. Use for daily or weekly checks, anomaly review, budget pacing, post-launch verification, or campaign monitoring.",
+  "description": "Monitor weekly pacing, delivery, post-launch performance, creative fatigue, tracking health, policy status, and anomalies across paid-ad snapshots. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-monitor/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-monitor/SKILL.md",
-    "path": "skills/ads-monitor/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-monitor/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-monitor/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:15.470Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:43.344Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款付费广告账户监控工具，适合日常巡检预算进度、投放效果、素材疲劳及数据异常，及时发现追踪与政策问题。"
+  }
 }

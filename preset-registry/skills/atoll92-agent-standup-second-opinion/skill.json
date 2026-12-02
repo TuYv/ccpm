@@ -1,0 +1,25 @@
+{
+  "id": "atoll92-agent-standup-second-opinion",
+  "name": "second-opinion",
+  "description": "Get a second opinion from another model on a decision, a plan, a diff or a bug — Antigravity (Gemini), Codex (GPT), Mistral Vibe, Claude with another model, a model through `llm` (OpenAI, Gemini, Ollama…) or a command of the user's own — read-only, and continue the conversation with it. Use when the user asks for a second opinion, a review by another model, or to \"ask AG / Codex / Mistral / Gemini / GPT / another model\", or when the user (in this session or in their CLAUDE.md) asked you to consu",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Atoll92",
+  "install_path": ".claude/skills/second-opinion/SKILL.md",
+  "source": {
+    "repo": "Atoll92/agent-standup",
+    "url": "https://github.com/Atoll92/agent-standup/blob/main/plugin/skills/second-opinion/SKILL.md",
+    "path": "plugin/skills/second-opinion/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-02T05:32:42.207Z",
+    "stars": 459,
+    "language": "HTML",
+    "pushed_at": "2026-12-02T04:10:54Z",
+    "license": "MIT"
+  }
+}

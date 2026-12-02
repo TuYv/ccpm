@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-test",
   "name": "ads-test",
-  "description": "Design and evaluate paid-ad experiments with hypotheses, randomization units, sample-size and duration assumptions, guardrails, platform experiment tools, analysis, and decision rules. Use for A/B test, split test, experiment design, hypothesis, statistical significance, sample size, test duration, or experiment readout.",
+  "description": "Design one paid-ad A/B test or experiment and read it out: preregistered hypothesis, power, sample size, duration, randomization, and stopping rules without peeking.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-test/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-test/SKILL.md",
-    "path": "skills/ads-test/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-test/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-test/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:17.144Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:44.701Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于设计和评估付费广告实验，帮助规划 A/B 测试、样本量与周期，并依据统计结果做投放决策。"
+  }
 }

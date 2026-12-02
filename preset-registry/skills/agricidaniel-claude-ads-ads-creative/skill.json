@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-creative",
   "name": "ads-creative",
-  "description": "Audit paid-ad copy, images, video, hooks, concepts, format coverage, platform-native fit, message match, creative fatigue, accessibility, and policy across supported platforms. Use for creative audit, ad creative, creative fatigue, creative diversity, ad copy review, video review, image review, or production priorities.",
+  "description": "Audit paid-ad copy, images, video hooks, creative diversity, format coverage, message match, and creative fatigue across platforms. Read-only review.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-creative/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-creative/SKILL.md",
-    "path": "skills/ads-creative/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-creative/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-creative/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:14.066Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.985Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于全面审查付费广告创意，帮助发现文案、素材、平台适配、创意疲劳及合规问题，并明确优化与制作优先级。"
+  }
 }

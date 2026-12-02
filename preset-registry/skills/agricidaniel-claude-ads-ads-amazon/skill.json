@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-amazon",
   "name": "ads-amazon",
-  "description": "Audit Amazon Ads profiles, regions, Sponsored Products, Sponsored Brands, Sponsored Display, DSP, portfolios, targeting, search terms, retail readiness, creative, budgets, ACOS, TACOS, reporting, and policy. Use for Amazon Ads, sponsored ads, Amazon PPC, ACOS, TACOS, ASIN advertising, Amazon DSP, or retail-media optimization.",
+  "description": "Audit Amazon Ads Sponsored Products, Sponsored Brands, Sponsored Display, DSP, ACOS, TACOS, ASIN targeting, retail readiness, and search terms. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-amazon/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-amazon/SKILL.md",
-    "path": "skills/ads-amazon/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-amazon/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-amazon/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:12.580Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.134Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款亚马逊广告审计与优化工具，适合排查投放、预算、素材、合规和零售准备度问题，提升广告效果并控制成本。"
+  }
 }

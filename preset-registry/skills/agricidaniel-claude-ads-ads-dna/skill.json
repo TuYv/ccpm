@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-dna",
   "name": "ads-dna",
-  "description": "Extract a public-safe brand and offer profile for paid advertising from an authorized website and operator input. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual identity, style guide, website brand analysis.",
+  "description": "Extract a public-safe brand and offer profile from an authorized website. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual identity, style guide.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-dna/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-dna/SKILL.md",
-    "path": "skills/ads-dna/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-dna/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-dna/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:14.233Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:42.113Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "从授权网站和运营输入中提取可公开使用的品牌与产品画像，适合快速统一付费广告的视觉和文案风格。"
+  }
 }

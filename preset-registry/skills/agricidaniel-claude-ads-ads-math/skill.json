@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-math",
   "name": "ads-math",
-  "description": "Calculate and model paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, impression-share opportunity, budgets, forecasts, and experiment economics. Use for PPC math, ad calculator, break-even analysis, ROAS calculator, CPA calculator, budget forecast, LTV CAC, or MER.",
+  "description": "Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, and budget forecast models via claude-ads-core.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-math/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-math/SKILL.md",
-    "path": "skills/ads-math/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-math/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-math/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:15.068Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:42.814Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款付费广告指标计算与建模工具，适合评估投放盈亏、制定预算、预测效果及分析实验回报。"
+  }
 }

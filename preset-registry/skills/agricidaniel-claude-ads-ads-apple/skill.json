@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-apple",
   "name": "ads-apple",
-  "description": "Audit Apple Ads measurement, AdServices and AdAttributionKit, campaign and keyword structure, Search Match, App Store placements, custom product pages, bidding, budgets, MMP reconciliation, and policy. Use for Apple Ads, Apple Search Ads, App Store ads, Search Match, custom product pages, AdServices, or Apple app-install campaigns.",
+  "description": "Audit Apple Ads Search Match, App Store placements, custom product pages, AdServices and AdAttributionKit attribution, keywords, and MMP reconciliation. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-apple/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-apple/SKILL.md",
-    "path": "skills/ads-apple/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-apple/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-apple/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:12.737Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.273Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套苹果应用广告投放审计指南，适合排查归因测量、账户结构、出价预算及第三方监测对账问题。"
+  }
 }

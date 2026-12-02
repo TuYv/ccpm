@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-create",
   "name": "ads-create",
-  "description": "Create source-grounded paid-ad campaign concepts, messaging, copy, creative briefs, and production plans from a validated brand profile, campaign objective, platform requirements, and optional audit evidence. Triggers on: campaign brief, campaign concepts, create a campaign, ad concepts, ad copy, ad messaging, creative brief, headlines, descriptions.",
+  "description": "Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image files or video. Triggers on: campaign brief, campaign concepts, ad copy, ad messaging, campaign from brand-profile.json.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-create/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-create/SKILL.md",
-    "path": "skills/ads-create/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-create/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-create/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:13.482Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.893Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款基于品牌资料、投放目标和平台要求生成广告创意、文案、创意简报及制作计划的工具，适合快速策划付费广告活动。"
+  }
 }

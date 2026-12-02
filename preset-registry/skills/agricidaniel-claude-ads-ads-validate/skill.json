@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-validate",
   "name": "ads-validate",
-  "description": "Validate Claude Ads contracts, scoring inputs, run bundles, capabilities, source freshness, safety, installation, uninstall, or release readiness. Use for ads validate, ads status, ads next, maturity checks, ownership-manifest uninstall, preserving unrelated ads-* skills, checksum verification, preflight, QA, or release audits.",
+  "description": "Validate the Claude Ads run bundle, schemas, maturity, capabilities, ownership-manifest uninstall, and release readiness via ads validate, ads status, and ads next.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-validate/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-validate/SKILL.md",
-    "path": "skills/ads-validate/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-validate/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-validate/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:17.422Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:44.937Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

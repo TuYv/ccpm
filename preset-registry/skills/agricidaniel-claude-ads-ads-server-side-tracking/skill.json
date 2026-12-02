@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-server-side-tracking",
   "name": "ads-server-side-tracking",
-  "description": "Audit server-side paid-media measurement including server-side tag management, platform conversion APIs, event taxonomy, browser/server deduplication, consent, hashing, data quality, observability, and privacy. Use for server-side tracking, sGTM, server-side tagging, Meta CAPI, TikTok Events API, event_id, deduplication, pixel debugging, first-party measurement, or conversion data loss.",
+  "description": "Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server deduplication, event_id, consent, and hashing. Read-only.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-server-side-tracking/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-server-side-tracking/SKILL.md",
-    "path": "skills/ads-server-side-tracking/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-server-side-tracking/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-server-side-tracking/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:16.669Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:44.320Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

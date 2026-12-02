@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-budget",
   "name": "ads-budget",
-  "description": "Plan and review paid-media budgets, bidding, pacing, marginal return, targets, constraints, and allocation across supported platforms. Use for ad budget allocation, media budget, bidding strategy, scaling, spend pacing, ROAS target, or investment tradeoffs. Use ads-math for calculations and forecasts.",
+  "description": "Plan and review paid-media budget allocation, bidding strategy, pacing, marginal return, and ROAS targets across platforms. Use ads-math for calculations.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-budget/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-budget/SKILL.md",
-    "path": "skills/ads-budget/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-budget/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-budget/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:13.182Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.629Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

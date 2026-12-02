@@ -1,0 +1,25 @@
+{
+  "id": "luongnv89-asm-steps-numbered-pass",
+  "name": "steps-numbered-pass",
+  "description": "Fixture for the procedure provider. Don't use for real work.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "luongnv89",
+  "install_path": ".claude/skills/steps-numbered-pass/SKILL.md",
+  "source": {
+    "repo": "luongnv89/asm",
+    "url": "https://github.com/luongnv89/asm/blob/main/src/eval/providers/procedure/v1/fixtures/steps-numbered-pass/SKILL.md",
+    "path": "src/eval/providers/procedure/v1/fixtures/steps-numbered-pass/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-02T05:31:45.742Z",
+    "stars": 976,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-02T03:59:25Z",
+    "license": "MIT"
+  }
+}

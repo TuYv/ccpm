@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-audit",
   "name": "ads-audit",
-  "description": "Run a source-grounded paid-advertising audit for one or more of Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Use for full ad checks, account health reviews, paid-media diagnostics, partial audits after authentication or worker failure, missing-platform weighting, beta-feature eligibility and scoring, spend audits, tracking audits, or prioritized opportunities and risks.",
+  "description": "Run a complete multi-platform paid advertising account audit with deterministic diagnostics, platform workers, partial-audit weighting, and unscored beta checks. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-audit/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-audit/SKILL.md",
-    "path": "skills/ads-audit/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-audit/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-audit/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:13.055Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.512Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款多平台付费广告审计工具，适合检查账户健康、广告支出与追踪问题，并识别优先优化机会和风险。"
+  }
 }

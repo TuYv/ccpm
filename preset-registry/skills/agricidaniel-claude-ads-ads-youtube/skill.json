@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-youtube",
   "name": "ads-youtube",
-  "description": "Audit YouTube Ads campaign setup, video inventory, Shorts, in-stream, CTV, creative, audiences, brand safety, bidding, and measurement. Use for YouTube Ads, video ads, pre-roll, bumper ads, skippable in-stream, Shorts ads, VAC migration, or CTV. Read-only; use ads-google for Google-managed campaign types and ads-optimize to change campaigns.",
+  "description": "Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV campaigns, video creative, brand safety, and measurement. Read-only; use ads-google for Search.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-youtube/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-youtube/SKILL.md",
-    "path": "skills/ads-youtube/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-youtube/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-youtube/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:17.711Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:45.174Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

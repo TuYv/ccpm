@@ -1,8 +1,8 @@
 {
   "id": "agricidaniel-claude-ads-ads-plan",
   "name": "ads-plan",
-  "description": "Create a professional paid-advertising strategy covering objectives, economics, platform selection, campaign architecture, audiences, budget, creative, measurement, experiments, governance, rollout, and reporting. Use for ad plan, media plan, PPC strategy, paid-social strategy, campaign architecture, advertising roadmap, or channel planning.",
-  "category": "设计创意",
+  "description": "Build paid-advertising strategy, media plan, channel architecture, budget cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test design, power, and readout.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-plan/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-plan/SKILL.md",
-    "path": "skills/ads-plan/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-plan/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-plan/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:16.079Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:43.828Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于制定专业付费广告策略，适合规划投放目标、渠道、预算、受众、素材、实验与效果评估。"
+  }
 }

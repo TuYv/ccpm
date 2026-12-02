@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-photoshoot",
   "name": "ads-photoshoot",
-  "description": "Generate rights-cleared paid-ad product photography variants from an authorized source image and validated brand profile. Triggers on: product photo, product photography, virtual photoshoot, photoshoot, enhance product image, studio shot, lifestyle shot, lifestyle product image, floating product image, ingredient shot.",
+  "description": "Generate rights-cleared product photography variants from an authorized product image. Triggers on: product photo, product photography, photoshoot, enhance product image, studio shot, lifestyle shot.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-photoshoot/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-photoshoot/SKILL.md",
-    "path": "skills/ads-photoshoot/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-photoshoot/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-photoshoot/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:15.789Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:43.560Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "基于授权商品图和品牌资料生成可商用的广告摄影变体，适合快速制作棚拍、场景图等营销素材。"
+  }
 }

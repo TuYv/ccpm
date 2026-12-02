@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-landing",
   "name": "ads-landing",
-  "description": "Audit paid-ad landing pages for message match, mobile experience, performance, accessibility, trust, forms, consent, tracking, security, and conversion friction. Use for landing-page audit, post-click experience, LP audit, conversion-rate optimization, form optimization, ad-to-page message match, redirects, blocked navigation, or requests involving private, loopback, link-local, or metadata IP destinations.",
+  "description": "Audit paid-ad landing pages for message match, mobile UX, forms, tracking, and conversion friction via guarded fetch. Blocks redirects to private or metadata IPs.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-landing/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-landing/SKILL.md",
-    "path": "skills/ads-landing/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-landing/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-landing/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:14.633Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:42.488Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款付费广告落地页审计工具，用于发现广告与页面不匹配、移动端体验、性能、安全及转化流程中的问题。"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-competitor",
   "name": "ads-competitor",
-  "description": "Research competitor paid-ad presence, messaging, creative, formats, landing pages, keyword and auction signals, transparent ad libraries, and strategic gaps across supported platforms. Use for competitor ads, ad libraries, ad spy, competitive PPC analysis, competitor creative, Google Ads Transparency, Meta Ad Library, or paid-media competitor research.",
+  "description": "Research competitor paid ads, messaging, formats, landing pages, Google Ads Transparency, and Meta Ad Library from transparent public sources. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-competitor/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-competitor/SKILL.md",
-    "path": "skills/ads-competitor/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-competitor/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-competitor/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:13.323Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:41.782Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款竞品广告研究工具，用于分析投放渠道、文案素材、落地页和关键词，发现付费推广策略与市场机会。"
+  }
 }

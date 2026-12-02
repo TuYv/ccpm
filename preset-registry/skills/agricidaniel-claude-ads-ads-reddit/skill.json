@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-reddit",
   "name": "ads-reddit",
-  "description": "Audit Reddit Ads measurement, campaign structure, community and interest targeting, creative-native fit, catalog advertising, budgets, brand safety, and reporting. Use for Reddit Ads, conversation ads, community targeting, Reddit Pixel, Reddit Conversions API, or Reddit dynamic product ads.",
+  "description": "Audit Reddit Ads community targeting, conversation ads, Reddit Pixel, dynamic product ads, catalog readiness, and brand safety. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-reddit/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-reddit/SKILL.md",
-    "path": "skills/ads-reddit/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-reddit/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-reddit/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:16.225Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:43.936Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

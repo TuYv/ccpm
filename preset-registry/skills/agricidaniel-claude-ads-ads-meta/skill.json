@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-meta",
   "name": "ads-meta",
-  "description": "Audit Meta Ads measurement, Pixel and Events Manager, attribution, Facebook and Instagram creative, audiences, placements, automation, budgets, account structure, and policy. Use for Meta Ads, Facebook Ads, Instagram Ads, Advantage+, Pixel, Events Manager, or Meta account structure. Read-only; use ads-server-side-tracking for server-side events and ads-optimize to change campaigns.",
+  "description": "Audit Meta Ads (Facebook and Instagram), Pixel, Events Manager, Advantage+, creative diversity, audiences, placements, and cold-start accounts. Read-only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-meta/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-meta/SKILL.md",
-    "path": "skills/ads-meta/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-meta/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-meta/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:15.191Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:43.119Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads",
   "name": "ads",
-  "description": "Operate professional paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X. Use for account intake, source-grounded audits, strategy, budget and measurement planning, creative production, experiments, reporting, monitoring, and explicitly approved campaign changes. Also trigger on PPC, paid social, retail media, attribution, tracking, landing pages, cross-platform conversion totals, negative keywords or search terms, beta-fe",
+  "description": "Source-grounded paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X: audits, strategy, budget, math, attribution, tracking, creative, landing pages, experiments, reporting, monitoring, and approved changes.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/ads/SKILL.md",
-    "path": "ads/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:12.459Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:45.311Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套跨平台付费广告运营工具，适合完成账户审计、策略与预算规划、素材制作、归因监测、报告分析及获批的投放调整。"
+  }
 }

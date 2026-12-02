@@ -1,0 +1,25 @@
+{
+  "id": "basicmachines-co-basic-memory-bm-claude-code-setup",
+  "name": "bm-claude-code-setup",
+  "description": "Configure the Basic Memory Claude Code plugin for this repository — a short guided interview that maps the repo to a Basic Memory project, seeds note schemas, learns or suggests placement conventions, and enables capture reflexes. Use when the user runs /basic-memory:bm-claude-code-setup or asks to configure the Basic Memory plugin for this project. Not for setting up a Basic Memory account or connector; the connector serves its own setup.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "basicmachines-co",
+  "install_path": ".claude/skills/bm-claude-code-setup/SKILL.md",
+  "source": {
+    "repo": "basicmachines-co/basic-memory",
+    "url": "https://github.com/basicmachines-co/basic-memory/blob/main/plugins/claude-code/skills/bm-claude-code-setup/SKILL.md",
+    "path": "plugins/claude-code/skills/bm-claude-code-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-02T04:43:49.127Z",
+    "stars": 4804,
+    "language": "Python",
+    "pushed_at": "2026-12-02T00:06:58Z",
+    "license": "AGPL-3.0"
+  }
+}

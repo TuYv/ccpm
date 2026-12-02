@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-launch",
   "name": "ads-launch",
-  "description": "Draft or explicitly apply a paid-ad campaign launch through Claude Ads capability-gated adapters. Use for campaign creation, launch plans, publishing ads, activating campaigns, uploading creative, or requests to push a campaign live.",
+  "description": "Draft a campaign launch and prepare an approved apply plan through capability-gated adapters with rollback and guardrails. Defaults to --draft.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-launch/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-launch/SKILL.md",
-    "path": "skills/ads-launch/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-launch/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-launch/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:14.777Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:42.594Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "通过 Claude 广告适配器规划并执行付费广告投放，适合创建、发布、激活广告活动及上传素材。"
+  }
 }

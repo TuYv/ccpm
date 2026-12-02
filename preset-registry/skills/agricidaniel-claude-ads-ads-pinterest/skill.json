@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-pinterest",
   "name": "ads-pinterest",
-  "description": "Audit Pinterest Ads measurement, Pinterest Tag and Conversions API, catalog and shopping readiness, visual creative, audiences, Performance+ intent, budgets, brand safety, and reporting. Use for Pinterest Ads, promoted Pins, shopping ads, catalog sales, Pinterest Tag, Pinterest Conversions API, or Pinterest Performance+.",
+  "description": "Audit Pinterest Ads promoted Pins, catalog sales, shopping ads, Pinterest Tag, Performance+, and visual creative. Read-only platform audit.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/ads-pinterest/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-pinterest/SKILL.md",
-    "path": "skills/ads-pinterest/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-pinterest/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-pinterest/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:15.927Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:43.679Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款 Pinterest 广告审计工具，用于检查转化追踪、商品目录、素材受众、预算和品牌安全，适合投放优化与效果诊断。"
+  }
 }

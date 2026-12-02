@@ -1,7 +1,7 @@
 {
   "id": "agricidaniel-claude-ads-ads-research",
   "name": "ads-research",
-  "description": "Refresh Claude Ads platform, API, policy, regulation, benchmark, issue, pull-request, fork, and repository evidence. Use for ads research refresh, expired refresh_due dates, stale API or platform claims, reverify-or-demote decisions, release-current claim validation, ecosystem review, current platform changes, or updating paid-media knowledge.",
+  "description": "Refresh stale paid-ads API, policy, benchmark, and GitHub research sources, handling expired refresh_due dates and reverify-or-demote checks cleanly.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/ads-research/SKILL.md",
   "source": {
     "repo": "AgriciDaniel/claude-ads",
-    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/skills/ads-research/SKILL.md",
-    "path": "skills/ads-research/SKILL.md",
+    "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads-research/SKILL.md",
+    "path": "plugins/paid-ads/skills/ads-research/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-01T07:51:16.515Z",
-    "stars": 11459,
+    "discovered_at": "2026-12-02T05:25:44.185Z",
+    "stars": 11485,
     "language": "Python",
-    "pushed_at": "2026-11-01T21:08:14Z",
+    "pushed_at": "2026-12-02T00:01:44Z",
     "license": "MIT"
   }
 }

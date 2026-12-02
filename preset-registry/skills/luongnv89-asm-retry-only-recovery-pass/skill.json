@@ -1,0 +1,25 @@
+{
+  "id": "luongnv89-asm-retry-only-recovery-pass",
+  "name": "retry-only-recovery-pass",
+  "description": "Fixture for the procedure provider. Don't use for real work.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "luongnv89",
+  "install_path": ".claude/skills/retry-only-recovery-pass/SKILL.md",
+  "source": {
+    "repo": "luongnv89/asm",
+    "url": "https://github.com/luongnv89/asm/blob/main/src/eval/providers/procedure/v1/fixtures/retry-only-recovery-pass/SKILL.md",
+    "path": "src/eval/providers/procedure/v1/fixtures/retry-only-recovery-pass/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-02T05:31:44.881Z",
+    "stars": 976,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-02T03:59:25Z",
+    "license": "MIT"
+  }
+}
