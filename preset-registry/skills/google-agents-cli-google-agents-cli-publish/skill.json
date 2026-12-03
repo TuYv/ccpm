@@ -1,7 +1,7 @@
 {
   "id": "google-agents-cli-google-agents-cli-publish",
   "name": "google-agents-cli-publish",
-  "description": "> This skill should be used when the user wants to \"publish an agent\", \"publish my ADK agent\", \"register an agent with Gemini\", \"publish to Gemini\" (formerly Gemini Enterprise), or needs guidance on the agents-cli publish gemini command. Also use when the user wants to \"manage agents in Agent Registry\", \"list/update/delete registered agents\", or \"register an MCP server\". Covers ADK vs A2A registration modes, programmatic and interactive usage, flag reference, auto-detection from deployment metad",
+  "description": "> Registers deployed agents in Gemini Enterprise and Agent Registry. Use when the user wants to publish the agent to Gemini Enterprise (the Console's Gemini app), register it over A2A from its agent card, or list, update or remove agents and MCP servers in Agent Registry.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/agents-cli/blob/main/src/google/agents/cli/skills/data/google-agents-cli-publish/SKILL.md",
     "path": "src/google/agents/cli/skills/data/google-agents-cli-publish/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:26:23.249Z",
-    "stars": 6472,
+    "discovered_at": "2026-12-03T06:01:36.316Z",
+    "stars": 6482,
     "language": "Python",
-    "pushed_at": "2026-11-24T18:35:07Z",
+    "pushed_at": "2026-12-02T14:12:06Z",
     "license": "Apache-2.0"
   }
 }

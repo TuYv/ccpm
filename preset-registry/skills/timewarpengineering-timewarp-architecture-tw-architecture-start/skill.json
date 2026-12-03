@@ -1,0 +1,25 @@
+{
+  "id": "timewarpengineering-timewarp-architecture-tw-architecture-start",
+  "name": "tw-architecture-start",
+  "description": "Create a TimeWarp Architecture app from https://timewarp.software/architecture/start/. Use when a person pastes that URL, or asks to create an app that does a described job, or to install the TimeWarp.Architecture template, pick its flags, and reach a first green dev build.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TimeWarpEngineering",
+  "install_path": ".claude/skills/tw-architecture-start/SKILL.md",
+  "source": {
+    "repo": "TimeWarpEngineering/timewarp-architecture",
+    "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-architecture-start/SKILL.md",
+    "path": "skills/tw-architecture-start/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-03T05:19:27.681Z",
+    "stars": 55,
+    "language": "C#",
+    "pushed_at": "2026-12-03T05:19:07Z",
+    "license": "Unlicense"
+  }
+}

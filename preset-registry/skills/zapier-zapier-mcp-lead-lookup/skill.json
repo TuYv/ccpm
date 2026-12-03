@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-lead-lookup",
+  "name": "lead-lookup",
+  "description": "Finds contacts, leads and deals in Follow Up Boss, Salesforce, HubSpot, Pipedrive, Close or LeadConnector through Zapier, adds notes and tasks, and answers pipeline questions. Use when the user names a person or company, or says \"find this lead\", \"what's the deal status\", \"add a note from the call\" or \"set a follow-up task\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/lead-lookup/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-sales/skills/lead-lookup/SKILL.md",
+    "path": "plugins/zapier-sales/skills/lead-lookup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:20.772Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}

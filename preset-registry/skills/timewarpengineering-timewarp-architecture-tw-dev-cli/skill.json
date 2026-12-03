@@ -1,0 +1,25 @@
+{
+  "id": "timewarpengineering-timewarp-architecture-tw-dev-cli",
+  "name": "tw-dev-cli",
+  "description": ">- Use the repository dev CLI for build, test, and other development tasks. Prefer ./bin/dev build and ./bin/dev test over raw dotnet build or dotnet test. If ./bin/dev is missing, or after changing tools/dev-cli/, self-install, then use the binary. Discover commands with --capabilities.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TimeWarpEngineering",
+  "install_path": ".claude/skills/tw-dev-cli/SKILL.md",
+  "source": {
+    "repo": "TimeWarpEngineering/timewarp-architecture",
+    "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-dev-cli/SKILL.md",
+    "path": "skills/tw-dev-cli/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-03T05:19:28.795Z",
+    "stars": 55,
+    "language": "C#",
+    "pushed_at": "2026-12-03T05:19:07Z",
+    "license": "Unlicense"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "prisma-skills-prisma-orm-setup",
   "name": "prisma-orm-setup",
-  "description": "Set up Prisma ORM in an application, connect its database, or troubleshoot the connection of an existing Prisma 6, 7, or 8 app. Defaults new applications to Prisma ORM 8 and loads the package-owned prisma-8 skill; keeps existing Prisma 6/7 apps on their version with provider references for PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, MongoDB, and Prisma Postgres.",
+  "description": "Set up Prisma ORM in an application, connect its database, or troubleshoot the connection of an existing Prisma 6, 7, or 8 app, including a `DATABASE_URL` that is missing, a placeholder, or unreachable. Defaults new applications to Prisma ORM 8 and loads the package-owned prisma-8 skill; keeps existing Prisma 6/7 apps on their version with provider references for PostgreSQL, MySQL, SQLite, SQL Server, CockroachDB, MongoDB, and Prisma Postgres.",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/prisma/skills/blob/main/prisma-orm-setup/SKILL.md",
     "path": "prisma-orm-setup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T06:23:24.265Z",
-    "stars": 80,
+    "discovered_at": "2026-12-03T06:56:42.725Z",
+    "stars": 81,
     "language": null,
-    "pushed_at": "2026-12-01T13:26:56Z",
+    "pushed_at": "2026-12-02T15:48:24Z",
     "license": "MIT"
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "google-agents-cli-google-agents-cli-workflow",
   "name": "google-agents-cli-workflow",
-  "description": "> This skill should be used when the user wants to \"develop an agent\", \"build an agent using ADK\", \"run the agent locally\", \"debug agent code\", \"test an agent\", \"deploy an agent\", \"publish an agent\", \"monitor an agent\", or needs the ADK (Agent Development Kit) development lifecycle and coding guidelines. Entrypoint for building ADK agents. Always active — provides the full workflow (scaffold, build, evaluate, deploy, publish, observe), code preservation rules, model selection guidance, and troub",
-  "category": "测试调试",
+  "description": "> Plans and builds new agents with agents-cli, in ADK or a framework with an agents-cli extension. Use when the user wants to build a new agent, even with no framework named; add memory, document search, OAuth, human approval, moderation or a schedule to an agent; resume work from .agents-cli-spec.md; run the agent locally; or override or add an agents-cli command.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/agents-cli/blob/main/src/google/agents/cli/skills/data/google-agents-cli-workflow/SKILL.md",
     "path": "src/google/agents/cli/skills/data/google-agents-cli-workflow/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:26:23.538Z",
-    "stars": 6472,
+    "discovered_at": "2026-12-03T06:01:36.802Z",
+    "stars": 6482,
     "language": "Python",
-    "pushed_at": "2026-11-24T18:35:07Z",
+    "pushed_at": "2026-12-02T14:12:06Z",
     "license": "Apache-2.0"
   }
 }

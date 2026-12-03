@@ -1,7 +1,7 @@
 {
   "id": "daymade-claude-code-skills-audio-router",
   "name": "audio-router",
-  "description": ">- StepFun ASR/TTS配音; transcript/妙记→纪要, merge/review minutes; 通用ASR/校字直达。daudio 波形/吞字/尾衰: waveform/cutpoint/tail.",
+  "description": ">- StepFun ASR/TTS配音; transcript/妙记→纪要, merge/review minutes; 通用ASR/校字直达。daudio 波形/吞字/尾衰（waveform/cutpoint/tail）、中文配音句首突然加速。",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/audio-router/SKILL.md",
     "path": "daymade-audio/audio-router/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:28:51.911Z",
-    "stars": 1557,
+    "discovered_at": "2026-12-03T06:05:25.673Z",
+    "stars": 1560,
     "language": "Python",
-    "pushed_at": "2026-12-02T05:11:18Z",
+    "pushed_at": "2026-12-03T05:08:58Z",
     "license": "MIT"
   }
 }

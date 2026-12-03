@@ -1,8 +1,8 @@
 {
   "id": "google-agents-cli-google-agents-cli-scaffold",
   "name": "google-agents-cli-scaffold",
-  "description": "> This skill should be used when the user wants to \"create an agent project\", \"start a new ADK project\", \"build me a new agent\", \"add CI/CD to my project\", \"add deployment\", \"enhance my project\", \"upgrade my project\", or \"migrate my Claude Agent SDK agent to GCP\". Part of the agents-cli skills suite. Covers `agents-cli scaffold create`, `scaffold enhance`, and `scaffold upgrade` commands, template options, deployment targets, and the prototype-first workflow. Do NOT use for writing agent code (A",
-  "category": "设计创意",
+  "description": "> Creates, enhances and upgrades agents-cli projects from a framework template. Use when the user wants to scaffold the project for an agent they designed, bring an existing agent under agents-cli, or upgrade a project to the latest template. Deployment targets and CI/CD: google-agents-cli-deploy.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/agents-cli/blob/main/src/google/agents/cli/skills/data/google-agents-cli-scaffold/SKILL.md",
     "path": "src/google/agents/cli/skills/data/google-agents-cli-scaffold/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:26:23.413Z",
-    "stars": 6472,
+    "discovered_at": "2026-12-03T06:01:36.580Z",
+    "stars": 6482,
     "language": "Python",
-    "pushed_at": "2026-11-24T18:35:07Z",
+    "pushed_at": "2026-12-02T14:12:06Z",
     "license": "Apache-2.0"
   }
 }

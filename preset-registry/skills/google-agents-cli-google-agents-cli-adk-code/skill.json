@@ -1,7 +1,7 @@
 {
   "id": "google-agents-cli-google-agents-cli-adk-code",
   "name": "google-agents-cli-adk-code",
-  "description": "> This skill should be used when the user wants to \"write agent code\", \"build an agent with ADK\", \"add a tool\", \"create a callback\", \"define an agent\", \"use state management\" — in a project that needs ADK (Agent Development Kit) API patterns and code examples. It provides a quick reference for agent types, tool definitions, orchestration patterns, callbacks, state management, the graph Workflow API, and reference recipes to study. Do NOT use for scaffolding (use google-agents-cli-scaffold) or de",
+  "description": "> Writes and fixes ADK agent code in Python, Go, Java, Kotlin and TypeScript: tools, callbacks, state, sub-agents, graph workflows, MCP, Live voice and the ADK recipe catalog. Use when the project uses ADK or the user names it, and they want to add a tool, connect an MCP server, restructure into sub-agents or workflow steps, change the model or stream responses.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/agents-cli/blob/main/src/google/agents/cli/skills/data/google-agents-cli-adk-code/SKILL.md",
     "path": "src/google/agents/cli/skills/data/google-agents-cli-adk-code/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:26:22.697Z",
-    "stars": 6472,
+    "discovered_at": "2026-12-03T06:01:35.035Z",
+    "stars": 6482,
     "language": "Python",
-    "pushed_at": "2026-11-24T18:35:07Z",
+    "pushed_at": "2026-12-02T14:12:06Z",
     "license": "Apache-2.0"
   }
 }

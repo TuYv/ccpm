@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-appointment-reminders",
+  "name": "appointment-reminders",
+  "description": "Texts customers a reminder before their visit, with the arrival window and technician, from the Jobber, Housecall Pro, ServiceTitan, ServiceM8 or Workiz schedule through Zapier, once or every evening for the next day. Use when the user says \"text tomorrow's customers\", \"send appointment reminders\", \"remind customers about their visit\", \"cut down no-shows\" or \"every evening, send reminders for tomorrow's jobs\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/appointment-reminders/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-home-services/skills/appointment-reminders/SKILL.md",
+    "path": "plugins/zapier-home-services/skills/appointment-reminders/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:17.889Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}

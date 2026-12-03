@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-new-lead-intake",
+  "name": "new-lead-intake",
+  "description": "Captures new home service leads from Yelp, Angi, Thumbtack, CallRail and Facebook Lead Ads through Zapier, adds them to Jobber, Housecall Pro or ServiceTitan, and texts them back fast, once or every time a lead comes in. Use when the user says \"whenever a new Yelp lead comes in\", \"who called today that we haven't booked\", \"add this lead to Jobber\", \"respond to Angi leads faster\" or \"we keep missing new leads\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/new-lead-intake/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-home-services/skills/new-lead-intake/SKILL.md",
+    "path": "plugins/zapier-home-services/skills/new-lead-intake/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:19.946Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-meeting-booked",
+  "name": "meeting-booked",
+  "description": "Acts on new Calendly, Chili Piper or SavvyCal bookings through Zapier by creating or updating the CRM deal, assigning an owner, alerting Slack and prepping the rep with account context. Use when the user says \"meeting booked\", \"new Calendly event\", \"create a deal when they book\" or \"Slack alert for new demos\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/meeting-booked/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-sales/skills/meeting-booked/SKILL.md",
+    "path": "plugins/zapier-sales/skills/meeting-booked/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:21.229Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}

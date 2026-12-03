@@ -1,0 +1,25 @@
+{
+  "id": "timewarpengineering-timewarp-architecture-tw-csharp",
+  "name": "tw-csharp",
+  "description": ">- C# coding conventions for indentation, naming (type-stem identifiers; class-scope PascalCase / method-scope camelCase; no underscore), file naming (kebab-case with Blazor/MSBuild/ASP.NET exceptions and TW0001 enforcement), project/solution layout, code organization, coding practices, XML docs, documentation prose, and style enforcement. Use when writing or editing .cs files, project layout, naming files and folders (including renames and path casing), writing project documentation or XML docs",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TimeWarpEngineering",
+  "install_path": ".claude/skills/tw-csharp/SKILL.md",
+  "source": {
+    "repo": "TimeWarpEngineering/timewarp-architecture",
+    "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-csharp/SKILL.md",
+    "path": "skills/tw-csharp/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-03T05:19:28.480Z",
+    "stars": 55,
+    "language": "C#",
+    "pushed_at": "2026-12-03T05:19:07Z",
+    "license": "Unlicense"
+  }
+}

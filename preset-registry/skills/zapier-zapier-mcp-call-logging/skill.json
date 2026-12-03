@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-call-logging",
+  "name": "call-logging",
+  "description": "Pulls call notes and transcripts from Plaud, Fathom, Fireflies.ai, Aircall and Dialpad through Zapier and logs summaries as CRM notes or tasks. Use when the user says \"log my calls to Salesforce\", \"Fathom notes to HubSpot\", \"summarize yesterday's calls\" or \"attach the meeting recap to the deal\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/call-logging/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-sales/skills/call-logging/SKILL.md",
+    "path": "plugins/zapier-sales/skills/call-logging/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:20.364Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}

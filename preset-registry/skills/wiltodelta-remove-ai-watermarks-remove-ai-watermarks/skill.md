@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Python 3.11-3.14. Invisible image removal needs NVIDIA CUDA. Audio needs ffmpeg and ffprobe. The video extra bundles these tools on supported platforms. Installer may be uv, pipx, pip, or Homebrew.
 metadata:
   author: wiltodelta
-  version: "1.0.29"
+  version: "1.0.31"
   homepage: https://raiw.cc
   repository: https://github.com/wiltodelta/remove-ai-watermarks
 ---
@@ -27,7 +27,8 @@ change.
 
 Refuse automatic removal of stock-agency, marketplace, classifieds,
 tiled-preview, or other marks that protect a third party's paid or copyrighted
-asset, or product branding a paid plan removes, such as "Made with Gamma". A
+asset, or non-AI product branding, such as "Made with Gamma" or a general editor
+badge on a non-AI camera clip. A
 mark its vendor describes as identifying AI-generated content (the Gemini
 sparkle, the Gemini Notebook watermark) stays in scope whatever plan hides it.
 `erase --region` is allowed only when the user names the file they own and

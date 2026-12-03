@@ -1,8 +1,8 @@
 {
   "id": "google-agents-cli-google-agents-cli-deploy",
   "name": "google-agents-cli-deploy",
-  "description": "> This skill should be used when the user wants to \"deploy an agent\", \"deploy my ADK agent\", \"set up CI/CD\", \"configure secrets\", \"troubleshoot a deployment\", or needs guidance on Agent Runtime, Cloud Run, or GKE deployment targets, or binding an agent to an Agent Gateway. Covers deployment workflows, service accounts, rollback, and production infrastructure. Applies to any framework agents-cli deploys (ADK, LangChain, ...). Part of the agents-cli skills suite. Do NOT use for agent API code patt",
-  "category": "设计创意",
+  "description": "> Deploys agents with agents-cli to Agent Runtime, Cloud Run or GKE. Use when the user wants to deploy or go to production, add a deployment target or CI/CD, set up Terraform, secrets or IAM, test or roll back a deployed agent, put it behind Agent Gateway, use CMEK, or run batch inference from BigQuery.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/agents-cli/blob/main/src/google/agents/cli/skills/data/google-agents-cli-deploy/SKILL.md",
     "path": "src/google/agents/cli/skills/data/google-agents-cli-deploy/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:26:22.841Z",
-    "stars": 6472,
+    "discovered_at": "2026-12-03T06:01:35.651Z",
+    "stars": 6482,
     "language": "Python",
-    "pushed_at": "2026-11-24T18:35:07Z",
+    "pushed_at": "2026-12-02T14:12:06Z",
     "license": "Apache-2.0"
   }
 }

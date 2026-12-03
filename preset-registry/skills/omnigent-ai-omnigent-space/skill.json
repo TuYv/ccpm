@@ -1,0 +1,25 @@
+{
+  "id": "omnigent-ai-omnigent-space",
+  "name": "space",
+  "description": "Build, change and run spaces, the small web apps Omnigent shows beside sessions. Use before any sys_space_* work, in a space session, and whenever a message starts with \"Space action\".",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "omnigent-ai",
+  "install_path": ".claude/skills/space/SKILL.md",
+  "source": {
+    "repo": "omnigent-ai/omnigent",
+    "url": "https://github.com/omnigent-ai/omnigent/blob/main/omnigent/resources/skills/space/SKILL.md",
+    "path": "omnigent/resources/skills/space/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T05:56:31.808Z",
+    "stars": 11656,
+    "language": "Python",
+    "pushed_at": "2026-12-03T05:56:00Z",
+    "license": "Apache-2.0"
+  }
+}

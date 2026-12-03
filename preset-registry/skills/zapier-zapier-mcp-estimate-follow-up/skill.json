@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-estimate-follow-up",
+  "name": "estimate-follow-up",
+  "description": "Chases quotes and estimates that customers haven't approved in Jobber, Housecall Pro, ServiceTitan, JobNimbus, DripJobs or Roofr through Zapier, drafting follow-up texts or emails once or a few days after each estimate goes out. Use when the user says \"which estimates haven't been approved\", \"follow up on open quotes\", \"chase unsigned proposals\" or \"if they haven't approved the quote in three days, follow up\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/estimate-follow-up/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-home-services/skills/estimate-follow-up/SKILL.md",
+    "path": "plugins/zapier-home-services/skills/estimate-follow-up/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:18.283Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}

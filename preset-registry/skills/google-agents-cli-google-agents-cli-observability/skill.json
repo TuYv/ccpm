@@ -1,7 +1,7 @@
 {
   "id": "google-agents-cli-google-agents-cli-observability",
   "name": "google-agents-cli-observability",
-  "description": "> This skill should be used when the user wants to \"set up tracing\", \"monitor my agent\", \"configure logging\", \"add observability\", \"debug production traffic\", or needs guidance on monitoring deployed agents, including ADK (Agent Development Kit) agents. Covers Cloud Trace, prompt-response logging, BigQuery Agent Analytics, third-party integrations (AgentOps, Phoenix, MLflow, etc.), and troubleshooting. Part of the agents-cli skills suite. Do NOT use for deployment setup (use google-agents-cli-de",
+  "description": "> Traces and monitors agents, ADK or any OpenTelemetry app, locally or on Google Cloud. Use when the user wants traces or logs, token and cost tracking, alerts or dashboards, to store conversation transcripts or set their retention, to debug one production conversation, to check production quality and turn failures into eval cases, or to send traces to AgentOps, Phoenix, MLflow, Arize or Weave.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/agents-cli/blob/main/src/google/agents/cli/skills/data/google-agents-cli-observability/SKILL.md",
     "path": "src/google/agents/cli/skills/data/google-agents-cli-observability/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-02T05:26:23.125Z",
-    "stars": 6472,
+    "discovered_at": "2026-12-03T06:01:36.107Z",
+    "stars": 6482,
     "language": "Python",
-    "pushed_at": "2026-11-24T18:35:07Z",
+    "pushed_at": "2026-12-02T14:12:06Z",
     "license": "Apache-2.0"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-job-lookup",
+  "name": "job-lookup",
+  "description": "Finds customers, jobs, quotes, estimates and invoices in Jobber, Housecall Pro, ServiceTitan or JobNimbus through Zapier, and adds notes or updates status. Also covers ServiceM8, Workiz, AccuLynx, QuickBooks Online invoices and CompanyCam photos. Use when the user names a customer or job, or says \"find the Henderson job\", \"what's the status of the Alvarez estimate\", \"add a note to the job\", \"find the unpaid invoice\" or \"pull the CompanyCam photos\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/job-lookup/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-home-services/skills/job-lookup/SKILL.md",
+    "path": "plugins/zapier-home-services/skills/job-lookup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-03T06:14:19.489Z",
+    "stars": 467,
+    "language": null,
+    "pushed_at": "2026-12-02T19:04:04Z",
+    "license": "MIT"
+  }
+}
