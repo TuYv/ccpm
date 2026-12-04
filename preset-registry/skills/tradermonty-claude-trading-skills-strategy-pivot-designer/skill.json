@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-strategy-pivot-designer",
+  "name": "strategy-pivot-designer",
+  "description": "Detect backtest iteration stagnation and generate structurally different strategy pivot proposals when parameter tuning reaches a local optimum.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/strategy-pivot-designer/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/strategy-pivot-designer/SKILL.md",
+    "path": "plugins/backtesting/skills/strategy-pivot-designer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T15:48:06.139Z",
+    "stars": 9724,
+    "language": "Python",
+    "pushed_at": "2026-12-04T12:40:20Z",
+    "license": "MIT"
+  }
+}

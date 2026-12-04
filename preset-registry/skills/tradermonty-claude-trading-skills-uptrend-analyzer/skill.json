@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-uptrend-analyzer",
+  "name": "uptrend-analyzer",
+  "description": "Analyzes market breadth using Monty's Uptrend Ratio Dashboard data to diagnose the current market environment. Generates a 0-100 composite score from 5 components (breadth, sector participation, rotation, momentum, historical context). Use when asking about market breadth, uptrend ratios, or whether the market environment supports equity exposure. No API key required.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/uptrend-analyzer/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/analysis/skills/uptrend-analyzer/SKILL.md",
+    "path": "plugins/analysis/skills/uptrend-analyzer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T15:48:04.090Z",
+    "stars": 9724,
+    "language": "Python",
+    "pushed_at": "2026-12-04T12:40:20Z",
+    "license": "MIT"
+  }
+}

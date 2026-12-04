@@ -37,6 +37,14 @@ Use this skill when:
 
 ---
 
+## Prerequisites
+
+- **API keys:** None required. The user provides the indicator values as input.
+- **Python:** 3.9+ with the standard library only for the bundled `bubble_scorer.py` (see `requirements.txt`).
+- **Inputs:** Measured indicator values supplied by the user or collected from the sources under Data Sources. Phase 1 requires measured data, not impressions.
+
+---
+
 ## Evaluation Process (Strict Order)
 
 ### Phase 1: Mandatory Quantitative Data Collection
@@ -277,7 +285,7 @@ Verify the following when using:
 ```
 □ Have you collected all Phase 1 data?
 □ Did you apply each indicator's threshold mechanically?
-□ Did you keep qualitative evaluation within +5 point limit?
+□ Did you keep qualitative evaluation within +3 point limit?
 □ Are you NOT assigning points based on news article impressions?
 □ Does your final score align with other quantitative frameworks?
 ```
@@ -293,7 +301,7 @@ Ignore "many news reports" or "experts are cautious" without quantitative data.
 Always evaluate in this order: Phase 1 (Data Collection) → Phase 2 (Quantitative) → Phase 3 (Qualitative Adjustment).
 
 ### 3. Upper Limit on Subjective Indicators
-Qualitative adjustment has a total limit of +5 points. It cannot override quantitative evaluation.
+Qualitative adjustment has a total limit of +3 points. It cannot override quantitative evaluation.
 
 ### 4. "Taxi Driver" is Symbolic
 Do not readily acknowledge mass penetration without direct recommendations from non-investors.
