@@ -1,7 +1,7 @@
 {
   "id": "huytieu-cog-second-brain-harvest",
   "name": "harvest",
-  "description": "> Capture durable session learnings, stage for human promotion to 05-knowledge/lizard, and propose skill/CLAUDE.md patches. Triggered by /harvest, SessionEnd hook staging, or nightly enhance. Never writes durable knowledge without your approval.",
+  "description": "Capture durable session learnings, stage for human promotion to 05-knowledge/lizard, and propose skill/CLAUDE.md patches. Triggered by /harvest, SessionEnd hook staging, or nightly enhance. Never writes durable knowledge without your approval.",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/harvest/SKILL.md",
   "source": {
     "repo": "huytieu/COG-second-brain",
-    "url": "https://github.com/huytieu/COG-second-brain/blob/main/.claude/skills/harvest/SKILL.md",
-    "path": ".claude/skills/harvest/SKILL.md",
+    "url": "https://github.com/huytieu/COG-second-brain/blob/main/.agents/skills/harvest/SKILL.md",
+    "path": ".agents/skills/harvest/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T06:05:49.693Z",
-    "stars": 1556,
+    "discovered_at": "2026-12-04T07:01:04.937Z",
+    "stars": 1559,
     "language": "Python",
-    "pushed_at": "2026-10-23T02:52:56Z",
+    "pushed_at": "2026-12-03T12:53:47Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款会话经验沉淀工具，可提炼可复用知识并建议更新技能文档，经人工审核后写入知识库。"
+  }
 }

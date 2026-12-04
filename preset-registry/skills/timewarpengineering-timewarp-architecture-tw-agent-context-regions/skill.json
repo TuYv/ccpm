@@ -1,7 +1,7 @@
 {
   "id": "timewarpengineering-timewarp-architecture-tw-agent-context-regions",
   "name": "tw-agent-context-regions",
-  "description": ">- **TIMEWARP SKILL** — embed and maintain per-file agent context in source files: Purpose, Design, and Open Questions regions. Invoke when creating a non-trivial source file, editing a file that has context regions, or asking/answering questions asynchronously in code. WHEN: \"Add Purpose and Design regions to this file\", \"Answer the open questions in this file\", \"Record a design question for the maintainer\", \"Backfill context regions across a project\".",
+  "description": ">- **TIMEWARP SKILL** — embed and maintain per-file agent context in source files: Purpose, Design, and Open Questions regions, and where a comment goes. Invoke when creating a source file, editing a file that has context regions, placing a comment, or asking/answering questions asynchronously in code. WHEN: \"Add Purpose and Design regions to this file\", \"Answer the open questions in this file\", \"Record a design question for the maintainer\", \"Backfill context regions across a project\", \"Where do",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-agent-context-regions/SKILL.md",
     "path": "skills/tw-agent-context-regions/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-03T05:19:27.365Z",
+    "discovered_at": "2026-12-04T06:15:45.440Z",
     "stars": 55,
     "language": "C#",
-    "pushed_at": "2026-12-03T05:19:07Z",
+    "pushed_at": "2026-12-04T06:14:04Z",
     "license": "Unlicense"
   }
 }

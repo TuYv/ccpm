@@ -1,0 +1,25 @@
+{
+  "id": "huytieu-cog-second-brain-skillify",
+  "name": "skillify",
+  "description": "Turn a workflow you have done by hand into a tested skill, or edit an existing skill without lowering its score. Does the work on 3 to 10 items first, gets your approval, writes the skill with a done-means list and a triggers-eval.md file, and compares it with a bare prompt before keeping it.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "huytieu",
+  "install_path": ".claude/skills/skillify/SKILL.md",
+  "source": {
+    "repo": "huytieu/COG-second-brain",
+    "url": "https://github.com/huytieu/COG-second-brain/blob/main/.agents/skills/skillify/SKILL.md",
+    "path": ".agents/skills/skillify/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:01:07.396Z",
+    "stars": 1559,
+    "language": "Python",
+    "pushed_at": "2026-12-03T12:53:47Z",
+    "license": "MIT"
+  }
+}

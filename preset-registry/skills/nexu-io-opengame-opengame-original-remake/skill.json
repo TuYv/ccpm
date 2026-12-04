@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-opengame-original-remake",
+  "name": "opengame-original-remake",
+  "description": ">- Thin entry router for OpenGame Clean-Room Original Remake: transforms a built-in template copy or reference genre into a detached, scratch-authored, store-ready original game backed by provenance.json and server-side compliance verification (`openmotion_game_compliance_audit` / `opendesign_verify(studio=\"game\", verifier=\"compliance\")`). Trigger when the user explicitly requests original remake, de-templating, IP/copyright audit, or commercial store submission on a built-in template copy. Do N",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/opengame-original-remake/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/opengame-original-remake/SKILL.md",
+    "path": ".agents/skills/opengame-original-remake/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:03:29.939Z",
+    "stars": 5306,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-04T07:02:44Z",
+    "license": "Apache-2.0"
+  }
+}

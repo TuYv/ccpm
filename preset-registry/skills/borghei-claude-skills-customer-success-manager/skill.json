@@ -1,7 +1,7 @@
 {
   "id": "borghei-claude-skills-customer-success-manager",
   "name": "customer-success-manager",
-  "description": "> Monitors customer health, predicts churn risk, and identifies expansion opportunities using weighted scoring models for SaaS customer success",
+  "description": "> Scores customer health, flags churn warning signals and ranks expansion opportunities from a JSON export of your accounts, quoting each input value with a concrete fix. Use when preparing a QBR or renewal review, triaging a customer portfolio for risk, or finding upsell and cross-sell targets.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/borghei/Claude-Skills/blob/main/business-growth/customer-success-manager/SKILL.md",
     "path": "business-growth/customer-success-manager/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T07:02:48.443Z",
-    "stars": 1266,
+    "discovered_at": "2026-12-04T07:59:11.794Z",
+    "stars": 1277,
     "language": "HTML",
-    "pushed_at": "2026-12-02T23:55:53Z",
+    "pushed_at": "2026-12-03T19:11:56Z",
     "license": null
-  },
-  "summary_zh": "一款面向 SaaS 客户成功团队的健康度监测工具，通过加权评分模型评估客户状态、预警流失风险并挖掘续费扩展机会。"
+  }
 }

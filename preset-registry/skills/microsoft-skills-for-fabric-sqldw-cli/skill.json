@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-sqldw-cli",
   "name": "sqldw-cli",
-  "description": "Manage Fabric Warehouse, Lakehouse SQL endpoints, and Mirrored Databases: DDL/DML, COPY INTO, read-only T-SQL, Query Insights diagnostics, and Capacity Metrics CU-spike correlation. Synapse migration target SQL belongs to synapse-migration; Fabric SQL database belongs to sqldb-cli. Triggers: query warehouse, create warehouse table, failed or canceled query, CU spike, Capacity Metrics app, custom SQL pool, Lakehouse table health.",
+  "description": "Manage Fabric Warehouse, Lakehouse SQL endpoints, and Mirrored Databases: DDL/DML, COPY INTO, AI Functions, read-only T-SQL, Query Insights diagnostics, and Capacity Metrics CU-spike correlation. Synapse migration target SQL belongs to synapse-migration; Fabric SQL database belongs to sqldb-cli. Triggers: query warehouse, create warehouse table, failed or canceled query, CU spike, Capacity Metrics app, custom SQL pool, Lakehouse table health.",
   "category": "数据分析",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/sqldw-cli/SKILL.md",
     "path": "skills/sqldw-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T06:06:03.144Z",
-    "stars": 1408,
+    "discovered_at": "2026-12-04T07:01:21.391Z",
+    "stars": 1411,
     "language": "Python",
-    "pushed_at": "2026-11-20T11:59:53Z",
+    "pushed_at": "2026-12-03T16:25:17Z",
     "license": "MIT"
   }
 }

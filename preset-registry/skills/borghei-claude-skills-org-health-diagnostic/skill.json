@@ -1,7 +1,7 @@
 {
   "id": "borghei-claude-skills-org-health-diagnostic",
   "name": "org-health-diagnostic",
-  "description": "> Cross-functional organizational health check scoring 8 dimensions on a traffic-light scale. Use when assessing company health, preparing for board reviews, identifying at-risk functions, or diagnosing cross-functional problems.",
+  "description": "> Weights 8 dimension scores (1-10, supplied by you) into a stage-adjusted traffic-light dashboard with cascade analysis, plus span-of-control and engagement-metric checks that quote your data. Use when assessing company health, preparing a board review, finding at-risk functions, checking manager spans from an org CSV, or comparing eNPS/attrition/time-to-fill with bands.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/borghei/Claude-Skills/blob/main/c-level-advisor/org-health-diagnostic/SKILL.md",
     "path": "c-level-advisor/org-health-diagnostic/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T07:02:59.252Z",
-    "stars": 1266,
+    "discovered_at": "2026-12-04T07:59:19.157Z",
+    "stars": 1277,
     "language": "HTML",
-    "pushed_at": "2026-12-02T23:55:53Z",
+    "pushed_at": "2026-12-03T19:11:56Z",
     "license": null
-  },
-  "summary_zh": "一款从八个维度用红黄绿评分评估组织健康度的诊断工具，适合董事会复盘、识别高风险职能和排查跨部门协作问题。"
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "huytieu-cog-second-brain-best-of-n",
+  "name": "best-of-n",
+  "description": "Selector stage before a verification gate - generate N candidates in parallel, pick the best with a pivot tournament of pairwise judgements, then gate the winner. For high-variance, non-mutating deliverables only",
+  "category": "文档写作",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "huytieu",
+  "install_path": ".claude/skills/best-of-n/SKILL.md",
+  "source": {
+    "repo": "huytieu/COG-second-brain",
+    "url": "https://github.com/huytieu/COG-second-brain/blob/main/.claude/skills/best-of-n/SKILL.md",
+    "path": ".claude/skills/best-of-n/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:01:09.946Z",
+    "stars": 1559,
+    "language": "Python",
+    "pushed_at": "2026-12-03T12:53:47Z",
+    "license": "MIT"
+  }
+}

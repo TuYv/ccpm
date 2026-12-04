@@ -1,7 +1,7 @@
 {
   "id": "borghei-claude-skills-capacity-planner",
   "name": "capacity-planner",
-  "description": "> Headcount and delivery-capacity planning — effective capacity from raw headcount, hire/contract/defer scenarios, and capacity-vs-commitment gap reports. Use when planning a quarter, sizing a hiring ask, or testing whether a roadmap fits.",
+  "description": "> Turns a team roster JSON into effective delivery hours, finds the cut line where a prioritised roadmap stops fitting, and compares hire/contract/defer scenarios over several quarters. Use when planning a quarter, sizing a hiring ask, or testing whether a roadmap fits; needs roster, estimate or demand files, not calendars or HR systems.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/borghei/Claude-Skills/blob/main/business-operations/capacity-planner/SKILL.md",
     "path": "business-operations/capacity-planner/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T07:02:51.943Z",
-    "stars": 1266,
+    "discovered_at": "2026-12-04T07:59:14.127Z",
+    "stars": 1277,
     "language": "HTML",
-    "pushed_at": "2026-12-02T23:55:53Z",
+    "pushed_at": "2026-12-03T19:11:56Z",
     "license": null
-  },
-  "summary_zh": "一款人力与交付产能规划工具，适合季度排期、评估招聘需求及验证路线图是否超出团队承载能力。"
+  }
 }

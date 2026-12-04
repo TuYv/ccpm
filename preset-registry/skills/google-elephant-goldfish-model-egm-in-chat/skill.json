@@ -1,0 +1,25 @@
+{
+  "id": "google-elephant-goldfish-model-egm-in-chat",
+  "name": "egm-in-chat",
+  "description": "Use for a lightweight, document-first EGM brainstorm, plan, or proposal review in ChatGPT on web or desktop, especially when the user is not doing software engineering. Requires no shell or independent reviewers.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "google",
+  "install_path": ".claude/skills/egm-in-chat/SKILL.md",
+  "source": {
+    "repo": "google/elephant-goldfish-model",
+    "url": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/SKILL.md",
+    "path": "openai/skills/egm-in-chat/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:02:19.028Z",
+    "stars": 24778,
+    "language": "Python",
+    "pushed_at": "2026-12-04T06:31:15Z",
+    "license": "Apache-2.0"
+  }
+}

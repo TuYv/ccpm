@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-webguide",
+  "name": "modern-web-guidance",
+  "description": "| Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, view transitions, scroll-driven animations, parallax/reveals, forms, validation, autofill, accessibility, custom selects, scrollbars, CWV (LCP, INP, CLS), content-visibility, fetch p",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/webguide/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/skillscan/testdata/webguide/SKILL.md",
+    "path": "internal/skillscan/testdata/webguide/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:04:44.170Z",
+    "stars": 45490,
+    "language": "Go",
+    "pushed_at": "2026-12-04T07:03:44Z",
+    "license": "MIT"
+  }
+}

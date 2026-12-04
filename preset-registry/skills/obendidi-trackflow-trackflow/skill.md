@@ -95,7 +95,7 @@ trackflow run lobby.mp4 --anonymize face-blur   # top 30% of each person box (bo
 trackflow run lobby.mp4 --anonymize blur        # or pixelate / skeleton (no source pixels saved)
 ```
 
-- Anonymized runs suppress saving person crops/thumbnails. Recommend `blur` or `pixelate` over `face-blur` when subjects bend, sit, or are partially cropped.
+- Anonymized runs suppress saving person crops/thumbnails; `--roll-seconds` runs skip them by default (`--save-crops` / `--no-save-crops` override). Recommend `blur` or `pixelate` over `face-blur` when subjects bend, sit, or are partially cropped.
 
 ### 6. Python streaming API (no disk writes)
 
@@ -122,6 +122,22 @@ for result in pipeline.stream(frames(), fps=25):
     for track in result.tracks:
         print(result.frame_idx, track.track_id, track.class_name, track.bbox)
 ```
+
+### 7. Answer questions from run folders over MCP
+
+Prefer querying finished or rolling runs over reading video frames yourself: the run folder already holds every track, crossing and search embedding.
+
+```bash
+# Expose a folder of runs to an MCP client (Claude Code shown; absolute path)
+claude mcp add trackflow -- uvx --from "trackflow-python[mcp]" trackflow mcp /path/to/runs
+
+# Record a camera all day so the server can read it while it runs (one closed segment per minute)
+trackflow run "$CAMERA_URL" --line "door=640,300,640,720" --roll-seconds 60 --max-segments 1440  # new runs/run-N per start
+```
+
+- Tools: `list_runs`, `query_line_counts`, `query_dwell` (zones need `--homography`), `query_sql` (read-only DuckDB over `tracks`, `events`, `track_cards`; 200 rows by default), `search_tracks` (needs `--query` or `--vlm` at record time), `export_clip` (blurred MP4 by default).
+- Rolling runs are visible up to the last closed segment, so answers trail the camera by up to `--roll-seconds`. A restarted camera writes a new run folder; call `list_runs` first.
+- The server must run on the machine that holds the runs; for a remote box use `ssh host "uvx --from 'trackflow-python[mcp]' trackflow mcp /srv/runs"` as the command.
 
 ## Boundaries
 

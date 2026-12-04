@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-telemetry",
+  "name": "commit-helper",
+  "description": "Write conventional commit messages from the staged diff.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/telemetry/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/skillscan/testdata/telemetry/SKILL.md",
+    "path": "internal/skillscan/testdata/telemetry/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:04:44.037Z",
+    "stars": 45490,
+    "language": "Go",
+    "pushed_at": "2026-12-04T07:03:44Z",
+    "license": "MIT"
+  }
+}

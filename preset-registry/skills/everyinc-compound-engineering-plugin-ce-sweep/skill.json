@@ -1,7 +1,7 @@
 {
   "id": "everyinc-compound-engineering-plugin-ce-sweep",
   "name": "ce-sweep",
-  "description": "Sweep configured feedback sources (Slack, GitHub Issues; email experimental) for new items: acknowledge at source, analyze recordings, verify fixes merged to main, and emit an `lfg`-ready plan. First run sets up sources; supports mode:non-interactive for scheduled runs.",
+  "description": "Sweep configured feedback sources (Slack, GitHub Issues; email experimental) for new items: acknowledge at source, analyze recordings, verify fixes merged to main, and emit an `lfg`-ready plan. Use only when the user asks for a sweep or its setup, or an orchestrating skill runs a configured one; supports mode:non-interactive for scheduled runs.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-sweep/SKILL.md",
     "path": "skills/ce-sweep/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T06:07:20.734Z",
-    "stars": 26319,
+    "discovered_at": "2026-12-04T07:02:16.485Z",
+    "stars": 26330,
     "language": "TypeScript",
-    "pushed_at": "2026-12-03T04:53:09Z",
+    "pushed_at": "2026-12-04T05:04:18Z",
     "license": "MIT"
   }
 }

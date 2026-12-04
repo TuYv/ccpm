@@ -1,7 +1,7 @@
 {
   "id": "composiohq-composio-cli-release",
   "name": "cli-release",
-  "description": "Release and recover first-party Composio CLI binaries through Build CLI Binaries, including automatic beta builds, promote-stable dispatches, beta-tag selection, asset and installation verification, and failed release recovery. Use when a contributor asks to build a CLI beta, publish or promote a stable CLI version, choose a release candidate, monitor a CLI release, or diagnose a failed CLI release. Do not use for TypeScript SDK Changesets releases or CLI source implementation.",
+  "description": "Release and recover first-party Composio CLI binaries through Build CLI Binaries, including automatic beta builds, promote-stable dispatches, beta-tag selection, asset and installation verification, and failed release recovery. Use when a contributor asks to build a CLI beta, publish or promote a stable CLI version, choose a release candidate, monitor a CLI release, or diagnose a failed CLI release. Do not use for TypeScript or Python SDK releases (sdk-release) or CLI source implementation.",
   "category": "自动化集成",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/ComposioHQ/composio/blob/next/.agents/skills/cli-release/SKILL.md",
     "path": ".agents/skills/cli-release/SKILL.md",
     "branch": "next",
-    "discovered_at": "2026-12-03T05:19:10.826Z",
-    "stars": 31408,
+    "discovered_at": "2026-12-04T06:15:30.045Z",
+    "stars": 31422,
     "language": "TypeScript",
-    "pushed_at": "2026-12-03T05:06:44Z",
+    "pushed_at": "2026-12-04T03:24:17Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于构建、发布和恢复 Composio CLI 二进制，适合测试版构建、稳定版晋级、候选版本选择、发布监控及故障排查。"
+  }
 }

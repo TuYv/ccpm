@@ -1,7 +1,7 @@
 {
   "id": "borghei-claude-skills-analytics-engineer",
   "name": "analytics-engineer",
-  "description": "> Analytics engineering across data modeling, dbt, transformation, and semantic layers. Use when building dbt models, designing star schemas, writing staging or mart SQL, configuring data tests, or optimizing warehouse queries.",
+  "description": "> Analytics engineering across data modeling, dbt, transformation, and semantic layers, with tools that check a dbt manifest/catalog (model quality, downstream impact, schema drift, model docs). Use when building dbt models, designing star schemas, writing staging or mart SQL, configuring data tests, optimizing warehouse queries, or before merging a dbt change that may break dashboards.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/borghei/Claude-Skills/blob/main/data-analytics/analytics-engineer/SKILL.md",
     "path": "data-analytics/analytics-engineer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T07:03:00.089Z",
-    "stars": 1266,
+    "discovered_at": "2026-12-04T07:59:19.712Z",
+    "stars": 1277,
     "language": "HTML",
-    "pushed_at": "2026-12-02T23:55:53Z",
+    "pushed_at": "2026-12-03T19:11:56Z",
     "license": null
-  },
-  "summary_zh": "面向分析工程的数据建模与开发工具，适合构建 dbt 模型、设计星型架构、编写数仓 SQL、配置测试及优化查询。"
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "huytieu-cog-second-brain-lizard",
+  "name": "lizard",
+  "description": "Mimic-and-adopt skill. Given a repo, article, skill or pasted text, extract ideas, judge each against the current COG setup as ADOPT, ADAPT, DECIDE, EXISTS or REJECT, then apply the adopted ones and write an adoption note",
+  "category": "文档写作",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "huytieu",
+  "install_path": ".claude/skills/lizard/SKILL.md",
+  "source": {
+    "repo": "huytieu/COG-second-brain",
+    "url": "https://github.com/huytieu/COG-second-brain/blob/main/.agents/skills/lizard/SKILL.md",
+    "path": ".agents/skills/lizard/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T07:01:05.233Z",
+    "stars": 1559,
+    "language": "Python",
+    "pushed_at": "2026-12-03T12:53:47Z",
+    "license": "MIT"
+  }
+}

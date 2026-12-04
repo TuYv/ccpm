@@ -1,0 +1,25 @@
+{
+  "id": "aaronontheweb-dotnet-skills-csharp-unsafe-code",
+  "name": "csharp-unsafe-code",
+  "description": "Write, review, audit, reduce, and migrate C# unsafe code. Use for designing safe-callable boundaries and requires-unsafe contracts; diagnosing unsafe compiler errors; choosing safe replacements; or working with AllowUnsafeBlocks, the updated memory-safety rules (unsafe-v2, safe modifier, MemorySafetyRulesVersion), unsafe contexts, pointers, fixed, stackalloc, function pointers, Span/ref structs, Unsafe, MemoryMarshal, Marshal, UnsafeAccessor, native allocation, and P/Invoke.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Aaronontheweb",
+  "install_path": ".claude/skills/csharp-unsafe-code/SKILL.md",
+  "source": {
+    "repo": "Aaronontheweb/dotnet-skills",
+    "url": "https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/csharp-unsafe-code/SKILL.md",
+    "path": "skills/csharp-unsafe-code/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-04T07:01:25.220Z",
+    "stars": 1284,
+    "language": "Shell",
+    "pushed_at": "2026-12-03T20:56:38Z",
+    "license": "MIT"
+  }
+}

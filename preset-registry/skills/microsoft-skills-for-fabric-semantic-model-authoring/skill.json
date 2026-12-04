@@ -1,8 +1,8 @@
 {
   "id": "microsoft-skills-for-fabric-semantic-model-authoring",
   "name": "semantic-model-authoring",
-  "description": "Manages Power BI semantic models, including tables, columns, measures, relationships, field parameters, DAX, Import, DirectQuery and Direct Lake designs, sources, connections, permissions, refresh, and deployment. Load this skill before acting on a semantic model, unless it is part of publishing a PBIP project, which powerbi-report-cli owns. For natural-language data questions use fabriciq; for visuals use powerbi-report-cli.",
-  "category": "设计创意",
+  "description": "Create, inspect and modify Power BI semantic models in Fabric, Power BI Desktop or PBIP/TMDL. Covers DAX, metadata discovery, AI readiness, best-practice reviews, connection binding, refresh, permissions and deployment. Load before semantic-model operations, including read-only requests. With report edits, use powerbi-report-cli skill for report authoring and PBIP reload/preview; keep model changes here. Use fabriciq for business-data questions.",
+  "category": "数据分析",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/semantic-model-authoring/SKILL.md",
     "path": "skills/semantic-model-authoring/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T06:06:02.466Z",
-    "stars": 1408,
+    "discovered_at": "2026-12-04T07:01:20.917Z",
+    "stars": 1411,
     "language": "Python",
-    "pushed_at": "2026-11-20T11:59:53Z",
+    "pushed_at": "2026-12-03T16:25:17Z",
     "license": "MIT"
   }
 }

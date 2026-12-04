@@ -1,0 +1,25 @@
+{
+  "id": "composiohq-composio-sdk-release",
+  "name": "sdk-release",
+  "description": "Request, monitor, and recover TypeScript and Python SDK releases on the stable, beta, and canary channels through sdk.release.yml and sdk.release.canary.yml, and explain how to install each channel from npm and PyPI. Covers release PRs, approval rules, npm and PyPI trusted publishing (OIDC) owner setup, and failed release recovery. Use when a contributor asks to cut or request an SDK release or beta, check what a canary contains, install a canary or beta, or fix a trusted publisher. Do not use f",
+  "category": "自动化集成",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ComposioHQ",
+  "install_path": ".claude/skills/sdk-release/SKILL.md",
+  "source": {
+    "repo": "ComposioHQ/composio",
+    "url": "https://github.com/ComposioHQ/composio/blob/next/.agents/skills/sdk-release/SKILL.md",
+    "path": ".agents/skills/sdk-release/SKILL.md",
+    "branch": "next",
+    "discovered_at": "2026-12-04T06:15:32.119Z",
+    "stars": 31422,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-04T03:24:17Z",
+    "license": "MIT"
+  }
+}

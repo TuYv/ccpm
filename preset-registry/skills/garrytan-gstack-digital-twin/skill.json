@@ -1,7 +1,7 @@
 {
   "id": "garrytan-gstack-digital-twin",
   "name": "digital-twin",
-  "description": "Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack)",
+  "description": "Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack)",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md",
     "path": "digital-twin/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-03T05:19:43.638Z",
-    "stars": 143298,
+    "discovered_at": "2026-12-04T06:16:00.181Z",
+    "stars": 142452,
     "language": "TypeScript",
-    "pushed_at": "2026-12-03T03:58:58Z",
+    "pushed_at": "2026-12-04T04:51:38Z",
     "license": "MIT"
   }
 }
