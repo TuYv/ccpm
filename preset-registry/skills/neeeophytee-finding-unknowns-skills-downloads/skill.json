@@ -1,0 +1,25 @@
+{
+  "id": "neeeophytee-finding-unknowns-skills-downloads",
+  "name": "check-pq-passkeys",
+  "description": "Check WebAuthn registration options and passkey ceremony evidence for ES256 and post-quantum ML-DSA support. Use when a developer asks whether their passkey setup supports PQ algorithms, needs a reproducible compatibility check, or wants help interpreting a PQ Passkey Check result. Does not certify a whole application or scan arbitrary source code.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Neeeophytee",
+  "install_path": ".claude/skills/downloads/SKILL.md",
+  "source": {
+    "repo": "Neeeophytee/finding-unknowns-skills",
+    "url": "https://github.com/Neeeophytee/finding-unknowns-skills/blob/main/site/apps/pq-passkey-check/bundle/downloads/SKILL.md",
+    "path": "site/apps/pq-passkey-check/bundle/downloads/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-05T15:29:27.442Z",
+    "stars": 379,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-05T14:57:39Z",
+    "license": "MIT"
+  }
+}
