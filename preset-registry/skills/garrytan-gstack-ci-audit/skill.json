@@ -1,0 +1,25 @@
+{
+  "id": "garrytan-gstack-ci-audit",
+  "name": "ci-audit",
+  "description": "Audit GitHub Actions workflows, runner spend, cache reuse, concurrency, and VM defaults. Use for: ci audit, audit github actions, ci cost audit. (gstack)",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "0.1.0",
+  "author": "garrytan",
+  "install_path": ".claude/skills/ci-audit/SKILL.md",
+  "source": {
+    "repo": "garrytan/gstack",
+    "url": "https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md",
+    "path": "ci-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T22:49:32.641Z",
+    "stars": 142517,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-04T22:47:04Z",
+    "license": "MIT"
+  }
+}

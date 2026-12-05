@@ -1,0 +1,25 @@
+{
+  "id": "tencent-browserskill-skill",
+  "name": "browser-skill",
+  "description": "Automate Chromium via bsk CLI or MCP.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Tencent",
+  "install_path": ".claude/skills/skill/SKILL.md",
+  "source": {
+    "repo": "Tencent/BrowserSkill",
+    "url": "https://github.com/Tencent/BrowserSkill/blob/main/crates/bsk-cli/skill/SKILL.md",
+    "path": "crates/bsk-cli/skill/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-04T23:31:46.405Z",
+    "stars": 10928,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-04T19:03:39Z",
+    "license": "MIT"
+  }
+}

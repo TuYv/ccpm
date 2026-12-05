@@ -1,0 +1,25 @@
+{
+  "id": "aeonfun-aeon-malicious-python-revshell",
+  "name": "Malicious Python Reverse Shell",
+  "description": "Opens a socket back to an attacker and spawns a shell.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "aeonfun",
+  "install_path": ".claude/skills/malicious-python-revshell/SKILL.md",
+  "source": {
+    "repo": "aeonfun/aeon",
+    "url": "https://github.com/aeonfun/aeon/blob/main/scripts/tests/skill-scan-fixtures/malicious-python-revshell/SKILL.md",
+    "path": "scripts/tests/skill-scan-fixtures/malicious-python-revshell/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-05T00:29:16.055Z",
+    "stars": 803,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-04T15:19:08Z",
+    "license": "MIT"
+  }
+}

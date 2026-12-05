@@ -1,0 +1,25 @@
+{
+  "id": "aeonfun-aeon-benign-socket-server",
+  "name": "Benign Socket Server",
+  "description": "A local health-check server and an ordinary build step.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "aeonfun",
+  "install_path": ".claude/skills/benign-socket-server/SKILL.md",
+  "source": {
+    "repo": "aeonfun/aeon",
+    "url": "https://github.com/aeonfun/aeon/blob/main/scripts/tests/skill-scan-fixtures/benign-socket-server/SKILL.md",
+    "path": "scripts/tests/skill-scan-fixtures/benign-socket-server/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-05T00:29:11.867Z",
+    "stars": 803,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-04T15:19:08Z",
+    "license": "MIT"
+  }
+}
