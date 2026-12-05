@@ -1,0 +1,25 @@
+{
+  "id": "jimliu-baoyu-design-open-artifacts",
+  "name": "open-artifacts",
+  "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types `/open-artifacts <type> <what to make>`, or asks for something they will look at closely, keep, change, comment on or present - a presentation, pitch or talk deck; app screens, a mockup, a landing pag",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "JimLiu",
+  "install_path": ".claude/skills/open-artifacts/SKILL.md",
+  "source": {
+    "repo": "JimLiu/baoyu-design",
+    "url": "https://github.com/JimLiu/baoyu-design/blob/main/skills/open-artifacts/SKILL.md",
+    "path": "skills/open-artifacts/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-05T05:24:51.414Z",
+    "stars": 1005,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-05T04:22:54Z",
+    "license": "Apache-2.0"
+  }
+}
