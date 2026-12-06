@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-opengame-prop-kit",
+  "name": "opengame-prop-kit",
+  "description": ">- Create, compile, validate, preview, and contribute parametric 3D white-box prop kits with Forma into OpenGame's built-in catalog (`templates/game-kits/props/`). Use when teammates or contributors want to author new `.forma` blueprints, compile semantic `.glb` props + 4-view previews, test parameter bounds, generate QA contact sheets, sync `manifest.json`, or open a catalog PR via `odc`.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/opengame-prop-kit/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/opengame-prop-kit/SKILL.md",
+    "path": ".agents/skills/opengame-prop-kit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-05T23:03:25.978Z",
+    "stars": 5633,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-05T20:27:12Z",
+    "license": "Apache-2.0"
+  }
+}

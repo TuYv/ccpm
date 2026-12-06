@@ -235,12 +235,28 @@ One catalog-to-tools mapping drives both the in-app model and an external browse
 - WebMCP registers the same tools (including `site_map` and `navigate`), plus `page_context`, through `document.modelContext.registerTool`
   (falling back to `navigator.modelContext`, then `provideContext`). A missing API registers nothing.
   Both paths execute with `ActionCatalogEntry.Execute`. Endpoints keep `[EndpointAuthorize]`.
+- Each WebMCP tool carries `annotations` (`WebMcpToolHints`). `readOnlyHint` is `page_context`,
+  `site_map`, and the `CatalogAgentApproval` allow-list. `untrustedContentHint` is `page_context`
+  and actions marked `[UntrustedAgentResult]`: mark an action whose `AgentCallOutcome` payload
+  carries text a person wrote. `title`, `destructiveHint`, and `openWorldHint` come from the
+  `[Operation]` contract the action's handler sends (`[Destructive]`, `[OpenWorld]`); do not
+  restate them on the action.
 - Page facts live in `PageAgentContext` on every route: path, title, purpose (the `[Page]`
   Description), a bounded text summary of the page body, and the offered tool names. A state that
   owns the page's `AgentActions` adds its own facts by implementing `IAgentPageFacts` (ids, server
   flags, and the records a replace-whole command must echo, including a Version token); there
   are no per-route cases.
   Components dispatch `SyncWebMcp` and `ResolveApproval`. They do not call the JS module.
+- The page-body summary (`page-surface.ts`) honors two markers. Put `data-agent-secret` on an
+  element whose text is a secret or personal value: a key suffix, a fingerprint, an email, a
+  token, a user id. The element still counts as a heading, button, item, or field, and all of its
+  text reads as `[redacted]`. Put `data-agent-hidden` on a region the agent should not see at all:
+  the element and its subtree are skipped. Both apply to descendants and through open shadow
+  roots. Mark the smallest element that holds the value, so the label beside it stays readable
+  (`<DefinitionItem Term="Email"><span data-agent-secret>@email</span></DefinitionItem>`).
+  `IntegrationCard` takes `MetaSecret="true"` for a meta line that names a secret. Field values
+  are not read either way; a field reports its name only. These markers do not mask screenshots;
+  that is `data-no-capture`.
 - Screenshots: `ScreenshotState.CaptureScreenshot(selector)` is the only way the app draws its own
   page (DOM to PNG, `screenshot.ts`). It is a Ctrl-K command and an approval-gated agent tool.
   Mark anything a picture must never show with `data-no-capture` (password inputs are masked
