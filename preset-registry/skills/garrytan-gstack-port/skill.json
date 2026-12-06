@@ -1,0 +1,25 @@
+{
+  "id": "garrytan-gstack-port",
+  "name": "port",
+  "description": "| Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack)",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "0.1.0",
+  "author": "garrytan",
+  "install_path": ".claude/skills/port/SKILL.md",
+  "source": {
+    "repo": "garrytan/gstack",
+    "url": "https://github.com/garrytan/gstack/blob/main/port/SKILL.md",
+    "path": "port/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T03:33:29.611Z",
+    "stars": 142618,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T02:25:57Z",
+    "license": "MIT"
+  }
+}

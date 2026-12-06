@@ -123,7 +123,8 @@ that alone is no reason to refuse an artifact they asked for.
    Do not call `quickstart` first when the type is chosen.
    Open Artifacts chooses the folder and names it from the title: do not make up a path. When the person asks
    for it in the project, add `location: "workspace"`; in their Open Artifacts folder, `location: "home"`; and
-   `folder` only when they name an exact path.
+   `folder` only when they name an exact path. Add `library_folder: "fld_…"` only when the person or your prompt gave a
+   library folder id (a folder of the library page, not a place on disk); never guess one or file artifacts on your own.
 4. **Fill it.** The result carries the artifact's `url`, its `root` folder, its `view_url` and the type's own
    `instructions`. Follow those instructions exactly: they say which files to write into `root` (with your own file
    tools) and how to check them (`Artifact {action: "call", url, name: "check"}`); fix what the check reports. To see
@@ -192,13 +193,24 @@ beyond it (running commands, sending things, opening links).
   (PDF, PPTX, PNG, …), `panel: "export"`. Only the person changes how an artifact is shared; never make share links
   yourself.
 - Publishing to a site, publishing a dashboard's data and connecting a site are the person's decisions too: do not run
-  `open-artifacts publish`, `unpublish` or `remote` commands, or call the daemon for them; ask the person, who does it
-  from the Share panel or their own terminal.
+  `open-artifacts publish`, `unpublish`, `remote`, `site` or `share --site` commands (the newer spellings of the same
+  steps), change the `sharing` settings, or call the daemon for them; ask the person, who does it from the Share panel
+  or their own terminal.
 - Sharing an artifact to the web (a read-only link anyone can open) is the person's alone: you have no tool for it, and
-  `open-artifacts share` and `open-artifacts account login` refuse inside your session. When they want a web link, open
+  `open-artifacts share`, `open-artifacts account login` and `open-artifacts site add | login | remove | default | enable | disable` refuse inside your session. When they want a web link, open
   the Share panel for them (`panel: "share"`, its "Anyone with the link" section) or tell them to run
   `open-artifacts share <id>` in their own terminal. Deleting a shared artifact keeps its link live: the delete answer's
   `web_share` says so; tell the person.
+- **Library folders** (`open-artifacts folder …`, the folders of the library page, not places on disk):
+  `Artifact {action: "list"}` gives each artifact's `library_folder` (its id and path). You may make folders, file
+  artifacts in them (`folder create <name> [--in <folder>] [<artifact>…]`, `folder move <artifact|folder> <folder>|top`),
+  rename them and give them a description or a home page, when the person asks. What you file in a folder that is
+  shared to a site waits there, not sent, until the person sends it. Sharing a folder, stopping it, leaving things out
+  of its share and `follow auto` are the person's (`open-artifacts folder share` refuses inside your session); a
+  shared folder is not deleted.
+- A share call that answers `scope_missing` needs this computer connected again: the person runs
+  `open-artifacts site login <site>`. One that answers `upgrade_required`: tell the person and give them its
+  address (`current.url`); do not try another way.
 - **A copy link** (`https://…/a/<id>/copy`) is an artifact someone shared to the web:
   `Artifact {action: "import", source: "<the link>"}` (or `open-artifacts import <the link>`) makes a local copy
   of it, a new artifact of this computer that opens for the person. The share page's own link (`…/a/<id>`) works too,

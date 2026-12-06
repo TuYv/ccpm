@@ -1,0 +1,25 @@
+{
+  "id": "asymptote-labs-agent-beacon-beacon-feedback",
+  "name": "beacon-feedback",
+  "description": "Draft a bug report or feedback about Beacon with the user and send it to the Beacon team with the Beacon CLI, only after the user has read exactly what will be sent and said yes. Use when the user asks to \"report a bug in Beacon\", \"send feedback to Beacon\", \"tell the Beacon team\", \"file a Beacon issue\", or says Beacon is missing events, failing to install, or behaving wrongly and wants the team to know. Also use to offer (never to send unasked) a report when you hit a clear defect in Beacon itse",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Asymptote-Labs",
+  "install_path": ".claude/skills/beacon-feedback/SKILL.md",
+  "source": {
+    "repo": "Asymptote-Labs/agent-beacon",
+    "url": "https://github.com/Asymptote-Labs/agent-beacon/blob/main/cli/beacon/internal/agentskills/skills/beacon-feedback/SKILL.md",
+    "path": "cli/beacon/internal/agentskills/skills/beacon-feedback/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T04:21:52.441Z",
+    "stars": 4024,
+    "language": "Go",
+    "pushed_at": "2026-12-06T01:20:45Z",
+    "license": "MIT"
+  }
+}

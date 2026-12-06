@@ -1,0 +1,25 @@
+{
+  "id": "cap-go-capgo-skills-capgo-ota-native-compatibility",
+  "name": "capgo-ota-native-compatibility",
+  "description": "Keeps a Capacitor app shippable with Capgo live updates when native plugins are added, removed, or upgraded, instead of treating every native dependency change as a breaking change that needs a store release first. Covers runtime feature detection (Capacitor.isPluginAvailable, native method headers, UNIMPLEMENTED errors), native plugin version gates with getPluginVersion and getBuiltinVersion, hiding or degrading features on older binaries, removing plugins safely, the Capgo CLI compatibility ch",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Cap-go",
+  "install_path": ".claude/skills/capgo-ota-native-compatibility/SKILL.md",
+  "source": {
+    "repo": "Cap-go/capgo-skills",
+    "url": "https://github.com/Cap-go/capgo-skills/blob/main/plugins/capgo-cloud/skills/capgo-ota-native-compatibility/SKILL.md",
+    "path": "plugins/capgo-cloud/skills/capgo-ota-native-compatibility/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T03:32:19.087Z",
+    "stars": 79,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-06T02:33:42Z",
+    "license": "MIT"
+  }
+}
