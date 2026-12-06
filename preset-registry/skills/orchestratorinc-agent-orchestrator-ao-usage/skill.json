@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-usage",
+  "name": "ao-usage",
+  "description": ">- Orchestrator's token usage and estimated cost per coding-agent login, by day and model, plus how full each login's usage limits are. Only when the user asks: \"usage\", \"costs\", \"what did I spend\", \"how many tokens\", \"how close am I to my limit\", or the weekly usage routine. Never in digests or unprompted reports.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-usage/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-usage/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-usage/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:52.929Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

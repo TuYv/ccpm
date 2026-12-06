@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-tracker",
+  "name": "ao-tracker",
+  "description": ">- Keep a plan for a project: its goal, milestones, next steps, decisions and open questions, updated from what its sessions did. Use for \"track <project>\", \"what's next for <project>\", \"update the plan\", \"we decided X\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-tracker/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-tracker/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-tracker/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:52.671Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

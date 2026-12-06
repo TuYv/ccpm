@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-watch",
+  "name": "ao-watch",
+  "description": ">- Watch an Orchestrator session and its PRs and message the user when it finishes, needs them, stalls, ends, or its checks or review change. Use for \"ping me when <session> finishes\", \"watch <session>\", \"tell me when CI passes on <PR>\", \"let me know when it's done\", \"keep an eye on it overnight\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-watch/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-watch/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-watch/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:53.070Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

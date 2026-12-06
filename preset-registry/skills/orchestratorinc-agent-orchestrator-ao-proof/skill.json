@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-proof",
+  "name": "ao-proof",
+  "description": ">- Check that a session's PR shows proof of what was asked: read the session's original ask, the PR's description, screenshots, recordings and the session's files, compare them, ask the agent once for anything missing, and tell the user. Use for \"check the proof on <session>\", \"does <PR> show it works\", and before a merge of a PR users will see.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-proof/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-proof/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-proof/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:51.835Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

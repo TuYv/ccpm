@@ -1,0 +1,25 @@
+{
+  "id": "untrivial-ai-agent-orchestrator-ao-checkup",
+  "name": "ao-checkup",
+  "description": ">- Health check of Orchestrator on every machine: stuck or stale sessions, sessions that failed to start, coding agents that aren't installed or signed in, and how much memory sessions use. Use for \"health\", \"checkup\", \"is Orchestrator ok\", \"why is it slow\", or the weekly health check routine.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Untrivial-ai",
+  "install_path": ".claude/skills/ao-checkup/SKILL.md",
+  "source": {
+    "repo": "Untrivial-ai/agent-orchestrator",
+    "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-checkup/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-checkup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:57.601Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

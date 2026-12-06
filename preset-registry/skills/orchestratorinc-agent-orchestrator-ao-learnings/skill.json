@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-learnings",
+  "name": "ao-learnings",
+  "description": ">- Turn what a session learned into lasting rules in the project's agent instructions (AGENTS.md or CLAUDE.md), through the project's orchestrator and only after the user's yes to the exact diff. Use for \"save what we learned\", \"add this to the agent rules\", \"remember this for next time\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-learnings/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-learnings/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-learnings/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:51.592Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

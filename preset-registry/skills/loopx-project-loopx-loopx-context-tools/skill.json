@@ -1,0 +1,25 @@
+{
+  "id": "loopx-project-loopx-loopx-context-tools",
+  "name": "loopx-context-tools",
+  "description": "需要借用其他 Agent 的能力时，通过 LoopX CLI 按需发现、调用和读取结果。支持生图、搜索、网页读取，以及由 Codex 操作 LoopX 独立浏览器的 Computer use。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "loopx-project",
+  "install_path": ".claude/skills/loopx-context-tools/SKILL.md",
+  "source": {
+    "repo": "loopx-project/loopx",
+    "url": "https://github.com/loopx-project/loopx/blob/main/apps/workbench/skills/loopx-context-tools/SKILL.md",
+    "path": "apps/workbench/skills/loopx-context-tools/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:49:14.432Z",
+    "stars": 6813,
+    "language": "Python",
+    "pushed_at": "2026-12-06T12:48:27Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-templates",
+  "name": "ao-templates",
+  "description": ">- Saved prompts with {variables} for work the user starts often: run, list, save and suggest them. Use for \"run <template>\", \"my templates\", \"save this as a template\", and when the user sends the same kind of request again and again.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-templates/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-templates/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-templates/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:52.554Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

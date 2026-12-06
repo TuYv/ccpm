@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-event",
+  "name": "ao-event",
+  "description": ">- Only for runs of the \"AO events to chat\" webhook routine (one Orchestrator event): tell the user about it, show a session's question or approval and answer it, offer to resume a stopped agent, and mark the event handled. Not for setup (ao-setup \"Event webhook\").",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-event/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-event/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-event/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:51.290Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

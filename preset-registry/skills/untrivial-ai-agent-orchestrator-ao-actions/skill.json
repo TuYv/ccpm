@@ -1,8 +1,8 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-actions",
   "name": "ao-actions",
-  "description": ">- Direct actions on one Orchestrator session or PR: stop or interrupt, resume, merge a PR, start a review, screenshot a session's browser, send a session's files, keep a host awake, and recurring Orchestrator automations. Use for \"stop <session>\", \"merge <PR>\", \"review <session>'s PR\", \"show me what <session> built\", \"keep the Mac awake tonight\", \"every night, ...\".",
-  "category": "浏览器自动化",
+  "description": ">- Direct actions on one Orchestrator session or PR: stop or interrupt, resume, restore, merge a PR, start a review, send a session's files, start one worker, and recurring Orchestrator automations. Use for \"stop <session>\", \"merge <PR>\", \"review <session>'s PR\", \"send me what <session> made\", \"every night, ...\".",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-actions/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-actions/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-06T04:13:22.475Z",
-    "stars": 15500,
+    "discovered_at": "2026-12-06T12:48:57.160Z",
+    "stars": 15513,
     "language": "TypeScript",
-    "pushed_at": "2026-12-06T04:02:23Z",
+    "pushed_at": "2026-12-06T12:46:53Z",
     "license": "Apache-2.0"
   }
 }

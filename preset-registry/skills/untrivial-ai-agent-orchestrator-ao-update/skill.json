@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-update",
   "name": "ao-update",
-  "description": ">- Update this bot's ao-* skills to the latest published version: check what changed, show it, and after the user's yes download each changed skill, verify its sha256 against the published manifest, and rewrite it. Use for \"update Orchestrator Bot\", \"update the AO bot\", \"update my AO skills\", \"what's new in Orchestrator Bot\".",
+  "description": ">- Update this bot's ao-* skills to the latest published version: check what changed, show it, and after the user's yes download each changed skill, verify its sha256 against the published manifest, and rewrite it, keeping skills the user edited. Also the update mode (auto, notify, off) and the weekly update routine. Use for \"update Orchestrator Bot\", \"update the AO bot\", \"update my AO skills\", \"what's new in Orchestrator Bot\", \"update automatically\", \"just tell me about updates\", \"stop checking",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-update/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-update/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-06T04:13:23.964Z",
-    "stars": 15500,
+    "discovered_at": "2026-12-06T12:49:00.269Z",
+    "stars": 15513,
     "language": "TypeScript",
-    "pushed_at": "2026-12-06T04:02:23Z",
+    "pushed_at": "2026-12-06T12:46:53Z",
     "license": "Apache-2.0"
   }
 }

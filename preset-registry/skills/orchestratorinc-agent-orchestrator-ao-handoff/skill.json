@@ -1,0 +1,25 @@
+{
+  "id": "orchestratorinc-agent-orchestrator-ao-handoff",
+  "name": "ao-handoff",
+  "description": ">- Move a session's work from a machine to Orchestrator Cloud: read the session, write a handoff brief, and after the user's yes start it in the matching Cloud project. Use for \"hand this off to the cloud\", \"continue <session> in the cloud\", \"my laptop is going offline, keep this going\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OrchestratorInc",
+  "install_path": ".claude/skills/ao-handoff/SKILL.md",
+  "source": {
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-handoff/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-handoff/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:51.429Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

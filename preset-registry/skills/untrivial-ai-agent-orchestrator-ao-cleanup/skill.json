@@ -1,0 +1,25 @@
+{
+  "id": "untrivial-ai-agent-orchestrator-ao-cleanup",
+  "name": "ao-cleanup",
+  "description": ">- Free the disk space Orchestrator holds for ended sessions: preview which ended sessions still keep a workspace, then remove them after the user's yes. Use for \"clean up old sessions\", \"free up space\", \"disk is full\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Untrivial-ai",
+  "install_path": ".claude/skills/ao-cleanup/SKILL.md",
+  "source": {
+    "repo": "Untrivial-ai/agent-orchestrator",
+    "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-cleanup/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-cleanup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:57.802Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}

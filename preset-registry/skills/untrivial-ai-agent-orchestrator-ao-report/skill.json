@@ -1,0 +1,25 @@
+{
+  "id": "untrivial-ai-agent-orchestrator-ao-report",
+  "name": "ao-report",
+  "description": ">- A full HTML briefing of one Orchestrator project, sent as a file: sessions, what each did, PRs with checks and review, and what waits on the user. Use only for \"project report\", \"full report on <project>\", \"brief me on <project> as a page\", \"what all happened in <project>\". For \"catch me up on <project>\" in chat, ask the orchestrator (ao-orchestrator).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Untrivial-ai",
+  "install_path": ".claude/skills/ao-report/SKILL.md",
+  "source": {
+    "repo": "Untrivial-ai/agent-orchestrator",
+    "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-report/SKILL.md",
+    "path": "integrations/grok-bot/skills/ao-report/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T12:48:59.033Z",
+    "stars": 15513,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-06T12:46:53Z",
+    "license": "Apache-2.0"
+  }
+}
