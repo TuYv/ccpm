@@ -83,7 +83,7 @@ become hosted FastEndpoints.
 
 | Attribute | Generates | Use when |
 |-----------|-----------|----------|
-| `[ApiRoute("api/…", HttpVerb.X)]` | `RouteTemplate` const, `GetRoute()`, `GetHttpVerb()`, and a typed property per route parameter (`{RoleId:guid}` → `Guid RoleId`) | Every contract request |
+| `[ApiRoute("api/…", HttpVerb.X)]` | `RouteTemplate` const, `GetRoute()`, `GetHttpVerb()`, and a typed property per route parameter (`{RoleId:RoleId}` → `RoleId RoleId`; `{Date:datetime}` → `DateTime Date`; `guid` → `Guid` only for a value that is not an id, TWA0056) | Every contract request |
 
 `[ApiRoute]` is the only generated request attribute. Every other request member is declared by
 hand on the contract, beside the handler that reads it: the published document lists exactly what
@@ -95,9 +95,9 @@ name; the contracts generator emits that public type, so it ignores the generate
 
 #### `[ApiRoute]` route grammar
 
-Templates start with `api/`; each literal segment is lowercase kebab (`api/admin/roles/{RoleId:guid}`), enforced by
+Templates start with `api/`; each literal segment is lowercase kebab (`api/admin/roles/{RoleId:RoleId}`), enforced by
 TWA0051. Tokens are `{Name}` or `{Name:constraint}`; a type starts **only** after a colon, so bare `{Date}` stays `string`.
-`guid` → `Guid`, `datetime` → `DateTime`, `min(n)`/`max(n)` → `int`, other tokens as written. Full grammar: [route-grammar.md](references/route-grammar.md).
+`guid` → `Guid`, `datetime` → `DateTime`, `min(n)`/`max(n)` → `int`, other tokens as written. Full grammar: [route-grammar.md](references/route-grammar.md). Every id is a typed id (TWA0056): [typed-ids.md](references/typed-ids.md).
 
 ### FastEndpoint generation (on the outer operation class)
 
@@ -208,8 +208,8 @@ public static partial class CreateRole
   public sealed class Response
   {
     [Description("The identifier of the newly created role.")]
-    public Guid RoleId { get; }
-    public Response(Guid roleId) => RoleId = Guard.Against.NullOrEmpty(roleId);
+    public RoleId RoleId { get; }
+    public Response(RoleId roleId) => RoleId = roleId.IsEmpty ? throw new ArgumentException(nameof(roleId)) : roleId;
   }
 }
 ```
@@ -430,7 +430,7 @@ is generated from it. Shape, rules and the analyzer: [references/referenceable-r
 - [ ] Hosted `[EndpointAuthorize] Policy` is a registered server policy (`PermissionIds.*` or an
       `AddPolicy` name) — TWA0024 flags drift at the server build
 - [ ] Hosted `[EndpointAuthorize]` sets `AuthenticationSchemes`
-- [ ] `[ApiRoute]` with correct verb and route constraints (`{Id:guid}`, `{Id:min(1)}`, …)
+- [ ] `[ApiRoute]` with correct verb and route constraints (`{RoleId:RoleId}` for an id, never `{…Id:guid}` (TWA0056); `{Page:min(1)}`, …)
 - [ ] Kind interface over `OneOf<Response, SharedProblemDetails>`: `IQuery` / `ICommand` /
       `IIdempotentCommand` (TimeWarp.Mediator); bare `IRequest` only with a stated reason
 - [ ] `[Operation("<resource>.<action>", Description = "…")]` on the request (TWA0035); every

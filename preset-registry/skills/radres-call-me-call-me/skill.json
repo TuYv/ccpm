@@ -1,0 +1,25 @@
+{
+  "id": "radres-call-me-call-me",
+  "name": "call-me",
+  "description": "Ring the user's phone with a question and get their spoken answer back as text, or send them a text, through the Call Me MCP server. Use when the user says \"call me\", \"ring me\", \"text my phone\", \"phone me if something comes up\", asks you to keep working while they are away from the keyboard, or when a long task is blocked on a decision only they can make.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "radres",
+  "install_path": ".claude/skills/call-me/SKILL.md",
+  "source": {
+    "repo": "radres/call-me",
+    "url": "https://github.com/radres/call-me/blob/main/plugin/skills/call-me/SKILL.md",
+    "path": "plugin/skills/call-me/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T21:39:15.641Z",
+    "stars": 50,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-05T00:59:05Z",
+    "license": "MIT"
+  }
+}

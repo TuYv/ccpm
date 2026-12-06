@@ -1,0 +1,25 @@
+{
+  "id": "takechanman1228-claude-ecom-ecom-review",
+  "name": "ecom-review",
+  "description": ">- Write a full business review of an online store from its order data: an executive summary, 30-day, 90-day and 365-day performance with new vs returning customers and revenue drivers, health checks across revenue, customers and products, and a prioritised action plan, saved as REVIEW.md. Use when the user asks for a \"business review\", \"store review\", \"store health check\", \"monthly review\" or \"ecommerce audit\" of a store's order export or connected store data. Do not use for a single question s",
+  "category": "文档写作",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "takechanman1228",
+  "install_path": ".claude/skills/ecom-review/SKILL.md",
+  "source": {
+    "repo": "takechanman1228/claude-ecom",
+    "url": "https://github.com/takechanman1228/claude-ecom/blob/main/skills/ecom-review/SKILL.md",
+    "path": "skills/ecom-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-06T20:46:41.653Z",
+    "stars": 56,
+    "language": "Python",
+    "pushed_at": "2026-12-06T20:09:06Z",
+    "license": "MIT"
+  }
+}
