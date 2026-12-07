@@ -1,7 +1,7 @@
 {
   "id": "optimnow-cloud-finops-skills-cloud-finops",
   "name": "cloud-finops",
-  "description": "> Expert FinOps guidance for cloud, AI, and SaaS technology spend. Covers AI cost management, agentic FinOps, GenAI capacity planning, self-hosted vs managed inference, Anthropic billing, open-weight vendor APIs (DeepSeek, Qwen, Kimi, GLM), AWS (EC2, Bedrock, SageMaker, Savings Plans, CUR), Azure (reservations, AHB, OpenAI PTUs), GCP (Vertex AI, BigQuery), OCI, on-prem and hybrid, Kubernetes cost allocation, data platforms (Databricks, Fabric F-SKUs, Snowflake), tagging governance, SaaS manageme",
+  "description": "> Answers the questions people ask about technology spend: why a cloud bill rose and what drove it; whether a reservation, savings plan or one- or three-year commitment is worth it and how much to commit; what an AI workload, agent or model API will cost and how to lower token spend; where the waste is (idle VMs, NAT gateways, snapshots, over-provisioned clusters); how to split shared costs between teams; how to report spend and forecasts to finance. Covers AWS (EC2, Bedrock, SageMaker, Savings ",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OptimNow/cloud-finops-skills/blob/main/plugins/cloud-finops/skills/cloud-finops/SKILL.md",
     "path": "plugins/cloud-finops/skills/cloud-finops/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-07T04:32:04.108Z",
+    "discovered_at": "2026-12-07T15:14:16.621Z",
     "stars": 78,
     "language": "Python",
-    "pushed_at": "2026-12-05T13:11:25Z",
+    "pushed_at": "2026-12-07T15:07:20Z",
     "license": "CC-BY-SA-4.0"
   }
 }

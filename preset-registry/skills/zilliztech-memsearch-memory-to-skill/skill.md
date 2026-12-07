@@ -1,7 +1,6 @@
 ---
 name: memory-to-skill
 description: "Turn workflows from your MemSearch memory into reusable skills. Use when the user asks to make/create/extract/distill a skill from what they just did or from past work, review skill candidates, install a distilled skill, or 'turn this into a skill'. Manages MemSearch procedural-memory candidates under .memsearch/skill-candidates/, not the host agent's own skills system."
-allowed-tools: Bash
 ---
 
 You manage MemSearch's **procedural memory**: skills distilled from the work you
