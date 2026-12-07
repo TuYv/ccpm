@@ -1,0 +1,25 @@
+{
+  "id": "garrytan-gstack-design-taste",
+  "name": "design-taste",
+  "description": "| Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "garrytan",
+  "install_path": ".claude/skills/design-taste/SKILL.md",
+  "source": {
+    "repo": "garrytan/gstack",
+    "url": "https://github.com/garrytan/gstack/blob/main/design-taste/SKILL.md",
+    "path": "design-taste/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-07T02:50:23.289Z",
+    "stars": 142726,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-07T02:49:36Z",
+    "license": "MIT"
+  }
+}
