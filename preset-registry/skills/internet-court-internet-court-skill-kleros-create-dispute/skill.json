@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-kleros-create-dispute",
+  "name": "kleros-create-dispute",
+  "description": "Creates a standalone Kleros V2 dispute (arbitration case) through the deployed DisputeResolver on Arbitrum One or Arbitrum Sepolia, then prepares evidence for it, via a bundled helper that validates, prices and prepares (never signs) the transactions the user's wallet sends. Use when the user wants to open, draft, price, rehearse on testnet, or submit a new Kleros dispute with ruling options and a policy, take a case to Kleros, file evidence on a case created this way, or recover a dispute ID fr",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/kleros-create-dispute/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/kleros/kleros-create-dispute/SKILL.md",
+    "path": "vendored/kleros/kleros-create-dispute/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T04:01:33.575Z",
+    "stars": 7256,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-07T19:30:17Z",
+    "license": null
+  }
+}

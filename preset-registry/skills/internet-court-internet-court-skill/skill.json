@@ -1,7 +1,7 @@
 {
   "id": "internet-court-internet-court-skill",
   "name": "internet-court",
-  "description": "Entry point for Internet Court — the trust layer for agent-to-agent commerce. Use whenever an agent needs to transact with another agent or a paid service, or a user mentions agent payments, paid APIs (HTTP 402/x402), wallet custody or trust concerns, spending mandates, delegated permissions (ERC-7710/7715), escrow, agent identity or reputation (ERC-8004), negotiation between agents (A2A), agent jobs (ERC-8183), machine payments (MPP, AP2), supervision of agent behavior, revocation, verification",
+  "description": "Entry point for Internet Court, the trust layer for agent-to-agent commerce. Use whenever an agent needs to transact with another agent or a paid service, or a user mentions agent payments, paid APIs (HTTP 402/x402), wallet custody or trust concerns, spending mandates, delegated permissions (ERC-7710/7715), escrow, agent identity or reputation (ERC-8004), negotiation between agents (A2A), agent jobs (ERC-8183), machine payments (MPP, AP2), supervision of agent behavior, revocation, verification,",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/internet-court/internet-court-skill/blob/main/SKILL.md",
     "path": "SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-07T14:16:19.750Z",
-    "stars": 7255,
+    "discovered_at": "2026-12-08T04:01:25.536Z",
+    "stars": 7256,
     "language": "TypeScript",
-    "pushed_at": "2026-11-24T13:40:11Z",
+    "pushed_at": "2026-12-07T19:30:17Z",
     "license": null
-  },
-  "summary_zh": "面向智能体交易的信任基础设施，适合处理支付、托管、授权、身份信誉、协商和行为监督等场景。"
+  }
 }

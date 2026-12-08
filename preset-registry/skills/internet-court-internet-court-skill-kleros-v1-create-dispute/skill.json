@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-kleros-v1-create-dispute",
+  "name": "kleros-v1-create-dispute",
+  "description": "Creates a standalone Kleros V1 (KlerosLiquid) dispute through the ArbitrableProxy on Gnosis (production, xDAI fee) or Ethereum Sepolia (test), then prepares evidence for it, via a bundled helper that validates, prices and prepares (never signs) the wallet's transactions. Use when the user wants to open, draft, price, rehearse or file a Kleros V1 case, take a case to the Gnosis Agentic Court or the xDai General Court, submit evidence to a case created this way, or recover a dispute ID and evidenc",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/kleros-v1-create-dispute/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/kleros/kleros-v1-create-dispute/SKILL.md",
+    "path": "vendored/kleros/kleros-v1-create-dispute/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T04:01:34.074Z",
+    "stars": 7256,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-07T19:30:17Z",
+    "license": null
+  }
+}

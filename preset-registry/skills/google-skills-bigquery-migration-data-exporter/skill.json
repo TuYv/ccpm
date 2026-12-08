@@ -1,7 +1,7 @@
 {
   "id": "google-skills-bigquery-migration-data-exporter",
   "name": "bigquery-migration-data-exporter",
-  "description": ">- Generates type-safe, schema-aligned database data export SQL files (.sql) for Snowflake, Databricks, Teradata, Oracle, and PostgreSQL directly from BigQuery Migration Service (BQMS) translation_output/metadata configs, exporting into target file formats (such as Parquet). Use when generating source database export SQL scripts for BigQuery ingestion without connecting to the source database. Don't use for executing SQL against source databases or streaming/staging exported files, extracting so",
+  "description": ">- Generates type-safe, schema-aligned database data export SQL files (.sql) for Snowflake, Databricks, Teradata, Oracle, PostgreSQL, and Amazon Redshift directly from BigQuery Migration Service translation_output/metadata configs, exporting into target file formats (such as Parquet). Use when generating source database export SQL scripts for BigQuery ingestion without connecting to the source database. Don't use for executing SQL against source databases or streaming/staging exported files, ext",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/google/skills/blob/main/skills/cloud/bigquery-migration-data-exporter/SKILL.md",
     "path": "skills/cloud/bigquery-migration-data-exporter/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-07T13:32:51.151Z",
-    "stars": 25729,
+    "discovered_at": "2026-12-08T03:17:33.475Z",
+    "stars": 25770,
     "language": "Python",
-    "pushed_at": "2026-12-07T10:28:52Z",
+    "pushed_at": "2026-12-07T22:21:18Z",
     "license": "Apache-2.0"
   }
 }

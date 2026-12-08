@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-kleros-v1-juror",
+  "name": "kleros-v1-juror",
+  "description": "Prepares (never signs) Kleros V1 (KlerosLiquid) juror transactions on Gnosis (production) or Ethereum Sepolia (test): getting the stake token (wrap xPNK to stPNK, Sepolia faucet), setting or removing a stake, finding drawn seats and their deadlines, committing and revealing or casting a vote, reading receipts. Use when a juror (person or agent) wants to stake in a V1 court such as the Gnosis Agentic Court, check whether it was drawn, commit, reveal, vote or justify a vote on a V1 dispute, or see",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/kleros-v1-juror/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/kleros/kleros-v1-juror/SKILL.md",
+    "path": "vendored/kleros/kleros-v1-juror/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T04:01:34.264Z",
+    "stars": 7256,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-07T19:30:17Z",
+    "license": null
+  }
+}

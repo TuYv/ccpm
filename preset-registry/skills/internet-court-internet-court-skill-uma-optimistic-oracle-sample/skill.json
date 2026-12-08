@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-uma-optimistic-oracle-sample",
+  "name": "uma-optimistic-oracle-sample",
+  "description": "SAMPLE skill written by Internet Court, not by UMA. Minimal guide to using UMA's Optimistic Oracle V3 as the judge two agents chose for a deal - assert a claim with a bond, wait out the liveness window, dispute it (which escalates to UMA's token-holder vote), then settle and read the result that releases escrow or triggers the agreed remedy. Use when the parties picked UMA as their judge, or a user asks about UMA, OOv3, assertTruth, disputeAssertion or settleAssertion.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/uma-optimistic-oracle-sample/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/integrations/uma-optimistic-oracle-sample/SKILL.md",
+    "path": "integrations/uma-optimistic-oracle-sample/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T04:01:25.219Z",
+    "stars": 7256,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-07T19:30:17Z",
+    "license": null
+  }
+}

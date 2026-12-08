@@ -2,7 +2,7 @@
   "id": "mblode-agent-skills-save-md",
   "name": "save-md",
   "description": "Saves a named source to Markdown with provenance and faithful extraction through direct export endpoints. Use when asked to \"save this article\", \"get the markdown\", \"transcribe this\", or \"keep this source\". A URL supplied as task context alone does not trigger conversion; a chat summary stays in chat.",
-  "category": "文档写作",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/mblode/agent-skills/blob/main/skills/save-md/SKILL.md",
     "path": "skills/save-md/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-07T15:14:43.876Z",
-    "stars": 240,
+    "discovered_at": "2026-12-08T04:59:45.786Z",
+    "stars": 242,
     "language": "TypeScript",
-    "pushed_at": "2026-12-02T19:18:50Z",
+    "pushed_at": "2026-12-08T00:36:56Z",
     "license": "MIT"
   }
 }

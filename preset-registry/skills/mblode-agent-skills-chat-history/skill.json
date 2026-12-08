@@ -2,7 +2,7 @@
   "id": "mblode-agent-skills-chat-history",
   "name": "chat-history",
   "description": "Recovers decisions, previous fixes, research, and what followed a prompt from past AI conversations, with source evidence. Use when asked to \"search past chats\", \"we fixed this before\", \"what followed this prompt\", or \"why did the plan change\". Reads local Claude Code, Codex, Grok, and Cursor history plus explicit ChatGPT or Claude exports.",
-  "category": "开发编程",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/mblode/agent-skills/blob/main/skills/chat-history/SKILL.md",
     "path": "skills/chat-history/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-07T15:14:41.641Z",
-    "stars": 240,
+    "discovered_at": "2026-12-08T04:59:43.882Z",
+    "stars": 242,
     "language": "TypeScript",
-    "pushed_at": "2026-12-02T19:18:50Z",
+    "pushed_at": "2026-12-08T00:36:56Z",
     "license": "MIT"
   }
 }
