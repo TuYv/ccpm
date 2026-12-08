@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-transcript-hillclimb",
+  "name": "transcript-hillclimb",
+  "description": ">- Use when auditing Antigravity and OpenAgents chat transcripts to measure rework rate, empty replies, verify/ship nudges, tool failures, polling waste, or daemon/journal hygiene and track improvements over time.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/transcript-hillclimb/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/transcript-hillclimb/SKILL.md",
+    "path": ".agents/skills/transcript-hillclimb/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T15:18:45.514Z",
+    "stars": 475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-08T14:47:07Z",
+    "license": "Apache-2.0"
+  }
+}

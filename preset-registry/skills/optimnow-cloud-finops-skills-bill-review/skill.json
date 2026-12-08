@@ -1,0 +1,25 @@
+{
+  "id": "optimnow-cloud-finops-skills-bill-review",
+  "name": "bill-review",
+  "description": "Reviews a cloud bill you paste or attach (Cost Explorer, CUR, Azure Cost Management, GCP billing export or FOCUS) and returns the three main cost drivers, likely waste and next steps.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OptimNow",
+  "install_path": ".claude/skills/bill-review/SKILL.md",
+  "source": {
+    "repo": "OptimNow/cloud-finops-skills",
+    "url": "https://github.com/OptimNow/cloud-finops-skills/blob/main/plugins/cloud-finops/skills/bill-review/SKILL.md",
+    "path": "plugins/cloud-finops/skills/bill-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T16:19:14.589Z",
+    "stars": 78,
+    "language": "Python",
+    "pushed_at": "2026-12-08T15:44:31Z",
+    "license": "CC-BY-SA-4.0"
+  }
+}

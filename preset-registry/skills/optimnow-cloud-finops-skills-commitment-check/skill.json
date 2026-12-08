@@ -1,0 +1,25 @@
+{
+  "id": "optimnow-cloud-finops-skills-commitment-check",
+  "name": "commitment-check",
+  "description": "Decides whether to buy a reservation, Savings Plan or committed use discount, from a few questions about your usage. Returns commit or not, how much, which term, and what to verify first.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OptimNow",
+  "install_path": ".claude/skills/commitment-check/SKILL.md",
+  "source": {
+    "repo": "OptimNow/cloud-finops-skills",
+    "url": "https://github.com/OptimNow/cloud-finops-skills/blob/main/plugins/cloud-finops/skills/commitment-check/SKILL.md",
+    "path": "plugins/cloud-finops/skills/commitment-check/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T16:19:15.028Z",
+    "stars": 78,
+    "language": "Python",
+    "pushed_at": "2026-12-08T15:44:31Z",
+    "license": "CC-BY-SA-4.0"
+  }
+}

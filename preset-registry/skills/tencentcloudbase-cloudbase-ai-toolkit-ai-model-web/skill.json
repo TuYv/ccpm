@@ -1,7 +1,7 @@
 {
   "id": "tencentcloudbase-cloudbase-ai-toolkit-ai-model-web",
   "name": "ai-model-web",
-  "description": "Use this skill when a browser/Web app (React, Vue, Next, Nuxt, static sites, SPAs, dashboards, AI chat UI, 页面, 前端, 网页) needs AI models via @cloudbase/js-sdk. Default routing for Web/frontend AI — call directly from the browser, do NOT propose a Node.js proxy. Covers generateText and streamText; models via ai.createModel with groups cloudbase, the legacy hunyuan-v3 / hunyuan-exp, or custom-*, model id in the `model` field. MUST run two-step preflight before code — see body. NOT for Node.js backen",
+  "description": "Use this skill when a browser/Web app (React, Vue, Next, Nuxt, static sites, SPAs, dashboards, AI chat UI, 页面, 前端, 网页) needs AI models via @cloudbase/js-sdk. Default routing for Web/frontend AI — call directly from the browser, do NOT propose a Node.js proxy. Covers generateText, streamText, and image generation via ai.createImageModel('cloudbase') with model hy-image-v3.5-preview (messages input; image URL at choices[].delta.image.url, valid 12 hours). Text models via ai.createModel with groups",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit/blob/main/config/source/skills/ai-model-web/SKILL.md",
     "path": "config/source/skills/ai-model-web/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-08T04:06:26.366Z",
+    "discovered_at": "2026-12-08T15:26:17.600Z",
     "stars": 1176,
     "language": "TypeScript",
-    "pushed_at": "2026-12-07T14:13:45Z",
+    "pushed_at": "2026-12-08T13:34:53Z",
     "license": "MIT"
   }
 }

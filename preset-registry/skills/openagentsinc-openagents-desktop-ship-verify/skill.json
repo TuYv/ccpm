@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-desktop-ship-verify",
+  "name": "desktop-ship-verify",
+  "description": ">- Use when building, packaging, shipping, or verifying changes to OpenAgents Desktop (apps/desktop/ Electron + @openagentsinc/ui + @openagentsinc/agent), OpenAgents Web (apps/web/), shared packages (packages/@openagentsinc/*), or OpenAgents iOS (apps/ios/).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/desktop-ship-verify/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/desktop-ship-verify/SKILL.md",
+    "path": ".agents/skills/desktop-ship-verify/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T15:18:45.187Z",
+    "stars": 475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-08T14:47:07Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-session-handoff",
+  "name": "session-handoff",
+  "description": ">- Use when a long conversation hits ~4-6 context compactions, completes a major milestone, or needs to hand off cleanly to a fresh chat or another agent without losing state or repeating dead ends.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/session-handoff/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/session-handoff/SKILL.md",
+    "path": ".agents/skills/session-handoff/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T15:18:45.362Z",
+    "stars": 475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-08T14:47:07Z",
+    "license": "Apache-2.0"
+  }
+}

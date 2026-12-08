@@ -1,0 +1,25 @@
+{
+  "id": "optimnow-cloud-finops-skills-ai-cost-estimate",
+  "name": "ai-cost-estimate",
+  "description": "Estimates the monthly cost of an AI workload you describe (an agent, a chatbot, a batch job), with the arithmetic and assumptions shown, and the levers that lower it - model choice, caching, batch, routing.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OptimNow",
+  "install_path": ".claude/skills/ai-cost-estimate/SKILL.md",
+  "source": {
+    "repo": "OptimNow/cloud-finops-skills",
+    "url": "https://github.com/OptimNow/cloud-finops-skills/blob/main/plugins/cloud-finops/skills/ai-cost-estimate/SKILL.md",
+    "path": "plugins/cloud-finops/skills/ai-cost-estimate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T16:19:14.309Z",
+    "stars": 78,
+    "language": "Python",
+    "pushed_at": "2026-12-08T15:44:31Z",
+    "license": "CC-BY-SA-4.0"
+  }
+}

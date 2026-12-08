@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-arxiv",
+  "name": "arxiv",
+  "description": ">- Use when searching arXiv for research papers, reading full arXiv papers (HTML, LaTeX source, or PDF), checking specific sections/equations/tables/ablations, or comparing multiple papers without blowing up context.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/arxiv/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/arxiv/SKILL.md",
+    "path": ".agents/skills/arxiv/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T15:18:44.810Z",
+    "stars": 475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-08T14:47:07Z",
+    "license": "Apache-2.0"
+  }
+}

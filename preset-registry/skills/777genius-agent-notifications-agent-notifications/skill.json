@@ -1,0 +1,25 @@
+{
+  "id": "777genius-agent-notifications-agent-notifications",
+  "name": "agent-notifications",
+  "description": "Send an Agent Notifications desktop notification when the user requests one, attention is needed, or a meaningful milestone warrants an alert during ongoing work. Discover the notify and notification_status tools before reporting them unavailable.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "777genius",
+  "install_path": ".claude/skills/agent-notifications/SKILL.md",
+  "source": {
+    "repo": "777genius/agent-notifications",
+    "url": "https://github.com/777genius/agent-notifications/blob/main/skills/agent-notifications/SKILL.md",
+    "path": "skills/agent-notifications/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-08T15:30:54.640Z",
+    "stars": 842,
+    "language": "Go",
+    "pushed_at": "2026-12-08T14:13:19Z",
+    "license": null
+  }
+}
