@@ -5,6 +5,8 @@ description: Gets more Google reviews through Zapier by sending customers a revi
 
 # Google reviews
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `home-services-setup` first, then come back to this request.
+
 ## Ask for reviews, once
 
 1. Pull jobs completed in the window (default: the last 7 days) with `execute_zapier_read_action`. Leave out jobs with open complaints, callbacks or unpaid invoices, and tell the user who was left out and why.

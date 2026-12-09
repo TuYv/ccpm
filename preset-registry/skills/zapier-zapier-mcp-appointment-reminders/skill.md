@@ -5,6 +5,8 @@ description: Texts customers a reminder before their visit, with the arrival win
 
 # Appointment reminders
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `home-services-setup` first, then come back to this request.
+
 ## Tomorrow's schedule, once
 
 1. Pull tomorrow's jobs or visits with `execute_zapier_read_action`: customer, phone, address, arrival window, technician.

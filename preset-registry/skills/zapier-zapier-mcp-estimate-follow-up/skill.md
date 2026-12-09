@@ -5,6 +5,8 @@ description: Chases quotes and estimates that customers haven't approved in Jobb
 
 # Estimate follow-up
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `home-services-setup` first, then come back to this request.
+
 ## Open estimates, once
 
 1. Pull quotes or estimates sent in the window the user gives (default: the last 14 days) with `execute_zapier_read_action`. Keep the ones not yet approved, signed or declined.

@@ -1,7 +1,7 @@
 {
   "id": "czlonkowski-n8n-skills-n8n-self-hosting",
   "name": "n8n-self-hosting",
-  "description": "Deploy a production self-hosted n8n end-to-end to a fresh Linux VM over SSH, using Docker Compose behind a Caddy reverse proxy with automatic HTTPS. Use whenever the user wants to self-host, install, provision, or deploy n8n on their own server/VPS (Hetzner, DigitalOcean, AWS EC2, bare metal) — single/regular mode or queue mode with workers — or to update, back up, restore, or harden such an instance, or make Python Code nodes run on it (task runners). For SELF-HOSTED n8n (Docker), not n8n Cloud",
+  "description": "Deploy a production self-hosted n8n 3.x end-to-end to a fresh Linux VM over SSH — Docker Compose behind Caddy with automatic HTTPS and external task runners. Use whenever the user wants to self-host, install, provision, or deploy n8n on their own server/VPS (Hetzner, DigitalOcean, AWS EC2, bare metal) — single mode or queue mode with workers — or to update, upgrade (2.x → 3.x, Postgres 16 → 17/18), back up, restore, or harden it, or make Python Code nodes run on it. For SELF-HOSTED n8n (Docker),",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-self-hosting/SKILL.md",
     "path": "skills/n8n-self-hosting/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-08T14:37:56.766Z",
-    "stars": 6772,
+    "discovered_at": "2026-12-09T01:04:46.667Z",
+    "stars": 6775,
     "language": "Shell",
-    "pushed_at": "2026-11-18T12:38:18Z",
+    "pushed_at": "2026-12-08T23:02:32Z",
     "license": "MIT"
   }
 }

@@ -5,6 +5,8 @@ description: Texts or emails new leads within minutes through Quo, Twilio, RingC
 
 # New lead follow-up
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `sales-setup` first, then come back to this request.
+
 ## Today
 
 1. Pull new leads (default: today) from CRM and lead sources (Jobber, kvCORE, forms if connected).

@@ -5,6 +5,8 @@ description: Finds customers, jobs, quotes, estimates and invoices in Jobber, Ho
 
 # Job lookup and update
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `home-services-setup` first, then come back to this request.
+
 1. **Pick the system.** Call `list_zapier_connections`. If more than one field service app is connected, ask which one holds this job. If none is, hand off to the `home-services-setup` skill.
 2. **Find the record** with `execute_zapier_read_action`: the customer, then the job, quote or invoice. If the find action isn't enabled, locate it with `discover_zapier_actions`, enable it with `enable_zapier_action`, and retry. If several records match, list them (customer, address, date, status) and ask which one.
 3. **Answer or change.** For status questions, report the status, the date, the amount and who's assigned. For changes (a note, a status, a reassignment), show exactly what you'll write and wait for a yes.

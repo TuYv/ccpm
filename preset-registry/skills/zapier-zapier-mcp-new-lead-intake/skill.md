@@ -5,6 +5,8 @@ description: Captures new home service leads from Yelp, Angi, Thumbtack, CallRai
 
 # New lead intake
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `home-services-setup` first, then come back to this request.
+
 ## Today's leads, once
 
 1. Pull new leads from each connected source with `execute_zapier_read_action`: Yelp, Angi, Thumbtack, Facebook Lead Ads and CallRail calls. Default to today, unless the user says otherwise.

@@ -5,6 +5,8 @@ description: Finds contacts, leads and deals in Follow Up Boss, Salesforce, HubS
 
 # Lead lookup
 
+If Zapier's tools are missing, or the only ones listed are `authenticate` and `complete_authentication`, Zapier isn't connected yet. Follow step 0 of `sales-setup` first, then come back to this request.
+
 1. Search the connected CRM with `execute_zapier_read_action` (email, name, phone).
 2. Show owner, stage, last activity, open tasks. Multiple matches → list and ask.
 3. Notes/tasks: show body before `execute_zapier_write_action`.
