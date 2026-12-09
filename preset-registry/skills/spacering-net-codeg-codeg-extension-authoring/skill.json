@@ -1,0 +1,25 @@
+{
+  "id": "spacering-net-codeg-codeg-extension-authoring",
+  "name": "codeg-extension-authoring",
+  "description": "Write, test and load Codeg extensions with the @spacering-net/codeg-extension SDK and the codeg-cli extension commands — the codeg-extension.json manifest, hooks (session.open.before, prompt.before, permission.request, hostTool.before), events, commands, declarative and iframe panels, model tools, MCP servers, settings, storage, secrets, themes. Use when the user asks to create, change, fix or package a Codeg extension.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "spacering-net",
+  "install_path": ".claude/skills/codeg-extension-authoring/SKILL.md",
+  "source": {
+    "repo": "spacering-net/codeg",
+    "url": "https://github.com/spacering-net/codeg/blob/main/src-tauri/genui/codeg-extension-authoring/SKILL.md",
+    "path": "src-tauri/genui/codeg-extension-authoring/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-09T14:05:40.902Z",
+    "stars": 4915,
+    "language": "Rust",
+    "pushed_at": "2026-12-09T11:04:12Z",
+    "license": "Apache-2.0"
+  }
+}

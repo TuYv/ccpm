@@ -1,7 +1,7 @@
 {
   "id": "tryatlas-atlas-skill-installer",
   "name": "skill-installer",
-  "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
+  "description": "Install Atlas Agent skills into ~/.agents/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/tryatlas/atlas/blob/main/vendor/atlas-engine/skills/src/assets/samples/skill-installer/SKILL.md",
     "path": "vendor/atlas-engine/skills/src/assets/samples/skill-installer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-09T01:55:46.335Z",
-    "stars": 9070,
+    "discovered_at": "2026-12-09T14:05:35.655Z",
+    "stars": 9064,
     "language": "TypeScript",
-    "pushed_at": "2026-12-08T18:59:29Z",
+    "pushed_at": "2026-12-09T13:18:10Z",
     "license": "Apache-2.0"
   }
 }

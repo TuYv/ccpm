@@ -1,0 +1,25 @@
+{
+  "id": "asymptote-labs-agent-beacon-beacon-standup",
+  "name": "beacon-standup",
+  "description": "Write the user's standup update from the agent sessions Beacon recorded across every harness (Claude Code, Codex, Cursor, OpenCode and others), by default yesterday's, or Friday through Sunday on a Monday. Use when the user asks for \"my standup\", \"what did I do yesterday\", \"summarize my sessions\", \"daily update\", or \"what did my agents work on\", or runs /beacon-standup.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Asymptote-Labs",
+  "install_path": ".claude/skills/beacon-standup/SKILL.md",
+  "source": {
+    "repo": "Asymptote-Labs/agent-beacon",
+    "url": "https://github.com/Asymptote-Labs/agent-beacon/blob/main/cli/beacon/internal/agentskills/skills/beacon-standup/SKILL.md",
+    "path": "cli/beacon/internal/agentskills/skills/beacon-standup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-09T14:04:32.084Z",
+    "stars": 4300,
+    "language": "Go",
+    "pushed_at": "2026-12-09T09:23:59Z",
+    "license": "MIT"
+  }
+}
