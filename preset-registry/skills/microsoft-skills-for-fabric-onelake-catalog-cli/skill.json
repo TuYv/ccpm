@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-onelake-catalog-cli",
   "name": "onelake-catalog-cli",
-  "description": "Governs and curates the Microsoft Fabric OneLake catalog through Fabric Admin, Core and Power BI REST APIs. Use for tenant or data-owner governance audits and guarded remediation of domains, workspace assignment, capacity, labels, tag definitions, workspace tags, certification, refresh and item identity, and for owners curating an item's description, name, tags and table and column descriptions. Item discovery belongs to search-consumption-cli.",
+  "description": "Governs and curates Fabric OneLake catalog via Admin, Core and Power BI APIs: tenant or data-owner governance audits and guarded remediation of domains, workspace assignment, capacity, labels, tags, certification, refresh and item identity; owner curation of item names, tags and descriptions and of table/column descriptions. Item discovery belongs to search-consumption-cli.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/onelake-catalog-cli/SKILL.md",
     "path": "skills/onelake-catalog-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:50.295Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:50.699Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }

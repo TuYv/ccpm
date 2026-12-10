@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-fabric-policies-cli",
   "name": "fabric-policies-cli",
-  "description": "Author, review and manage Microsoft Fabric governance policies and PolicySet items. Invoke before clarifying underspecified lockdown requests or missing intent, identities or scope. Discover current contracts and roles, map scenarios to rules, and execute one approved API lifecycle. Not catalog audits or KQL policies. Triggers: Fabric policy, PolicySet, governance rule, latest Fabric policies, policy contract review.",
+  "description": "Author, review and manage Microsoft Fabric governance policies, rules and PolicySet items. Invoke before clarifying underspecified lockdown requests or missing intent, identities or scope. Discover the latest policy contracts and roles, map scenarios to rules, and execute one approved API lifecycle. Not catalog audits or KQL policies.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/fabric-policies-cli/SKILL.md",
     "path": "skills/fabric-policies-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:49.647Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:50.050Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }

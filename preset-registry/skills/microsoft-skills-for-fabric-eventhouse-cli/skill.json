@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-eventhouse-cli",
   "name": "eventhouse-cli",
-  "description": "Authors and queries Fabric Eventhouse and KQL databases: tables, functions, policies, materialized views, ingestion, OneLake table shortcuts, and read-only KQL for real-time and time-series analytics. All KQL database work belongs here, table creation and simple queries included. An Eventstream item is eventstream-cli; an Event Schema Set is eventschemaset-cli.",
+  "description": "Authors and queries Fabric Eventhouse and KQL databases: tables, functions, policies, materialized views, ingestion, OneLake shortcuts, and read-only KQL for real-time/time-series analytics. All KQL database work belongs here, even table creation and simple queries. An Eventstream item is eventstream-cli; an Event Schema Set is eventschemaset-cli.",
   "category": "数据分析",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/eventhouse-cli/SKILL.md",
     "path": "skills/eventhouse-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:49.118Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:49.547Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }

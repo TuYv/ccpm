@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-databricks-migration",
   "name": "databricks-migration",
-  "description": "Ports existing Databricks notebooks and jobs to Fabric, covering dbutils to notebookutils, secret scopes to Key Vault, DBFS to OneLake, Unity Catalog mapping to schema-enabled Lakehouses, Jobs and Delta Live Tables to Spark Job Definitions and Pipelines, and Photon to the Native Execution Engine. Use whenever Databricks code has to be converted. For Fabric notebook code that is not being migrated, use spark-cli.",
+  "description": "Ports Databricks notebooks and jobs to Fabric: dbutils to notebookutils, secret scopes to Key Vault, DBFS to OneLake, Unity Catalog to schema-enabled Lakehouses, Jobs/Delta Live Tables to Spark Job Definitions and Pipelines, Photon to Native Execution Engine. Use to convert Databricks code; non-migration Fabric notebook code belongs to spark-cli.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/databricks-migration/SKILL.md",
     "path": "skills/databricks-migration/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:48.177Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:48.750Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于将 Databricks 笔记本和作业迁移到 Microsoft Fabric，适合转换代码、存储、权限及数据管道等组件。"
+  }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "runkids-skillshare-skillshare-contribution-check",
+  "name": "skillshare-contribution-check",
+  "description": ">- Check skillshare contributions against CONTRIBUTING.md. For an outside contributor it checks a change before the pull request is opened: the kind of change, the linked issue and its `approved` label, scope, tests and the PR description. For the maintainer it reviews a contributor's issue or PR, or with no argument every open contributor PR, and drafts the reply and labels. Use this skill whenever someone asks whether a change is ready for a PR or follows the contribution rules, or asks to loo",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "runkids",
+  "install_path": ".claude/skills/skillshare-contribution-check/SKILL.md",
+  "source": {
+    "repo": "runkids/skillshare",
+    "url": "https://github.com/runkids/skillshare/blob/main/.skillshare/skills/skillshare-contribution-check/SKILL.md",
+    "path": ".skillshare/skills/skillshare-contribution-check/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T20:46:37.216Z",
+    "stars": 3666,
+    "language": "Go",
+    "pushed_at": "2026-12-10T19:01:50Z",
+    "license": "MIT"
+  }
+}

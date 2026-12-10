@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-activator-cli",
   "name": "activator-cli",
-  "description": "Creates and inspects Fabric Activator (Reflex) alerts: rules, their data sources, conditions, and the Teams or email action they fire, plus decoding an existing ReflexEntities definition and reporting when rules fired (activation history). Choose it whenever someone wants to be told, or something done, when values cross a threshold. The pipeline delivering those values is eventstream-cli.",
+  "description": "Creates and inspects Fabric Activator (Reflex) alerts: rules, data sources, conditions, Teams or email actions, decoding ReflexEntities definitions, and activation history of when rules fired. Choose it whenever someone wants to be told, or something done, when values cross a threshold. The pipeline delivering those values is eventstream-cli.",
   "category": "数据分析",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/activator-cli/SKILL.md",
     "path": "skills/activator-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:47.636Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:48.059Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }

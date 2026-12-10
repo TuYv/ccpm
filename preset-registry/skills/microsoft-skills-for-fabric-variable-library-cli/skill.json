@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-variable-library-cli",
   "name": "variable-library-cli",
-  "description": "Manages Fabric Variable Library items, including definitions, libraryVariables and valueSets overrides. Covers which consumers can reference a variable and with what syntax -- pipelines, notebooks via notebookutils variableLibrary, Dataflow Gen2, Copy Jobs, shortcuts, UDFs and Plan items -- the active value set per workspace or deployment stage, and Git serialization for CI/CD.",
+  "description": "Manages Fabric Variable Library items: definitions, libraryVariables and valueSets overrides; which consumers can reference a variable and with what syntax (pipelines, notebooks via notebookutils variableLibrary, Dataflow Gen2, Copy Jobs, shortcuts, UDFs, Plan items); active value sets per workspace or deployment stage; Git serialization for CI/CD.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/variable-library-cli/SKILL.md",
     "path": "skills/variable-library-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:52.326Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:52.735Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于管理 Fabric 变量库的命令行工具，可统一控制变量定义、引用范围、环境值集和 Git 配置，适合多工作区部署与 CI/CD。"
+  }
 }

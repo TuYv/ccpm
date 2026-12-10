@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-git-integration-operations-cli",
   "name": "git-integration-operations-cli",
-  "description": "Runs the Fabric Git integration lifecycle through fab api or az rest, including connecting a workspace to Azure DevOps or GitHub, committing, updating from Git, reading sync status, resolving conflicts, disconnecting a connected workspace, and automating sync with a service principal. For stage promotion use deployment-pipelines-authoring-cli. Branch switching, fab deploy, fabric-cicd and cross-workspace rebinding are out of scope.",
+  "description": "Runs Fabric Git integration via fab api or az rest: connect a workspace to Azure DevOps or GitHub, commit, update from Git, sync status, conflict resolution, disconnect, and service-principal sync automation. Stage promotion belongs to deployment-pipelines-authoring-cli. Not branch switching, fab deploy, fabric-cicd or cross-workspace rebinding.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/git-integration-operations-cli/SKILL.md",
     "path": "skills/git-integration-operations-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:49.972Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:50.353Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
-  },
-  "summary_zh": "通过 Fabric API 或 Azure REST 管理工作区的 Git 集成，适合自动化连接、同步、冲突处理及服务主体运维。"
+  }
 }

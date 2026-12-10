@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-databasehub-cli",
   "name": "databasehub-cli",
-  "description": "Analyzes Database Hub inventory, health, and security posture through Entra-authenticated Fabric APIs. Use for estate counts; SQL/PostgreSQL CPU, storage, and memory; Cosmos DB availability/RU; authentication/auditing/CMK warnings; and Fabric SQL inventory. Fabric SQL tuning routes to sqldb-cli; Warehouse/Lakehouse/Mirrored Database SQL to sqldw-cli. Triggers: data estate performance, database estate health, database security posture.",
+  "description": "Analyzes Database Hub data estate inventory, health, performance, and database security posture. Use for estate counts; SQL/PostgreSQL CPU, storage, memory; Cosmos DB availability/RU; authentication/auditing/CMK warnings; Fabric SQL inventory. Fabric SQL tuning routes to sqldb-cli; Warehouse/Lakehouse/Mirrored Database SQL to sqldw-cli.",
   "category": "数据分析",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/databasehub-cli/SKILL.md",
     "path": "skills/databasehub-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:47.999Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:48.588Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }

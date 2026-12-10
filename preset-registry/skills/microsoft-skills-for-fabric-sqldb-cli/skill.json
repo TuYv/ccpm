@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-sqldb-cli",
   "name": "sqldb-cli",
-  "description": "Explains and operates Fabric SQL databases (OLTP): T-SQL/sqlcmd, AI_GENERATE_CHUNKS/AI_GENERATE_EMBEDDINGS guidance, temporal/vector queries, schema/dacpac deployment, and Query Store/blocking/regressed-plan diagnosis. Use for queries, changes and diagnostics against a Fabric SQL database, including advice about its native AI functions. Warehouse, lakehouse SQL endpoints and mirrored items belong to sqldw-cli.",
+  "description": "Explains and operates Fabric SQL databases (OLTP): T-SQL/sqlcmd, AI_GENERATE_CHUNKS/AI_GENERATE_EMBEDDINGS, temporal/vector queries, schema changes and dacpac deployment, Query Store/blocking/regressed-plan diagnosis. Use for queries, changes and diagnostics on one Fabric SQL database, incl. native AI function advice. Warehouse, lakehouse SQL endpoints and mirrored items belong to sqldw-cli.",
   "category": "数据分析",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/sqldb-cli/SKILL.md",
     "path": "skills/sqldb-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:51.802Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:52.260Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }

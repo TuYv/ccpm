@@ -1,0 +1,25 @@
+{
+  "id": "microsoft-skills-for-fabric-context-authoring-cli",
+  "name": "context-authoring-cli",
+  "description": "> Authors Fabric semantic-model topics and Data Agent SQL, DAX, and KQL query templates, per item or distilled from Verified Answers, models, Power BI and paginated reports, and Fabric apps. Select for authoring, inspection, and offline advice on: approvals, save receipts, drift, publishing, missing dependencies, AI-context routing and handoffs. Saves only after approval. For table, measure or relationship edits, use semantic-model-authoring.",
+  "category": "数据分析",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "microsoft",
+  "install_path": ".claude/skills/context-authoring-cli/SKILL.md",
+  "source": {
+    "repo": "microsoft/skills-for-fabric",
+    "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/context-authoring-cli/SKILL.md",
+    "path": "skills/context-authoring-cli/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T20:43:48.401Z",
+    "stars": 1426,
+    "language": "Python",
+    "pushed_at": "2026-12-10T15:05:45Z",
+    "license": "MIT"
+  }
+}

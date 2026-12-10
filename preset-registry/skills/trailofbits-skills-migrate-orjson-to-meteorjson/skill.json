@@ -1,0 +1,25 @@
+{
+  "id": "trailofbits-skills-migrate-orjson-to-meteorjson",
+  "name": "migrate-orjson-to-meteorjson",
+  "description": "Migrates direct Python uses of orjson to meteorjson and identifies packages that still require orjson. Use when implementing or reviewing that migration.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailofbits",
+  "install_path": ".claude/skills/migrate-orjson-to-meteorjson/SKILL.md",
+  "source": {
+    "repo": "trailofbits/skills",
+    "url": "https://github.com/trailofbits/skills/blob/main/plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+    "path": "plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T19:56:18.914Z",
+    "stars": 8756,
+    "language": "Python",
+    "pushed_at": "2026-12-10T13:01:06Z",
+    "license": "CC-BY-SA-4.0"
+  }
+}

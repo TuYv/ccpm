@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-spark-cli",
   "name": "spark-cli",
-  "description": "Manages Fabric Spark work, including notebook cell code with %%configure, %%sql, PySpark and notebookutils, pandas/PySpark AI Functions, named notebook runs, Livy sessions, triage of failed or OOM notebook and pipeline Spark runs, and the Materialized Lake View (MLV) lifecycle. Load it before writing MLV SQL, since CREATE MATERIALIZED LAKE VIEW and its CONSTRAINT clause are Fabric-only. KQL materialized views belong to eventhouse-cli.",
+  "description": "Manages Fabric Spark: notebook code with %%configure, %%sql, PySpark, notebookutils, pandas/PySpark AI Functions, notebook runs, Livy sessions, failed/OOM notebook and pipeline triage, Materialized Lake View (MLV) lifecycle. Load before writing MLV SQL (Fabric-only CREATE MATERIALIZED LAKE VIEW). KQL materialized views belong to eventhouse-cli.",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/spark-cli/SKILL.md",
     "path": "skills/spark-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:13:51.636Z",
-    "stars": 1423,
+    "discovered_at": "2026-12-10T20:43:52.073Z",
+    "stars": 1426,
     "language": "Python",
-    "pushed_at": "2026-12-07T22:24:06Z",
+    "pushed_at": "2026-12-10T15:05:45Z",
     "license": "MIT"
   }
 }
