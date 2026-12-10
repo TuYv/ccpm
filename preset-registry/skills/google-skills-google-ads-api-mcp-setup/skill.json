@@ -1,7 +1,7 @@
 {
   "id": "google-skills-google-ads-api-mcp-setup",
   "name": "google-ads-api-mcp-setup",
-  "description": "Guides developers through downloading, configuring, and installing the official open-source Google Ads MCP Server. Use this skill when a user wants to connect their AI assistant (such as Gemini, Claude Code, or Cursor) to their Google Ads account to query campaigns or retrieve reporting metrics using natural language.",
+  "description": ">- Guides developers through installing and configuring the official open-source Google Ads MCP Server (local stdio or Cloud Run HTTP). Use when a user wants to connect an AI assistant (such as Antigravity, Gemini CLI, Claude, or Cursor) to Google Ads for reporting, metadata discovery, and guarded asset, video upload, and label mutations. Don't use for writing Google Ads API client-library or raw REST code (use google-ads-api-quickstart instead) or for diagnosing account performance issues once ",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/google/skills/blob/main/skills/ads/google-ads-api-mcp-setup/SKILL.md",
     "path": "skills/ads/google-ads-api-mcp-setup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-09T13:06:38.785Z",
-    "stars": 25840,
+    "discovered_at": "2026-12-10T04:26:51.304Z",
+    "stars": 25867,
     "language": "Python",
-    "pushed_at": "2026-12-09T09:06:58Z",
+    "pushed_at": "2026-12-10T02:29:35Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "指导开发者安装配置 Google Ads MCP 服务，让 AI 助手通过自然语言查询广告活动和报表数据。"
+  }
 }

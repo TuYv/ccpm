@@ -1,7 +1,7 @@
 {
   "id": "the-open-engine-zeroshot-zeroshot-memory-init",
   "name": "zeroshot-memory-init",
-  "description": "Initialize or backfill Zeroshot Active Memory from local run history using isolated discovery subagents and final graph/repository maintenance against recorded current checkouts. Use when the user requests memory initialization, not ordinary graph execution or company knowledge search.",
+  "description": "Initialize or backfill Zeroshot Active Memory when the user asks to learn graph and repository lessons from completed local runs.",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/the-open-engine/zeroshot/blob/main/npm/zeroshot/skills/zeroshot-memory-init/SKILL.md",
     "path": "npm/zeroshot/skills/zeroshot-memory-init/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-09T13:12:30.342Z",
-    "stars": 2343,
+    "discovered_at": "2026-12-10T05:07:00.623Z",
+    "stars": 2345,
     "language": "Rust",
-    "pushed_at": "2026-12-09T13:11:37Z",
+    "pushed_at": "2026-12-09T20:15:38Z",
     "license": "MIT"
   }
 }

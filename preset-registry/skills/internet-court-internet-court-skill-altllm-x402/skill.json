@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-altllm-x402",
+  "name": "altllm-x402",
+  "description": "Use this skill when the user asks to create, settle, debug, or document AltLLM Portal x402 credit top-ups, including Binance B402, BSC/USDT quotes, optional top-up discount codes, wallet signing, settlement, cancellation, and facilitator errors. Also use for future AltLLM x402 paid-resource design. Do NOT use for NOWPayments hosted/direct payment links; use altllm-portal-payments for those.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/altllm-x402/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/altlayer/altllm-x402/SKILL.md",
+    "path": "vendored/altlayer/altllm-x402/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T05:10:17.734Z",
+    "stars": 7274,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-09T13:14:41Z",
+    "license": null
+  }
+}

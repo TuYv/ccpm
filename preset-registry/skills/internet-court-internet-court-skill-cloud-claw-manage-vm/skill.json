@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-cloud-claw-manage-vm",
+  "name": "cloud-claw-manage-vm",
+  "description": "Use this skill when the user wants to view or manage an existing Cloud Claw VM: list deployments, inspect one VM, start, stop, restart, renew, toggle auto-renew, delete, stream logs, or open the dashboard, using the local altllm cloud-claw-* commands. Do NOT use for creating a brand-new deployment; use cloud-claw-launch-agent.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/cloud-claw-manage-vm/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/altlayer/cloud-claw-manage-vm/SKILL.md",
+    "path": "vendored/altlayer/cloud-claw-manage-vm/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T05:10:18.067Z",
+    "stars": 7274,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-09T13:14:41Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-feedback",
+  "name": "kleros-feedback",
+  "description": "Report a problem, point of confusion, coverage gap, or praise about any Kleros skill (kleros-skills root, kleros-ipfs-upload, kleros-curate, kleros-create-dispute, kleros-v1-create-dispute, kleros-v1-juror, openclaw-skill) directly to maintainers via a structured GitHub issue. Trigger when a skill's instructions were wrong, unclear, incomplete, or when you want to flag something that worked well. Do NOT trigger for Kleros protocol disputes, Curate registry challenges, or on-chain arbitration que",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/feedback/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/kleros/feedback/SKILL.md",
+    "path": "vendored/kleros/feedback/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T05:10:23.266Z",
+    "stars": 7274,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-09T13:14:41Z",
+    "license": null
+  }
+}

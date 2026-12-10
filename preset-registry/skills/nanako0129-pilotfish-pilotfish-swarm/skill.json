@@ -1,0 +1,25 @@
+{
+  "id": "nanako0129-pilotfish-pilotfish-swarm",
+  "name": "pilotfish-swarm",
+  "description": ">- Run one or more pilotfish roles on explicitly chosen, escalated, or cross-model workers through agy's native swarm tool. Use when the user invokes /pilotfish-swarm or asks to pin, upgrade, or cross-model a role; when a role has failed twice and needs a stronger model than invoke_subagent tiers allow; or when the main conversation runs on a weak tier (Hydrogen or Flash) and needs an independent frontier review or security role.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Nanako0129",
+  "install_path": ".claude/skills/pilotfish-swarm/SKILL.md",
+  "source": {
+    "repo": "Nanako0129/pilotfish",
+    "url": "https://github.com/Nanako0129/pilotfish/blob/main/plugin-agy/skills/pilotfish-swarm/SKILL.md",
+    "path": "plugin-agy/skills/pilotfish-swarm/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-10T05:07:23.312Z",
+    "stars": 722,
+    "language": "Python",
+    "pushed_at": "2026-12-09T14:17:13Z",
+    "license": "MIT"
+  }
+}
