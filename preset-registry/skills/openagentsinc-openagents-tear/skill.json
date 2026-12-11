@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-tear",
+  "name": "tear",
+  "description": "Add tear tests to OpenAgents and read their failures. Property-based tests (@anomaly/tear/pbt/vitest in Vitest) check a rule for every generated input. Model tests (tear test) drive a real Effect 4 service, app, or multi-host system through seeded sequences of actions, including concurrent rounds and Effect fiber schedules, to find state, concurrency, and protocol bugs. Failures shrink to a minimal case and replay exactly from a tpbt1_ token. Use when asked to write a property or model test, whe",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/tear/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/tear/SKILL.md",
+    "path": ".agents/skills/tear/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-11T11:11:44.299Z",
+    "stars": 477,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T07:02:36Z",
+    "license": "Apache-2.0"
+  }
+}
