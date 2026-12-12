@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-accessibility-audit",
+  "name": "awesome-accessibility-audit",
+  "description": "Read-only WCAG audit of UI and markup with a concrete fix per finding. Use when asked to check accessibility, a11y, keyboard or screen-reader support, or contrast.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-accessibility-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-accessibility-audit/SKILL.md",
+    "path": "skills/awesome-accessibility-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:38.242Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

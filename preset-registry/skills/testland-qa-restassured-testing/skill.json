@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-restassured-testing",
+  "name": "restassured-testing",
+  "description": "Use whenever Java/JVM API tests need writing or fixing: loose assertions that let an empty 200 pass, slow sequential suites, or hand-rolled HTTP clients. Writes REST Assured given/when/then tests: status, JSON and XML path checks, auth, reusable specs, schema checks, Maven or Gradle and CI reports.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/restassured-testing/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-api-testing/skills/restassured-testing/SKILL.md",
+    "path": "plugins/qa-api-testing/skills/restassured-testing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:29.539Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

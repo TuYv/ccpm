@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-diligence-issue-extraction",
+  "name": "diligence-issue-extraction",
+  "description": "> Read VDR documents and extract issues per house categories and materiality thresholds, producing findings in house memo format. Use when user says \"review the data room\", \"extract issues from [folder]\", \"diligence review\", \"what's in the VDR\", or points at VDR documents.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/diligence-issue-extraction/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/corporate-legal-anthropic/skills/diligence-issue-extraction/SKILL.md",
+    "path": "plugins/corporate-legal-anthropic/skills/diligence-issue-extraction/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:16.757Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "el4cteo-blender-skills-blender-pipeline-automation",
   "name": "blender-pipeline-automation",
-  "description": "Automate Blender 5.3 at scale - headless CLI flags, batch convert/inventory/run-any-skill-script over folders of .blend/.fbx/.glb/.obj/.usd, sharding, bpy pip module, library linking, path management, render-farm and CI patterns. Use for batch jobs, format conversion, library maintenance and pipeline tooling.",
+  "description": "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation.",
   "category": "自动化集成",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-pipeline-automation/SKILL.md",
     "path": "skills/blender-pipeline-automation/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:15:53.157Z",
-    "stars": 5654,
+    "discovered_at": "2026-12-12T03:52:42.214Z",
+    "stars": 5710,
     "language": "Python",
-    "pushed_at": "2026-12-07T19:00:09Z",
+    "pushed_at": "2026-12-11T23:59:56Z",
     "license": "MIT"
   }
 }

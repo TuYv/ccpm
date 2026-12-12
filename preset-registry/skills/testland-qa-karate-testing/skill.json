@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-karate-testing",
+  "name": "karate-testing",
+  "description": "Use when a JVM project wants HTTP API tests written as Karate .feature files instead of Java code: the Gherkin-style DSL, match with fuzzy validators, JUnit 5 and Maven runs, and JUnit XML for CI. For Java fluent tests use restassured-testing; for Python YAML tests use tavern-testing.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/karate-testing/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-api-testing/skills/karate-testing/SKILL.md",
+    "path": "plugins/qa-api-testing/skills/karate-testing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:29.145Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

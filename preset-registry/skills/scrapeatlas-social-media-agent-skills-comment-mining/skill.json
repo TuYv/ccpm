@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-comment-mining",
+  "name": "comment-mining",
+  "description": "Mine public social media comments with ScrapeAtlas for voice-of-customer research: questions, objections, pain points, praise, buying intent, feature requests and exact audience language from TikTok, YouTube, Instagram, Facebook, Reddit, Threads, Hacker News and Product Hunt comments. Use when the user wants to analyze comments on a post or video, understand audience reaction, find content ideas from comments, or collect customer language for copy.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/comment-mining/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/comment-mining/SKILL.md",
+    "path": "skills/comment-mining/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:39.379Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

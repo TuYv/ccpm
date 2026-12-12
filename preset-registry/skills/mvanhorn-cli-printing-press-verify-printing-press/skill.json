@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-verify-printing-press",
+  "name": "verify-printing-press",
+  "description": "Drive the real Printing Press end to end and capture proof. It builds the cli-printing-press binary, prints the golden fixture CLI into a decoy HOME, and runs the printed CLI, its MCP server, and the press's own verifiers against a request-logging mock. Use it to prove that a generator, template, MCP, or verifier change works in an emitted CLI, rather than only in Go tests or golden text.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/verify-printing-press/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/.agents/skills/verify-printing-press/SKILL.md",
+    "path": ".agents/skills/verify-printing-press/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:00.394Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

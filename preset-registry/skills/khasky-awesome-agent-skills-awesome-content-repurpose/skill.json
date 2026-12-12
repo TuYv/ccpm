@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-content-repurpose",
+  "name": "awesome-content-repurpose",
+  "description": "Turns one source (article, guide, notes) into three posts for all platforms: a long read, a regular and a short post, in the language the user picks. Use when asked to adapt one text for social posts.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-content-repurpose/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-content-repurpose/SKILL.md",
+    "path": "skills/awesome-content-repurpose/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:40.900Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

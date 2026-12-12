@@ -1,0 +1,25 @@
+{
+  "id": "tencentedgeone-edgeone-makers-tools-edgeone-makers-tools",
+  "name": "edgeone-makers-tools",
+  "description": ">- EdgeOne Makers platform development router — the single entry point for building, storing data, and deploying on Tencent EdgeOne Makers. Trigger whenever the user develops, scaffolds, or deploys anything on EdgeOne Makers / EdgeOne Pages: AI agents (DeepAgents, LangGraph, CrewAI, OpenAI/Claude SDK), Cloud Functions (Node/Go/Python), Edge Functions (V8), KV + Blob storage, middleware, CLI usage, project scaffolding, and — importantly — persisting dynamic site data (messages, uploads, votes, sa",
+  "category": "数据分析",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TencentEdgeOne",
+  "install_path": ".claude/skills/edgeone-makers-tools/SKILL.md",
+  "source": {
+    "repo": "TencentEdgeOne/edgeone-makers-tools",
+    "url": "https://github.com/TencentEdgeOne/edgeone-makers-tools/blob/main/skills/edgeone-makers-tools/SKILL.md",
+    "path": "skills/edgeone-makers-tools/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:49.217Z",
+    "stars": 1839,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-10T03:51:47Z",
+    "license": "MIT"
+  }
+}

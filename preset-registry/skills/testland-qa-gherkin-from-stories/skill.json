@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-gherkin-from-stories",
+  "name": "gherkin-from-stories",
+  "description": "Use whenever user stories, acceptance criteria, manual test steps or a spec need to become Gherkin, or when asked how to write good acceptance scenarios: maps each criterion to scenarios, finds Scenario Outlines and Background, reuses existing steps and flags hidden preconditions. Writes .feature files only, not step code.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/gherkin-from-stories/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bdd/skills/gherkin-from-stories/SKILL.md",
+    "path": "plugins/qa-bdd/skills/gherkin-from-stories/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:33.108Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

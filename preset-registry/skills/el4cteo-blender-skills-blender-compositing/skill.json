@@ -1,0 +1,25 @@
+{
+  "id": "el4cteo-blender-skills-blender-compositing",
+  "name": "blender-compositing",
+  "description": "Finish a Blender render in the compositor. Inspect scene effects, composite a still background plate with alpha, adjust scene-linear exposure and saturation, add bloom, and debug differences between Viewer and final renders.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "EL4CTEO",
+  "install_path": ".claude/skills/blender-compositing/SKILL.md",
+  "source": {
+    "repo": "EL4CTEO/blender-skills",
+    "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-compositing/SKILL.md",
+    "path": "skills/blender-compositing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T03:52:40.171Z",
+    "stars": 5710,
+    "language": "Python",
+    "pushed_at": "2026-12-11T23:59:56Z",
+    "license": "MIT"
+  }
+}

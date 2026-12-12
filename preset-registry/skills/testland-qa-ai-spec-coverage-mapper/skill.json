@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-ai-spec-coverage-mapper",
+  "name": "ai-spec-coverage-mapper",
+  "description": "Use when a spec and a test suite both exist but nobody can say which requirements are covered, before a release sign-off, an audit or planning test effort. Uses an LLM to map existing tests to spec sections, outputs a coverage matrix per spec ID and names the gaps. It does not write new tests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/ai-spec-coverage-mapper/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-ai-assisted/skills/ai-spec-coverage-mapper/SKILL.md",
+    "path": "plugins/qa-ai-assisted/skills/ai-spec-coverage-mapper/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:28.410Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

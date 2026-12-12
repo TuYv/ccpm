@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-02-run",
+  "name": "aidd-async-dev:02:run",
+  "description": "Runs one async development pipeline cycle: polls ready GitHub issues, resolves dependencies, locks the issue, delegates implementation to whichever SDLC capability is loaded at runtime, then writes audit log and SIEM webhook. Use when the user (or CI / cron / @claude mention / project board move) says \"run async dev\", \"implement ready issues\", \"process the async queue\", or invokes this skill on a specific issue. Do NOT use for setup or for handling PR review comment loops; other skills in this p",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/02-run/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-async-dev/skills/02-run/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-async-dev/skills/02-run/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:06.564Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "el4cteo-blender-skills-blender-hardsurface-modeling",
   "name": "blender-hardsurface-modeling",
-  "description": "Hard-surface and prop modeling in Blender 5.3 - blockout-to-detail flow, non-destructive modifier stacks (Mirror, Boolean Exact/Manifold, Bevel, Weighted Normal, Smooth by Angle), mid-poly vs subdivision vs high-to-low workflows, shading/custom normals, cylinder segment budgets, edge attributes from Python. Use for weapons, vehicles, props, architecture, mechanical parts.",
-  "category": "测试调试",
+  "description": "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams.",
+  "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-hardsurface-modeling/SKILL.md",
     "path": "skills/blender-hardsurface-modeling/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:15:52.817Z",
-    "stars": 5654,
+    "discovered_at": "2026-12-12T03:52:41.560Z",
+    "stars": 5710,
     "language": "Python",
-    "pushed_at": "2026-12-07T19:00:09Z",
+    "pushed_at": "2026-12-11T23:59:56Z",
     "license": "MIT"
   }
 }

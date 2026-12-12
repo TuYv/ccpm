@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-model-based-test-graph-author",
+  "name": "model-based-test-graph-author",
+  "description": "Use when a complex stateful flow (checkout, onboarding, multi-step wizard) needs systematic model-based coverage that ad-hoc tests miss. Builds a state-machine model, checks it is complete, picks a coverage criterion, generates covering paths and turns them into a curated test suite.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/model-based-test-graph-author/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-ai-assisted/skills/model-based-test-graph-author/SKILL.md",
+    "path": "plugins/qa-ai-assisted/skills/model-based-test-graph-author/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:28.785Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

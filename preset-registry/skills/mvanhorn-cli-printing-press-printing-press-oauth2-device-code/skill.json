@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-printing-press-oauth2-device-code",
+  "name": "pp-printing-press-oauth2",
+  "description": "Printing Press CLI for Printing Press Oauth2. Purpose-built fixture for the OAuth2 device-code auth shape.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/printing-press-oauth2-device-code/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/testdata/golden/expected/generate-golden-api-oauth2-device-code/printing-press-oauth2-device-code/SKILL.md",
+    "path": "testdata/golden/expected/generate-golden-api-oauth2-device-code/printing-press-oauth2-device-code/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:03.048Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-code-review-jury",
+  "name": "awesome-code-review-jury",
+  "description": "Multi-model panel review of a code change: blind reviewers, then one cross-examined verdict. Use when asked for a second opinion, a multi-model or panel review, or a high-stakes review.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-code-review-jury/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-code-review-jury/SKILL.md",
+    "path": "skills/awesome-code-review-jury/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:39.884Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

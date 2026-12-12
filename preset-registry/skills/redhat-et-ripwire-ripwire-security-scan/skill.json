@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-security-scan",
+  "name": "ripwire-security-scan",
+  "description": "> Security review: vet an untrusted SKILL.md or .mcp.json BEFORE installing it, or audit code on an untrusted-input path (parser, deserializer, exec, endpoint). One scan pass is the verdict.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-security-scan/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-security-scan/SKILL.md",
+    "path": "skills/ripwire-security-scan/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:59.521Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

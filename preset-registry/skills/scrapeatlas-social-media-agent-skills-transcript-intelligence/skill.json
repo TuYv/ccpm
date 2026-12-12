@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-transcript-intelligence",
+  "name": "transcript-intelligence",
+  "description": "Get and analyze video transcripts with ScrapeAtlas from TikTok, YouTube, YouTube Shorts, LinkedIn, Reddit and Meta ads: summaries, hooks, key claims, quotes, structure and reusable content angles. Use when the user wants a transcript, wants to summarize a video, extract the hook or script of a TikTok or Short, compare scripts across videos, or turn spoken content into notes.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/transcript-intelligence/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/transcript-intelligence/SKILL.md",
+    "path": "skills/transcript-intelligence/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:41.883Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-redis-cache-tests",
+  "name": "redis-cache-tests",
+  "description": "Use when Redis is the app's cache and its behavior needs tests, or when choosing a cache invalidation strategy: TTLs, cache-aside write and invalidate, eviction under memory pressure, pub/sub invalidation across nodes and tenant key namespaces, plus stampede and stale-while-revalidate patterns.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/redis-cache-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cache-testing/skills/redis-cache-tests/SKILL.md",
+    "path": "plugins/qa-cache-testing/skills/redis-cache-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:34.809Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "eph5xx-tweakidea-tweakidea",
+  "name": "tweakidea",
+  "description": "Use when a founder wants to evaluate a startup idea or problem, improve or compare idea evaluations, or mine Hacker News for product opportunities. Runs a 14-dimension weighted scorecard with assumption tracking, generates small/medium/big idea tweaks, diffs runs, browses and analyzes HN threads, and lists, opens, or shares artifacts saved under ~/.tweakidea/.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "eph5xx",
+  "install_path": ".claude/skills/tweakidea/SKILL.md",
+  "source": {
+    "repo": "eph5xx/tweakidea",
+    "url": "https://github.com/eph5xx/tweakidea/blob/main/skills/tweakidea/SKILL.md",
+    "path": "skills/tweakidea/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:25:26.853Z",
+    "stars": 58,
+    "language": "Python",
+    "pushed_at": "2026-12-08T12:04:55Z",
+    "license": "MIT"
+  }
+}

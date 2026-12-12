@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-a11y-violation-gate",
+  "name": "a11y-violation-gate",
+  "description": "Use when a project has accessibility debt and a zero-violations gate would block every PR. Builds a CI ratchet that fails only on new WCAG violations a PR introduces, with pre-existing ones baselined per rule and page, from axe-core, pa11y, Lighthouse, WAVE or IBM Equal Access results.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/a11y-violation-gate/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-accessibility/skills/a11y-violation-gate/SKILL.md",
+    "path": "plugins/qa-accessibility/skills/a11y-violation-gate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:27.137Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

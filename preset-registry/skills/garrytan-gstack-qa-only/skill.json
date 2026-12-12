@@ -1,7 +1,7 @@
 {
   "id": "garrytan-gstack-qa-only",
   "name": "qa-only",
-  "description": "Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack)",
+  "description": "Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack)",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/qa-only/SKILL.md",
     "path": "qa-only/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T10:33:50.892Z",
-    "stars": 143503,
+    "discovered_at": "2026-12-12T03:45:29.818Z",
+    "stars": 143650,
     "language": "TypeScript",
-    "pushed_at": "2026-12-11T08:54:59Z",
+    "pushed_at": "2026-12-12T03:36:35Z",
     "license": "MIT"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-cdn-cache-purge-tests",
+  "name": "cdn-cache-purge-tests",
+  "description": "Use when CDN or browser caching needs tests: purges and invalidations on Cloudflare, Fastly (surrogate keys) and CloudFront, end-to-end write, purge and fresh-read checks, propagation delay and cache-status headers, plus browser Cache-Control, ETag and service-worker caching with Playwright.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/cdn-cache-purge-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cache-testing/skills/cdn-cache-purge-tests/SKILL.md",
+    "path": "plugins/qa-cache-testing/skills/cdn-cache-purge-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:34.632Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

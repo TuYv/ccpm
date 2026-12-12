@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-swiss-legal-translation",
+  "name": "swiss-legal-translation",
+  "description": "Swiss legal translator — translates Swiss legal texts (contracts, submissions, statutes, opinions) between DE, FR, IT, and EN with correct terminology and register. Trigger when: a user asks to translate a Swiss legal document or term, or a document must be prepared in a different national language. Uses fedlex-sparql for statute text verification. Delegates citation conversion to swiss-citation-formats. Do NOT trigger for: citation formatting without translation (use swiss-citation-formats), do",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/swiss-legal-translation/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/swiss-legal-translation/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/swiss-legal-translation/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:13.100Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

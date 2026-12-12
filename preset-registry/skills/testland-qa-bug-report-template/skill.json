@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-bug-report-template",
+  "name": "bug-report-template",
+  "description": "Use for any question or task about bug reports, including what makes a good one, turning an informal complaint or a CI failure (JUnit XML, Allure, pytest or Playwright output) into a report, and reports closed as cannot reproduce. Fills summary, environment, steps, expected vs actual and severity rationale, then checks each field is usable.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/bug-report-template/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bug-repro/skills/bug-report-template/SKILL.md",
+    "path": "plugins/qa-bug-repro/skills/bug-report-template/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:33.956Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

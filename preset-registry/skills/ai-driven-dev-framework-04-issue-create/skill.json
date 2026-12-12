@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-04-issue-create",
+  "name": "aidd-vcs:04:issue-create",
+  "description": "Create a tracker issue with the configured ticketing tool by gathering a thorough problem description, filling the team template, validating with the user, then opening it. Use when the user says \"new issue\", \"create an issue\", \"file a bug\", \"file an issue\", \"report bug\", \"open an issue\", or invokes `/issue-create`. Do NOT use for committing changes, opening pull requests, tagging releases, or commenting on existing issues.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/04-issue-create/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-vcs/skills/04-issue-create/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-vcs/skills/04-issue-create/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:11.606Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

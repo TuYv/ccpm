@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-02-project-init",
+  "name": "aidd-context:02:project-init",
+  "description": "Initialize or refresh the project memory bank, scaffold the rules directory, and ensure AI context files contain the project memory block. Use when running `aidd init` for the first time, bootstrapping a new project, or re-running the init flow on an existing project. Do NOT use for updating individual memory files after they exist - use `aidd-context:05:learn` instead; do NOT use for editing a single rule - edit the file directly.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/02-project-init/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-context/skills/02-project-init/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-context/skills/02-project-init/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:07.091Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

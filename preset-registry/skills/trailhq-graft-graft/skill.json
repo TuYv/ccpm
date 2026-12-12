@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-graft-graft",
+  "name": "graft",
+  "description": "This repo is indexed by graft/. For ANY task here, whether understanding how something works, finding where code lives, tracing what calls a symbol or what a change breaks, or scoping an edit, get your context from graft before grepping or reading source files.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/graft/SKILL.md",
+  "source": {
+    "repo": "trailhq/Graft",
+    "url": "https://github.com/trailhq/Graft/blob/main/test/fixtures/skills/graft/SKILL.md",
+    "path": "test/fixtures/skills/graft/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:20:56.418Z",
+    "stars": 11771,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-12T01:40:50Z",
+    "license": "MIT"
+  }
+}

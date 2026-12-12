@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-hook-library",
+  "name": "hook-library",
+  "description": "Build a hook library for short-form video with ScrapeAtlas: collect the top TikToks, Instagram Reels and YouTube Shorts in a niche, transcribe their first lines, and group the hooks into reusable formulas with examples and view counts. Use when the user wants viral hooks, video hook ideas, opening lines for TikTok or Reels, a swipe file of short-form scripts, or to know which hook styles work in their niche.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/hook-library/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/hook-library/SKILL.md",
+    "path": "skills/hook-library/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:40.062Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

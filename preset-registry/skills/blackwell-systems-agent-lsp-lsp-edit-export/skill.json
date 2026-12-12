@@ -16,10 +16,10 @@
     "url": "https://github.com/blackwell-systems/agent-lsp/blob/main/skills/lsp-edit-export/SKILL.md",
     "path": "skills/lsp-edit-export/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T12:12:50.616Z",
-    "stars": 195,
+    "discovered_at": "2026-12-12T04:30:01.455Z",
+    "stars": 194,
     "language": "Go",
-    "pushed_at": "2026-12-11T10:24:21Z",
+    "pushed_at": "2026-12-12T02:38:25Z",
     "license": "MIT"
   },
   "summary_zh": "在修改导出函数、公共类型等对外接口前，先借助 LSP 找出所有调用点，避免改完才发现破坏了其他模块，适合重构公共 API 时使用。"

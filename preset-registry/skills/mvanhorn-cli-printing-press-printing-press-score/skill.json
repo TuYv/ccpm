@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-printing-press-score",
+  "name": "printing-press-score",
+  "description": "Score a generated CLI against the Steinberger bar, compare two CLIs side-by-side",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "0.1.0",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/printing-press-score/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/skills/printing-press-score/SKILL.md",
+    "path": "skills/printing-press-score/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:01.804Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

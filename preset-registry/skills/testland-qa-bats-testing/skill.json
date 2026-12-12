@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-bats-testing",
+  "name": "bats-testing",
+  "description": "Use whenever the code under test is a shell script, a CLI binary or anything run from Bash: argument parsing, flags, exit codes and output. Sets up Bats-core with @test blocks, run, status and output assertions, setup/teardown, shared helpers and TAP output for CI.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/bats-testing/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cli-tools/skills/bats-testing/SKILL.md",
+    "path": "plugins/qa-cli-tools/skills/bats-testing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:35.822Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

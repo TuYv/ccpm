@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-trail-code-ship-docs",
+  "name": "ship-docs",
+  "description": "Builds and publishes the docs site. Use when asked to ship or publish the docs.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/ship-docs/SKILL.md",
+  "source": {
+    "repo": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code/blob/main/test/fixtures/skills/ship-docs/SKILL.md",
+    "path": "test/fixtures/skills/ship-docs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:20:54.909Z",
+    "stars": 11771,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-12T01:40:50Z",
+    "license": "MIT"
+  }
+}

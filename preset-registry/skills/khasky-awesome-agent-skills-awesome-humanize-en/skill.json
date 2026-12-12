@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-humanize-en",
+  "name": "awesome-humanize-en",
+  "description": "Removes signs of AI writing from English text: cliches, filler, jargon, sycophancy, em-dash habits, fake sources, chatbot markers like ':contentReference'. Use when text reads like a chatbot.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-humanize-en/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-humanize-en/SKILL.md",
+    "path": "skills/awesome-humanize-en/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:43.378Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

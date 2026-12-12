@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-style-mimic",
+  "name": "awesome-style-mimic",
+  "description": "Learns a website's writing style by crawling it in a live browser, writes a reusable style guide, then rewrites documents in that voice. Use when asked to learn a site's style or write in its voice.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-style-mimic/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-style-mimic/SKILL.md",
+    "path": "skills/awesome-style-mimic/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:45.906Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

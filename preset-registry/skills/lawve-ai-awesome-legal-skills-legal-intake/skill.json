@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-legal-intake",
+  "name": "legal-intake",
+  "description": "Swiss legal intake — transforms vague or complex queries into actionable execution plans. Two modes: **Refine** (single-domain, Socratic dialogue ≤3 rounds, structured prompt) and **Briefing** (multi-domain/multi-jurisdiction, specialist panel assembly, execution plan with checkpoints). Trigger when: a query is unclear, incomplete, uses non-legal language, or spans multiple domains. Supports --quick, --optimize, --skip-briefing. Do NOT trigger for: precise single-domain queries, citation lookups",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/legal-intake/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/legal-intake/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/legal-intake/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:11.424Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

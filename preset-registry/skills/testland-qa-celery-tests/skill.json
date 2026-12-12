@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-celery-tests",
+  "name": "celery-tests",
+  "description": "Use whenever Python Celery tasks need unit or integration tests: pytest-celery celery_app and worker fixtures, apply() for synchronous calls, why task_always_eager misleads, and mocking task.retry to test retry behavior, for function and class-based tasks.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/celery-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-async-jobs/skills/celery-tests/SKILL.md",
+    "path": "plugins/qa-async-jobs/skills/celery-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:30.223Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

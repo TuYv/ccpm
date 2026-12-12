@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-shared",
+  "name": "output-conventions",
+  "description": "Shared deliverable-as-file output conventions for all BetterCallClaude commands. Defines the bcc-output folder structure, file naming, and chat summary template.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/shared/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/shared/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/shared/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:11.963Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "garrytan-gstack-autoplan",
   "name": "autoplan",
-  "description": "Auto-review pipeline: runs CEO, design, eng and DX reviews in order, auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)",
+  "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
     "path": "autoplan/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T10:33:44.344Z",
-    "stars": 143503,
+    "discovered_at": "2026-12-12T03:45:20.833Z",
+    "stars": 143650,
     "language": "TypeScript",
-    "pushed_at": "2026-12-11T08:54:59Z",
+    "pushed_at": "2026-12-12T03:36:35Z",
     "license": "MIT"
   }
 }

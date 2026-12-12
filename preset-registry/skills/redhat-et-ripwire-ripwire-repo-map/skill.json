@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-repo-map",
+  "name": "ripwire-repo-map",
+  "description": "Use ripwire CLI to map a repo before reading it.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-repo-map/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/hermes/ripwire-repo-map/SKILL.md",
+    "path": "skills/hermes/ripwire-repo-map/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:56.609Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-cli",
+  "name": "cli",
+  "description": "Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/cli/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/testdata/golden/fixtures/dogfood-novel-doc-sync/cli/SKILL.md",
+    "path": "testdata/golden/fixtures/dogfood-novel-doc-sync/cli/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:04.086Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

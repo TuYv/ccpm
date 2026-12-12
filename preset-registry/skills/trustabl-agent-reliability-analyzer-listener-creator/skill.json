@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-listener-creator",
+  "name": "listener-creator",
+  "description": "Creates event-driven email listeners that monitor for specific conditions (like urgent emails from boss, newsletters to archive, package tracking) and execute custom actions. Use when user wants to be notified about emails, automatically handle certain emails, or set up email automation workflows.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/listener-creator/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/email-agent/agent/.claude/skills/listener-creator/SKILL.md",
+    "path": "testdata/corpus/email-agent/agent/.claude/skills/listener-creator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:20.863Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

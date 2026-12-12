@@ -1,8 +1,8 @@
 {
   "id": "el4cteo-blender-skills-blender-retopology-uv",
   "name": "blender-retopology-uv",
-  "description": "Retopology and UVs in Blender 5.3 - auto retopo (Quadriflow, Decimate, planar), deformation edge flow, seams, unwrap (Angle Based, Minimum Stretch, Smart), pixel-margin packing, texel density measure/set, lightmap UV2, UDIMs, mirrored UVs. Use to turn sculpts/scans/AI meshes into game meshes or prep UVs for texturing/baking.",
-  "category": "测试调试",
+  "description": "Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, set texel density in px/m or prepare a lightmap. Choose manual edge flow, Quadriflow, Decimate or planar reduction.",
+  "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-retopology-uv/SKILL.md",
     "path": "skills/blender-retopology-uv/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:15:53.394Z",
-    "stars": 5654,
+    "discovered_at": "2026-12-12T03:52:42.533Z",
+    "stars": 5710,
     "language": "Python",
-    "pushed_at": "2026-12-07T19:00:09Z",
+    "pushed_at": "2026-12-11T23:59:56Z",
     "license": "MIT"
   }
 }

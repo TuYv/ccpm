@@ -1,0 +1,25 @@
+{
+  "id": "cocoindex-io-cocoindex-code-ccc",
+  "name": "ccc",
+  "description": "This skill should be used when code search is needed (whether explicitly requested or as part of completing a task), when indexing the codebase after changes, or when the user asks about ccc, cocoindex-code, or the codebase index. Trigger phrases include 'search the codebase', 'find code related to', 'update the index', 'ccc', 'cocoindex-code'.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "cocoindex-io",
+  "install_path": ".claude/skills/ccc/SKILL.md",
+  "source": {
+    "repo": "cocoindex-io/cocoindex-code",
+    "url": "https://github.com/cocoindex-io/cocoindex-code/blob/main/skills/ccc/SKILL.md",
+    "path": "skills/ccc/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:53.015Z",
+    "stars": 3009,
+    "language": "Python",
+    "pushed_at": "2026-12-10T23:24:04Z",
+    "license": "Apache-2.0"
+  }
+}

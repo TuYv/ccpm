@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-logging-standards",
+  "name": "awesome-logging-standards",
+  "description": "Applies structured logging: levels, PII redaction, request logging, wide events (canonical log lines). Use when adding or reviewing logs, choosing levels, or after logs failed or leaked data in an incident.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-logging-standards/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-logging-standards/SKILL.md",
+    "path": "skills/awesome-logging-standards/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:43.935Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

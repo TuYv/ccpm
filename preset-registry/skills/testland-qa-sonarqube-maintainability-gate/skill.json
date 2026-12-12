@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-sonarqube-maintainability-gate",
+  "name": "sonarqube-maintainability-gate",
+  "description": "Use when a team wants maintainability and technical-debt ratings to gate PRs, or a SonarQube project reports numbers nobody tied to a gate. Runs SonarQube or SonarCloud on production code for code smells, bugs and maintainability ratings, the maintainability view rather than security.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/sonarqube-maintainability-gate/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-code-quality/skills/sonarqube-maintainability-gate/SKILL.md",
+    "path": "plugins/qa-code-quality/skills/sonarqube-maintainability-gate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:36.975Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

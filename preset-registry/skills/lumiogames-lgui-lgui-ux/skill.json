@@ -1,0 +1,25 @@
+{
+  "id": "lumiogames-lgui-lgui-ux",
+  "name": "lgui-ux",
+  "description": "把一张原型图（别的游戏的截图、自己的效果图、线框草图）变成 UX 设计稿：量出位置和文字、判断每个元素做什么、和用户定做不做、标出哪些用现成的，按工程的横竖屏、语言、平台出设计，生成可以点着看的原型页；全套模式再出开发交接和行为用例。拿到原型图要做界面之前、要和用户确认界面需求时用。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "LumioGames",
+  "install_path": ".claude/skills/lgui-ux/SKILL.md",
+  "source": {
+    "repo": "LumioGames/LGUI",
+    "url": "https://github.com/LumioGames/LGUI/blob/main/plugin/skills/lgui-ux/SKILL.md",
+    "path": "plugin/skills/lgui-ux/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:18.540Z",
+    "stars": 191,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-09T15:11:43Z",
+    "license": null
+  }
+}

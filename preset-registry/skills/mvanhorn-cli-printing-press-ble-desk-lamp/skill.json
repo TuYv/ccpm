@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-ble-desk-lamp",
+  "name": "ble-desk-lamp",
+  "description": "Control BLE Desk Lamp through the generated BLE device CLI.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/ble-desk-lamp/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/testdata/golden/expected/generate-device-ble-control/ble-desk-lamp/SKILL.md",
+    "path": "testdata/golden/expected/generate-device-ble-control/ble-desk-lamp/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:02.386Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

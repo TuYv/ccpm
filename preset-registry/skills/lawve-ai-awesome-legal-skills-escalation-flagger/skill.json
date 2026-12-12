@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-escalation-flagger",
+  "name": "escalation-flagger",
+  "description": "> Route a contract issue to the right approver per the escalation matrix in `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`, and draft the ask. Use when the user says \"who needs to approve this\", \"escalate this\", \"does this need GC sign-off\", \"route this for approval\", or when another skill finds an issue that exceeds the reviewer's authority.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/escalation-flagger/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/commercial-legal-anthropic/skills/escalation-flagger/SKILL.md",
+    "path": "plugins/commercial-legal-anthropic/skills/escalation-flagger/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:13.965Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

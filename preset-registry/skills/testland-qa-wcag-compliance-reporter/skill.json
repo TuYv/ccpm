@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-wcag-compliance-reporter",
+  "name": "wcag-compliance-reporter",
+  "description": "Use after an accessibility scan across many pages (pa11y-ci, axe over a sitemap, Lighthouse batch) when the team needs a shareable conformance report. Groups violations by WCAG 2.2 success criterion and level, flags pages that were not scanned and writes a summary plus per-page detail.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/wcag-compliance-reporter/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-accessibility/skills/wcag-compliance-reporter/SKILL.md",
+    "path": "plugins/qa-accessibility/skills/wcag-compliance-reporter/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:28.050Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

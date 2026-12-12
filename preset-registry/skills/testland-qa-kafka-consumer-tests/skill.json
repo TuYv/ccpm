@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-kafka-consumer-tests",
+  "name": "kafka-consumer-tests",
+  "description": "Use whenever Kafka producers or consumers need tests, in KafkaJS, kafka-go or Spring Kafka: a real broker via Testcontainers, offset commits, consumer-group rebalances, at-least-once vs exactly-once transactions, idempotent producers and dead-letter topics.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/kafka-consumer-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-async-jobs/skills/kafka-consumer-tests/SKILL.md",
+    "path": "plugins/qa-async-jobs/skills/kafka-consumer-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:30.790Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

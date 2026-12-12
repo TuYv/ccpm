@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-dependency-audit",
+  "name": "awesome-dependency-audit",
+  "description": "Read-only supply-chain audit of packages and agent extensions: lockfiles, typosquats, dependency confusion, install scripts, licenses, CVEs. Use when asked if a package, manifest change or bot bump is safe.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-dependency-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-dependency-audit/SKILL.md",
+    "path": "skills/awesome-dependency-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:41.587Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

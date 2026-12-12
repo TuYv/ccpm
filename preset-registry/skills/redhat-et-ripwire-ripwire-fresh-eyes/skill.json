@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-fresh-eyes",
+  "name": "ripwire-fresh-eyes",
+  "description": "> Risk in code you did NOT write (inheriting a module, where's the rot?): hotspots, dead code, clones, cycles, layer rules. YOUR code → quality-bar.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-fresh-eyes/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-fresh-eyes/SKILL.md",
+    "path": "skills/ripwire-fresh-eyes/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:57.357Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

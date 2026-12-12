@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-tabular-review",
+  "name": "tabular-review",
+  "description": "> Tabular review — one row per document, one column per data point, every cell cited to source. Built for M&A diligence (\"review these 200 target contracts for change-of-control, assignment, and MAC clauses\") but works for any batch review that needs a spreadsheet out the other end. Use when user says \"tabular review\", \"review grid\", \"build a grid\", \"extract these fields from these contracts\", \"review these documents for X, Y, Z\", \"give me a spreadsheet of\", \"batch review\", or points at a folder",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/tabular-review/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/corporate-legal-anthropic/skills/tabular-review/SKILL.md",
+    "path": "plugins/corporate-legal-anthropic/skills/tabular-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:17.647Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-legal-5step-framework",
+  "name": "legal-5step-framework",
+  "description": "End-to-end 5-step Swiss legal pipeline: (1) intake/fact extraction, (2) BGE/statute research, (3) strategy/risk assessment, (4) adversarial stress test, (5) verified document drafting. Trigger when: user asks for full analysis, 'run all steps', 'full pipeline', or 'end-to-end'. Do NOT trigger for: single-step tasks (use individual commands), citation-only work, or translation. Boundary: /workflow runs flexible pipelines; legal-5step is a fixed repeatable sequence.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/legal-5step-framework/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/legal-5step-framework/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/legal-5step-framework/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:10.905Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

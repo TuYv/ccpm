@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-lizard-complexity",
+  "name": "lizard-complexity",
+  "description": "Use for any question or task about measuring or limiting code complexity, including cyclomatic complexity across several languages and functions that have grown too long to review: runs Lizard (30+ languages) on production code to enforce per-function cyclomatic complexity, length and parameter-count thresholds as a CI gate, excluding tests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/lizard-complexity/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-code-quality/skills/lizard-complexity/SKILL.md",
+    "path": "plugins/qa-code-quality/skills/lizard-complexity/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:36.645Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "timewarpengineering-timewarp-architecture-host-discovery",
   "name": "host-discovery",
-  "description": "Locate agent-facing discovery surfaces on a TimeWarp.Architecture template host (llms.txt, auth.md, OpenAPI, MCP/A2A cards, Agent Skills index, Web Bot Auth directory, markdown negotiation). Use when scanning or onboarding against this host.",
+  "description": "Locate agent-facing discovery surfaces on a TimeWarp.Architecture template host (llms.txt, auth.md, OpenAPI, MCP/A2A cards, Agent Skills index, Web Bot Auth directory, UCP and ACP checkout, markdown negotiation). Use when scanning or onboarding against this host.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/source/container-apps/web/projects/web-spa/wwwroot/.well-known/agent-skills/host-discovery/SKILL.md",
     "path": "source/container-apps/web/projects/web-spa/wwwroot/.well-known/agent-skills/host-discovery/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-11T10:33:35.866Z",
+    "discovered_at": "2026-12-12T03:45:10.109Z",
     "stars": 55,
     "language": "C#",
-    "pushed_at": "2026-12-11T10:27:25Z",
+    "pushed_at": "2026-12-12T03:38:37Z",
     "license": "Unlicense"
   }
 }

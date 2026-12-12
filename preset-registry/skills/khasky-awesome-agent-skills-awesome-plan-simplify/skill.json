@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-plan-simplify",
+  "name": "awesome-plan-simplify",
+  "description": "Simplifies a written plan, design or spec against the system it changes: over-engineering, redundant guards and contradictions, as ranked cuts in a separate document. Use when asked what a plan can drop.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-plan-simplify/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-plan-simplify/SKILL.md",
+    "path": "skills/awesome-plan-simplify/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:44.587Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

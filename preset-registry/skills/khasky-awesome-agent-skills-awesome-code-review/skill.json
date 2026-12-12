@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-code-review",
+  "name": "awesome-code-review",
+  "description": "Reviews a diff, patch or pull request for correctness, security and team standards, with severity-ranked findings. Use when asked to review a change or PR, or before merging.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-code-review/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-code-review/SKILL.md",
+    "path": "skills/awesome-code-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:40.063Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

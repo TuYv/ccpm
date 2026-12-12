@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-content-voice",
+  "name": "awesome-content-voice",
+  "description": "Builds a reusable profile of the user's own writing voice from their posts, files, samples or an interview, for other skills to read. Use when asked to learn the user's voice.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-content-voice/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-content-voice/SKILL.md",
+    "path": "skills/awesome-content-voice/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:41.062Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

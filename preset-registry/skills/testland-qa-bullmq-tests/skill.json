@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-bullmq-tests",
+  "name": "bullmq-tests",
+  "description": "Use whenever a Node.js or TypeScript service uses BullMQ and its queues or workers need tests: producers, worker processors, retries, backoff and repeat jobs, FlowProducer parent-child jobs and QueueEvents, against real Redis (Docker, Testcontainers) or ioredis-mock.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/bullmq-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-async-jobs/skills/bullmq-tests/SKILL.md",
+    "path": "plugins/qa-async-jobs/skills/bullmq-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:30.047Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

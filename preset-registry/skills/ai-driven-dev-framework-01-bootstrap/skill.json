@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-01-bootstrap",
+  "name": "01-bootstrap",
+  "description": "Design and validate a new SaaS's architecture into an INSTALL.md via Q&A and stack comparison. Use when the user starts a project, chooses a stack, or picks an architecture pattern. Not for editing an existing stack or scaffolding code.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/01-bootstrap/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-context/skills/01-bootstrap/SKILL.md",
+    "path": "plugins/aidd-context/skills/01-bootstrap/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:12.334Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "google-elephant-goldfish-model-egm",
+  "name": "egm",
+  "description": "Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use EGM or invokes /egm, including action arguments such as review or draft. Adapt guidance to stated preferences and observed familiarity.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "google",
+  "install_path": ".claude/skills/egm/SKILL.md",
+  "source": {
+    "repo": "google/elephant-goldfish-model",
+    "url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md",
+    "path": "skills/egm/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:19:43.446Z",
+    "stars": 26834,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:31:13Z",
+    "license": "Apache-2.0"
+  }
+}

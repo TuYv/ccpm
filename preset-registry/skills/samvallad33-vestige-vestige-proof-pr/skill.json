@@ -1,0 +1,25 @@
+{
+  "id": "samvallad33-vestige-vestige-proof-pr",
+  "name": "vestige-proof-pr",
+  "description": "Generate offline Ed25519 in-toto Statement v1 DSSE Proof-Carrying Pull Requests linking passing local tests and safety receipts to a git tree hash.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "samvallad33",
+  "install_path": ".claude/skills/vestige-proof-pr/SKILL.md",
+  "source": {
+    "repo": "samvallad33/vestige",
+    "url": "https://github.com/samvallad33/vestige/blob/main/skills/vestige-proof-pr/SKILL.md",
+    "path": "skills/vestige-proof-pr/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:55.100Z",
+    "stars": 666,
+    "language": "Rust",
+    "pushed_at": "2026-12-12T04:22:43Z",
+    "license": "AGPL-3.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-behave-testing",
+  "name": "behave-testing",
+  "description": "Use for any question or task about BDD in Python, including quick how-to questions: Behave .feature files, step implementations in features/steps, environment.py hooks (sharing a browser or database between scenarios), tags, reports and CI runs, plus the pytest-bdd alternative. Has Behave layout, hook and anti-pattern notes.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/behave-testing/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bdd/skills/behave-testing/SKILL.md",
+    "path": "plugins/qa-bdd/skills/behave-testing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:32.784Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

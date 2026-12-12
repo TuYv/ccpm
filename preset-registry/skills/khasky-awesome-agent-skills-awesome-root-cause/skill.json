@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-root-cause",
+  "name": "awesome-root-cause",
+  "description": "Root-cause analysis for incidents, recurring failures and process problems with no failing test: 5 Whys, fishbone, PDCA, A3. Use for a postmortem or why something keeps happening.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-root-cause/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-root-cause/SKILL.md",
+    "path": "skills/awesome-root-cause/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:45.100Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

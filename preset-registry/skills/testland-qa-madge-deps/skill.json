@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-madge-deps",
+  "name": "madge-deps",
+  "description": "Use for any question or task about circular imports or dependency cycles in JavaScript or TypeScript, including an import that is undefined at runtime even though the build compiles and CI that should block new cycles: runs Madge on production code to find circular dependencies and orphan modules and draw the module graph, excluding test files.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/madge-deps/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-code-quality/skills/madge-deps/SKILL.md",
+    "path": "plugins/qa-code-quality/skills/madge-deps/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:36.814Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

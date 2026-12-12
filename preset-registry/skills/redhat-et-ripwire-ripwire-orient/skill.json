@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-orient",
+  "name": "ripwire-orient",
+  "description": "> Landing COLD in an unfamiliar repo, 'how does X work / where is Y', about to open several files, or briefing someone else or subagents: map first (subsystems, entry points), read only what ranks top.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-orient/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-orient/SKILL.md",
+    "path": "skills/ripwire-orient/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:58.638Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

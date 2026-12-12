@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-plain",
+  "name": "plain",
+  "description": "Extracts text and tables from PDF files and returns them as markdown.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/plain/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/static-batch3-fixture/.claude/skills/plain/SKILL.md",
+    "path": "testdata/corpus/static-batch3-fixture/.claude/skills/plain/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:23.895Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

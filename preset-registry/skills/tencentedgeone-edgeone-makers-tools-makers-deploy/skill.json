@@ -1,0 +1,25 @@
+{
+  "id": "tencentedgeone-edgeone-makers-tools-makers-deploy",
+  "name": "edgeone-makers-deploy",
+  "description": ">- This skill deploys frontend and full-stack projects to EdgeOne Makers (Tencent EdgeOne). Trigger this skill whenever deployment is part of the task — whether as the primary intent or a secondary step. Examples: \"deploy my app\", \"publish this site\", \"push this live\", \"create a preview deployment\", \"deploy to EdgeOne\", \"ship to production\", \"go live\", \"release\", \"publish a new version\", \"redeploy\", \"上线\", \"发布\", \"发一版\", \"重新部署\", \"搭建并部署\", \"开发并上线\", \"build and deploy\", \"create and deploy\". Also trigge",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TencentEdgeOne",
+  "install_path": ".claude/skills/makers-deploy/SKILL.md",
+  "source": {
+    "repo": "TencentEdgeOne/edgeone-makers-tools",
+    "url": "https://github.com/TencentEdgeOne/edgeone-makers-tools/blob/main/skills/edgeone-makers-tools/references/makers-deploy/SKILL.md",
+    "path": "skills/edgeone-makers-tools/references/makers-deploy/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:47.850Z",
+    "stars": 1839,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-10T03:51:47Z",
+    "license": "MIT"
+  }
+}

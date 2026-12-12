@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-test-gap-audit",
+  "name": "awesome-test-gap-audit",
+  "description": "Read-only audit of which tests are missing, weak, stale or mis-scoped, mapped by what tests actually call, ranked P0-P3 by risk, with a verdict and a worklist for awesome-test-writing. Use when asked what tests are missing, where the coverage gaps are, or to audit a test suite.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-test-gap-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-test-gap-audit/SKILL.md",
+    "path": "skills/awesome-test-gap-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:46.073Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

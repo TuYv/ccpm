@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-content-repurposing",
+  "name": "content-repurposing",
+  "description": "Repurpose social videos and posts with ScrapeAtlas: pull transcripts and captions from YouTube, TikTok, LinkedIn and Reddit videos and turn them into LinkedIn posts, X threads, short-form scripts, newsletter sections, blog outlines and carousel copy. Use when the user wants to repurpose a video or podcast clip, turn a YouTube video into posts, write a thread from a TikTok, or reuse their own content across platforms.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/content-repurposing/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/content-repurposing/SKILL.md",
+    "path": "skills/content-repurposing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:39.742Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

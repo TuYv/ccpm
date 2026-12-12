@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-executive-briefing",
+  "name": "executive-briefing",
+  "description": "Transforms research findings into executive-ready briefings. Automatically activated when user mentions 'executive', 'briefing', 'C-suite', 'board', 'leadership', or 'presentation'.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/executive-briefing/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/research-agent/.claude/skills/executive-briefing/SKILL.md",
+    "path": "testdata/corpus/research-agent/.claude/skills/executive-briefing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:21.028Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-swiss-legal-strategy",
+  "name": "swiss-legal-strategy",
+  "description": "Swiss legal strategy — case strength, risk probability, cost-benefit, settlement/BATNA, and ADR assessment across ZPO/StPO/VwVG proceedings. Trigger when: user needs litigation viability, settle-or-sue decision, procedural options, or strategy memo. Uses entscheidsuche MCP for precedent-based probability. Do NOT trigger for: drafting (swiss-legal-drafting), deadlines (procedure agent), or pure research (swiss-legal-research).",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/swiss-legal-strategy/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/swiss-legal-strategy/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/swiss-legal-strategy/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:12.915Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

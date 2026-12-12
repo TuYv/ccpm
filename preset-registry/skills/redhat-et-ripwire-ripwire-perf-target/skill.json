@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-perf-target",
+  "name": "ripwire-perf-target",
+  "description": "> A MEASURED performance problem: from a benchmark, flame graph or profiler run, locate the hot symbol the profile names and test layout hypotheses (memory-bound → cache-line data layout).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-perf-target/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-perf-target/SKILL.md",
+    "path": "skills/ripwire-perf-target/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:58.814Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-00-async-dev",
+  "name": "00-async-dev",
+  "description": "Drive the async-dev pipeline from one entry point, whether setup, run, or review. Use when the user wants to install async dev, run a ready issue, or address PR review comments, or on a webhook trigger. Not for plain status checks.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/00-async-dev/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-orchestrator/skills/00-async-dev/SKILL.md",
+    "path": "plugins/aidd-orchestrator/skills/00-async-dev/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:16.784Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

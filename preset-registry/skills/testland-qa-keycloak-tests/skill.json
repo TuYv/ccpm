@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-keycloak-tests",
+  "name": "keycloak-tests",
+  "description": "Use whenever an app uses self-hosted Keycloak and needs integration tests: a throwaway Keycloak per test class via Testcontainers, realm JSON imports, OIDC discovery, token and introspection endpoints, the admin REST API, password, auth-code, client-credentials and token-exchange flows, and UMA.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/keycloak-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-auth-flows/skills/keycloak-tests/SKILL.md",
+    "path": "plugins/qa-auth-flows/skills/keycloak-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:31.720Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-jenkinsfile-test-stages",
+  "name": "jenkinsfile-test-stages",
+  "description": "Use for any question or task about running tests in Jenkins, including quick ones such as running tests in parallel or publishing JUnit results when tests fail: declarative Jenkinsfile test stages, parallel stages across agents, post always/failure actions, JUnit report publishing and lockable resources for shared test infrastructure.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/jenkinsfile-test-stages/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-ci-integration/skills/jenkinsfile-test-stages/SKILL.md",
+    "path": "plugins/qa-ci-integration/skills/jenkinsfile-test-stages/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:35.655Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

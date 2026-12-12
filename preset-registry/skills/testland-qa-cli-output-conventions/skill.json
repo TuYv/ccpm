@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-cli-output-conventions",
+  "name": "cli-output-conventions",
+  "description": "Use when designing or testing a command-line tool's output: a new flag, command or error message, CLI assertions, or flaky tests caused by unstable output. Sets the contract for exit codes, stdout vs stderr, --json output, ordering, color and --help, based on the Command Line Interface Guidelines.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/cli-output-conventions/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cli-tools/skills/cli-output-conventions/SKILL.md",
+    "path": "plugins/qa-cli-tools/skills/cli-output-conventions/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:35.981Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

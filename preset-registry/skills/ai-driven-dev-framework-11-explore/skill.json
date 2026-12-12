@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-11-explore",
+  "name": "11-explore",
+  "description": "Explore the current project across its tooling, context, and codebase. Use to survey what is installed, see what is available, or find which skill, agent, or rule fits a goal. Not for choosing the next step or running an item; it only points.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/11-explore/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-context/skills/11-explore/SKILL.md",
+    "path": "plugins/aidd-context/skills/11-explore/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:14.173Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

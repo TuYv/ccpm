@@ -1,8 +1,8 @@
 {
   "id": "el4cteo-blender-skills-blender-asset-qa",
   "name": "blender-asset-qa",
-  "description": "Mandatory review gate for any mesh or asset created or edited in Blender. Detects z-fighting, floating/detached parts, inverted or inconsistent normals, non-manifold/open geometry, degenerate faces, duplicate verts, n-gons, unapplied scale, UV problems, bad skin weights, material/texture errors, and renders multi-angle review sheets. Use before calling any modeling, export or delivery task done.",
-  "category": "测试调试",
+  "description": "Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery.",
+  "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-asset-qa/SKILL.md",
     "path": "skills/blender-asset-qa/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:15:51.099Z",
-    "stars": 5654,
+    "discovered_at": "2026-12-12T03:52:39.523Z",
+    "stars": 5710,
     "language": "Python",
-    "pushed_at": "2026-12-07T19:00:09Z",
+    "pushed_at": "2026-12-11T23:59:56Z",
     "license": "MIT"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-ci-test-job-conventions",
+  "name": "ci-test-job-conventions",
+  "description": "Use when designing how tests run in CI on any platform (GitHub Actions, GitLab CI, Jenkins, CircleCI): how many shards, which failures are safe to retry, quarantine, artifact retention, per-PR vs nightly cadence, cancel-on-push, timeouts and secrets. CircleCI config patterns are in its references.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/ci-test-job-conventions/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-ci-integration/skills/ci-test-job-conventions/SKILL.md",
+    "path": "plugins/qa-ci-integration/skills/ci-test-job-conventions/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:35.145Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

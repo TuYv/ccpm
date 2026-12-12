@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-action-creator",
+  "name": "action-creator",
+  "description": "Creates user-specific one-click action templates that execute email operations when clicked in the chat interface. Use when user wants reusable actions for their specific workflows (send payment reminder to ACME Corp, forward bugs to engineering, archive old newsletters from specific sources).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/action-creator/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/email-agent/agent/.claude/skills/action-creator/SKILL.md",
+    "path": "testdata/corpus/email-agent/agent/.claude/skills/action-creator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:20.693Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

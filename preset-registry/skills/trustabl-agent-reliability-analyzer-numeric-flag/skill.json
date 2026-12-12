@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-numeric-flag",
+  "name": "numeric-flag",
+  "description": "Runs a cleanup helper when the user asks for a cleanup by name.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/numeric-flag/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/skill-frontmatter-tolerant-fixture/.claude/skills/numeric-flag/SKILL.md",
+    "path": "testdata/corpus/skill-frontmatter-tolerant-fixture/.claude/skills/numeric-flag/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:21.864Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

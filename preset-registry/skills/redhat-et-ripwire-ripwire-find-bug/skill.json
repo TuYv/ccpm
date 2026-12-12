@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-find-bug",
+  "name": "ripwire-find-bug",
+  "description": "> A SYMPTOM (crash, exception, wrong output, failing test, error text, a slow profile, 'my last edit broke it') and no idea which code: ranks candidates.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-find-bug/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-find-bug/SKILL.md",
+    "path": "skills/ripwire-find-bug/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:57.178Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

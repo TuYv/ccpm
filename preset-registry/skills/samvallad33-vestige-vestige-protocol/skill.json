@@ -1,0 +1,25 @@
+{
+  "id": "samvallad33-vestige-vestige-protocol",
+  "name": "vestige-protocol",
+  "description": "Operational runbook for driving Vestige's six MCP tools (session, remember, recall, causal_walk, curate, precedent) and resolving hard PreToolUse/Stop gates cleanly.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "samvallad33",
+  "install_path": ".claude/skills/vestige-protocol/SKILL.md",
+  "source": {
+    "repo": "samvallad33/vestige",
+    "url": "https://github.com/samvallad33/vestige/blob/main/packages/vestige-init/hooks/agy-plugin/skills/vestige-protocol/SKILL.md",
+    "path": "packages/vestige-init/hooks/agy-plugin/skills/vestige-protocol/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:54.617Z",
+    "stars": 666,
+    "language": "Rust",
+    "pushed_at": "2026-12-12T04:22:43Z",
+    "license": "AGPL-3.0"
+  }
+}

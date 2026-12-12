@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-wcag-keyboard-navigation",
+  "name": "wcag-keyboard-navigation",
+  "description": "Use when building or reviewing keyboard-only support or a modal, drawer or popover's focus handling: WCAG 2.2 keyboard access, no keyboard traps, shortcuts, focus order, visible and unobscured focus, with test scripts and the focus-trap pattern (focus on open, Escape, restore).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/wcag-keyboard-navigation/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-accessibility/skills/wcag-keyboard-navigation/SKILL.md",
+    "path": "plugins/qa-accessibility/skills/wcag-keyboard-navigation/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:28.236Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-adversarial-analysis",
+  "name": "adversarial-analysis",
+  "description": "Adversarial stress test — three agents (Advocate FOR, Adversary AGAINST, Judicial synthesis with probability). Trigger when: user wants to stress-test a position, check weaknesses before filing, or requests adversarial review. Also option '4' in /legal menu. Do NOT trigger for: initial research (swiss-legal-research), strategy (swiss-legal-strategy), or drafting — this is a quality layer, not first-pass analysis.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/adversarial-analysis/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/adversarial-analysis/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/adversarial-analysis/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:10.163Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

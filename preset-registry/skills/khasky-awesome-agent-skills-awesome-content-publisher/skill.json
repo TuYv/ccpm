@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-content-publisher",
+  "name": "awesome-content-publisher",
+  "description": "Publishes prepared posts to the user's own accounts through their live browser, on schedule, with login checks, a no-duplicates ledger and a confirmation gate before anything goes public. Use when asked to publish posts.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-content-publisher/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-content-publisher/SKILL.md",
+    "path": "skills/awesome-content-publisher/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:40.741Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

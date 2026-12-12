@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-defect-escape-taxonomy",
+  "name": "defect-escape-taxonomy",
+  "description": "Use when a defect has been confirmed in production and the team must name which class of gap let it through before deciding what to build. Classifies it as a test, process or tooling gap and one of thirteen sub-patterns at the earliest layer that should have caught it, with the fix, without blame.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/defect-escape-taxonomy/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bug-repro/skills/defect-escape-taxonomy/SKILL.md",
+    "path": "plugins/qa-bug-repro/skills/defect-escape-taxonomy/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:34.302Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

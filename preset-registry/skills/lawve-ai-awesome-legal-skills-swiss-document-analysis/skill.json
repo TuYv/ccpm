@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-swiss-document-analysis",
+  "name": "swiss-document-analysis",
+  "description": "Swiss legal document analyzer — structured analysis of contracts, court decisions, statutes, submissions. Includes NDA triage (GREEN/YELLOW/RED) and playbook-aware contract review. Trigger when: user uploads a document for review, requests NDA triage, or mentions 'playbook' or 'posizioni standard'. Uses swiss-caselaw, entscheidsuche, legal-citations, fedlex-sparql MCPs. Do NOT trigger for: drafting (swiss-legal-drafting), citation formatting only (swiss-citation-formats), or research without a d",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/swiss-document-analysis/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/swiss-document-analysis/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/swiss-document-analysis/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:12.314Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

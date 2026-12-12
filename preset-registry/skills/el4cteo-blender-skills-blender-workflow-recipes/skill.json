@@ -1,8 +1,8 @@
 {
   "id": "el4cteo-blender-skills-blender-workflow-recipes",
   "name": "blender-workflow-recipes",
-  "description": "End-to-end Blender 5.3 playbooks chaining the blender-* skills with QA gates - game props (mid-poly, high-to-low), game characters (sculpt/AI mesh to rigged, animated export), Roblox props/accessories/avatars, AI or downloaded asset cleanup, procedural environments, web/AR assets, product turntables, mood/weather shots (night, rain, snow, fog). Use for complete multi-stage asset requests.",
-  "category": "测试调试",
+  "description": "Plan complete multi-stage Blender projects such as a game-ready character from an AI generated mesh, a baked prop with LODs, a Roblox accessory, a procedural environment, or a finished product shot. Sequence specialist tools and verify handoffs.",
+  "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-workflow-recipes/SKILL.md",
     "path": "skills/blender-workflow-recipes/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:15:54.599Z",
-    "stars": 5654,
+    "discovered_at": "2026-12-12T03:52:44.064Z",
+    "stars": 5710,
     "language": "Python",
-    "pushed_at": "2026-12-07T19:00:09Z",
+    "pushed_at": "2026-12-11T23:59:56Z",
     "license": "MIT"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-13-access-check",
+  "name": "13-access-check",
+  "description": "Check that the assistant can reach the services recorded in project memory, read-only. Use when the user wants to verify or diagnose service access. Not for installing or configuring services.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/13-access-check/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-context/skills/13-access-check/SKILL.md",
+    "path": "plugins/aidd-context/skills/13-access-check/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:14.699Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

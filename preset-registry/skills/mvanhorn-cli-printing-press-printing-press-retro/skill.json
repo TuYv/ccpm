@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-printing-press-retro",
+  "name": "printing-press-retro",
+  "description": "> Use when the user asks to retro, run a retrospective, file findings, or improve the Printing Press after a printed-CLI run. Trigger phrases: \"retro\", \"retrospective\", \"what went wrong\", \"improve the press\", \"post-mortem\", \"lessons learned\", \"what can we improve\", \"file a retro\", \"submit findings\". Do not use for printed-CLI polish or a single-CLI fix.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "0.1.0",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/printing-press-retro/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/skills/printing-press-retro/SKILL.md",
+    "path": "skills/printing-press-retro/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:01.619Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

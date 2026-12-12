@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-agents-md-generator",
+  "name": "awesome-agents-md-generator",
+  "description": "Mines a codebase's real commands, conventions and boundaries into an agent-agnostic AGENTS.md, nested per package in monorepos, every rule backed by counted evidence. Use when asked to write, generate or refresh AGENTS.md or agent instructions for a repo.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-agents-md-generator/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-agents-md-generator/SKILL.md",
+    "path": "skills/awesome-agents-md-generator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:38.397Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

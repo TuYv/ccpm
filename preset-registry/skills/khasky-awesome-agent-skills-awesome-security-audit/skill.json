@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-security-audit",
+  "name": "awesome-security-audit",
+  "description": "Read-only security audit of source code: injection, secrets, authn and authz, dependency CVEs, CI/CD exposure, crypto misuse, with CWE-mapped fixes. Use for a security review, before a release, or after adding auth.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-security-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-security-audit/SKILL.md",
+    "path": "skills/awesome-security-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:45.257Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

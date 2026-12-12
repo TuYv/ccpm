@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-legal-evaluator",
+  "name": "legal-evaluator",
+  "description": "Verdict engine — judges artifacts against a Goal Record using MCP verification tools. Returns structured pass/fail verdict with score and itemised findings. Enforces worker-evaluator separation: refuses to judge work produced by the same agent/role. Used by /legal-loop. Do NOT trigger for: producing work (drafting, research, strategy) — this skill only judges, never produces.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/legal-evaluator/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/legal-evaluator/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/legal-evaluator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:11.248Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

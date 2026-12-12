@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-trend-scan",
+  "name": "trend-scan",
+  "description": "Scan a keyword or hashtag across platforms with ScrapeAtlas search and hashtag tools: retrieve one page of matching posts per platform, then summarize top posts, recurring angles and formats, and the accounts posting most. Use when the user asks what people are posting about a topic, how a hashtag is performing, trend research, social listening or topic discovery on TikTok, YouTube, Reddit, Threads, LinkedIn, Pinterest, Facebook, Tumblr or Mastodon.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/trend-scan/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/trend-scan/SKILL.md",
+    "path": "skills/trend-scan/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:42.036Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

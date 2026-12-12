@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-review",
+  "name": "review",
+  "description": "> Review a vendor agreement, NDA, or SaaS subscription against your playbook. Identifies the agreement structure from titles, routes to the right review skill (vendor-agreement-review, nda-review, saas-msa-review), and integrates the output into a single memo. Use when the user says \"review this contract\", \"check this MSA\", \"is this NDA okay\", \"look at this SaaS agreement\", or attaches an inbound agreement for review.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/review/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/commercial-legal-anthropic/skills/review/SKILL.md",
+    "path": "plugins/commercial-legal-anthropic/skills/review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:14.872Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

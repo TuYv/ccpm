@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-sidekiq-tests",
+  "name": "sidekiq-tests",
+  "description": "Use whenever Ruby Sidekiq workers need tests: the fake!, inline! and disable! testing modes, RSpec and Minitest helpers, clearing jobs between tests, and assertions on enqueued jobs, arguments, scheduling, retries and unique jobs.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/sidekiq-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-async-jobs/skills/sidekiq-tests/SKILL.md",
+    "path": "plugins/qa-async-jobs/skills/sidekiq-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:31.127Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

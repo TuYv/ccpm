@@ -1,0 +1,25 @@
+{
+  "id": "lumiogames-lgui-playwright-trace",
+  "name": "playwright-trace",
+  "description": "Inspect Playwright trace files from the command line — list actions, view requests, console, errors, snapshots and screenshots.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "LumioGames",
+  "install_path": ".claude/skills/playwright-trace/SKILL.md",
+  "source": {
+    "repo": "LumioGames/LGUI",
+    "url": "https://github.com/LumioGames/LGUI/blob/main/plugin/tools/vendor/node_modules/playwright-core/lib/tools/skills/playwright-trace/SKILL.md",
+    "path": "plugin/tools/vendor/node_modules/playwright-core/lib/tools/skills/playwright-trace/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:19.392Z",
+    "stars": 191,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-09T15:11:43Z",
+    "license": null
+  }
+}

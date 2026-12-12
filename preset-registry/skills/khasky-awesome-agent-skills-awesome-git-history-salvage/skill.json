@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-git-history-salvage",
+  "name": "awesome-git-history-salvage",
+  "description": "Read-only recovery of every commit a repository ever held, force-pushed history included, from refs, PR refs, backups and the host's activity log. Use when asked what a repo held before a rewrite.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-git-history-salvage/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-git-history-salvage/SKILL.md",
+    "path": "skills/awesome-git-history-salvage/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:43.041Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

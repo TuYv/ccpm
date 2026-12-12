@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-ci-failure-triage",
+  "name": "ci-failure-triage",
+  "description": "Decides what kind of failure a red CI test is before anyone starts fixing it. Extracts seven failure signals from the runner output, stack trace, run history, and environment metadata, then walks an ordered first-match-wins rule set to exactly one verdict per red test: flaky-known, environment-drift, defect, timeout, flaky-pre-incident, or flake-of-unknown-cause, or undetermined when a lone log with no run history cannot support any verdict. Emits the verdict together with the alternatives that ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/ci-failure-triage/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bug-repro/skills/ci-failure-triage/SKILL.md",
+    "path": "plugins/qa-bug-repro/skills/ci-failure-triage/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:34.120Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

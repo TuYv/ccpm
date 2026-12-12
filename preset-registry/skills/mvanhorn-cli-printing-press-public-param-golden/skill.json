@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-public-param-golden",
+  "name": "pp-public-param-golden",
+  "description": "Printing Press CLI for Public Param Golden. Public parameter name golden fixture",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/public-param-golden/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/testdata/golden/expected/generate-public-param-names/public-param-golden/SKILL.md",
+    "path": "testdata/golden/expected/generate-public-param-names/public-param-golden/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:03.930Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

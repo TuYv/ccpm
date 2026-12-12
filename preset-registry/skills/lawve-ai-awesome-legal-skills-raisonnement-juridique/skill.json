@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-raisonnement-juridique",
+  "name": "raisonnement-juridique",
+  "description": "Modélise le raisonnement juridique d'un magistrat français pour l'analyse de dossiers civils. Utiliser ce skill pour analyser un litige et identifier les questions juridiques, construire un raisonnement juridique structuré (syllogisme), rédiger une motivation de jugement civil, rechercher la jurisprudence et les textes applicables via Judilibre et Légifrance (y compris la version d'un article en vigueur à la date des faits), qualifier juridiquement des faits et actes, distinguer prétentions, moy",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/raisonnement-juridique/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/arretiste-judiciaire-amaury-fouret/skills/raisonnement-juridique/SKILL.md",
+    "path": "plugins/arretiste-judiciaire-amaury-fouret/skills/raisonnement-juridique/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:09.967Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

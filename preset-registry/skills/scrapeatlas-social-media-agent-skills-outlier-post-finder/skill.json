@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-outlier-post-finder",
+  "name": "outlier-post-finder",
+  "description": "Find social media posts that beat an account's own baseline with ScrapeAtlas: viral TikToks, top Instagram reels, breakout YouTube videos and Shorts, best tweets, LinkedIn and Facebook posts. Scores each post against the account's median, explains why the winners worked and returns a swipe file of hooks and formats. Use when the user asks for outlier posts, viral posts, top-performing content, best reels or shorts, or what is working for a creator, brand or competitor.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/outlier-post-finder/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/outlier-post-finder/SKILL.md",
+    "path": "skills/outlier-post-finder/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:40.390Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

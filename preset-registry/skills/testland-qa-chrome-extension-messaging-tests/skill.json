@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-chrome-extension-messaging-tests",
+  "name": "chrome-extension-messaging-tests",
+  "description": "Use when a Chrome extension's messages reach no listener, sendResponse never fires, a port disconnects mid-test, or a web page's access must be proven. Tests runtime.sendMessage, tabs.sendMessage, long-lived ports, externally_connectable and native messaging on a running extension.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/chrome-extension-messaging-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-browser-extension/skills/chrome-extension-messaging-tests/SKILL.md",
+    "path": "plugins/qa-browser-extension/skills/chrome-extension-messaging-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:33.616Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

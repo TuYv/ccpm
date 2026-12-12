@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-reddit-research",
+  "name": "reddit-research",
+  "description": "Research Reddit with ScrapeAtlas: find the right subreddits, pull top and new posts, search inside a community, read full comment threads and summarize what people recommend, complain about and ask. Use when the user wants Reddit research, subreddit analysis, what Reddit thinks about a product or topic, recommendations from Reddit threads, community discovery or Reddit marketing research.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/reddit-research/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/reddit-research/SKILL.md",
+    "path": "skills/reddit-research/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:40.715Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

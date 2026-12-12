@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-axe-a11y",
+  "name": "axe-a11y",
+  "description": "Use for any request to check accessibility automatically, including adding a scan to an existing Playwright, Cypress or unit test, or stopping missing labels and contrast errors from shipping: axe-core via axe.run(), @axe-core/playwright or the CLI on every PR, rule configuration and CI-gateable results, plus pa11y, Lighthouse CI, WAVE and IBM Equal Access in its references.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/axe-a11y/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-accessibility/skills/axe-a11y/SKILL.md",
+    "path": "plugins/qa-accessibility/skills/axe-a11y/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:27.532Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

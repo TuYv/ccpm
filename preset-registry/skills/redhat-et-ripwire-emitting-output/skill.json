@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-emitting-output",
+  "name": "emitting-output",
+  "description": "Writing or converting formatted output in ripwire's C++ source — std::print/std::format via rw::emitTo, emitRaw and formatTo, which printf specifier maps to which format spec, and how to prove a conversion moved zero bytes. Use when adding any output call site, converting a printf-family one, or touching a help/legend string.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/emitting-output/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/.claude/skills/emitting-output/SKILL.md",
+    "path": ".claude/skills/emitting-output/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:56.409Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-02-implement",
+  "name": "02-implement",
+  "description": "Write an existing plan's code, phase by phase, until every acceptance criterion holds. Use when a plan exists and needs implementing. Do NOT use to write a plan, review a diff.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/02-implement/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-dev/skills/02-implement/SKILL.md",
+    "path": "plugins/aidd-dev/skills/02-implement/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:15.118Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lumiogames-lgui-lgui-setup",
+  "name": "lgui-setup",
+  "description": "装好 LGUI 之后建工程、检查环境、打开网页预览。用户第一次用 LGUI、要新建一个 UI 工程、或者 lgui 命令报环境问题时用。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "LumioGames",
+  "install_path": ".claude/skills/lgui-setup/SKILL.md",
+  "source": {
+    "repo": "LumioGames/LGUI",
+    "url": "https://github.com/LumioGames/LGUI/blob/main/plugin/skills/lgui-setup/SKILL.md",
+    "path": "plugin/skills/lgui-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:18.005Z",
+    "stars": 191,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-09T15:11:43Z",
+    "license": null
+  }
+}

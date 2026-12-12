@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-scrapeatlas",
+  "name": "scrapeatlas",
+  "description": "Retrieve public social, video, commerce, community and ad-library data with ScrapeAtlas through its hosted MCP server or the scrapeatlas CLI. Use when the user asks for public profiles, posts, videos, comments, transcripts, search results, hashtags, listings or ads from platforms such as TikTok, Instagram, YouTube, X, Threads, Bluesky, LinkedIn, Facebook, Reddit or Pinterest, or mentions ScrapeAtlas. Covers connecting, finding the right tool, reading status, coverage and failure codes, cursor pa",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/scrapeatlas/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/scrapeatlas/SKILL.md",
+    "path": "skills/scrapeatlas/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:41.026Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

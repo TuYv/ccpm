@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-cache-key-discriminator-audit",
+  "name": "cache-key-discriminator-audit",
+  "description": "Use whenever a user saw another user's or tenant's data, or a per-user response goes through a shared cache, Redis or a CDN, or a cache key is designed or changed. Checks the key holds every value the response depends on (tenant, user, scope, locale), writes the fixed key, Vary header and tests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/cache-key-discriminator-audit/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cache-testing/skills/cache-key-discriminator-audit/SKILL.md",
+    "path": "plugins/qa-cache-testing/skills/cache-key-discriminator-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:34.461Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

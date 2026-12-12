@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-opt-remarks",
+  "name": "ripwire-opt-remarks",
+  "description": "> Triage clang optimization remarks (-Rpass, -Rpass-missed, opt-record YAML) while editing ripwire's OWN C++: 'loop not vectorized', 'will not be inlined' — worth a diff, or is LTO/PGO the real fix? Contributor-only: compiling this tool, never running it.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-opt-remarks/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-opt-remarks/SKILL.md",
+    "path": "skills/ripwire-opt-remarks/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:58.465Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

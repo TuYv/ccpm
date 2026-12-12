@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-trustabl-scan",
+  "name": "trustabl-scan",
+  "description": ">- Use right after you write or modify AI agent, tool, subagent, or MCP-server code (OpenAI Agents SDK, Claude Agent SDK, Google ADK, MCP) to self-audit it for security and reliability misconfigurations with Trustabl before committing. Triggers on adding or editing an agent definition, a tool / @function_tool / @tool / tool() handler, a subagent markdown file, an MCP server registration, agent guardrails, or .claude/settings.json permissions. Runs Trustabl's `scan` tool via the plugin's bundled ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "0.1.13",
+  "author": "trustabl",
+  "install_path": ".claude/skills/trustabl-scan/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/skills/trustabl-scan/SKILL.md",
+    "path": "skills/trustabl-scan/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:20.529Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

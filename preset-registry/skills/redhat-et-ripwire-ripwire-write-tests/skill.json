@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-write-tests",
+  "name": "ripwire-write-tests",
+  "description": "> Tests for EXISTING untested code ('add coverage', 'a safety net first'), or check a new test reaches its target: --seams ranks untested edges, --callers the outside contract.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-write-tests/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-write-tests/SKILL.md",
+    "path": "skills/ripwire-write-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:59.685Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

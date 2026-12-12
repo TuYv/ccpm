@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-content-image-adapter",
+  "name": "awesome-content-image-adapter",
+  "description": "Adapts one finished image into a horizontal 16:9 and a vertical 9:16 version for social platforms without redrawing the artwork. Use when asked to resize a picture for posts.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-content-image-adapter/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-content-image-adapter/SKILL.md",
+    "path": "skills/awesome-content-image-adapter/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:40.564Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

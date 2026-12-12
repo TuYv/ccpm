@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-product-demand-research",
+  "name": "product-demand-research",
+  "description": "Validate product ideas and find customer pain points with ScrapeAtlas using Reddit threads, TikTok and YouTube comments, Amazon reviews, Etsy reviews, TikTok Shop reviews, Product Hunt and Hacker News. Returns demand signals, pains, objections, willingness to pay and exact customer language. Use when the user asks to validate an idea, research a market or niche, find pain points, mine product reviews, or decide what to build or sell.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/product-demand-research/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/product-demand-research/SKILL.md",
+    "path": "skills/product-demand-research/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:40.551Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

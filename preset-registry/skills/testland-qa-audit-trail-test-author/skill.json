@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-audit-trail-test-author",
+  "name": "audit-trail-test-author",
+  "description": "Use when audit logs need tests for HIPAA, PCI DSS, SOC 2, GDPR or another framework: the required events (logins, privilege changes, data access, admin actions, exports), structured log format, tamper-evident hash chains, immutability and retention, and replaying logs for forensics.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/audit-trail-test-author/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-compliance/skills/audit-trail-test-author/SKILL.md",
+    "path": "plugins/qa-compliance/skills/audit-trail-test-author/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:37.154Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

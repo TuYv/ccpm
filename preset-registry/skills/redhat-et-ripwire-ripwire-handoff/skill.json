@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-handoff",
+  "name": "ripwire-handoff",
+  "description": "> Brief someone ELSE on a subsystem — 'hand this area off' to a successor, teammate or fresh session: purpose, entry points, the design docs that say WHY, bus-factor risk, as a pasteable brief. Understanding it yourself → orient.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-handoff/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-handoff/SKILL.md",
+    "path": "skills/ripwire-handoff/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:57.719Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

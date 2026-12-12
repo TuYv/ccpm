@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-social-listening-brief",
+  "name": "social-listening-brief",
+  "description": "Run social listening with ScrapeAtlas: find what people say about a brand, product, competitor or topic in a time window across Reddit, TikTok, YouTube, X, Instagram, Threads, LinkedIn, Bluesky, Mastodon, Hacker News, Quora, Product Hunt and Polymarket, then write a cited brief with stories, sentiment and comparisons. Use when the user asks for brand monitoring, brand mentions, what people think about X, what happened with X this month, X vs Y, sentiment, reputation research or a social listenin",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/social-listening-brief/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/social-listening-brief/SKILL.md",
+    "path": "skills/social-listening-brief/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:41.198Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

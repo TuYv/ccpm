@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-before-you-build",
+  "name": "ripwire-before-you-build",
+  "description": "> About to write a symbol or feature, or add a dependency: reuse what exists (--exemplar), plan the scope.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-before-you-build/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-before-you-build/SKILL.md",
+    "path": "skills/ripwire-before-you-build/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:56.807Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

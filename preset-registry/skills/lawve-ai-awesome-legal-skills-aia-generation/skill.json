@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-aia-generation",
+  "name": "aia-generation",
+  "description": "> Run an AI impact assessment — structured intake, risk analysis, regulatory classification per regime in scope, policy consistency diff, and recommendation with conditions. Uses the house-style structure learned from the seed impact assessment in `~/.claude/plugins/config/claude-for-legal/ai-governance-legal/CLAUDE.md`. Use when user says \"impact assessment for\", \"assess this AI use case\", \"run an AIA\", \"generate an AIA\", \"we need to document this AI system\", \"AI risk assessment for X\", or foll",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/aia-generation/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/ai-governance-legal-anthropic/skills/aia-generation/SKILL.md",
+    "path": "plugins/ai-governance-legal-anthropic/skills/aia-generation/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:08.002Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

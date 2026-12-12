@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-knip-dead-code",
+  "name": "knip-dead-code",
+  "description": "Use after a feature or route is deleted and the project still compiles, or when package.json has dependencies nobody can explain. Runs Knip on a JS/TS project to find unused files, dependencies, exports and class or enum members, aware of test entry points through its framework plugins.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/knip-dead-code/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-code-quality/skills/knip-dead-code/SKILL.md",
+    "path": "plugins/qa-code-quality/skills/knip-dead-code/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:36.479Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

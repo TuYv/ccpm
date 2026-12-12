@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-08-debug",
+  "name": "08-debug",
+  "description": "Reproduce and fix a known bug, or find an unknown root cause by hypothesis validation. Use when the user wants to fix a bug, find why something breaks, or reopen a stuck investigation. Not for building a feature or reviewing a diff.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/08-debug/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-dev/skills/08-debug/SKILL.md",
+    "path": "plugins/aidd-dev/skills/08-debug/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:16.233Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

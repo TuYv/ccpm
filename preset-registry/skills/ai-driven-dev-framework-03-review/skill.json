@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-03-review",
+  "name": "aidd-async-dev:03:review",
+  "description": "Handles the post-PR review-fix loop for runs created by this plugin's run skill. Collects review comments, decides whether to keep iterating, delegates fixes to whichever SDLC capability is loaded at runtime, and finalizes when stop conditions trigger. Use when the user (or a webhook / cron) says \"handle review comments\", \"iterate on PR <n>\", \"address review feedback automatically\", or invokes this skill on a specific PR. Do NOT use for the initial implementation or for setup; other skills in th",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/03-review/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-async-dev/skills/03-review/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-async-dev/skills/03-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:06.751Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

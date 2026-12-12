@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-compliance-coverage-scoring",
+  "name": "compliance-coverage-scoring",
+  "description": "Use when a named framework (GDPR, CCPA, SOC 2, HIPAA, PCI DSS, ISO 27001) and existing evidence need a per-criterion readiness score before an audit, assessor visit or regulator inquiry. Marks each criterion met, partial or not met, records approved exclusions and never claims ready with a gap.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/compliance-coverage-scoring/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-compliance/skills/compliance-coverage-scoring/SKILL.md",
+    "path": "plugins/qa-compliance/skills/compliance-coverage-scoring/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:37.312Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

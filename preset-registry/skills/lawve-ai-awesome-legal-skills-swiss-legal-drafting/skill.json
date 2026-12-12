@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-swiss-legal-drafting",
+  "name": "swiss-legal-drafting",
+  "description": "Swiss legal document drafter — creates contracts (OR), court submissions (ZPO), and legal opinions (Gutachten) in DE/FR/IT/EN with correct Swiss citations and Gutachtenstil. Trigger when: a user asks to draft, write, or create a legal document. Uses swiss-citation-formats for citation verification and swiss-legal-research for jurisdiction resolution. Do NOT trigger for: document analysis (swiss-document-analysis), research (swiss-legal-research), or citation formatting only.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/swiss-legal-drafting/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/swiss-legal-drafting/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/swiss-legal-drafting/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:12.495Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

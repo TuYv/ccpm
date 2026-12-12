@@ -1,8 +1,8 @@
 {
   "id": "el4cteo-blender-skills-blender-pbr-materials",
   "name": "blender-pbr-materials",
-  "description": "Physically based materials in Blender 5.3 - metal/roughness rules, Principled BSDF inputs, color spaces (sRGB vs Non-Color), measured albedo/F0 values, texture-set auto-wiring, ORM channel packing, DirectX vs OpenGL normals, alpha modes, displacement, view transforms (AgX, Khronos PBR Neutral), engine-ready material rules. Use when creating, fixing, or exporting materials and textures.",
-  "category": "测试调试",
+  "description": "Wire a PBR material from texture maps or a measured preset in Blender. Use for Principled BSDF, metal and roughness values, ORM packing, color spaces, normal conventions, transparency and displacement.",
+  "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-pbr-materials/SKILL.md",
     "path": "skills/blender-pbr-materials/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:15:53.026Z",
-    "stars": 5654,
+    "discovered_at": "2026-12-12T03:52:42.060Z",
+    "stars": 5710,
     "language": "Python",
-    "pushed_at": "2026-12-07T19:00:09Z",
+    "pushed_at": "2026-12-11T23:59:56Z",
     "license": "MIT"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-claims-audit",
+  "name": "awesome-claims-audit",
+  "description": "Checks public claims (site, README, store listing, privacy policy, structured data) against the code and config that decide them, then fixes drift. Use when asked whether the site still matches the product.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-claims-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-claims-audit/SKILL.md",
+    "path": "skills/awesome-claims-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:39.068Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

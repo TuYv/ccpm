@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-mfa-flow-test-author",
+  "name": "mfa-flow-test-author",
+  "description": "Use when multi-factor login needs automated tests or a new second factor is being added: deterministic TOTP and HOTP codes, SMS or email OTP, WebAuthn passkeys via the Chrome virtual authenticator, recovery codes, enrollment and step-up challenges.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/mfa-flow-test-author/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-auth-flows/skills/mfa-flow-test-author/SKILL.md",
+    "path": "plugins/qa-auth-flows/skills/mfa-flow-test-author/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:31.907Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

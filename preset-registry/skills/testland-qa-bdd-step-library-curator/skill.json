@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-bdd-step-library-curator",
+  "name": "bdd-step-library-curator",
+  "description": "Use when a Cucumber, Behave or Reqnroll project has grown past ~50 step definitions, before writing a step that may already exist, or when new .feature files need a duplicate check. Inventories steps, merges duplicates, publishes a step-library README and a scenario coverage map.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/bdd-step-library-curator/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bdd/skills/bdd-step-library-curator/SKILL.md",
+    "path": "plugins/qa-bdd/skills/bdd-step-library-curator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:32.620Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

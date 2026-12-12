@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-printing-press-polish",
+  "name": "printing-press-polish",
+  "description": "> Polish a generated CLI to pass verification and become publish-ready. Runs diagnostics (dogfood, verify, scorecard, go vet, gosec), automatically fixes all issues (verify failures, static-analysis findings, dead code, descriptions, README, MCP tool quality), reports the before/after delta, and offers to publish. Use after any /printing-press run, or on any CLI in $PRESS_LIBRARY/. Trigger phrases: \"polish\", \"improve the CLI\", \"fix verify\", \"make it publish-ready\", \"clean up the CLI\", \"get this ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/printing-press-polish/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/skills/printing-press-polish/SKILL.md",
+    "path": "skills/printing-press-polish/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:01.080Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

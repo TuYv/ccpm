@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-legacy",
+  "name": "legacy-notes",
+  "description": "Show the notes file.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/legacy/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/static-batch12-fixture/.claude/skills/legacy/SKILL.md",
+    "path": "testdata/corpus/static-batch12-fixture/.claude/skills/legacy/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:23.424Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

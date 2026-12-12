@@ -1,0 +1,25 @@
+{
+  "id": "samvallad33-vestige-vestige-guardrails",
+  "name": "vestige-guardrails",
+  "description": "Enforce 102 local Rust PreToolUse safety rules, inspect BLAKE3 Operator stop receipts, and persist standing repository rules across sessions with Vestige.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "samvallad33",
+  "install_path": ".claude/skills/vestige-guardrails/SKILL.md",
+  "source": {
+    "repo": "samvallad33/vestige",
+    "url": "https://github.com/samvallad33/vestige/blob/main/skills/vestige-guardrails/SKILL.md",
+    "path": "skills/vestige-guardrails/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:54.947Z",
+    "stars": 666,
+    "language": "Rust",
+    "pushed_at": "2026-12-12T04:22:43Z",
+    "license": "AGPL-3.0"
+  }
+}

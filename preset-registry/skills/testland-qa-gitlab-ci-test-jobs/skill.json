@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-gitlab-ci-test-jobs",
+  "name": "gitlab-ci-test-jobs",
+  "description": "Use for any question or task about running tests in GitLab CI/CD, including quick ones such as showing test results in a merge request or skipping tests on docs-only changes: test stages in .gitlab-ci.yml, parallel matrix jobs, junit and coverage artifact reports, Postgres or Redis services, needs between jobs, rules for triggers and retry policy.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/gitlab-ci-test-jobs/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-ci-integration/skills/gitlab-ci-test-jobs/SKILL.md",
+    "path": "plugins/qa-ci-integration/skills/gitlab-ci-test-jobs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:35.482Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-navigate",
+  "name": "ripwire-navigate",
+  "description": "> A symbol you can NAME: callers, body, path A→B, literal match, a call-graph query; 'rename X: what breaks downstream?' = the blast radius.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-navigate/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-navigate/SKILL.md",
+    "path": "skills/ripwire-navigate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:58.284Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

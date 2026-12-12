@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-00-onboard",
+  "name": "00-onboard",
+  "description": "Guide a project's journey through AIDD, from first setup to shipping a feature. Use when the user says onboard me, where do I start, or what to do next. Not for listing every installed surface.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/00-onboard/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/plugins/aidd-context/skills/00-onboard/SKILL.md",
+    "path": "plugins/aidd-context/skills/00-onboard/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:12.152Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

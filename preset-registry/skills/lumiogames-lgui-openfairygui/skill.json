@@ -1,0 +1,25 @@
+{
+  "id": "lumiogames-lgui-openfairygui",
+  "name": "openfairygui",
+  "description": "Navigate an installed OpenFairyGUI SDK, CLI or MCP server for FairyGUI project inspection, precise queries, revision-checked authoring and diagnosis. Use the installed version's offline documentation and generated schemas before constructing operations.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "LumioGames",
+  "install_path": ".claude/skills/openfairygui/SKILL.md",
+  "source": {
+    "repo": "LumioGames/LGUI",
+    "url": "https://github.com/LumioGames/LGUI/blob/main/plugin/tools/vendor/node_modules/@openfairygui/backend/docs/skills/openfairygui/SKILL.md",
+    "path": "plugin/tools/vendor/node_modules/@openfairygui/backend/docs/skills/openfairygui/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:18.884Z",
+    "stars": 191,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-09T15:11:43Z",
+    "license": null
+  }
+}

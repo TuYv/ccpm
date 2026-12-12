@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-social-profile-snapshot",
+  "name": "social-profile-snapshot",
+  "description": "Build a snapshot of one person's or brand's public social accounts with ScrapeAtlas: retrieve the profile and one page of recent posts on each requested platform, then summarize audience size, bio and links, posting frequency and the best-performing recent posts. Use when the user asks for a profile overview, account audit, creator snapshot or 'what is @handle posting' across TikTok, Instagram, YouTube, X, Threads, Bluesky, LinkedIn, Facebook, Pinterest or Reddit.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/social-profile-snapshot/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/social-profile-snapshot/SKILL.md",
+    "path": "skills/social-profile-snapshot/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:41.388Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

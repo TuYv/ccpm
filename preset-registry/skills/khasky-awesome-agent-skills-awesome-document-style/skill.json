@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-document-style",
+  "name": "awesome-document-style",
+  "description": "Line-edits Markdown documents into clear, specific, publication-ready prose: cuts bloat and template structure, fixes vague wording and number style. Use when asked to edit, tighten or polish a document.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-document-style/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-document-style/SKILL.md",
+    "path": "skills/awesome-document-style/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:42.074Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "getsentry-skills-review-loop",
+  "name": "review-loop",
+  "description": "Use when asked to loop on adversarially reviewing something. Reviews, fixes the findings, and repeats until a fresh review is clean.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "getsentry",
+  "install_path": ".claude/skills/review-loop/SKILL.md",
+  "source": {
+    "repo": "getsentry/skills",
+    "url": "https://github.com/getsentry/skills/blob/main/skills/review-loop/SKILL.md",
+    "path": "skills/review-loop/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T03:54:14.569Z",
+    "stars": 1245,
+    "language": "Python",
+    "pushed_at": "2026-12-11T16:19:56Z",
+    "license": "Apache-2.0"
+  }
+}

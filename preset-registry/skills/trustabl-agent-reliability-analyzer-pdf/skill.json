@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-pdf",
+  "name": "pdf",
+  "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/pdf/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/research-agent/.claude/skills/pdf/SKILL.md",
+    "path": "testdata/corpus/research-agent/.claude/skills/pdf/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:21.193Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lumiogames-lgui-lgui-ui",
+  "name": "lgui-ui",
+  "description": "在 LGUI 工程里拼界面：按 UI 开发规范写 ui/ 里的 FairyGUI XML、用排布模式生成横竖两版、AI 出图后用 art split / art cut 拆图、加动效、在编辑器里和人一起改。要新做或修改界面的样子时用。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "LumioGames",
+  "install_path": ".claude/skills/lgui-ui/SKILL.md",
+  "source": {
+    "repo": "LumioGames/LGUI",
+    "url": "https://github.com/LumioGames/LGUI/blob/main/plugin/skills/lgui-ui/SKILL.md",
+    "path": "plugin/skills/lgui-ui/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:18.179Z",
+    "stars": 191,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-09T15:11:43Z",
+    "license": null
+  }
+}

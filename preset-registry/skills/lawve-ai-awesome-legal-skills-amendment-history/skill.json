@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-amendment-history",
+  "name": "amendment-history",
+  "description": "> Trace how a contract has changed across its base agreement and all amendments — either a summary of all changes over time, or a provision trace for a specific clause. Use when the user says \"what changed in this contract over time\", \"show me the amendment history\", \"where's the latest [clause]\", \"how has [provision] evolved\", or uploads multiple versions of an agreement.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/amendment-history/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/commercial-legal-anthropic/skills/amendment-history/SKILL.md",
+    "path": "plugins/commercial-legal-anthropic/skills/amendment-history/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:13.452Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

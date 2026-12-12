@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-git-history-rebuild",
+  "name": "awesome-git-history-rebuild",
+  "description": "Erases a repository's history and rebuilds it as a curated commit series over the same tree, with a backup, confirmation gates and a tree-hash proof. Use when asked to rewrite history as readable commits.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-git-history-rebuild/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-git-history-rebuild/SKILL.md",
+    "path": "skills/awesome-git-history-rebuild/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:42.715Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-graph-query",
+  "name": "ripwire-graph-query",
+  "description": "> A call-graph question the fixed verbs can't phrase — 'which high-complexity functions can reach X?', 'what has 10+ callers in src/?', 'untested symbols within one hop of main': --graph-query filters kind, complexity, fan-in, tested, file or cluster, bounded hops.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-graph-query/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-graph-query/SKILL.md",
+    "path": "skills/ripwire-graph-query/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:57.548Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

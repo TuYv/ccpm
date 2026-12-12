@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-cold-start-interview",
+  "name": "cold-start-interview",
+  "description": "> House cold-start interview (request list + prior memo), or --new-deal for deal-specific context. Modular: identifies which practice areas apply (M&A, Board & Secretary, Public Company, Entity Management), then asks targeted questions for each active module and writes only the relevant sections to the plugin config. Use on fresh install, when CLAUDE.md still has [PLACEHOLDER] markers, when starting a new deal, or to re-check integrations or refresh a module.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/cold-start-interview/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/corporate-legal-anthropic/skills/cold-start-interview/SKILL.md",
+    "path": "plugins/corporate-legal-anthropic/skills/cold-start-interview/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:16.258Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

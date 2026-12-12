@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-regression-sweep",
+  "name": "awesome-regression-sweep",
+  "description": "Read-only sweep for regressions against a recorded baseline: typecheck, lint, test suites, wire contracts, generated-file drift, downstream builds, deploy drift. Use to verify everything before or after a deploy.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-regression-sweep/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-regression-sweep/SKILL.md",
+    "path": "skills/awesome-regression-sweep/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:44.916Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

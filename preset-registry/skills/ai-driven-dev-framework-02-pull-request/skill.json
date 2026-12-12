@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-02-pull-request",
+  "name": "aidd-vcs:02:pull-request",
+  "description": "Create a draft request from the current branch by detecting the base branch, filling the team template, and asking the user to validate before opening. The configured VCS tool is invoked transparently. Use when the user says \"open a pr\", \"open a pull request\", \"create a pr\", \"create a merge request\", \"open mr\", \"draft a pr for this branch\", or invokes `/pull-request`. Do NOT use for committing changes, pushing a branch directly, tagging releases, merging an existing request, or amending commits.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/02-pull-request/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-vcs/skills/02-pull-request/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-vcs/skills/02-pull-request/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:11.227Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-decoder",
+  "name": "decoder",
+  "description": "Reads the notes file in the project.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/decoder/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/static-batch3-fixture/.claude/skills/decoder/SKILL.md",
+    "path": "testdata/corpus/static-batch3-fixture/.claude/skills/decoder/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:23.747Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

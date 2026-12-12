@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-ai-tool-handoff",
+  "name": "ai-tool-handoff",
+  "description": "> Detects when Luminance, Kira, or a similar bulk-review tool is in use, hands off the high-volume clause extraction to it, and QAs its output per the trust level in `~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md`. Use when user says \"send to Luminance\", \"bulk review\", \"AI extraction\", or when diligence-issue-extraction hits a high-volume category.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/ai-tool-handoff/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/corporate-legal-anthropic/skills/ai-tool-handoff/SKILL.md",
+    "path": "plugins/corporate-legal-anthropic/skills/ai-tool-handoff/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:15.701Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

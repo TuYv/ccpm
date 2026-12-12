@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-tui-snapshot-tester",
+  "name": "tui-snapshot-tester",
+  "description": "Use when a terminal UI (TUI) app needs tests that catch layout regressions. Captures rendered terminal frames as SVG or text snapshots and diffs them on each run: pytest-textual-snapshot for Textual, insta for Ratatui, teatest for Bubble Tea, ink-testing-library for Ink.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/tui-snapshot-tester/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cli-tools/skills/tui-snapshot-tester/SKILL.md",
+    "path": "plugins/qa-cli-tools/skills/tui-snapshot-tester/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:36.308Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

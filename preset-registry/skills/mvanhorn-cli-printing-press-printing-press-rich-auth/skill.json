@@ -1,0 +1,25 @@
+{
+  "id": "mvanhorn-cli-printing-press-printing-press-rich-auth",
+  "name": "pp-printing-press-rich",
+  "description": "Printing Press CLI for Printing Press Rich. Purpose-built fixture for rich auth env-var model coverage.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "mvanhorn",
+  "install_path": ".claude/skills/printing-press-rich-auth/SKILL.md",
+  "source": {
+    "repo": "mvanhorn/cli-printing-press",
+    "url": "https://github.com/mvanhorn/cli-printing-press/blob/main/testdata/golden/expected/generate-golden-api-rich-auth/printing-press-rich-auth/SKILL.md",
+    "path": "testdata/golden/expected/generate-golden-api-rich-auth/printing-press-rich-auth/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:03.220Z",
+    "stars": 5102,
+    "language": "Go",
+    "pushed_at": "2026-12-11T09:03:12Z",
+    "license": "MIT"
+  }
+}

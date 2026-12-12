@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-database-audit",
+  "name": "awesome-database-audit",
+  "description": "Read-only audit of a database layer: schema anti-patterns, query and index fit, integrity, concurrency, migrations, tenancy, with a verdict. Use when asked to review a schema, migrations or data model.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-database-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-database-audit/SKILL.md",
+    "path": "skills/awesome-database-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:41.425Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

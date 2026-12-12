@@ -1,0 +1,25 @@
+{
+  "id": "tencentedgeone-edgeone-makers-tools-makers-env-adaption",
+  "name": "edgeone-makers-env-adaption",
+  "description": ">- Environment-specific adaptation rules for EdgeOne Makers Skills running in sandboxed or restricted AI coding environments (e.g. WorkBuddy). Trigger when: the user is working in WorkBuddy or a sandboxed IDE where CLI prompts hang and network is proxy-isolated (but browser login still works). Covers: non-interactive CLI flags, network isolation workarounds, login in sandbox, proxy bypass, file preview constraints (MUST use http:// via dev server, NEVER file://, NEVER python -m http.server / npx",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TencentEdgeOne",
+  "install_path": ".claude/skills/makers-env-adaption/SKILL.md",
+  "source": {
+    "repo": "TencentEdgeOne/edgeone-makers-tools",
+    "url": "https://github.com/TencentEdgeOne/edgeone-makers-tools/blob/main/skills/edgeone-makers-tools/references/makers-env-adaption/SKILL.md",
+    "path": "skills/edgeone-makers-tools/references/makers-env-adaption/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:48.186Z",
+    "stars": 1839,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-10T03:51:47Z",
+    "license": "MIT"
+  }
+}

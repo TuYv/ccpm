@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-quality-bar",
+  "name": "ripwire-quality-bar",
+  "description": "> Code QUALITY of what YOU just wrote: --quality-delta once before 'done'; fix the rows that gate.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-quality-bar/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-quality-bar/SKILL.md",
+    "path": "skills/ripwire-quality-bar/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:58.996Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

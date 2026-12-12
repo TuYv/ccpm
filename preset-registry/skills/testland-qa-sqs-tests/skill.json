@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-sqs-tests",
+  "name": "sqs-tests",
+  "description": "Use whenever code that sends or receives AWS SQS messages needs tests: Standard vs FIFO semantics, visibility timeouts, dead-letter queues for poison messages and retention, using LocalStack, aws-sdk-client-mock for TypeScript or moto for Python.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/sqs-tests/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-async-jobs/skills/sqs-tests/SKILL.md",
+    "path": "plugins/qa-async-jobs/skills/sqs-tests/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:31.315Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

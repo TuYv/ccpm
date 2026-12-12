@@ -1,7 +1,7 @@
 {
   "id": "coleam00-archon-archon-cli",
   "name": "archon-cli",
-  "description": "| Drive Archon through its CLI: run AI workflows on a repo, watch and answer the runs that need a decision, drive the SDLC pack's queues (intake, build queue, merge queue, discoveries), set up, update or configure Archon, and author and validate workflows. Use when the user says \"use archon\", \"run archon\", \"archon workflow\", \"fix issue #N with archon\", \"have archon review this PR\", \"what's running / check run <id>\", \"approve/reject/answer/cancel/resume that run\", \"run the build queue\", \"drain di",
+  "description": "| Drive Archon through its CLI: run AI workflows on a repo, watch and answer the runs that need a decision, drive the SDLC pack's queues (intake, build queue, merge queue, discoveries), set up, update or configure Archon, and author and validate workflows. Use when the user says \"use archon\", \"run archon\", \"archon workflow\", \"fix issue #N with archon\", \"have archon review this PR\", \"what's running / check run <id>\", \"answer/cancel/resume that run\", \"run the build queue\", \"drain discoveries\", \"se",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/coleam00/Archon/blob/dev/.claude/skills/archon-cli/SKILL.md",
     "path": ".claude/skills/archon-cli/SKILL.md",
     "branch": "dev",
-    "discovered_at": "2026-12-11T10:34:14.062Z",
-    "stars": 24098,
+    "discovered_at": "2026-12-12T03:45:59.713Z",
+    "stars": 24100,
     "language": "TypeScript",
-    "pushed_at": "2026-12-11T10:33:51Z",
+    "pushed_at": "2026-12-11T19:28:10Z",
     "license": "MIT"
   }
 }

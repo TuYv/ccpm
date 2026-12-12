@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-aria-authoring-patterns",
+  "name": "aria-authoring-patterns",
+  "description": "Use when building or reviewing a custom interactive widget with no native HTML equivalent (combobox, dialog, menu, tabs, tree and more). Gives the W3C ARIA Authoring Practices pattern: required roles and states, keyboard interaction and common violations.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/aria-authoring-patterns/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-accessibility/skills/aria-authoring-patterns/SKILL.md",
+    "path": "plugins/qa-accessibility/skills/aria-authoring-patterns/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:27.348Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

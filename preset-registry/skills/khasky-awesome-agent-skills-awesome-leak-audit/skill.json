@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-leak-audit",
+  "name": "awesome-leak-audit",
+  "description": "Audits a public client (extension, app, SPA, CLI, SDK) for what it reveals about the private backend (limits, anti-abuse, backdoors, infra) and client hardening. Use before open-sourcing or a store submission.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-leak-audit/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-leak-audit/SKILL.md",
+    "path": "skills/awesome-leak-audit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:43.772Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

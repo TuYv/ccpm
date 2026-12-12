@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-gdpr-test-patterns",
+  "name": "gdpr-test-patterns",
+  "description": "Use when a product processing EU or California personal data needs GDPR or CCPA/CPRA readiness tests: data subject access, erasure, portability and objection, consent and withdrawal, data residency, 72-hour breach notice, data minimization, and CCPA rights including Global Privacy Control.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/gdpr-test-patterns/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-compliance/skills/gdpr-test-patterns/SKILL.md",
+    "path": "plugins/qa-compliance/skills/gdpr-test-patterns/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:37.501Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

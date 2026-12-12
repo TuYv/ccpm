@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-ship",
+  "name": "ship",
+  "description": "Ship a reviewed change.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/ship/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/static-batch8-fixture/.claude/skills/ship/SKILL.md",
+    "path": "testdata/corpus/static-batch8-fixture/.claude/skills/ship/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:24.759Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

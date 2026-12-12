@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-ai-test-generator",
+  "name": "ai-test-generator",
+  "description": "Use for any question or task about generating tests with an LLM from acceptance criteria, user stories or requirements, including whether it works and why generated tests assert the wrong thing. Scores confidence per test case (self-assessment plus assertion, naming and completeness checks), batches uncertain cases for human review and emits tests in the team's existing framework.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/ai-test-generator/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-ai-assisted/skills/ai-test-generator/SKILL.md",
+    "path": "plugins/qa-ai-assisted/skills/ai-test-generator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:28.591Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-reqnroll-testing",
+  "name": "reqnroll-testing",
+  "description": "Use for any question or task about BDD in .NET or C#: starting with Gherkin feature files, moving off SpecFlow (end-of-life 2024-12-31), or writing [Given/When/Then] C# step bindings. Configures Reqnroll with hooks, async steps, tags and dotnet test runs, and has a SpecFlow migration path.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/reqnroll-testing/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-bdd/skills/reqnroll-testing/SKILL.md",
+    "path": "plugins/qa-bdd/skills/reqnroll-testing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:33.442Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

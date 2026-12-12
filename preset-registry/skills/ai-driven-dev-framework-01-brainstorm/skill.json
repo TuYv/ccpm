@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-01-brainstorm",
+  "name": "aidd-refine:01:brainstorm",
+  "description": "Interactive brainstorming session to clarify and refine requests through iterative questioning. Use when user mentions unclear requirements, vague ideas, or needs clarification on features. Do NOT use for clear technical specs, implementation details, or when requirements are already well-defined.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/01-brainstorm/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-refine/skills/01-brainstorm/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-refine/skills/01-brainstorm/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:10.526Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

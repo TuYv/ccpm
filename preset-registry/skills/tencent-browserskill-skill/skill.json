@@ -1,7 +1,7 @@
 {
   "id": "tencent-browserskill-skill",
   "name": "browser-skill",
-  "description": "Automate Chromium via bsk CLI or MCP.",
+  "description": "Automate Chromium or Firefox via bsk CLI or MCP.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Tencent/BrowserSkill/blob/main/crates/bsk-cli/skill/SKILL.md",
     "path": "crates/bsk-cli/skill/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-11T11:13:28.371Z",
-    "stars": 11050,
+    "discovered_at": "2026-12-12T03:49:41.332Z",
+    "stars": 11053,
     "language": "TypeScript",
-    "pushed_at": "2026-12-10T09:09:24Z",
+    "pushed_at": "2026-12-11T12:38:55Z",
     "license": "MIT"
   }
 }

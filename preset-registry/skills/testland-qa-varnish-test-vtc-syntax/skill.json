@@ -1,0 +1,25 @@
+{
+  "id": "testland-qa-varnish-test-vtc-syntax",
+  "name": "varnish-test-vtc-syntax",
+  "description": "Use when a Varnish caching layer or VCL change needs tests: varnishtest VTC files with server, client and varnish blocks, grace and saint modes, PURGE handlers with ACLs, and surrogate-key invalidation with the xkey vmod.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "testland",
+  "install_path": ".claude/skills/varnish-test-vtc-syntax/SKILL.md",
+  "source": {
+    "repo": "testland/qa",
+    "url": "https://github.com/testland/qa/blob/main/plugins/qa-cache-testing/skills/varnish-test-vtc-syntax/SKILL.md",
+    "path": "plugins/qa-cache-testing/skills/varnish-test-vtc-syntax/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:34.971Z",
+    "stars": 71,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T15:55:41Z",
+    "license": "MIT"
+  }
+}

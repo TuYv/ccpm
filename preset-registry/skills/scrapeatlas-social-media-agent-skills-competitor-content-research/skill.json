@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-competitor-content-research",
+  "name": "competitor-content-research",
+  "description": "Compare the public content of a set of accounts with ScrapeAtlas: retrieve one page of posts or videos per account, rank the top posts by views, likes and comments, and identify recurring formats, topics and hooks. Use when the user asks for competitor research, content benchmarking, top-performing posts for several creators or brands, or what is working for specific accounts on TikTok, Instagram, YouTube, X, Threads, LinkedIn, Facebook or Bluesky.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/competitor-content-research/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/competitor-content-research/SKILL.md",
+    "path": "skills/competitor-content-research/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:39.560Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

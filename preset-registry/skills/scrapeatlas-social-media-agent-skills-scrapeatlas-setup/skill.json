@@ -1,0 +1,25 @@
+{
+  "id": "scrapeatlas-social-media-agent-skills-scrapeatlas-setup",
+  "name": "scrapeatlas-setup",
+  "description": "Install and authenticate the ScrapeAtlas CLI (@scrapeatlas/cli) for an agent that runs commands in its own environment, such as Hermes, OpenClaw, NanoClaw, Paperclip or a Grok bot, or any server, container or CI job. Use when ScrapeAtlas MCP tools are not available and the agent needs to call ScrapeAtlas from a shell, or when the user asks to set up, connect or verify ScrapeAtlas.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ScrapeAtlas",
+  "install_path": ".claude/skills/scrapeatlas-setup/SKILL.md",
+  "source": {
+    "repo": "ScrapeAtlas/social-media-agent-skills",
+    "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/scrapeatlas-setup/SKILL.md",
+    "path": "skills/scrapeatlas-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:24:40.872Z",
+    "stars": 102,
+    "language": "Python",
+    "pushed_at": "2026-12-05T09:15:57Z",
+    "license": "MIT"
+  }
+}

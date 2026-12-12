@@ -1,0 +1,25 @@
+{
+  "id": "samvallad33-vestige-vestige-causal-debug",
+  "name": "vestige-causal-debug",
+  "description": "Trace test failures and regressions backward to exact git commits with Vestige causal_walk and inspect Chesterton Fence guards before modifying protected code.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "samvallad33",
+  "install_path": ".claude/skills/vestige-causal-debug/SKILL.md",
+  "source": {
+    "repo": "samvallad33/vestige",
+    "url": "https://github.com/samvallad33/vestige/blob/main/skills/vestige-causal-debug/SKILL.md",
+    "path": "skills/vestige-causal-debug/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:54.781Z",
+    "stars": 666,
+    "language": "Rust",
+    "pushed_at": "2026-12-12T04:22:43Z",
+    "license": "AGPL-3.0"
+  }
+}

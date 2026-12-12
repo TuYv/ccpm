@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-vendor-agreement-review",
+  "name": "vendor-agreement-review",
+  "description": "> Reference: review of an inbound vendor agreement against the team playbook in `~/.claude/plugins/config/claude-for-legal/commercial-legal/CLAUDE.md`. Flags deviations, assesses risk, generates specific redline language, and routes to the right approver. Loaded by /commercial-legal:review when a vendor MSA, services agreement, or similar is detected.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/vendor-agreement-review/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/commercial-legal-anthropic/skills/vendor-agreement-review/SKILL.md",
+    "path": "plugins/commercial-legal-anthropic/skills/vendor-agreement-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:15.541Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

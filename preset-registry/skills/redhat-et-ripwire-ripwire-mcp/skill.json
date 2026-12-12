@@ -1,0 +1,25 @@
+{
+  "id": "redhat-et-ripwire-ripwire-mcp",
+  "name": "ripwire-mcp",
+  "description": "> Wire ripwire into an agent as an MCP server (`ripwire wrap AGENT`). Also tool HEALTH: an expected symbol missing from the ranked output, the index stale after a rebase, 'is my ripwire setup broken?'",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "redhat-et",
+  "install_path": ".claude/skills/ripwire-mcp/SKILL.md",
+  "source": {
+    "repo": "redhat-et/ripwire",
+    "url": "https://github.com/redhat-et/ripwire/blob/main/skills/ripwire-mcp/SKILL.md",
+    "path": "skills/ripwire-mcp/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:26:58.094Z",
+    "stars": 2606,
+    "language": "C++",
+    "pushed_at": "2026-12-11T22:34:46Z",
+    "license": "Apache-2.0"
+  }
+}

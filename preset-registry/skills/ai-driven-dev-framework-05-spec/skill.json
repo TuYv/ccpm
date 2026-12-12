@@ -1,0 +1,25 @@
+{
+  "id": "ai-driven-dev-framework-05-spec",
+  "name": "aidd-pm:05:spec",
+  "description": "Generates and refines a project spec from a free-form human request. The spec is the immutable target a planner consumes. Use when starting a new run, when an existing spec needs refinement after review, or when a human wants to draft a spec collaboratively.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ai-driven-dev",
+  "install_path": ".claude/skills/05-spec/SKILL.md",
+  "source": {
+    "repo": "ai-driven-dev/framework",
+    "url": "https://github.com/ai-driven-dev/framework/blob/main/cli/tests/fixtures/framework-real/plugins/aidd-pm/skills/05-spec/SKILL.md",
+    "path": "cli/tests/fixtures/framework-real/plugins/aidd-pm/skills/05-spec/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:10.348Z",
+    "stars": 607,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-11T21:14:34Z",
+    "license": "MIT"
+  }
+}

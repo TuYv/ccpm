@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-review-proposals",
+  "name": "review-proposals",
+  "description": "> Review and approve (or reject) pending playbook update proposals from the playbook-monitor agent and apply approved changes to the practice profile. Use when the playbook-monitor agent has surfaced proposals, when the user says \"review playbook proposals\", \"what playbook updates are pending\", or wants to step through deviation-driven playbook changes.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/review-proposals/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/commercial-legal-anthropic/skills/review-proposals/SKILL.md",
+    "path": "plugins/commercial-legal-anthropic/skills/review-proposals/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:28:14.684Z",
+    "stars": 1014,
+    "language": "Python",
+    "pushed_at": "2026-12-11T22:16:16Z",
+    "license": null
+  }
+}

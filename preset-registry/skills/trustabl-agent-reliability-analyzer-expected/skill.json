@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-expected",
+  "name": "trustabl-pre-coding",
+  "description": ">- Pre-coding reliability constraints, used for writing and reviewing agent definitions with: claude_sdk, openai_sdk",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/expected/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/forge/tracing_typescript/expected/SKILL.md",
+    "path": "testdata/forge/tracing_typescript/expected/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:26.314Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-12T00:45:51Z",
+    "license": "Apache-2.0"
+  }
+}

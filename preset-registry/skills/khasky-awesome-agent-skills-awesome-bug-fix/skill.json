@@ -1,0 +1,25 @@
+{
+  "id": "khasky-awesome-agent-skills-awesome-bug-fix",
+  "name": "awesome-bug-fix",
+  "description": "Fixes a bug through a runnable reproduction and its root cause. Use for errors, crashes, failing tests or builds, flaky behavior, or repeated failed fixes.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "khasky",
+  "install_path": ".claude/skills/awesome-bug-fix/SKILL.md",
+  "source": {
+    "repo": "khasky/awesome-agent-skills",
+    "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-bug-fix/SKILL.md",
+    "path": "skills/awesome-bug-fix/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T04:27:38.888Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-07T07:00:15Z",
+    "license": "MIT"
+  }
+}

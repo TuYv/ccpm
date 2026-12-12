@@ -1,0 +1,25 @@
+{
+  "id": "el4cteo-blender-skills-blender-interchange-qa",
+  "name": "blender-interchange-qa",
+  "description": "Re-import a delivered GLB, FBX, USDZ or other mesh export in a clean Blender process. Compare dimensions, triangles, UVs, materials, skin, morph targets and animated vertex positions with the source or a specification. Diagnose round-trip losses or broken deformation.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "EL4CTEO",
+  "install_path": ".claude/skills/blender-interchange-qa/SKILL.md",
+  "source": {
+    "repo": "EL4CTEO/blender-skills",
+    "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-interchange-qa/SKILL.md",
+    "path": "skills/blender-interchange-qa/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T03:52:41.746Z",
+    "stars": 5710,
+    "language": "Python",
+    "pushed_at": "2026-12-11T23:59:56Z",
+    "license": "MIT"
+  }
+}
