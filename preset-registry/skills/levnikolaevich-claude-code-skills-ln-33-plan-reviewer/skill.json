@@ -1,8 +1,8 @@
 {
   "id": "levnikolaevich-claude-code-skills-ln-33-plan-reviewer",
   "name": "ln-33-plan-reviewer",
-  "description": "Reviews a concrete implementation plan for missing decisions, feasibility and risk before execution; read-only.",
-  "category": "设计创意",
+  "description": "Reviews a proposed implementation plan for missing decisions, infeasible steps and untested risks. Read-only, before coding.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/levnikolaevich/claude-code-skills/blob/master/plugins/delivery-planning-suite/skills/ln-33-plan-reviewer/SKILL.md",
     "path": "plugins/delivery-planning-suite/skills/ln-33-plan-reviewer/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-12T03:54:32.173Z",
-    "stars": 600,
+    "discovered_at": "2026-12-12T20:07:35.738Z",
+    "stars": 601,
     "language": "Shell",
-    "pushed_at": "2026-11-11T07:54:52Z",
+    "pushed_at": "2026-12-12T12:50:18Z",
     "license": "MIT"
-  },
-  "summary_zh": "只读审查实施计划，提前发现遗漏决策、可行性问题与潜在风险，适合执行前评估方案。"
+  }
 }

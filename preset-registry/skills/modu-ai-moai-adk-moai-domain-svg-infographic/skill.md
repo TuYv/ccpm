@@ -23,7 +23,7 @@ metadata:
   updated: "2026-07-24"
   modularized: "true"
   tags: "svg, infographic, diagram, architecture, flow, png, chromium, cjk, layout"
-  related-skills: "moai-domain-html-report"
+  related-skills: "moai-domain-design-dna"
 
 # MoAI Extension: Progressive Disclosure
 progressive_disclosure:
@@ -232,9 +232,9 @@ and the two-direction fixture check are in `references/authoring.md` section 8.
 ## Linting the source
 
 ```bash
-node .claude/skills/moai-domain-svg-infographic/scripts/check-svg.mjs diagram.svg          # human-readable diagnostics
-node .claude/skills/moai-domain-svg-infographic/scripts/check-svg.mjs diagram.svg --json   # machine-readable
-node .claude/skills/moai-domain-svg-infographic/scripts/check-svg.mjs diagram.svg --strict # warnings also fail
+node ~/.claude/skills/moai-domain-svg-infographic/scripts/check-svg.mjs diagram.svg          # human-readable diagnostics
+node ~/.claude/skills/moai-domain-svg-infographic/scripts/check-svg.mjs diagram.svg --json   # machine-readable
+node ~/.claude/skills/moai-domain-svg-infographic/scripts/check-svg.mjs diagram.svg --strict # warnings also fail
 ```
 
 Every diagnostic carries `file:line:column`, a stable code, and a message. The
@@ -266,8 +266,8 @@ report it as a manual check — never as a lint result.
 ## Rendering and verifying the PNG
 
 ```bash
-node .claude/skills/moai-domain-svg-infographic/scripts/render.mjs diagram.svg --out diagram.png            # 2x default
-node .claude/skills/moai-domain-svg-infographic/scripts/render.mjs diagram.svg --out diagram.png --scale 3
+node ~/.claude/skills/moai-domain-svg-infographic/scripts/render.mjs diagram.svg --out diagram.png            # 2x default
+node ~/.claude/skills/moai-domain-svg-infographic/scripts/render.mjs diagram.svg --out diagram.png --scale 3
 ```
 
 The renderer resolves a Chromium-family executable from `CHROME_PATH`, then from
@@ -315,8 +315,8 @@ HTML output variants which this one forbids.
 
 ## Relationship to the report renderer
 
-`moai-domain-html-report` renders a markdown report into one self-contained HTML
-file and may embed mermaid inside it. That skill owns reports; this one owns
+The moai skill's `references/report/report.md` renders a markdown report into one self-contained HTML
+file and may embed mermaid inside it. That reference owns reports; this one owns
 standalone diagram images. They compose — a report may link or embed a PNG this
 skill produced — and neither replaces the other.
 

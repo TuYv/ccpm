@@ -1,0 +1,25 @@
+{
+  "id": "modu-ai-moai-adk-with-license",
+  "name": "reviewed-skill",
+  "description": "A fixture skill with license evidence for the 03-B tests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "modu-ai",
+  "install_path": ".claude/skills/with-license/SKILL.md",
+  "source": {
+    "repo": "modu-ai/moai-adk",
+    "url": "https://github.com/modu-ai/moai-adk/blob/main/tests/fixtures/skills/with-license/SKILL.md",
+    "path": "tests/fixtures/skills/with-license/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T20:07:13.323Z",
+    "stars": 1270,
+    "language": "Rust",
+    "pushed_at": "2026-12-12T19:56:41Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: revision-continuity
-description: This skill should be used when the user asks to "revise a chapter", "continuity check", "find inconsistencies", "audit character state", "check timeline consistency", "developmental edit", "structural revision", "reverse outline", "cut a subplot", "revision passes", "what pass next", "pacing check" as a revision pass, "clue check", "cut to a word count", or "length pass", or to prepare existing story material for the next revision pass. NOT for planning book structure (use plot-structure), scene-level craft (use scene-craft), voice consistency (use voice-style), or reconciling a chapter drafted by discovery (use discovery-drafting).
+description: This skill should be used when the user asks to "revise a chapter", "continuity check", "check my latest changes", "check the prose against the story bible", "find inconsistencies", "audit character state", "check timeline consistency", "developmental edit", "structural revision", "reverse outline", "cut a subplot", "revision passes", "what pass next", "pacing check" as a revision pass, "clue check", "cut to a word count", or "length pass", or to prepare existing story material for the next revision pass. NOT for planning book structure (use plot-structure), scene-level craft (use scene-craft), voice consistency (use voice-style), or reconciling a chapter drafted by discovery (use discovery-drafting).
 ---
 
 # Revision Continuity
@@ -12,6 +12,8 @@ Revise existing Story Skills projects without losing continuity. Use this skill 
 ## Prerequisites
 
 A story project must already exist. Verify by checking for `story.md` in the project root, then run or inspect `story report .` when CLI access is available. Read `story.md` `language` (a missing field means `en`) and write every revision in that language; when a `story prose` or `story voices` check is reported as skipped for the language, do that check by reading.
+
+For “check my latest changes” or a prose continuity report, go directly to [the manuscript review](references/prose-continuity.md). Skip the pass selection and edit plan. Default to a read-only report.
 
 ## Named Revision Passes
 
@@ -26,6 +28,8 @@ story passes . --start pacing    # mark a pass in-progress
 story passes . --done pacing     # mark it done
 story next .                     # with story status revising, recommends the next unfinished pass
 ```
+
+For a chapter review, use `story passes . --chapter <id> --start line` and mark that chapter with `--done line` after review. Recheck any pass that shows `stale` after a title or prose edit. Use `story compare . --snapshot <name> --diff` to inspect paragraph changes against a saved draft.
 
 The default ladder is `structure`, `character`, `theme`, `continuity`,
 `pacing`, `line`, `copyedit`, `proof`. Each entry is `{pass, status}` with
@@ -103,6 +107,8 @@ story check .
 story doctor .
 ```
 
+After a prose revision, run [the manuscript review](references/prose-continuity.md) on the revised chapters and affected passages before reporting completion.
+
 For structural or reveal passes, also run `story pacing .` and `story clues .`; after dialogue changes, `story voices .`. When working through named passes, finish with `story passes . --done <pass>`.
 
 If `story.md` links other books through `follows` or `precedes`, also run `story series .` so the revision does not break canon shared with sequels or prequels. See the `series-continuity` skill.
@@ -156,7 +162,7 @@ story check .
 
 ## Continuity Audit Checklist
 
-Run `story continuity .` first to collect the deterministic findings, then check for what the CLI cannot judge:
+Follow [the manuscript review](references/prose-continuity.md) for the requested scope. Include these checks:
 
 - Character knowledge: no one acts on information they have not learned
 - Character state: injuries, emotions, alliances, location, and status carry forward
@@ -176,6 +182,7 @@ When the user asks for an audit rather than direct edits, return findings ordere
 
 ## Reference Files
 
+- **`references/prose-continuity.md`** covers manuscript evidence and review records.
 - **`references/pass-checklists.md`** - One checklist per revision pass (run, read, check, update), mapped to the named passes that `story passes` tracks
 
 ## Shared Conventions

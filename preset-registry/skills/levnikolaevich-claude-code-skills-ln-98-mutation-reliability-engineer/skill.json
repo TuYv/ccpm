@@ -1,7 +1,7 @@
 {
   "id": "levnikolaevich-claude-code-skills-ln-98-mutation-reliability-engineer",
   "name": "ln-98-mutation-reliability-engineer",
-  "description": "Implements transactions, idempotency and interrupted-operation recovery; not schema migration or a mandatory background-job platform.",
+  "description": "Implements atomic writes, idempotency and recovery after interrupted operations. Excludes schema migration and general job infrastructure.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/levnikolaevich/claude-code-skills/blob/master/plugins/engineering-foundation-suite/skills/ln-98-mutation-reliability-engineer/SKILL.md",
     "path": "plugins/engineering-foundation-suite/skills/ln-98-mutation-reliability-engineer/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-12T03:54:34.145Z",
-    "stars": 600,
+    "discovered_at": "2026-12-12T20:07:37.560Z",
+    "stars": 601,
     "language": "Shell",
-    "pushed_at": "2026-11-11T07:54:52Z",
+    "pushed_at": "2026-12-12T12:50:18Z",
     "license": "MIT"
   }
 }

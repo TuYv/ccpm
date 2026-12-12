@@ -193,7 +193,8 @@ beyond it (running commands, sending things, opening links).
   ArtifactData's `file_path` or `out_file`) answers `not_granted`. Use a path inside the workspace instead.
 - To share it, `Artifact {action: "open", url, panel: "share"}` opens its Share panel for the person; to export
   (PDF, PPTX, PNG, …), `panel: "export"`. Only the person changes how an artifact is shared; never make share links
-  yourself.
+  yourself. A live address grants no access by itself. Keep any invitation returned by
+  `share --status` private. The person chooses which role to send in Share.
 - Publishing to a site, publishing a dashboard's data and connecting a site are the person's decisions too: do not run
   `open-artifacts publish`, `unpublish`, `remote`, `site` or `share --site` commands (the newer spellings of the same
   steps), change the `sharing` settings, or call the daemon for them; ask the person, who does it from the Share panel
@@ -230,7 +231,8 @@ beyond it (running commands, sending things, opening links).
 - **An artifact no session owns** (the person made it on the home page, or opened its folder) belongs to the first
   session that writes it through the tools (files, rows, a type action that writes): that result's `notes` say it is
   yours now, and its comments come to you from then on. What was sent from its page meanwhile comes along, starting
-  with a line that says why you have it. When that line says the person made it or picked you for it, call
+  with a line that says why you have it. For an empty artifact, the instructions for taking over follow the
+  person's brief. The Ask history shows just the brief. When that first line says the person made it or picked you for it, call
   `Artifact {action: "adopt", url}` first for its type's instructions, unless you just did. One started blank may
   already hold the person's own writing: read it before you change it, and revise rather than replace. When adopt
   answers that there is no such artifact, the message came from an Open Artifacts app on another home: do not adopt its

@@ -1,7 +1,7 @@
 {
   "id": "levnikolaevich-claude-code-skills-ln-52-delivery-reviewer",
   "name": "ln-52-delivery-reviewer",
-  "description": "Reviews a completed change for acceptance, regressions and release risk; read-only, not a whole-codebase audit.",
+  "description": "Reviews a completed change or diff for unmet requirements, regressions and release risk. Read-only, scoped to the change.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/levnikolaevich/claude-code-skills/blob/master/plugins/quality-assurance-suite/skills/ln-52-delivery-reviewer/SKILL.md",
     "path": "plugins/quality-assurance-suite/skills/ln-52-delivery-reviewer/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-12T03:54:36.432Z",
-    "stars": 600,
+    "discovered_at": "2026-12-12T20:07:39.753Z",
+    "stars": 601,
     "language": "Shell",
-    "pushed_at": "2026-11-11T07:54:52Z",
+    "pushed_at": "2026-12-12T12:50:18Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于审查已完成的代码变更，识别验收问题、回归风险和发布隐患，适合在合并或上线前做针对性检查。"
+  }
 }

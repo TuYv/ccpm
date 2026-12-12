@@ -1,7 +1,7 @@
 {
   "id": "omnigent-ai-omnigent-deep-research",
   "name": "deep-research",
-  "description": "Research checklist and source-quality guidance for the archer e2e fixture.",
+  "description": "Procedure for answering a question with a thorough, cross-checked, cited web-research report using the Keenable search + fetch tools.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/deep-research/SKILL.md",
   "source": {
     "repo": "omnigent-ai/omnigent",
-    "url": "https://github.com/omnigent-ai/omnigent/blob/main/tests/resources/examples/archer/skills/deep-research/SKILL.md",
-    "path": "tests/resources/examples/archer/skills/deep-research/SKILL.md",
+    "url": "https://github.com/omnigent-ai/omnigent/blob/main/examples/deep-research/skills/deep-research/SKILL.md",
+    "path": "examples/deep-research/skills/deep-research/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-12T03:46:30.745Z",
-    "stars": 11758,
+    "discovered_at": "2026-12-12T19:59:54.689Z",
+    "stars": 11765,
     "language": "Python",
-    "pushed_at": "2026-12-12T03:39:49Z",
+    "pushed_at": "2026-12-12T19:48:49Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "一份面向 Archer 端到端测试夹具的研究清单与信源质量指南，适合规范调研流程并筛选可靠资料。"
+  }
 }

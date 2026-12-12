@@ -1,7 +1,7 @@
 {
   "id": "jimliu-baoyu-design-docs",
   "name": "docs",
-  "description": ">- Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures) whose characters carry ids, with chips for dates, @-mentions, links to tabs and dropdowns. This skill's script creates the doc (from markdown or a skeleton), imports a Markdown, Word (.docx) or PDF file as a new doc or a new tab, reads it, edits it in place b",
+  "description": ">- Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips for dates, @-mentions, links to tabs and dropdowns. This skill's script creates the doc (from markdown or a skeleton), imports a Markdown, Word (.docx) or PDF file as a new doc or a new tab, reads it",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/JimLiu/baoyu-design/blob/main/artifact-types/docs/SKILL.md",
     "path": "artifact-types/docs/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-10T05:14:40.888Z",
-    "stars": 1511,
+    "discovered_at": "2026-12-12T20:34:35.909Z",
+    "stars": 1523,
     "language": "TypeScript",
-    "pushed_at": "2026-12-10T05:06:20Z",
+    "pushed_at": "2026-12-12T19:26:03Z",
     "license": "Apache-2.0"
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "modu-ai-moai-adk-moai",
   "name": "moai",
-  "description": "> MoAI unified orchestrator for autonomous development. Routes natural language or subcommands (plan, run, sync, project, fix, loop, mx, feedback, review, clean, codemaps, gate, e2e, harness, goal, todo) to specialized agents.",
-  "category": "测试调试",
+  "description": "Sets up and updates a project, then plans requirements, implements, verifies, audits, and syncs docs and work cards through one shared workflow. Also takes every request for an artifact or an html report (아티팩트, html 보고서, HTML report) and renders it through one report reference.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/moai/SKILL.md",
   "source": {
     "repo": "modu-ai/moai-adk",
-    "url": "https://github.com/modu-ai/moai-adk/blob/main/.claude/skills/moai/SKILL.md",
-    "path": ".claude/skills/moai/SKILL.md",
+    "url": "https://github.com/modu-ai/moai-adk/blob/main/skills/moai/SKILL.md",
+    "path": "skills/moai/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-10-05T10:03:21.568Z",
-    "stars": 1229,
-    "language": "Go",
-    "pushed_at": "2026-10-05T09:25:42Z",
+    "discovered_at": "2026-12-12T20:07:09.621Z",
+    "stars": 1270,
+    "language": "Rust",
+    "pushed_at": "2026-12-12T19:56:41Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "一款面向自主开发的统一编排工具，可将自然语言指令分派给专业智能体，适合自动规划、执行、修复和评审开发任务。"
+  }
 }

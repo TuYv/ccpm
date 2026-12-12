@@ -1,0 +1,25 @@
+{
+  "id": "lawve-ai-awesome-legal-skills-legal-web-research",
+  "name": "legal-web-research",
+  "description": "Read-only web research on login-protected legal sources using the Claude Desktop browser. Handles manual login hand-off, privacy-mode gating, allow-list checks, source recording, and bcc-output delivery. Trigger when: the user asks to search/read/collect information from a specific website, especially doctrine databases or paid legal services. Do NOT trigger for: public legal data available through working BetterCallClaude MCP servers, citation formatting only, or general web search without a na",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lawve-ai",
+  "install_path": ".claude/skills/legal-web-research/SKILL.md",
+  "source": {
+    "repo": "lawve-ai/awesome-legal-skills",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/bettercallclaude-federico-cesconi/skills/legal-web-research/SKILL.md",
+    "path": "plugins/bettercallclaude-federico-cesconi/skills/legal-web-research/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-12T20:42:31.148Z",
+    "stars": 1016,
+    "language": "Python",
+    "pushed_at": "2026-12-12T18:38:10Z",
+    "license": null
+  }
+}
