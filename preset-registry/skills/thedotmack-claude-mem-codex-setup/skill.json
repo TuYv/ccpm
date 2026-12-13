@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-codex-setup",
+  "name": "codex-setup",
+  "description": "Verify Claude-Mem in Codex Desktop after installation or when the user asks whether this Codex checkout captures and recalls memory. Run a synthetic capture check and guide a separate fresh-chat recall check.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/codex-setup/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/codex-setup/SKILL.md",
+    "path": "plugin/skills/codex-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-13T08:53:00.313Z",
+    "stars": 122739,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-13T08:31:30Z",
+    "license": "Apache-2.0"
+  }
+}

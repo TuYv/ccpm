@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-breakout-breadth-analyzer",
+  "name": "breakout-breadth-analyzer",
+  "description": "Measure how often recent US-stock 63-session high-update breakouts kept a gain five sessions later (the breakout success rate, series s5_20), pooled over a 20-session window and compared with the previous 20 sessions. Use when the user asks \"how often have breakouts followed through lately\", \"is the market friendly to buying new highs\", \"ブレイクアウト成功率\", \"高値更新の成功率\", \"今朝は何件中何件が成功\", \"2022年6月15日の寄り前に分かっていた成功率\", or wants a market-wide breakout regime reading before sizing new VCP, RS, CAN SLIM or simila",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/breakout-breadth-analyzer/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/analysis/skills/breakout-breadth-analyzer/SKILL.md",
+    "path": "plugins/analysis/skills/breakout-breadth-analyzer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-13T08:57:55.822Z",
+    "stars": 10799,
+    "language": "Python",
+    "pushed_at": "2026-12-13T08:48:10Z",
+    "license": "MIT"
+  }
+}

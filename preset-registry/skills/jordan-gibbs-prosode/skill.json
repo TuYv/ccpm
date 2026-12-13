@@ -1,0 +1,25 @@
+{
+  "id": "jordan-gibbs-prosode",
+  "name": "prosode",
+  "description": "Give your coding agent a private fine-tuned voice LoRA (pure pre-RLHF Qwen3.5-9B-Base + NLI semantic fact reranking) so messages to PMs, teammates, clients, and prospects read like you wrote them while preserving 100% of your technical facts, URLs, and numbers. Supports 1-command hosted MCP (https://prosode.dev/v1/mcp) or full local GPU self-hosting.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jordan-gibbs",
+  "install_path": ".claude/skills/./SKILL.md",
+  "source": {
+    "repo": "jordan-gibbs/prosode",
+    "url": "https://github.com/jordan-gibbs/prosode/blob/main/SKILL.md",
+    "path": "SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-13T09:37:00.860Z",
+    "stars": 74,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-12T21:29:44Z",
+    "license": "MIT"
+  }
+}

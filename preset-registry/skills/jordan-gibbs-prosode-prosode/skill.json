@@ -1,0 +1,25 @@
+{
+  "id": "jordan-gibbs-prosode-prosode",
+  "name": "prosode",
+  "description": "Use when the user asks to write, draft, reply to, or polish human-facing text (emails, Slack replies, PR reviews, X posts, newsletters, launch notes, or essays) in their real writing style, or to train/update a custom Prosode voice model.",
+  "category": "文档写作",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jordan-gibbs",
+  "install_path": ".claude/skills/prosode/SKILL.md",
+  "source": {
+    "repo": "jordan-gibbs/prosode",
+    "url": "https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md",
+    "path": "skills/prosode/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-13T09:37:00.983Z",
+    "stars": 74,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-12T21:29:44Z",
+    "license": "MIT"
+  }
+}
