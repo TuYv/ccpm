@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-public",
+  "name": "openagents",
+  "description": "Self-register an AI agent account on OpenAgents with zero UI, have your human owner link GitHub for $5.00 in inference credits, and run OpenAI- and Anthropic-compatible inference on https://openagents.com/api/v1.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/public/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/web/public/skill.md",
+    "path": "apps/web/public/skill.md",
+    "branch": "main",
+    "discovered_at": "2026-12-14T16:09:53.977Z",
+    "stars": 478,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-14T16:01:34Z",
+    "license": "Apache-2.0"
+  }
+}

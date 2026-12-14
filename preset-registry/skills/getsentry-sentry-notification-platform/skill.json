@@ -1,7 +1,7 @@
 {
   "id": "getsentry-sentry-notification-platform",
   "name": "notification-platform",
-  "description": "Guide for adding notifications, custom renderers, or new providers to Sentry's NotificationPlatform. Use when asked to \"add notification\", \"new notification\", \"notification platform\", \"send notification\", \"notification template\", \"notification renderer\", \"notification provider\", \"NotificationPlatform\", \"notify user\", \"send email notification\", \"send slack notification\".",
+  "description": "Guide for adding notifications, custom renderers, or new providers to Sentry's NotificationPlatform. Use when asked to \"add notification\", \"new notification\", \"notification platform\", \"send notification\", \"notification template\", \"notification renderer\", \"notification provider\", \"NotificationPlatform\", \"notify user\", \"send email notification\", \"send slack notification\", \"send a test notification\", \"preview a notification\", \"render a notification\", \"sentry notifications CLI\".",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/getsentry/sentry/blob/master/.agents/skills/notification-platform/SKILL.md",
     "path": ".agents/skills/notification-platform/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-14T01:14:14.536Z",
-    "stars": 45990,
+    "discovered_at": "2026-12-14T16:06:52.796Z",
+    "stars": 45995,
     "language": "Python",
-    "pushed_at": "2026-12-13T22:39:05Z",
+    "pushed_at": "2026-12-14T16:04:46Z",
     "license": null
-  },
-  "summary_zh": "这是Sentry通知平台的扩展指南，帮你解决如何为Sentry添加新通知、自定义渲染模板或接入新渠道（如邮件和Slack）的问题，适合需要扩展通知功能的开发者。"
+  }
 }

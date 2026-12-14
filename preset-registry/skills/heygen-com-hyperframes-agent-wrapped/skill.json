@@ -1,0 +1,25 @@
+{
+  "id": "heygen-com-hyperframes-agent-wrapped",
+  "name": "agent-wrapped",
+  "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. Excludes Spotify listening history.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "heygen-com",
+  "install_path": ".claude/skills/agent-wrapped/SKILL.md",
+  "source": {
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes/blob/main/skills/community/agent-wrapped/SKILL.md",
+    "path": "skills/community/agent-wrapped/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-14T16:02:39.825Z",
+    "stars": 103319,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-14T15:59:33Z",
+    "license": "Apache-2.0"
+  }
+}

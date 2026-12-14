@@ -4,20 +4,20 @@ description: "Multi-AI requirements scoping using available external providers (
 disable-model-invocation: true
 ---
 
-> **Host: Codex CLI** — This skill was designed for Claude Code and adapted for Codex.
-> Invoke installed skills by their `$skill-name`. Known Octopus commands are mapped below. A remaining `/octo:*` reference is a Claude Code command; do not execute it in Codex or invent an equivalent.
-> Before the first helper call, derive the absolute plugin root from this loaded skill's path by finding its ancestor containing `.codex-plugin/plugin.json`. Verify that root, bind `OCTO_ROOT`, `CODEX_PLUGIN_ROOT`, and `CLAUDE_PLUGIN_ROOT` to the same root, and export all three in each fresh shell before launching child processes. Use the verified absolute helper path when needed. Do not infer the root from the user's project or assume exports survive tool calls. Stop and report a missing installation if the root cannot be verified.
-> Use the active Codex shell and subagent tools. Do not claim a provider, model, or host subagent is available until the current session exposes it.
-> Claude-native tool calls in examples are prompt templates to adapt, not Codex call signatures. If a mandatory verification agent or tool is unavailable or unauthorized, report that verification did not run and stop the affected completion step. Never claim a skipped check passed.
+> **Host: Portable Agent Skill:** This skill is adapted from Claude Octopus for host-neutral Agent Skills runtimes.
+> Before the first helper call or any read of an `${OCTO_ROOT}` path, resolve the absolute Octopus root by checking these candidates in order and selecting the first directory whose `scripts/orchestrate.sh` is a regular executable file, whose `.claude-plugin/plugin.json` declares `"name": "octo"`, and that also contains every helper script, required library, template, phase or rubric reference document, or vendored asset required by this skill (for example `scripts/helpers/check-providers.sh`, `scripts/helpers/setup-state.py`, `scripts/helpers/readiness-contract.py`, `scripts/safe-gh-comment.sh`, `scripts/refinement-pair.py`, `config/templates/ISSUES.md.template`, `portable-skills/skill-refine/references/phase-2.md`, or `vendors/ui-ux-pro-max-skill/src/ui-ux-pro-max/scripts/search.py`), with executable permission on any helper script this skill invokes directly: `OCTOPUS_PLUGIN_ROOT`; an existing `OCTO_ROOT`; `CLAUDE_PLUGIN_ROOT`; this loaded skill's ancestor directory containing `config/adapters.json`; `CODEX_PLUGIN_ROOT`; the output of `octopus root` when `octopus` is on `PATH` and the command exits 0 (discard its output when it fails); `~/.claude-octopus/plugin`; then Claude Code's plugin cache (`~/.claude/plugins/cache/nyldn-plugins/octo/<version>`, `~/Library/Application Support/Claude/.../nyldn-plugins/octo/<version>` on macOS, `${XDG_DATA_HOME:-$HOME/.local/share}/Claude/.../nyldn-plugins/octo/<version>` on Linux, and `${LOCALAPPDATA}/Claude/.../nyldn-plugins/octo/<version>` on Windows). Skip any candidate that is unset or missing a required file, manifest, or executable permission and continue to the next; if no candidate satisfies all requirements, stop, report the missing required file or asset and its remediation (reinstall Claude Octopus or set `OCTOPUS_PLUGIN_ROOT`), and do not use an incomplete runtime. Canonicalize the verified path to an absolute path, `export OCTO_ROOT` (or pass `OCTO_ROOT` explicitly to child shells), and invoke workflows via `"${OCTO_ROOT}/scripts/orchestrate.sh"` or direct helpers under `"${OCTO_ROOT}/scripts/"` as instructed below. Do not infer the root from the user's project, and re-bind/export `OCTO_ROOT` for every independent tool call.
+> Hook-free hosts do not run Claude Code `PostToolUse` quality gates automatically; run required verification checks explicitly and report which checks ran.
+> Use the active host's shell, file, and subagent tools. Do not claim a provider, model, or host subagent is available until the current session exposes it.
+> Claude-native tool examples in skill prose are prompt templates to adapt, not literal call signatures. If a required check or tool is unavailable or unauthorized, report that it did not run and stop the affected completion step. Never claim a skipped check passed.
 > Attribute commits only to actual contributors; do not copy fixed model attribution trailers from examples.
-> For host tool equivalents, see `codex-skills/blocks/codex-host-adapter.md`.
+> For host tool equivalents and portable CLI entrypoints, see `../blocks/portable-host-adapter.md` and `../../portable/OCTOPUS.md` (both relative to this skill directory; `portable/OCTOPUS.md` at the package root).
 
-> Invoke this entry as `$flow-define` in Codex. Code-fenced Claude command examples are reference text, not Codex shell commands.
+> Portable skill identifier: `flow-define`. Code-fenced Claude command examples are reference text, not literal host shell commands.
 
 
 {{PREAMBLE}}
 
-Load `codex-skills/blocks/engineering-method-selection.md` from the installed plugin
+Load `../blocks/engineering-method-selection.md` (relative to this skill directory)
 and apply only the methods relevant to this task. Preserve this entry point's
 execution contract and output format. Read referenced skills as instructions;
 do not invoke the current command recursively or add provider calls from a seat.
@@ -25,7 +25,7 @@ do not invoke the current command recursively or add provider calls from a seat.
 ## Shared definitions
 
 Load the project's existing glossary and decisions when they apply. If none
-exists, use `codex-skills/blocks/domain-modeling.md` and add a short definitions section
+exists, use `../blocks/domain-modeling.md` and add a short definitions section
 to the current design artifact. Do not create a parallel context or memory file.
 Keep installation, authentication, entitlement, readiness, billing, quota, seat,
 contribution, and vote distinct.
@@ -42,14 +42,14 @@ Before starting definition:
 ```bash
 # Verify Discover phase is complete
 if [[ -f ".octo/STATE.md" ]]; then
-  discover_status=$("${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/octo-state.sh" get_phase_status 1)
+  discover_status=$("${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/octo-state.sh" get_phase_status 1)
   if [[ "$discover_status" != "complete" ]]; then
     echo "⚠️ Warning: Discover phase not marked complete. Consider running discovery first."
   fi
 fi
 
 # Update state for Definition phase
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/octo-state.sh" update_state \
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/octo-state.sh" update_state \
   --phase 2 \
   --position "Definition" \
   --status "in_progress"
@@ -62,12 +62,12 @@ This skill uses **ENFORCED execution mode**. You MUST follow this exact sequence
 
 ### STEP 1: Display Visual Indicators
 
-**MANDATORY: You MUST use the native shell command tool to run this provider check BEFORE displaying the banner. Do NOT skip it. Do NOT assume availability.**
+**MANDATORY: You MUST use the host shell tool to run this provider check BEFORE displaying the banner. Do NOT skip it. Do NOT assume availability.**
 
 ```bash
 # Runs under bash even when the host shell is zsh.
 if [ -n "${BASH_VERSION:-}" ]; then eval "$(cat)"; else env "OCTO_ALLOWED_PROVIDERS=${OCTO_ALLOWED_PROVIDERS:-}" bash -c "$(cat)"; fi <<'OCTO_BASH'
-provider_check_output=$(bash "${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/helpers/check-providers.sh")
+provider_check_output=$(bash "${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/helpers/check-providers.sh")
 provider_status_lines=$(printf '%s\n' "$provider_check_output" | awk '
   /^PROVIDER_CHECK_START$/ { capture=1; next }
   /^PROVIDER_CHECK_END$/ { capture=0 }
@@ -81,7 +81,7 @@ fi
 
 # Exclude providers intentionally disabled by environment, session, or global
 # allowlist policy; show every allowed provider, including missing/degraded.
-source "${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/lib/provider-allowlist.sh"
+source "${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/lib/provider-allowlist.sh"
 provider_availability=""
 available_provider_count=0
 while IFS=: read -r provider status; do
@@ -107,7 +107,7 @@ if [[ "$available_provider_count" -eq 0 ]]; then
 fi
 
 # Task status for the banner's Tasks line, if the session has one.
-task_status=$("${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/orchestrate.sh" get-task-status 2>/dev/null || echo "")
+task_status=$("${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/orchestrate.sh" get-task-status 2>/dev/null || echo "")
 printf 'Provider Availability:\n%s' "$provider_availability"
 printf 'Tasks: %s\n' "$task_status"
 OCTO_BASH
@@ -142,16 +142,16 @@ ${provider_availability}
 
 ```bash
 # Initialize state if needed
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" init_state
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" init_state
 
 # Set current workflow
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" set_current_workflow "flow-define" "define"
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" set_current_workflow "flow-define" "define"
 
 # Get prior decisions (if any)
-prior_decisions=$("${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" get_decisions "all")
+prior_decisions=$("${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" get_decisions "all")
 
 # Get context from discover phase
-discover_context=$("${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" get_context "discover") || exit 1
+discover_context=$("${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" get_context "discover") || exit 1
 
 # Display what you found (if any)
 if [[ "$discover_context" != "null" ]]; then
@@ -227,7 +227,7 @@ Use AskUserQuestion tool to ask:
 **If user selected "Multi-LLM debate (Claude + available providers)" for approach:**
 Before proceeding with orchestrate.sh, run a Multi-LLM debate to determine the technical approach:
 ```
-$skill-debate --rounds 2 --debate-style collaborative "What is the best technical approach for [feature]? Consider: speed to market, maintainability, performance, and the existing codebase patterns."
+skill-debate --rounds 2 --debate-style collaborative "What is the best technical approach for [feature]? Consider: speed to market, maintainability, performance, and the existing codebase patterns."
 ```
 Use the debate synthesis to set the approach context for the Define phase.
 
@@ -247,7 +247,7 @@ export approach='[Answer from question 2]'
 export out_of_scope='[Answer from question 3]'
 if [ -n "${BASH_VERSION:-}" ]; then eval "$(cat)"; else env "OCTO_ALLOWED_PROVIDERS=${OCTO_ALLOWED_PROVIDERS:-}" bash -c "$(cat)"; fi <<'OCTO_BASH'
 # Source context manager
-source "${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/context-manager.sh"
+source "${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/context-manager.sh"
 
 # Create context file with user vision
 create_templated_context \
@@ -273,18 +273,18 @@ OCTO_BASH
 
 ### STEP 4: Execute orchestrate.sh define
 
-**You MUST execute this command via the native shell command tool:**
+**You MUST execute this command via the host shell tool:**
 
-Use the installation that loaded this skill for both execution and validation.
-If `CLAUDE_PLUGIN_ROOT` is absent, replace the `OCTO_ROOT` fallback below with
-the absolute plugin root derived from this loaded skill's path. Do not infer it
-from the project directory or an existing stable link. The root helper refreshes
+Use the verified Octopus runtime resolved by the preamble order above for both
+execution and validation (`OCTOPUS_PLUGIN_ROOT` and an existing valid `OCTO_ROOT`
+override the loaded installation when explicitly set; never use a scriptless
+adapter package root or the project directory). The root helper refreshes
 installed copies while preserving another session's working root when called
 from an inferred development checkout.
 
 ```bash
 # Keep execution and report validation in the same shell invocation.
-OCTO_ROOT="${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}"
+OCTO_ROOT="${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}"
 bash "$OCTO_ROOT/scripts/helpers/ensure-plugin-root.sh" || exit 1
 # Keep verified research in a private snapshot through dispatch and cost review.
 DEFINE_RUN_DIR=$(mktemp -d) || exit 1
@@ -319,7 +319,7 @@ it or discard its binding. Only after the user explicitly chooses to discard
 it, run this command and retry Define, including standalone requests:
 
 ```bash
-OCTO_ROOT="${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}"
+OCTO_ROOT="${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}"
 WORKFLOW_STATE_FILE=$("$OCTO_ROOT/scripts/state-manager.sh" handoff_path) || exit 1
 python3 "$OCTO_ROOT/scripts/helpers/discovery-handoff.py" discard "$WORKFLOW_STATE_FILE"
 ```
@@ -334,7 +334,7 @@ project documents, decisions and provider settings.
 - ❌ Claiming you're "simulating" the workflow
 - ❌ Proceeding to Step 5 without running this command
 
-**You MUST use the native shell command tool to invoke orchestrate.sh.**
+**You MUST use the host shell tool to invoke orchestrate.sh.**
 
 #### What Users See During Execution (v7.16.0+)
 
@@ -393,19 +393,19 @@ key_definition=$(printf '%s\n' "$report_excerpt" |
 # (You should identify these from the synthesis - e.g., tech stack, approach, patterns)
 decision_pattern='decided to|chose to|selected|using [A-Za-z0-9 ]*'
 if [[ "$key_definition" =~ $decision_pattern ]]; then
-  "${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" write_decision \
+  "${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" write_decision \
     "define" \
     "${BASH_REMATCH[0]}" \
     "Consensus from multi-AI definition phase" || exit 1
 fi
 
 # Update define phase context
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" update_context \
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" update_context \
   "define" \
   "$key_definition" || exit 1
 
 # Update metrics
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/state-manager.sh" update_metrics "phases_completed" "1" || exit 1
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/state-manager.sh" update_metrics "phases_completed" "1" || exit 1
 ```
 
 **DO NOT PROCEED TO STEP 7 until state updated.**
@@ -493,7 +493,7 @@ Provider Availability:
 ### Stage A: Invoke Grasp Phase
 
 ```bash
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/orchestrate.sh" define "<user's clarification request>"
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/orchestrate.sh" define "<user's clarification request>"
 ```
 
 ### Stage B: Multi-Provider Problem Definition
@@ -522,7 +522,7 @@ When this skill is invoked, follow the EXECUTION CONTRACT above exactly. The con
 1. **Blocking Step 1**: Check providers and display live visual indicators
 2. **Blocking Step 2**: Read prior workflow state
 3. **Blocking Step 3**: Capture and persist the user's vision
-4. **Blocking Step 4**: Execute orchestrate.sh define via native shell command tool
+4. **Blocking Step 4**: Execute orchestrate.sh define via host shell tool
 5. **Blocking Step 5**: Verify the synthesis file exists
 6. **Blocking Step 6**: Update workflow state
 7. **Step 7**: Present the formatted problem definition
@@ -551,7 +551,7 @@ TaskUpdate({taskId: "...", status: "completed"})
 ### Error Handling
 
 If any step fails:
-- **Step 1 (Providers)**: If all external providers are unavailable, suggest `$sys-configure` and STOP
+- **Step 1 (Providers)**: If all external providers are unavailable, suggest `sys-configure` and STOP
 - **Step 4 (orchestrate.sh)**: Show bash error, check logs, report to user
 - **Step 5 (Validation)**: If synthesis is missing, show orchestrate.sh logs and do not substitute direct analysis
 
@@ -615,7 +615,7 @@ Claude:
 🐙 **CLAUDE OCTOPUS ACTIVATED** - Multi-provider problem definition
 🎯 Define Phase: Clarifying authentication requirements
 
-[Executes: "${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/orchestrate.sh" define "Define exact requirements for user authentication system"]
+[Executes: "${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/orchestrate.sh" define "Define exact requirements for user authentication system"]
 
 [After completion, reads synthesis and presents:]
 
@@ -790,11 +790,11 @@ After definition completes:
 : "${SYNTHESIS_FILE:?Restore the validated report path printed by Step 4}"
 
 # The roadmap helper requires a readable, nonempty synthesis file.
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/octo-state.sh" update_roadmap \
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/octo-state.sh" update_roadmap \
   --from-synthesis "$SYNTHESIS_FILE" || exit 1
 
 # Update state after Definition completion
-"${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}/scripts/octo-state.sh" update_state \
+"${OCTO_ROOT:-${CLAUDE_PLUGIN_ROOT:-${CODEX_PLUGIN_ROOT:-${HOME}/.claude-octopus/plugin}}}/scripts/octo-state.sh" update_state \
   --status "complete" \
   --history "Define phase completed" || exit 1
 ```

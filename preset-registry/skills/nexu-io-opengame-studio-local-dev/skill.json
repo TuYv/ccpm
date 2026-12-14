@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-studio-local-dev",
+  "name": "studio-local-dev",
+  "description": "Guide local Studio startup, cloud-parity UI debugging, and cloud-safe PR verification using the unified `npm run dev` workflow. Use when a contributor or product/ops teammate asks to start the app locally, debug UI against a staging/test environment, or make frontend edits safely for cloud deployment.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/studio-local-dev/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.agents/skills/studio-local-dev/SKILL.md",
+    "path": ".agents/skills/studio-local-dev/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-14T16:37:42.857Z",
+    "stars": 6897,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-14T16:34:44Z",
+    "license": "Apache-2.0"
+  }
+}
