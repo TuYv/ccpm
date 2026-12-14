@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-generate-diagram",
+  "name": "figma-generate-diagram",
+  "description": "MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, render, sketch, or build a diagram — flowchart, architecture diagram, sequence diagram, ERD or entity-relationship diagram, state diagram or state machine, gantt chart, or timeline. Also trigger when the user mentions Mermaid syntax or wants a system architecture, decision tree, depen",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-generate-diagram/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-generate-diagram/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-generate-diagram/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:31.180Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

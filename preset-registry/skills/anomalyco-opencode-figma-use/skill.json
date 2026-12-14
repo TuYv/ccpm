@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-use",
+  "name": "figma-use",
+  "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that requires JavaScript execution in the Figma file context — e.g. create/edit/delete nodes, set up variables or tokens, build components and variants, modify auto-layout or fills, bind variables to propertie",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-use/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-use/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-use/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:32.526Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

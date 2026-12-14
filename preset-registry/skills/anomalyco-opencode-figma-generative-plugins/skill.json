@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-generative-plugins",
+  "name": "figma-generative-plugins",
+  "description": "**MANDATORY prerequisite** — load this skill before calling `create_generative_plugin` or `update_generative_plugin`. Use when the user asks to create, author, change, fix, or extend a reusable generative Figma plugin.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-generative-plugins/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-generative-plugins/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-generative-plugins/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:31.482Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

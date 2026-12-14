@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-api",
+  "name": "api",
+  "description": "The open source coding agent.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/api/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/core/src/plugin/skill/opencode/api/skill.md",
+    "path": "packages/core/src/plugin/skill/opencode/api/skill.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:29.655Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

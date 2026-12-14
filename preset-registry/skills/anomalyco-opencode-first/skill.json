@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-first",
+  "name": "first",
+  "description": "First skill",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/first/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/core/test/config/fixture/skills/first-source/first/SKILL.md",
+    "path": "packages/core/test/config/fixture/skills/first-source/first/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:29.898Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

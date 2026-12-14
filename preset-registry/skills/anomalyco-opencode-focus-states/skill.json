@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-focus-states",
+  "name": "focus-states",
+  "description": "Focus indicators and focus movement in shared web/DOM UI (`packages/ui` and web surfaces; native desktop UI in `packages/desktop` runs on Rune rather than Chromium). Use when adding or reviewing an interactive DOM component, a :focus/:focus-visible/:focus-within rule, an outline on focus, a list/menu/palette row, a text field, a dialog, menu or popover, a selected state, removing or closing a focused item, or anything that moves focus programmatically.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/focus-states/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/.opencode/skills/focus-states/SKILL.md",
+    "path": ".opencode/skills/focus-states/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:28.549Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

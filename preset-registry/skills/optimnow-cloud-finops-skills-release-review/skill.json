@@ -1,0 +1,25 @@
+{
+  "id": "optimnow-cloud-finops-skills-release-review",
+  "name": "release-review",
+  "description": "Code review and security review of everything that changed since the previous release tag. The maintainer runs it in a local session on the release branch, before a release pull request is marked ready.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OptimNow",
+  "install_path": ".claude/skills/release-review/SKILL.md",
+  "source": {
+    "repo": "OptimNow/cloud-finops-skills",
+    "url": "https://github.com/OptimNow/cloud-finops-skills/blob/main/.claude/skills/release-review/SKILL.md",
+    "path": ".claude/skills/release-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-14T01:58:23.820Z",
+    "stars": 79,
+    "language": "Python",
+    "pushed_at": "2026-12-13T20:42:29Z",
+    "license": "CC-BY-SA-4.0"
+  }
+}

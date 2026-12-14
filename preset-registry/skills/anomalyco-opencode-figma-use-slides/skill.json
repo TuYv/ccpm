@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-use-slides",
+  "name": "figma-use-slides",
+  "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-use-slides/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-use-slides/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-use-slides/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:32.374Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

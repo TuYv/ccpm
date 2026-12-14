@@ -1,7 +1,7 @@
 {
   "id": "galleonlabs-hypergrok-trading-desk-hyperliquid-setup",
   "name": "hyperliquid-setup",
-  "description": "Prepare the desk computer to work with Hyperliquid - install the SDKs, pick testnet or mainnet, verify connectivity, and (only when the user asks) provision a trade-only API wallet through the secure secret store and verify it is approved. Use during desk setup, when moving between research, testnet and mainnet levels, when a key is rotated, or when any Hyperliquid call fails with an environment problem.",
+  "description": "Prepare the desk computer to work with Hyperliquid - install the SDKs, pick testnet or mainnet, verify connectivity, and (only when the user asks) provision an API wallet through the secure secret store and verify it is approved. Use during desk setup, when moving between research, testnet and mainnet levels, when a key is rotated, or when any Hyperliquid call fails with an environment problem.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-setup/SKILL.md",
     "path": "skills/hyperliquid-setup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-13T09:40:47.865Z",
-    "stars": 698,
+    "discovered_at": "2026-12-14T02:00:06.998Z",
+    "stars": 709,
     "language": "Python",
-    "pushed_at": "2026-12-11T10:01:17Z",
+    "pushed_at": "2026-12-13T19:02:27Z",
     "license": "MIT"
   }
 }

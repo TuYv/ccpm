@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-code-connect",
+  "name": "figma-code-connect",
+  "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update .figma.ts or .figma.js files.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-code-connect/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-code-connect/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-code-connect/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:30.406Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

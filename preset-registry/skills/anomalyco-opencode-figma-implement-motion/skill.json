@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-implement-motion",
+  "name": "figma-implement-motion",
+  "description": "Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions \"implement this motion\", \"add animation from Figma\", \"animate this component\", provides a Figma URL whose node is animated, or when `get_design_context` returns motion data or instructs you to call `get_motion_context`.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-implement-motion/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-implement-motion/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-implement-motion/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:31.629Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

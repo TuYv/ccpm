@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-unit-tests",
+  "name": "unit-tests",
+  "description": "Use when writing, reviewing, speeding up, or fixing a flaky `bun test` unit test in any TypeScript package (core, cli, server, ai, codemode, util, client, sdk, plugin, plugin-browser, http-recorder, merman, ui, latex, ...), except OpenTUI renderer tests (see tui-tests). Also use when a test \"timed out after 5000ms\" on Windows CI, fails only on Windows, when the unit job is slow, when adding cli subprocess or service tests, or when adding a package's test task to turbo.json. Covers controlling ti",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/unit-tests/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/.opencode/skills/unit-tests/SKILL.md",
+    "path": ".opencode/skills/unit-tests/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:29.499Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "danjdewhurst-story-skills-feedback-triage",
   "name": "feedback-triage",
-  "description": "This skill should be used when the user asks to \"process beta reader feedback\", \"alpha reader feedback\", \"feedback round\", \"synthesize reader feedback\", \"reader notes\", \"beta feedback\", \"reader readiness check\", \"review copy\", \"send the draft to readers\", \"share with readers who don't use GitHub\", \"triage the reader panel\", or wants to collect, reconcile, and act on external reader feedback for a story project. NOT for running the simulated reader panel itself (use reader-panel), rounds with a p",
+  "description": "Prepare a \"review copy\", collect beta notes via files or issues, map and synthesize reader or panel feedback. NOT for simulation (reader-panel), editor rounds (editorial-review) or submission and publishing readiness.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/danjdewhurst/story-skills/blob/main/skills/feedback-triage/SKILL.md",
     "path": "skills/feedback-triage/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-13T09:40:51.798Z",
-    "stars": 524,
+    "discovered_at": "2026-12-14T02:00:11.892Z",
+    "stars": 527,
     "language": "JavaScript",
-    "pushed_at": "2026-12-13T03:12:27Z",
+    "pushed_at": "2026-12-13T17:35:59Z",
     "license": "MIT"
   }
 }

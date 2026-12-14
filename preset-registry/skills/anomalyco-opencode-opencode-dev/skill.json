@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-opencode-dev",
+  "name": "opencode-dev",
+  "description": "Use when interactively running, debugging, or verifying opencode's own CLI/TUI or server during development in this repo — starting the dev TUI, driving it with termctrl, hitting the server/API directly, reading log files, or attaching Bun's inspector.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/opencode-dev/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/.opencode/skills/opencode-dev/SKILL.md",
+    "path": ".opencode/skills/opencode-dev/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:28.698Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

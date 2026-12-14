@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-tui-tests",
+  "name": "tui-tests",
+  "description": "Use when writing, fixing, or reviewing tests that render OpenTUI (testRender, createTestRenderer, createAppFixture) in packages/tui or packages/cli. Covers frame waits (waitForFrame, waitFor, waitForVisualIdle, flush), started vs non-started renderers, injected clocks, mock keyboard and mouse input, terminal sizes, cleanup and shared paths, and the 30s budget. Also use when a TUI test fails with \"Timed out waiting for frame predicate after N passes\", or when a tui test file is slow. For cli subp",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/tui-tests/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/.opencode/skills/tui-tests/SKILL.md",
+    "path": ".opencode/skills/tui-tests/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:29.324Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

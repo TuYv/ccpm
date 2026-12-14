@@ -1,7 +1,7 @@
 {
   "id": "galleonlabs-hypergrok-trading-desk-hyperliquid-positions",
   "name": "hyperliquid-positions",
-  "description": "Manage Hyperliquid perp positions and margin from the desk computer - read positions and margin, set leverage and cross/isolated mode, add isolated margin, understand margin tiers and liquidation price, close a position with a reduce-only IOC, and clean up orphaned orders. Write actions are Execution Trader only, on an approved or mandate-covered ticket. Use for leverage changes, closes, protection checks and margin questions.",
+  "description": "Manage Hyperliquid perp positions and margin from the desk computer - read positions and margin, set leverage and cross/isolated mode, add, remove or top up isolated margin, understand margin tiers and liquidation price, close a position with a reduce-only IOC, and clean up orphaned orders. Write actions are Execution Trader only, on an approved or mandate-covered ticket. Use for leverage changes, closes, protection checks and margin questions.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-positions/SKILL.md",
     "path": "skills/hyperliquid-positions/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-13T09:40:47.738Z",
-    "stars": 698,
+    "discovered_at": "2026-12-14T02:00:06.811Z",
+    "stars": 709,
     "language": "Python",
-    "pushed_at": "2026-12-11T10:01:17Z",
+    "pushed_at": "2026-12-13T19:02:27Z",
     "license": "MIT"
   }
 }

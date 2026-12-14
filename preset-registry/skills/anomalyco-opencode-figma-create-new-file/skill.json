@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-create-new-file",
+  "name": "figma-create-new-file",
+  "description": "Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-create-new-file/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-create-new-file/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-create-new-file/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:30.553Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

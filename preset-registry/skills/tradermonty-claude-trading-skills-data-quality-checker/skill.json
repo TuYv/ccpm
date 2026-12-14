@@ -1,7 +1,7 @@
 {
   "id": "tradermonty-claude-trading-skills-data-quality-checker",
   "name": "data-quality-checker",
-  "description": "Validate data quality in market analysis documents and blog articles before publication. Use when checking for price scale inconsistencies (ETF vs futures), instrument notation errors, date/day-of-week mismatches, allocation total errors, and unit mismatches. Supports English and Japanese content. Advisory mode -- flags issues as warnings for human review, not as blockers.",
+  "description": "Validate data quality in market analysis documents and blog articles before publication, and check point-in-time equity research panels before edge mining. Use when checking for price scale inconsistencies (ETF vs futures), instrument notation errors, date/day-of-week mismatches, allocation total errors, and unit mismatches. Supports English and Japanese content. Markdown mode is advisory. Research panel mode (check_research_panel.py) compares observations to a dated roster offline and blocks in",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/portfolio/skills/data-quality-checker/SKILL.md",
     "path": "plugins/portfolio/skills/data-quality-checker/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-13T08:58:00.017Z",
-    "stars": 10799,
+    "discovered_at": "2026-12-14T01:18:45.541Z",
+    "stars": 10887,
     "language": "Python",
-    "pushed_at": "2026-12-13T08:48:10Z",
+    "pushed_at": "2026-12-14T00:12:37Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款面向英日文市场分析与博客的发布前数据质检工具，可发现价格尺度、标的符号、日期、配比和单位错误，并提醒人工复核。"
+  }
 }

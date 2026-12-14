@@ -1,7 +1,7 @@
 {
   "id": "danjdewhurst-story-skills-story-maintenance",
   "name": "story-maintenance",
-  "description": "This skill should be used when the user asks to \"validate\", \"reindex\", \"repair registries\", \"check links\", \"run the continuity, pacing, clue, voice, or name checks\", \"count words\", \"summarize a story project\", \"import an existing manuscript\", \"export a manuscript\", \"run a build\", \"generate a diagram\", \"record revision-pass status with `story passes`\", \"run the story CLI\", or wants deterministic maintenance on a Story Skills markdown project. It runs the CLI and reads its output; NOT for judging ",
+  "description": "Use to \"run the story CLI\" for checks, registry repairs, counts, reports, diagrams, passes, imports, exports and builds. NOT for judging findings, continuity errors or revision (revision-continuity), pacing (plot-structure), voice analysis (voice-style), clue design (genre-craft) or reader review copy setup (feedback-triage).",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/danjdewhurst/story-skills/blob/main/skills/story-maintenance/SKILL.md",
     "path": "skills/story-maintenance/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-13T09:40:53.560Z",
-    "stars": 524,
+    "discovered_at": "2026-12-14T02:00:14.220Z",
+    "stars": 527,
     "language": "JavaScript",
-    "pushed_at": "2026-12-13T03:12:27Z",
+    "pushed_at": "2026-12-13T17:35:59Z",
     "license": "MIT"
   }
 }

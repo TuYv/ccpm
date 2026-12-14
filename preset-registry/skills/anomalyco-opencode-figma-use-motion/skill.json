@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-use-motion",
+  "name": "figma-use-motion",
+  "description": "Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing, or inspecting animation on a node.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-use-motion/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-use-motion/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-use-motion/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:32.219Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

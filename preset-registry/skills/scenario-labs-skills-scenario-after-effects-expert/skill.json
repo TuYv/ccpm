@@ -1,0 +1,25 @@
+{
+  "id": "scenario-labs-skills-scenario-after-effects-expert",
+  "name": "scenario-after-effects-expert",
+  "description": "Use when an agent must connect to, inspect, change or render from Adobe After Effects (27.0, 2026) by script, or route a request that spans crafts. Triggers: run a script in my open project, After Effects not responding to scripts, a dialog is blocking, undo what the agent did, swap placeholders, audit the project, contact sheet, aerender, ExtendScript error, which skill handles this.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "scenario-labs",
+  "install_path": ".claude/skills/scenario-after-effects-expert/SKILL.md",
+  "source": {
+    "repo": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md",
+    "path": "skills/dcc/after-effects/scenario-after-effects-expert/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-14T01:19:21.105Z",
+    "stars": 5068,
+    "language": "Python",
+    "pushed_at": "2026-12-13T23:05:28Z",
+    "license": "MIT"
+  }
+}

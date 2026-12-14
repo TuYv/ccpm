@@ -1,0 +1,25 @@
+{
+  "id": "anomalyco-opencode-figma-shaders",
+  "name": "figma-shaders",
+  "description": "**MANDATORY prerequisite** — load this skill before calling `create_shader` or `update_shader`. Use when the user asks to create, author, change, fix, or iterate on a shader effect, shader fill, custom effect, custom fill, or procedural shader in Figma.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "anomalyco",
+  "install_path": ".claude/skills/figma-shaders/SKILL.md",
+  "source": {
+    "repo": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode/blob/dev/packages/plugins/figma/skills/figma-shaders/SKILL.md",
+    "path": "packages/plugins/figma/skills/figma-shaders/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-14T01:53:31.781Z",
+    "stars": 232865,
+    "language": "Rust",
+    "pushed_at": "2026-12-14T01:41:04Z",
+    "license": "MIT"
+  }
+}

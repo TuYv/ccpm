@@ -1,7 +1,7 @@
 {
   "id": "galleonlabs-hypergrok-trading-desk-hyperliquid-advanced",
   "name": "hyperliquid-advanced",
-  "description": "Less common Hyperliquid actions and their rules - dead-man's switch (scheduleCancel), TWAP orders, spot orders, expiresAfter and nonces, API wallet approval from code, sub-account and vault addressing, HIP-3 dexs, and what the desk deliberately does not do (transfers, withdrawals, builder fees, staking). Write actions are Execution Trader only, on an approved ticket. Use when a ticket asks for one of these or when a user asks whether the desk can.",
+  "description": "Every Hyperliquid action beyond plain orders and how the desk supports it - dead-man's switch, TWAP, trailing stops, scale orders, HIP-4 outcome trading with split, merge and negate, order priority fees, builder codes, spot orders, expiresAfter and nonces, raw L1 actions the SDKs lack, sub-account and vault addressing, HIP-3 dexs, rate-limit purchases, and the guided procedures the user performs with the main wallet (withdrawals, transfers, sends, vault and staking moves, agent and builder appro",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-advanced/SKILL.md",
     "path": "skills/hyperliquid-advanced/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-13T09:40:47.207Z",
-    "stars": 698,
+    "discovered_at": "2026-12-14T02:00:06.100Z",
+    "stars": 709,
     "language": "Python",
-    "pushed_at": "2026-12-11T10:01:17Z",
+    "pushed_at": "2026-12-13T19:02:27Z",
     "license": "MIT"
   }
 }
