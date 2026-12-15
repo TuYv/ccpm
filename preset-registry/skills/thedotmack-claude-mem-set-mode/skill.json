@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-set-mode",
+  "name": "set-mode",
+  "description": "Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to \"set mode\", \"change mode for this project\", \"use gstack mode\", \"Gary mode\", or \"switch this repo to code mode\". Other projects keep the global CLAUDE_MEM_MODE.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/set-mode/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/set-mode/SKILL.md",
+    "path": "plugin/skills/set-mode/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:01:47.603Z",
+    "stars": 122981,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-15T12:36:09Z",
+    "license": "Apache-2.0"
+  }
+}

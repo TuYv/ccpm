@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-escalate-to-engineering",
+  "name": "escalate-to-engineering",
+  "description": "Turns a support ticket into a GitHub or GitLab issue or a Shortcut story through Zapier, with what the customer saw and the steps to reproduce, then notes the link on the ticket in Zendesk, Freshdesk or Help Scout. Use when the user says \"escalate to engineering\", \"file a bug from this ticket\", \"open a GitHub issue for this\", \"send this to the dev team\" or \"is the bug fixed yet\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/escalate-to-engineering/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-customer-support/skills/escalate-to-engineering/SKILL.md",
+    "path": "plugins/zapier-customer-support/skills/escalate-to-engineering/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:44:25.755Z",
+    "stars": 472,
+    "language": null,
+    "pushed_at": "2026-12-14T17:00:16Z",
+    "license": "MIT"
+  }
+}

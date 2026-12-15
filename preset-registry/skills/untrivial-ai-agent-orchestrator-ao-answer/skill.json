@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-answer",
   "name": "ao-answer",
-  "description": ">- Find Orchestrator sessions that wait on the user, show each question or approval as tap-to-answer options, and send the answer back to that session, following ao-rules \"Decisions\" (default, away mode, standing approvals). Use for \"what's waiting on me\", \"answer <session>\", \"approve it\", the AO waiting check routine, and away mode.",
+  "description": ">- Find Orchestrator sessions that wait on the user, show each question or approval as tap-to-answer options, and send the user's pick back to that session, following ao-rules \"Decisions\". Use for \"what's waiting on me\", \"answer <session>\", \"approve it\", the AO waiting check routine, \"I'm away till 6\", \"I'm back\", and any message from the user while memory says away mode is on.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-answer/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-answer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-14T16:08:23.692Z",
-    "stars": 15835,
+    "discovered_at": "2026-12-15T13:04:42.246Z",
+    "stars": 15867,
     "language": "TypeScript",
-    "pushed_at": "2026-12-14T16:07:21Z",
+    "pushed_at": "2026-12-15T13:03:48Z",
     "license": "Apache-2.0"
   }
 }

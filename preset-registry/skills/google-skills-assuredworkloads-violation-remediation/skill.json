@@ -1,0 +1,25 @@
+{
+  "id": "google-skills-assuredworkloads-violation-remediation",
+  "name": "assuredworkloads-violation-remediation",
+  "description": ">- Diagnoses and remediates a single Assured Workloads compliance violation, including organization policy violations and resource violations raised by Assured Workloads monitoring or Data Boundary monitoring. Use when a user has a violation ID (such as v-123), a Compliance monitoring link from the Google Cloud console, or a drifted organization policy constraint, and wants to know what is wrong, why it happened, how to fix it, what the fix will affect, and then wants help applying, acknowledgin",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "google",
+  "install_path": ".claude/skills/assuredworkloads-violation-remediation/SKILL.md",
+  "source": {
+    "repo": "google/skills",
+    "url": "https://github.com/google/skills/blob/main/skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
+    "path": "skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:00:47.883Z",
+    "stars": 26101,
+    "language": "Python",
+    "pushed_at": "2026-12-15T10:50:34Z",
+    "license": "Apache-2.0"
+  }
+}

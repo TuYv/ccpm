@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-gbrain",
+  "name": "gbrain",
+  "description": "Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into Claude-Mem, asks \"what does my GBrain say about X\" through Claude-Mem, or wants to search their GBrain knowledge alongside their coding memory.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/gbrain/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/gbrain/SKILL.md",
+    "path": "plugin/skills/gbrain/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:01:44.594Z",
+    "stars": 122981,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-15T12:36:09Z",
+    "license": "Apache-2.0"
+  }
+}

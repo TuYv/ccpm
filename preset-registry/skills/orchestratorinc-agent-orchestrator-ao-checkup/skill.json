@@ -1,7 +1,7 @@
 {
   "id": "orchestratorinc-agent-orchestrator-ao-checkup",
   "name": "ao-checkup",
-  "description": ">- Health check of Orchestrator on every machine: stuck or stale sessions, sessions that failed to start, coding agents that aren't installed or signed in, and how much memory sessions use. Use for \"health\", \"checkup\", \"is Orchestrator ok\", \"why is it slow\", or the weekly health check routine.",
+  "description": ">- Health check of Orchestrator on every host: long turns, sessions waiting too long, sessions that failed to start or stopped, and coding agents that aren't signed in. Use for \"health\", \"checkup\", \"is Orchestrator ok\", or the weekly health check routine.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-checkup/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-checkup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-14T16:08:11.847Z",
-    "stars": 15835,
+    "discovered_at": "2026-12-15T13:04:33.808Z",
+    "stars": 15867,
     "language": "TypeScript",
-    "pushed_at": "2026-12-14T16:07:21Z",
+    "pushed_at": "2026-12-15T13:03:48Z",
     "license": "Apache-2.0"
   }
 }

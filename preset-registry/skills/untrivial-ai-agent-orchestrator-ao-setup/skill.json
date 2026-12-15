@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-setup",
   "name": "ao-setup",
-  "description": ">- First run of Orchestrator Bot: install the ao command on this bot's cloud computer, sign it in to the user's Orchestrator account, find their machines and Orchestrator Cloud, get an empty machine ready, connect live events, and turn on routines. Use on the first chat, when memory has no \"AO hosts\" note or still has an old one with `via` or `header` fields, or when the user says \"set up AO\", \"connect Orchestrator\", \"add a machine\", \"check my AO setup\", \"turn on live events\" or \"install Orchest",
+  "description": ">- First run of Orchestrator Bot: add the Orchestrator connector so the user can sign in and pick the computers this bot may use, find their computers and Orchestrator Cloud, get an empty computer ready, connect live events, and turn on routines. Use on the first chat, when memory has no \"AO hosts\" note or still has one from an earlier version, or when the user says \"set up AO\", \"connect Orchestrator\", \"add a computer\", \"check my AO setup\" or \"turn on live events\".",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-setup/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-setup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-14T16:08:27.256Z",
-    "stars": 15835,
+    "discovered_at": "2026-12-15T13:04:45.105Z",
+    "stars": 15867,
     "language": "TypeScript",
-    "pushed_at": "2026-12-14T16:07:21Z",
+    "pushed_at": "2026-12-15T13:03:48Z",
     "license": "Apache-2.0"
   }
 }

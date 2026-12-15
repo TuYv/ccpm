@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-crucible-claudex-loop",
+  "name": "claudex-loop",
+  "description": "Legacy name for the Council loop: harden a plan with independent review from another model family, then optionally build and cross-inspect it. Start in Claude Code, Codex or Antigravity. Use for \\\"claudex this plan\\\", \\\"claudex-loop\\\", or the older crucible trigger; not for trivial edits. For a quick second opinion or a one-off handoff use council.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/claudex-loop/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/crucible",
+    "url": "https://github.com/chaseai-yt/crucible/blob/main/skills/claudex-loop/SKILL.md",
+    "path": "skills/claudex-loop/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:10:01.782Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "orchestratorinc-agent-orchestrator-ao-actions",
   "name": "ao-actions",
-  "description": ">- Direct actions on one Orchestrator session or PR: stop or interrupt, resume, restore, merge a PR, start a review, send a session's files, start one worker, and recurring Orchestrator automations. Use for \"stop <session>\", \"merge <PR>\", \"review <session>'s PR\", \"send me what <session> made\", \"every night, ...\".",
+  "description": ">- Direct actions on one Orchestrator session or PR: interrupt, stop, restore, merge a PR through its orchestrator, start a review, send a session's files, start one worker, and recurring Orchestrator automations. Use for \"stop <session>\", \"merge <PR>\", \"review <session>'s PR\", \"send me what <session> made\", \"every night, ...\".",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-actions/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-actions/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-14T16:08:11.351Z",
-    "stars": 15835,
+    "discovered_at": "2026-12-15T13:04:33.419Z",
+    "stars": 15867,
     "language": "TypeScript",
-    "pushed_at": "2026-12-14T16:07:21Z",
+    "pushed_at": "2026-12-15T13:03:48Z",
     "license": "Apache-2.0"
   }
 }

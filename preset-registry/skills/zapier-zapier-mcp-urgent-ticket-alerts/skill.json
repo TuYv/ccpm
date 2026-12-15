@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-urgent-ticket-alerts",
+  "name": "urgent-ticket-alerts",
+  "description": "Spots urgent and VIP tickets in Zendesk, Freshdesk, Help Scout or Intercom through Zapier and tells the right person in Slack or email, once for today's queue or for every new ticket that mentions an outage, refund or legal issue. Use when the user says \"tell me about urgent tickets\", \"alert the team when a VIP writes in\", \"page someone for outages\", \"which tickets are on fire\" or \"flag angry customers\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/urgent-ticket-alerts/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-customer-support/skills/urgent-ticket-alerts/SKILL.md",
+    "path": "plugins/zapier-customer-support/skills/urgent-ticket-alerts/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:44:26.690Z",
+    "stars": 472,
+    "language": null,
+    "pushed_at": "2026-12-14T17:00:16Z",
+    "license": "MIT"
+  }
+}

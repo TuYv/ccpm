@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-cross-sectional-edge-miner",
+  "name": "cross-sectional-edge-miner",
+  "description": "Compare historical US equity signals with simple momentum on identical month-end universes. Use for individual-stock edge discovery, Rank IC, quintile returns, residual momentum, up-day consistency or resilience on falling market days. Requires an offline research_panel v1.0 snapshot and its pinned structural check. Research only.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/cross-sectional-edge-miner/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/cross-sectional-edge-miner/SKILL.md",
+    "path": "plugins/backtesting/skills/cross-sectional-edge-miner/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:08:38.748Z",
+    "stars": 10985,
+    "language": "Python",
+    "pushed_at": "2026-12-15T13:02:42Z",
+    "license": "MIT"
+  }
+}

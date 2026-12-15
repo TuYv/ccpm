@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-event-edge-miner",
+  "name": "event-edge-miner",
+  "description": "Measure post-earnings drift against same-industry peers from historical release timestamps, first prints, prior consensus vintages and a checked equity panel. Use for E01–E03 earnings surprise research, muted or contrary reactions, busy reporting days, delayed execution and matched event studies. Offline research only.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/event-edge-miner/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/event-edge-miner/SKILL.md",
+    "path": "plugins/backtesting/skills/event-edge-miner/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:08:40.030Z",
+    "stars": 10985,
+    "language": "Python",
+    "pushed_at": "2026-12-15T13:02:42Z",
+    "license": "MIT"
+  }
+}

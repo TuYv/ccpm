@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-claudex-loop-codex-review",
+  "name": "codex-review",
+  "description": "Have Codex independently review an existing implementation plan while Claude coordinates a bounded revision loop. For automatic reviewer selection from either host, use council (or its alias claudex-loop) with mode=review.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/codex-review/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/claudex-loop",
+    "url": "https://github.com/chaseai-yt/claudex-loop/blob/main/skills/codex-review/SKILL.md",
+    "path": "skills/codex-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:09:59.510Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

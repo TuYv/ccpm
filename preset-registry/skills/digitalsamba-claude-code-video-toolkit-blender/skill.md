@@ -46,6 +46,22 @@ Requires Blender 4.2 or later. It has been run on 5.3 (macOS) and 4.2 LTS (Linux
 supported by the code and not yet run. Optional component: nothing else in the toolkit needs it.
 Install, timings and troubleshooting: `docs/blender.md`.
 
+## Compare performances before committing a shot
+
+After check, read `docs/blender-cloud-studio.md` and the relevant discoveries. Use
+`uv run tools/blender_session.py start path/to/out/scene.blend` locally and in a second terminal
+`uv run tools/blender_experiment.py examples/blender-studio/looks.json` for the kitchen, or make a variants
+file using the controls from status. Inspect the sheet. Test a different frame if the action is hidden.
+Save a selection and critique, checkpoint the edits, stop the worker and put accepted changes in the spec.
+Rerun check. A diagnostic render does not recheck the body. Cloud trials need explicit agreement on spend and
+uploads. Record evidence, versions, failures and limits in the method page or docs/blender/discoveries/ before
+finishing. Keep project choices private. Turn repeated lessons into tests and helpers, then update this skill.
+
+For autonomous refinement agree on the baseline, time, takes, budget and what the viewer should see.
+Follow [the review loop](../../../docs/blender/performance-review.md). Run `tools/blender_review.py`
+before each comparison. Inspect, record the evidence and critique, and honour the first stop condition.
+For short English lines try `tools/blender_speech.py` locally. Compare the lip seals with the waveform.
+
 ## What the render is for
 
 These are uses of one spec format, not separate modes: the same spec renders as a film and as clips, and a video
@@ -346,13 +362,20 @@ and the second when it is over a centimetre: usually a step or a reach that was 
 | `through_m` | 3 cm | the body inside the seat, chair back, desk, laptop or door (a seat cushion gives 3 cm) |
 | `foot_slide_m` | 3 cm | a foot travelling along the floor while it stands flat on it |
 | `touch_miss_m` | 3 cm | a hand off the thing it was put on (the door handle, the desk's edge) |
-| `grip_open` | over 0.75 | hands with fingers: how open a hand still is round what it holds (fingertips' distance from it over a finger's length; a flat hand is about 1) |
+| `grip_open` | over 0.75 | hands with fingers: how open a hand still is round what it holds (fingertips' distance from it over a finger's length; a flat hand is about 1). For close shots, check handedness and thumbnail orientation with `check_hand`, then [evaluated contact and drift](../../../docs/blender/discoveries/grasp-contact.md) through the approach and lift. |
 | `hands_apart_m` | under 0.5 cm | hands with fingers: the nearest the two hands come to each other |
 | `carried_tilt_deg` | 12 degrees | something in the hand (a mug of tea) tipped from upright; the tip of a `sip` is the mug's own and is not counted |
 | `carried_through_m` | 0.6 cm | something in the hand inside a table, a door or a lid |
 | `palm_tilt_deg` | 35 degrees | hands with fingers: a hand resting over a table top, rolled from palm down onto its side (a typing hand slopes down from the wrist on purpose; the slope is not counted) |
 | `palm_turn_deg` | 35 degrees | hands with fingers: a hanging hand's palm turning away from the leg as the arm swings in a walk (it reads as a flapping hand) |
 | `snap_m` | 2 cm | the chest or a hand moving much further in one frame than in the frames either side (a key beside another, a hand put from one spot to the next in a frame) |
+
+For a close grip on a flared prop, a steady wrist can hide a clipped thumb.
+Run [grip_samples](../../../docs/blender/discoveries/grasp-contact.md#a-fixed-wrist-can-hide-a-clipped-thumb)
+on each evaluated finger mesh through approach, closure, hold and release.
+Set a tolerance from pad size. Check depth on every frame, then gap and
+drift only during intended contact. Inspect the named finger and adjacent
+frames from the render camera. Repeat the correction at a second hand size.
 
 A thin thing (a door leaf, a desk top) counts as gone through once anything is half way into it, and `through`
 says how long it lasted ("from 14.50 s to 20.67 s"). A hand is checked at its palm and at every fingertip.

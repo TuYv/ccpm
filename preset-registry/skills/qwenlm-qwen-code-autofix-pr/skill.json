@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-autofix-pr",
   "name": "autofix-pr",
-  "description": "Watch and fix a PR in its own worktree (or --in-place checkout) - fixes CI, trusted reviews, and conflicts; audits and verifies locally; pushes, replies, and resolves fixed threads under your git/gh identity. Usage - /autofix-pr [<pr>|<pr-url>] [--once] [--watch] [--in-place] [--audit] [--every <minutes>] [--no-reply] [--no-resolve] [--yes] [instructions], /autofix-pr status [<pr>], /autofix-pr resume [<pr>], /autofix-pr stop [<pr>].",
+  "description": "Watch and fix a PR in its own worktree (or --in-place / --auto-workspace checkout) - fixes CI, trusted reviews, and conflicts; audits and verifies locally; pushes, replies, and resolves fixed threads under your git/gh identity. Usage - /autofix-pr [<pr>|<pr-url>] [--once] [--watch] [--in-place] [--auto-workspace] [--autonomous] [--audit] [--audit-on-start] [--every <minutes>] [--no-reply] [--no-resolve] [--yes] [instructions], /autofix-pr status [<pr>], /autofix-pr resume [<pr>], /autofix-pr sto",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/autofix-pr/SKILL.md",
     "path": "packages/core/src/skills/bundled/autofix-pr/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-14T16:40:22.402Z",
-    "stars": 31376,
+    "discovered_at": "2026-12-15T13:42:38.535Z",
+    "stars": 31395,
     "language": "TypeScript",
-    "pushed_at": "2026-12-14T16:40:13Z",
+    "pushed_at": "2026-12-15T13:40:23Z",
     "license": "Apache-2.0"
   }
 }

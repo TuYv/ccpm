@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-ticket-lookup-reply",
+  "name": "ticket-lookup-reply",
+  "description": "Finds tickets and conversations in Zendesk, Freshdesk, Help Scout, Intercom or Front through Zapier, reads the history, says where things stand and drafts a reply for agent approval. Use when the user gives a ticket number, or says \"the customer is waiting\", \"summarize this ticket\", \"draft a reply\", \"find tickets from this customer\" or \"add an internal note\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/ticket-lookup-reply/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-customer-support/skills/ticket-lookup-reply/SKILL.md",
+    "path": "plugins/zapier-customer-support/skills/ticket-lookup-reply/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:44:26.364Z",
+    "stars": 472,
+    "language": null,
+    "pushed_at": "2026-12-14T17:00:16Z",
+    "license": "MIT"
+  }
+}

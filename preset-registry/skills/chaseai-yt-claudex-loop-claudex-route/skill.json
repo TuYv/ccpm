@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-claudex-loop-claudex-route",
+  "name": "claudex-route",
+  "description": "Recommend a model and a scoped handoff for a task in Claude Code or Codex. Use when choosing who should handle a task, seeking a second opinion, getting unstuck, or delegating focused work; execute one handoff when requested.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/claudex-route/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/claudex-loop",
+    "url": "https://github.com/chaseai-yt/claudex-loop/blob/main/skills/claudex-route/SKILL.md",
+    "path": "skills/claudex-route/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:09:59.181Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

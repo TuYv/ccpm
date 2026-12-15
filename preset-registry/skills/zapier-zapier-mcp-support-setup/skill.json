@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-support-setup",
+  "name": "support-setup",
+  "description": "Sets up Zapier for a support team by connecting the help desk (Zendesk, Freshdesk, Help Scout, Intercom or Front) and Slack, then showing the open queue and one ticket worth answering. Use when the user says \"connect Zendesk\", \"set up our support stack\", \"get started\", \"how do I use this\" or \"what can this plugin do\", or when Zapier or their apps aren't connected yet.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/support-setup/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-customer-support/skills/support-setup/SKILL.md",
+    "path": "plugins/zapier-customer-support/skills/support-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:44:26.041Z",
+    "stars": 472,
+    "language": null,
+    "pushed_at": "2026-12-14T17:00:16Z",
+    "license": "MIT"
+  }
+}

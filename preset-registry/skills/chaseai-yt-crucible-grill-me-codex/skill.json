@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-crucible-grill-me-codex",
+  "name": "grill-me-codex",
+  "description": "SUPERSEDED by /claudex-loop (formerly /crucible; adds a Phase 0 research/recon pass + rebuilt interview) — prefer that skill unless you explicitly want this one. Two-act plan hardening. ACT 1 (you ↔ Claude) — Claude interviews you relentlessly about a plan or design, one question at a time, recommending an answer for each and exploring the codebase when it can answer itself, until every branch of the decision tree is resolved. ACT 2 (Claude ↔ Codex) — Claude writes the locked plan to PLAN.md and",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/grill-me-codex/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/crucible",
+    "url": "https://github.com/chaseai-yt/crucible/blob/main/legacy/grill-me-codex/SKILL.md",
+    "path": "legacy/grill-me-codex/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:10:01.236Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

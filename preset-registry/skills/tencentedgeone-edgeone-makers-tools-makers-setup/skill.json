@@ -1,0 +1,25 @@
+{
+  "id": "tencentedgeone-edgeone-makers-tools-makers-setup",
+  "name": "edgeone-makers-setup",
+  "description": ">- Setting up EdgeOne Makers in a coding agent: choosing Makers MCP or the CLI, installing and verifying the EdgeOne CLI, the PAGES_SOURCE environment variable, and the optional Makers MCP server. Use at the start of every EdgeOne Makers session, when the user asks to connect or set up EdgeOne Makers, and when a task needs something the CLI cannot do. Login and workspace selection live in makers-cli.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TencentEdgeOne",
+  "install_path": ".claude/skills/makers-setup/SKILL.md",
+  "source": {
+    "repo": "TencentEdgeOne/edgeone-makers-tools",
+    "url": "https://github.com/TencentEdgeOne/edgeone-makers-tools/blob/main/skills/edgeone-makers-tools/references/makers-setup/SKILL.md",
+    "path": "skills/edgeone-makers-tools/references/makers-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:47:22.372Z",
+    "stars": 1797,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-15T08:16:44Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-crucible-jury",
+  "name": "jury",
+  "description": "Legacy /jury alias for Council. Only use for an explicit /jury request.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/jury/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/crucible",
+    "url": "https://github.com/chaseai-yt/crucible/blob/main/skills/jury/SKILL.md",
+    "path": "skills/jury/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:10:03.177Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

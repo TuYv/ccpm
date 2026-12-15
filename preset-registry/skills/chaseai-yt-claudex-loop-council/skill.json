@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-claudex-loop-council",
+  "name": "council",
+  "description": "Bring an agent from another model family (OpenAI Codex, Gemini through Antigravity, or Claude) into the task at hand: a blind second opinion, a back and forth, a build it does while the host checks, or the full plan, review, build and cold-check loop. Works from Claude Code, Codex or Antigravity. Use for \\\"get a second opinion from Codex\\\", \\\"have Gemini take a look\\\", \\\"ask another model\\\", \\\"have Gemini do one too\\\", \\\"go back and forth with Codex on this\\\", \\\"have Codex build this\\\", \\\"ask bo",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/council/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/claudex-loop",
+    "url": "https://github.com/chaseai-yt/claudex-loop/blob/main/skills/council/SKILL.md",
+    "path": "skills/council/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:09:59.718Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

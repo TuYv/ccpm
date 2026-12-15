@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-crucible-grill-with-docs-codex",
+  "name": "grill-with-docs-codex",
+  "description": "SUPERSEDED by /claudex-loop (formerly /crucible; its docs-aware mode covers this variant) — prefer that skill unless you explicitly want this one. Two-act plan hardening with living documentation. ACT 1 (you ↔ Claude) — Claude interviews you relentlessly about a plan, one question at a time, challenging it against your project's existing domain model and glossary (CONTEXT.md), sharpening fuzzy terms, stress-testing with concrete scenarios, cross-referencing code, and updating CONTEXT.md + ADRs i",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/grill-with-docs-codex/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/crucible",
+    "url": "https://github.com/chaseai-yt/crucible/blob/main/legacy/grill-with-docs-codex/SKILL.md",
+    "path": "legacy/grill-with-docs-codex/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:10:01.519Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

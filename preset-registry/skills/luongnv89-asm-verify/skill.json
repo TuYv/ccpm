@@ -1,0 +1,25 @@
+{
+  "id": "luongnv89-asm-verify",
+  "name": "verify",
+  "description": "Build the asm CLI and drive each feature in feature-map.md end to end, grading it PASS, FAIL or UNVERIFIED. Use before committing a change to asm, or when asked to verify it. Don't use for unit tests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "luongnv89",
+  "install_path": ".claude/skills/verify/SKILL.md",
+  "source": {
+    "repo": "luongnv89/asm",
+    "url": "https://github.com/luongnv89/asm/blob/main/.claude/skills/verify/SKILL.md",
+    "path": ".claude/skills/verify/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:40:57.430Z",
+    "stars": 979,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-15T09:44:51Z",
+    "license": "MIT"
+  }
+}

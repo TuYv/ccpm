@@ -1,0 +1,25 @@
+{
+  "id": "zapier-zapier-mcp-customer-context",
+  "name": "customer-context",
+  "description": "Looks up the customer behind a ticket through Zapier, with Recharge subscriptions, ShipStation shipments, Vitally accounts, Kustomer profiles and Shopify orders, so the agent replies with the full picture. Use when the user says \"what did they order\", \"where's their package\", \"is their subscription active\", \"account health for this email\" or \"full context on this ticket\".",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zapier",
+  "install_path": ".claude/skills/customer-context/SKILL.md",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "url": "https://github.com/zapier/zapier-mcp/blob/main/plugins/zapier-customer-support/skills/customer-context/SKILL.md",
+    "path": "plugins/zapier-customer-support/skills/customer-context/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:44:25.124Z",
+    "stars": 472,
+    "language": null,
+    "pushed_at": "2026-12-14T17:00:16Z",
+    "license": "MIT"
+  }
+}

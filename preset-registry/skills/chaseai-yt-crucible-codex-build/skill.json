@@ -1,0 +1,25 @@
+{
+  "id": "chaseai-yt-crucible-codex-build",
+  "name": "codex-build",
+  "description": "Have Codex implement a concrete work order and have Claude independently inspect the final changes. Preserves the explicit Codex builder choice; use claudex-loop for host-based planning and automatic reviewer selection.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "chaseai-yt",
+  "install_path": ".claude/skills/codex-build/SKILL.md",
+  "source": {
+    "repo": "chaseai-yt/crucible",
+    "url": "https://github.com/chaseai-yt/crucible/blob/main/skills/codex-build/SKILL.md",
+    "path": "skills/codex-build/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:10:02.320Z",
+    "stars": 3749,
+    "language": "Python",
+    "pushed_at": "2026-12-15T04:43:33Z",
+    "license": null
+  }
+}

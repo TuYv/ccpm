@@ -1,0 +1,25 @@
+{
+  "id": "garrytan-gstack-merge-queue",
+  "name": "merge-queue",
+  "description": "Rank pull requests by what can land and who can unblock the rest. (gstack)",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "0.1.0",
+  "author": "garrytan",
+  "install_path": ".claude/skills/merge-queue/SKILL.md",
+  "source": {
+    "repo": "garrytan/gstack",
+    "url": "https://github.com/garrytan/gstack/blob/main/merge-queue/SKILL.md",
+    "path": "merge-queue/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-15T13:03:57.321Z",
+    "stars": 144114,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-15T12:46:38Z",
+    "license": "MIT"
+  }
+}
