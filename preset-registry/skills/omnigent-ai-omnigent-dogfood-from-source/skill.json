@@ -1,0 +1,25 @@
+{
+  "id": "omnigent-ai-omnigent-dogfood-from-source",
+  "name": "dogfood-from-source",
+  "description": "Set up macOS dogfooding from a source checkout — build the Omnigent desktop app from source to replace /Applications/Omnigent.app, then run this checkout's web UI (`just dev ui`) against a remote or Databricks-hosted server over HTTPS so the desktop app can connect to it. Load when the user asks to \"build the desktop app from source\", \"replace my Omnigent.app\", \"dogfood my branch\", \"run the local UI against <server>\", or hits ERR_CERT_AUTHORITY_INVALID / missing-token errors from `just dev ui`.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "omnigent-ai",
+  "install_path": ".claude/skills/dogfood-from-source/SKILL.md",
+  "source": {
+    "repo": "omnigent-ai/omnigent",
+    "url": "https://github.com/omnigent-ai/omnigent/blob/main/.agents/skills/dogfood-from-source/SKILL.md",
+    "path": ".agents/skills/dogfood-from-source/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-16T06:59:11.296Z",
+    "stars": 11814,
+    "language": "Python",
+    "pushed_at": "2026-12-16T06:57:33Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,8 +1,8 @@
 {
   "id": "yusufkaraaslan-skill-seekers-skill-seekers",
-  "name": "skill-builder",
-  "description": "Automatically detect source types and build AI skills using Skill Seekers. Use when the user wants to create skills from documentation, repos, PDFs, videos, or other knowledge sources.",
-  "category": "设计创意",
+  "name": "skill-seekers",
+  "description": "Use Skill Seekers to look up local documentation, build a reusable agent skill from files, websites or repositories, or install and verify a generated skill for Codex. Use for conversion, enhancement and export requests.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/development/skills/skill-seekers/SKILL.md",
     "path": "skills/skill-seekers/SKILL.md",
     "branch": "development",
-    "discovered_at": "2026-12-15T12:59:51.363Z",
-    "stars": 15509,
+    "discovered_at": "2026-12-16T06:54:01.861Z",
+    "stars": 15512,
     "language": "Python",
-    "pushed_at": "2026-12-15T09:05:43Z",
+    "pushed_at": "2026-12-15T18:29:11Z",
     "license": "MIT"
-  },
-  "summary_zh": "它能自动识别来源类型并构建AI技能，帮你把文档、代码库、PDF或视频等各种知识源直接变成AI可用的技能。"
+  }
 }

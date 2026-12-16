@@ -1,0 +1,25 @@
+{
+  "id": "simoneavogadro-android-reverse-engineering-skill-sdk-neutralizer",
+  "name": "sdk-neutralizer",
+  "description": "Neutralize tracker and ad SDK entry points in Android APKs at the smali bytecode level. Replaces SDK method bodies with stubs (return-void, return null) and disables manifest components. Produces sanitized APKs for enterprise sideloading with telemetry and advertising disabled.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "SimoneAvogadro",
+  "install_path": ".claude/skills/sdk-neutralizer/SKILL.md",
+  "source": {
+    "repo": "SimoneAvogadro/android-reverse-engineering-skill",
+    "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill/blob/master/plugins/android-reverse-engineering/skills/sdk-neutralizer/SKILL.md",
+    "path": "plugins/android-reverse-engineering/skills/sdk-neutralizer/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-16T07:02:58.938Z",
+    "stars": 8907,
+    "language": "Shell",
+    "pushed_at": "2026-12-15T14:34:38Z",
+    "license": "Apache-2.0"
+  }
+}

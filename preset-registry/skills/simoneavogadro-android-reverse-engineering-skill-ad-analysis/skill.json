@@ -1,0 +1,25 @@
+{
+  "id": "simoneavogadro-android-reverse-engineering-skill-ad-analysis",
+  "name": "ad-analysis",
+  "description": "Detect and analyze advertising SDKs in decoded (apktool) or decompiled (jadx) Android apps. Covers every ads / ads_mediation entry of the SDK registry plus consent frameworks — e.g. AdMob, Unity Ads, IronSource/LevelPlay, AppLovin/MAX, Meta Audience Network, Vungle/Liftoff, InMobi, Chartboost, Pangle, Mintegral, Fyber/DT, BidMachine, Moloco, Google UMP — with HIGH/MEDIUM/LOW/NONE confidence. Extracts ad formats (banner, interstitial, rewarded, native), mediation setup, ad unit IDs, and consent/p",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "SimoneAvogadro",
+  "install_path": ".claude/skills/ad-analysis/SKILL.md",
+  "source": {
+    "repo": "SimoneAvogadro/android-reverse-engineering-skill",
+    "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill/blob/master/plugins/android-reverse-engineering/skills/ad-analysis/SKILL.md",
+    "path": "plugins/android-reverse-engineering/skills/ad-analysis/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-16T07:02:58.592Z",
+    "stars": 8907,
+    "language": "Shell",
+    "pushed_at": "2026-12-15T14:34:38Z",
+    "license": "Apache-2.0"
+  }
+}

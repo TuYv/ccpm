@@ -1,0 +1,25 @@
+{
+  "id": "pingdotgg-t3code-write-docs",
+  "name": "write-docs",
+  "description": "Write or rewrite the website docs for an Alchemy provider (AWS, Cloudflare, Fly, PlanetScale, any `@alchemy.run/*` package) at the house quality bar — a hub that says what the platform is, a \"What is X?\" page that teaches the platform's concepts once each, an \"Accounts & access\" section first, concept chapters structured like the platform, diagrams chosen for the question each section answers (sequences, timelines, maps, logs, state machines, record layouts, branch graphs, responsibility charts,",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "pingdotgg",
+  "install_path": ".claude/skills/write-docs/SKILL.md",
+  "source": {
+    "repo": "pingdotgg/t3code",
+    "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/alchemy/.claude/skills/write-docs/SKILL.md",
+    "path": ".repos/alchemy/.claude/skills/write-docs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-16T07:38:03.336Z",
+    "stars": 102175,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-16T07:33:07Z",
+    "license": "MIT"
+  }
+}

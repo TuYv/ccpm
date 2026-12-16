@@ -1,7 +1,7 @@
 {
   "id": "pingdotgg-t3code-alchemy-domain",
   "name": "alchemy-domain",
-  "description": "Build backends with @alchemy.run/domain (domain-driven design on Effect) - turn requirements into aggregates, commands, events, rejections, views, policies, sagas, projections, streams, external systems and Apis; lay them out in a monorepo (domain / server / web packages, kind-suffixed files); test them with stories; host them on Cloudflare Durable Objects with alchemy; and drive them from a foldkit frontend. Use when designing or changing an @alchemy.run/domain model, adding a building block, w",
+  "description": "Build backends with @alchemy.run/domain (domain-driven design on Effect) - turn requirements into aggregates, commands, events, rejections, views, policies, sagas, projections, streams, queries, external systems and Apis; lay them out in a monorepo (domain / server / web packages, kind-suffixed files); test them with stories; host them on Durable Objects (Cloudflare, Rivet or Effect Cluster) with alchemy; and drive them from a foldkit frontend. Use when designing or changing an @alchemy.run/doma",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/alchemy-domain/SKILL.md",
   "source": {
     "repo": "pingdotgg/t3code",
-    "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/alchemy-effect/packages/domain/skills/alchemy-domain/SKILL.md",
-    "path": ".repos/alchemy-effect/packages/domain/skills/alchemy-domain/SKILL.md",
+    "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/alchemy/packages/domain/skills/alchemy-domain/SKILL.md",
+    "path": ".repos/alchemy/packages/domain/skills/alchemy-domain/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-15T13:41:20.930Z",
-    "stars": 101341,
+    "discovered_at": "2026-12-16T07:38:03.938Z",
+    "stars": 102175,
     "language": "TypeScript",
-    "pushed_at": "2026-12-15T13:41:14Z",
+    "pushed_at": "2026-12-16T07:33:07Z",
     "license": "MIT"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "pingdotgg-t3code-alchemy-ai",
+  "name": "alchemy-ai",
+  "description": "Build AI agents and the app around them with @alchemy.run/ai - describe work as an AI.Process (prose that mentions the tools, models, other processes and Domain model commands it uses), declare tools one per file, start and talk to sessions, list processes on an @alchemy.run/domain model so the model's platform hosts each session (a Durable Object of its own on Cloudflare), reach sessions from policies, sagas and Workers, choose a harness (Pi or OpenCode) as a Layer, give tools a sandbox, record",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "pingdotgg",
+  "install_path": ".claude/skills/alchemy-ai/SKILL.md",
+  "source": {
+    "repo": "pingdotgg/t3code",
+    "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/alchemy/packages/ai/skills/alchemy-ai/SKILL.md",
+    "path": ".repos/alchemy/packages/ai/skills/alchemy-ai/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-16T07:38:03.717Z",
+    "stars": 102175,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-16T07:33:07Z",
+    "license": "MIT"
+  }
+}

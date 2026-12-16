@@ -1,7 +1,7 @@
 {
   "id": "pingdotgg-t3code-prepare-release",
   "name": "prepare-release",
-  "description": "Prepare an alchemy release by converging the live test suite — nuke + clear:state the testing account, run every test through a tag-driven `--plan` (unit → per-provider live in parallel → local), triage failures as they stream in, fan out one fix agent per failing/leaking service, census leaks, and loop until two consecutive rounds are green and clean. Fixes land as one alchemy PR plus at most one distilled PR and one floci PR. Use for \"prepare a release\", \"/prepare-release\", \"release hardening ",
+  "description": "Prepare an alchemy release by converging the live test suite, unattended and in series — after one go-ahead, nuke the testing account, then walk every suite one at a time (Cloudflare → core unit → core integration → small providers → Fly → GCP → AWS → examples), fixing each until its whole suite passes in one run AND the account census is clean, and finish with one alchemy PR plus at most one distilled PR and one floci PR, all linked, that merge into a release passing every test. Use for \"prepar",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/prepare-release/SKILL.md",
   "source": {
     "repo": "pingdotgg/t3code",
-    "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/alchemy-effect/.claude/skills/prepare-release/SKILL.md",
-    "path": ".repos/alchemy-effect/.claude/skills/prepare-release/SKILL.md",
+    "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/alchemy/.claude/skills/prepare-release/SKILL.md",
+    "path": ".repos/alchemy/.claude/skills/prepare-release/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-15T13:41:20.259Z",
-    "stars": 101341,
+    "discovered_at": "2026-12-16T07:38:02.948Z",
+    "stars": 102175,
     "language": "TypeScript",
-    "pushed_at": "2026-12-15T13:41:14Z",
+    "pushed_at": "2026-12-16T07:33:07Z",
     "license": "MIT"
   }
 }

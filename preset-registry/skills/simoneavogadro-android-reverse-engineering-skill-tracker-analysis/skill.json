@@ -1,0 +1,25 @@
+{
+  "id": "simoneavogadro-android-reverse-engineering-skill-tracker-analysis",
+  "name": "tracker-analysis",
+  "description": "Detect and analyze analytics/tracker SDKs in decoded (apktool) or decompiled (jadx) Android apps. Covers every tracker entry of the SDK registry (analytics, attribution, crash reporting, social) — e.g. Firebase Analytics, Adjust, AppsFlyer, Mixpanel, Amplitude, Segment, Braze, CleverTap, Flurry, Singular, AppMetrica, Crashlytics, Facebook SDK, TikTok Business — with HIGH/MEDIUM/LOW/NONE confidence. Extracts initialization patterns, event logging, user identification, consent mechanisms, and data",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "SimoneAvogadro",
+  "install_path": ".claude/skills/tracker-analysis/SKILL.md",
+  "source": {
+    "repo": "SimoneAvogadro/android-reverse-engineering-skill",
+    "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill/blob/master/plugins/android-reverse-engineering/skills/tracker-analysis/SKILL.md",
+    "path": "plugins/android-reverse-engineering/skills/tracker-analysis/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-16T07:02:59.087Z",
+    "stars": 8907,
+    "language": "Shell",
+    "pushed_at": "2026-12-15T14:34:38Z",
+    "license": "Apache-2.0"
+  }
+}

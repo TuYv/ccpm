@@ -27,6 +27,7 @@ If the user pastes registry JSON, use the `isLatest: true` entry from it. If the
 | `plugins/zapier/.cursor-plugin/plugin.json` | `description` |
 | `plugins/zapier/.github/plugin/plugin.json` | `description` |
 | `plugins/zapier/.antigravity-plugin/plugin.json` | `description` |
+| `plugins/hermes/plugin.json` | `description` |
 | `.cursor-plugin/marketplace.json` | `plugins[].description` (the Zapier entry, not the top-level marketplace description) |
 | `gemini-extension.json` | `description` |
 | `zapier-power/POWER.md` | frontmatter `description` |
@@ -45,8 +46,8 @@ These paragraphs describe the product in more words. Do not overwrite them with 
 
 1. Get the target description from the source of truth.
 2. Update the field in every file in the table.
-3. Validate JSON: `for f in plugins/zapier/.*-plugin/plugin.json plugins/zapier/.github/plugin/plugin.json .cursor-plugin/marketplace.json gemini-extension.json; do python3 -m json.tool "$f" >/dev/null || echo "BAD $f"; done`
-4. Confirm they match: `grep -rlF --exclude-dir=.git "<new description>" . | grep -v SKILL.md | wc -l` should print 8.
+3. Validate JSON: `for f in plugins/zapier/.*-plugin/plugin.json plugins/zapier/.github/plugin/plugin.json plugins/hermes/plugin.json .cursor-plugin/marketplace.json gemini-extension.json; do python3 -m json.tool "$f" >/dev/null || echo "BAD $f"; done`
+4. Confirm they match: `grep -rlF --exclude-dir=.git "<new description>" . | grep -v SKILL.md | wc -l` should print 9.
 5. Grep for stale numbers in the long-form copy (e.g. `grep -rn --exclude-dir=.git '9,000+' .`). Report what's left to the user. Don't silently rewrite marketing prose.
 6. Commit all of it as one change.
 

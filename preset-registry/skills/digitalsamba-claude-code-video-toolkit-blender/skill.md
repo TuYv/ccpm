@@ -57,10 +57,16 @@ Rerun check. A diagnostic render does not recheck the body. Cloud trials need ex
 uploads. Record evidence, versions, failures and limits in the method page or docs/blender/discoveries/ before
 finishing. Keep project choices private. Turn repeated lessons into tests and helpers, then update this skill.
 
+Before choosing a worker, compare [whole sessions](../../../docs/blender/benchmarks/workloads.md).
+Count startup, image transfer, failed attempts and cleanup. Check billed seconds against the lease after charges post.
+
 For autonomous refinement agree on the baseline, time, takes, budget and what the viewer should see.
 Follow [the review loop](../../../docs/blender/performance-review.md). Run `tools/blender_review.py`
 before each comparison. Inspect, record the evidence and critique, and honour the first stop condition.
 For short English lines try `tools/blender_speech.py` locally. Compare the lip seals with the waveform.
+For a two-person reaction, check eye lead, neck and shoulder timing and the lip surfaces on the saved take.
+The [silent exchange](../../../examples/blender-studio/README.md#check-a-two-person-exchange) shows a smile that breaks a seal even with the speech controls at zero.
+After a choice, [rebuild the edit from the spec](../../../examples/blender-studio/README.md#carry-a-live-pitch-edit-into-the-source). Check the original and return poses, cameras, events, contacts and selected frames with the live offset removed from the rebuild.
 
 ## What the render is for
 
@@ -376,6 +382,38 @@ on each evaluated finger mesh through approach, closure, hold and release.
 Set a tolerance from pad size. Check depth on every frame, then gap and
 drift only during intended contact. Inspect the named finger and adjacent
 frames from the render camera. Repeat the correction at a second hand size.
+
+For one skinned body, use [fitted_fingers](../../../docs/blender/discoveries/grasp-contact.md#fingers-on-a-single-fitted-mesh)
+with the anatomical side. Measure the mug body and handle before pickup,
+then switch to the carried copy. Anchor drift only after the grip closes.
+Check for gaps as well as penetration on a second fit. For a fitted
+left hand in the kitchen, [calibrate the grip](../../../docs/blender/discoveries/grasp-contact.md#calibrate-a-fitted-grip)
+with `set.mug.grip` only after measuring the original action. Check
+finger faces, the tabletop and the wrist path through both switches.
+Repeat at fractional frames. Each fit needs its own measurements.
+Check the first pose and the entire withdrawal for finger intersections.
+[Adjust the curl and timing](../../../docs/blender/discoveries/grasp-contact.md#separate-the-fingers-during-the-reach)
+and measure wrist travel as well as rotation.
+Test the gripping hand and mug against the torso even while carrying.
+If they cross, [guide the elbow and wrist together](../../../docs/blender/discoveries/grasp-contact.md#clear-the-chest-during-a-sip).
+Compare the grip in wrist space and recheck the full sip and table switches.
+[Check the rim at the lower lip](../../../docs/blender/discoveries/grasp-contact.md#keep-the-rim-at-the-lower-lip).
+Test the cup wall and rim against the head and mouth separately.
+When the actor [arrives holding the mug](../../../docs/blender/discoveries/grasp-contact.md#carry-a-mug-into-the-room),
+check the shirt through the walk and the empty hand on its return.
+Measure stretch and dent together before choosing a smoothing count.
+
+If the grip clears but the sleeve stretches, inspect the shoulder and
+cuff at the frame in `checks.json`. A fitted cast member can try
+[`skin_smooth`](../../../docs/blender/discoveries/grasp-contact.md#correct-skin-stretch-after-posing).
+Compare the silhouette and hand contact with the original. Leave it off
+when the fit passes without it.
+
+A wrist can twist while its centre stays still. For a fitted rig, run
+[joint_motion](../../../docs/blender/discoveries/joint-motion.md) on the
+child bones over one continuous action. Check bend and angular speed
+against an accepted motion. Inspect both sides of a spike and recheck
+contact after retiming the beat.
 
 A thin thing (a door leaf, a desk top) counts as gone through once anything is half way into it, and `through`
 says how long it lasted ("from 14.50 s to 20.67 s"). A hand is checked at its palm and at every fingertip.

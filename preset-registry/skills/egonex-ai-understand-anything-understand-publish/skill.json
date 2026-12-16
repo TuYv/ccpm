@@ -1,0 +1,25 @@
+{
+  "id": "egonex-ai-understand-anything-understand-publish",
+  "name": "understand-publish",
+  "description": "Publish the project's knowledge graph to Understand Anything Cloud to share it with a team or publicly",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Egonex-AI",
+  "install_path": ".claude/skills/understand-publish/SKILL.md",
+  "source": {
+    "repo": "Egonex-AI/Understand-Anything",
+    "url": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand-publish/SKILL.md",
+    "path": "understand-anything-plugin/skills/understand-publish/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-16T06:56:05.164Z",
+    "stars": 96619,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-16T06:48:38Z",
+    "license": "MIT"
+  }
+}

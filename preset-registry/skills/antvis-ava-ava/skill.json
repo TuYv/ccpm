@@ -1,7 +1,7 @@
 {
   "id": "antvis-ava-ava",
   "name": "ava",
-  "description": ">- Use the AVA CLI to analyze CSV, Excel, JSON, and Parquet files, databases, and Feishu Bitable. Use for schema and data-quality checks, read-only SQL queries, transformation and aggregation, proactive insight discovery, change attribution, anomaly diagnosis, opportunity and segment discovery, driver analysis, metric and trend analysis, clarifying and reusing business definitions, chart recommendations, interactive HTML charts, and evidence-backed HTML reports that can be updated across follow-",
+  "description": ">- Use the AVA CLI for read-only queries and analysis of CSV, Excel, JSON, Parquet, SQLite, remote databases, GitHub, Feishu Base and Tencent Docs Smart Sheets. Use this skill for SQL queries, metric definitions, exploratory data analysis, change attribution, anomaly diagnosis, association analysis, subgroup discovery, behavioral analysis, opportunity assessment, GPT-Vis charts, analytical reports and evidence verification.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/antvis/AVA/blob/ai/skills/ava/SKILL.md",
     "path": "skills/ava/SKILL.md",
     "branch": "ai",
-    "discovered_at": "2026-12-15T13:48:17.308Z",
-    "stars": 1734,
+    "discovered_at": "2026-12-16T07:45:00.634Z",
+    "stars": 1737,
     "language": "TypeScript",
-    "pushed_at": "2026-12-15T12:31:36Z",
+    "pushed_at": "2026-12-16T06:08:12Z",
     "license": "MIT"
   }
 }

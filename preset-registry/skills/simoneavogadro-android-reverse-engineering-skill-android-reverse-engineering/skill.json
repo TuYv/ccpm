@@ -1,0 +1,25 @@
+{
+  "id": "simoneavogadro-android-reverse-engineering-skill-android-reverse-engineering",
+  "name": "android-reverse-engineering",
+  "description": "Decompile Android APK, XAPK/APKS/APKM, JAR, and AAR files using jadx or Fernflower/Vineflower. Reverse engineer Android apps, extract HTTP API endpoints (Retrofit, OkHttp, Volley, Ktor, Apollo GraphQL), and trace call flows from UI to network layer. Use when the user wants to decompile, analyze, or reverse engineer Android packages, find API endpoints, or follow call flows. 中文触发词：反编译APK、安卓逆向、提取API、分析安卓应用、反编译安卓、逆向工程、追踪调用链、提取接口",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "SimoneAvogadro",
+  "install_path": ".claude/skills/android-reverse-engineering/SKILL.md",
+  "source": {
+    "repo": "SimoneAvogadro/android-reverse-engineering-skill",
+    "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill/blob/master/plugins/android-reverse-engineering/skills/android-reverse-engineering/SKILL.md",
+    "path": "plugins/android-reverse-engineering/skills/android-reverse-engineering/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2026-12-16T07:02:58.773Z",
+    "stars": 8907,
+    "language": "Shell",
+    "pushed_at": "2026-12-15T14:34:38Z",
+    "license": "Apache-2.0"
+  }
+}
