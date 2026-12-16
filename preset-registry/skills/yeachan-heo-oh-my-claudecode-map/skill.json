@@ -1,7 +1,7 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-map",
   "name": "map",
-  "description": "The yard's skill map — which skill owns which job, in delivery-loop order. Use when something needs doing but not which of the shipped skills owns it; the map routes, it never executes.",
+  "description": "The yard's skill map in delivery-loop order. Use when you know the job but not its owner. Help questions return a grounded suggestion; explicit work requests route to the owning skill.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/map/SKILL.md",
     "path": "skills/map/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:58:46.073Z",
-    "stars": 41371,
+    "discovered_at": "2026-12-16T18:25:34.935Z",
+    "stars": 41378,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T06:14:29Z",
+    "pushed_at": "2026-12-16T17:18:22Z",
     "license": "MIT"
   }
 }

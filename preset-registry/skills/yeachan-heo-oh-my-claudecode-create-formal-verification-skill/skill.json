@@ -1,8 +1,8 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-create-formal-verification-skill",
   "name": "create-formal-verification-skill",
-  "description": "Verify the project's riskiest invariant with TLA+, Lean, or Kani — chosen by property shape — and leave a project-local skill the next agent reruns; assumptions are part of the deliverable. For properties tests cannot reach.",
-  "category": "测试调试",
+  "description": "Verify one high-risk code promise with a suitable tool. Detect an actual-code break. Leave a project-local check with source coverage, assumptions, bounds, replay, and a synchronization commit.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/create-formal-verification-skill/SKILL.md",
     "path": "skills/create-formal-verification-skill/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:58:40.576Z",
-    "stars": 41371,
+    "discovered_at": "2026-12-16T18:25:30.383Z",
+    "stars": 41378,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T06:14:29Z",
+    "pushed_at": "2026-12-16T17:18:22Z",
     "license": "MIT"
   }
 }

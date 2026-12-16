@@ -1,8 +1,8 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-interrogate",
   "name": "interrogate",
-  "description": "Adversarial pass over a diff or design: three reviewers on different models each try to break it — correctness, security, edge cases — findings merged by severity into a blocking verdict. For contested or high-risk changes.",
-  "category": "测试调试",
+  "description": "Adversarial review of a design or the merge-base-through-working-tree diff. Isolated reviewers prove failures with real runs, keep product files read-only, and report root-cause-deduplicated findings without fixes.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/interrogate/SKILL.md",
     "path": "skills/interrogate/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:58:44.755Z",
-    "stars": 41371,
+    "discovered_at": "2026-12-16T18:25:33.797Z",
+    "stars": 41378,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T06:14:29Z",
+    "pushed_at": "2026-12-16T17:18:22Z",
     "license": "MIT"
   }
 }

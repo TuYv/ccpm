@@ -1,0 +1,25 @@
+{
+  "id": "coleam00-archon-skill",
+  "name": "archon-attention",
+  "description": "Work an Archon install's attention over MCP. Wait for items that need an operator, read one, claim it, answer it, and release it when you give up. Use when you are the operator of an Archon install and connected to its /mcp server.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "coleam00",
+  "install_path": ".claude/skills/skill/SKILL.md",
+  "source": {
+    "repo": "coleam00/Archon",
+    "url": "https://github.com/coleam00/Archon/blob/dev/packages/server/src/mcp/skill/SKILL.md",
+    "path": "packages/server/src/mcp/skill/SKILL.md",
+    "branch": "dev",
+    "discovered_at": "2026-12-16T18:25:42.005Z",
+    "stars": 24130,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-16T18:09:21Z",
+    "license": "MIT"
+  }
+}

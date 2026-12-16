@@ -1,7 +1,7 @@
 {
   "id": "omnigent-ai-omnigent-setup-project",
   "name": "setup-project",
-  "description": "Draft this Factory project's mandate with its owner. Read what the project already says, ask the owner a few short questions with ready defaults, then propose the mandate for the owner to accept. Proposes only; never applies a change.",
+  "description": "Set up this Factory project with its owner. Read what the project already says, ask a few short questions with ready defaults, propose the mandate for the owner to accept, set up a small team of roles, then end with a summary the chat shows as cards.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/omnigent-ai/omnigent/blob/main/omnigent/resources/skills/setup-project/SKILL.md",
     "path": "omnigent/resources/skills/setup-project/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:59:20.559Z",
-    "stars": 11814,
+    "discovered_at": "2026-12-16T18:26:08.864Z",
+    "stars": 11816,
     "language": "Python",
-    "pushed_at": "2026-12-16T06:57:33Z",
+    "pushed_at": "2026-12-16T18:24:26Z",
     "license": "Apache-2.0"
   }
 }

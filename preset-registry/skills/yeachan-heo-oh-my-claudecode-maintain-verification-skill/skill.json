@@ -1,7 +1,7 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-maintain-verification-skill",
   "name": "maintain-verification-skill",
-  "description": "Re-sync the project's verification skill when its commands drift — re-run each recorded command, update expectations and the feature map to what is true now, record the verdict actually earned.",
+  "description": "Keep a project's verification skill and feature map current. Run old instructions first, compare changed source, drive every feature live, and separate doc drift, driver gaps, product regressions, and blocked prerequisites.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/maintain-verification-skill/SKILL.md",
     "path": "skills/maintain-verification-skill/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:58:45.848Z",
-    "stars": 41371,
+    "discovered_at": "2026-12-16T18:25:34.764Z",
+    "stars": 41378,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T06:14:29Z",
+    "pushed_at": "2026-12-16T17:18:22Z",
     "license": "MIT"
   }
 }

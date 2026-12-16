@@ -1,7 +1,7 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-arena",
   "name": "arena",
-  "description": "Run N parallel candidates at one brief and synthesize: rubric-first framing, isolated fan-out, a cross-judge on a different model, criterion-by-criterion pick, hand grafting. When one attempt would lock in the wrong shape.",
+  "description": "Run parallel candidates at one brief and synthesize one artifact: isolated fan-out, rubric-first selection, an available judge from another vendor than the parent, and attributed grafts. Explicit opt-in only.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/arena/SKILL.md",
     "path": "skills/arena/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:58:38.361Z",
-    "stars": 41371,
+    "discovered_at": "2026-12-16T18:25:28.101Z",
+    "stars": 41378,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T06:14:29Z",
+    "pushed_at": "2026-12-16T17:18:22Z",
     "license": "MIT"
   }
 }

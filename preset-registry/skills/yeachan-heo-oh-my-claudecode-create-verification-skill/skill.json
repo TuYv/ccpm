@@ -1,8 +1,8 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-create-verification-skill",
   "name": "create-verification-skill",
-  "description": "Generate the project's own verify skill: build/test/lint commands discovered by running them, a feature map of what each covers, manual checks, and an earned first verdict. Run once per repo.",
-  "category": "测试调试",
+  "description": "Generate the project's verify skill and feature map from executed repo commands and real user journeys. Include clean launch, instance checks, retained evidence, and owned cleanup for UI, CLI, service, or library behavior.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/create-verification-skill/SKILL.md",
     "path": "skills/create-verification-skill/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-16T06:58:40.771Z",
-    "stars": 41371,
+    "discovered_at": "2026-12-16T18:25:30.666Z",
+    "stars": 41378,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T06:14:29Z",
+    "pushed_at": "2026-12-16T17:18:22Z",
     "license": "MIT"
   }
 }
