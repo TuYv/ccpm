@@ -1,0 +1,25 @@
+{
+  "id": "hktitan-skills-khe-design-tokens",
+  "name": "khe-design-tokens",
+  "description": "Finds a project's design contract (a `.design` file or DESIGN.md), resolves which one wins, and threads its tokens through the UI as CSS variables, a Tailwind theme or component props. Also writes design-system docs an agent can follow and checks the contract for drift. Use when a repo has a `.design` or DESIGN.md, or someone says \\\"use our tokens\\\", \\\"make it on-brand\\\", \\\"stop hardcoding colors\\\", \\\"the agent keeps inventing variants\\\" or \\\"document our design system\\\". To design the scales th",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HKTITAN",
+  "install_path": ".claude/skills/khe-design-tokens/SKILL.md",
+  "source": {
+    "repo": "HKTITAN/skills",
+    "url": "https://github.com/HKTITAN/skills/blob/main/skills/khe-design-tokens/SKILL.md",
+    "path": "skills/khe-design-tokens/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T19:35:17.969Z",
+    "stars": 50,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-17T19:22:27Z",
+    "license": "MIT"
+  }
+}

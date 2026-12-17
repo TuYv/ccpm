@@ -1,0 +1,25 @@
+{
+  "id": "hktitan-skills-khe-poteto-pyramid",
+  "name": "khe-poteto-pyramid",
+  "description": "Puts every correction you give a coding agent at the highest layer of Lauren Tan's poteto pyramid that can hold it (the codebase, then lints, types and CI, then verification, then a line of prose, with human review last), builds the fix there, proves the check fails on a real past mistake, and deletes the instruction it replaces. Also sweeps a repo's history for repeated mistakes, triages an AGENTS.md or CLAUDE.md into checks and judgment calls, and audits how far agents can be trusted to merge.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HKTITAN",
+  "install_path": ".claude/skills/khe-poteto-pyramid/SKILL.md",
+  "source": {
+    "repo": "HKTITAN/skills",
+    "url": "https://github.com/HKTITAN/skills/blob/main/skills/khe-poteto-pyramid/SKILL.md",
+    "path": "skills/khe-poteto-pyramid/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T19:35:18.875Z",
+    "stars": 50,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-17T19:22:27Z",
+    "license": "MIT"
+  }
+}

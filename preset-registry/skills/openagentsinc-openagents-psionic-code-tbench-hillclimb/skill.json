@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-psionic-code-tbench-hillclimb",
+  "name": "psionic-code-tbench-hillclimb",
+  "description": ">- Use when hillclimbing, benchmarking, autopsying, or running multi-agent autonomous improvement loops for Psionic Code on Terminal-Bench (TB 4.1 & TB 2.0), recording experiment_ledger.jsonl receipts, or updating tbench-lessons-log.md.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/psionic-code-tbench-hillclimb/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/psionic-code-tbench-hillclimb/SKILL.md",
+    "path": ".agents/skills/psionic-code-tbench-hillclimb/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T18:51:41.213Z",
+    "stars": 480,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-17T17:44:25Z",
+    "license": "Apache-2.0"
+  }
+}

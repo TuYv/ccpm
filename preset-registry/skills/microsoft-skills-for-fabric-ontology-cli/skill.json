@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-ontology-cli",
   "name": "ontology-cli",
-  "description": "Manages Fabric Ontology items: authors V1 entity/relationship definitions and answers new-experience (V2) Ontology questions via ask_ontology. Use for Ontology items or grounded questions, not V2 authoring/upgrades or V1 queries. Power BI data questions use fabriciq, report authoring powerbi-report-cli, model/DAX changes semantic-model-authoring.",
+  "description": "Manages Fabric Ontologies: author V1 items, resolve Ontology GUIDs via paged Catalog Search, or query V2 via ask_ontology. No V2 writes or V1 queries. Power BI data questions use fabriciq, reports powerbi-report-cli, DAX semantic-model-authoring.",
   "category": "数据分析",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/ontology-cli/SKILL.md",
     "path": "skills/ontology-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-17T13:58:23.470Z",
-    "stars": 1438,
+    "discovered_at": "2026-12-17T19:26:35.998Z",
+    "stars": 1439,
     "language": "Python",
-    "pushed_at": "2026-12-10T15:05:45Z",
+    "pushed_at": "2026-12-17T18:32:38Z",
     "license": "MIT"
   }
 }

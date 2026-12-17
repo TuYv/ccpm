@@ -1,0 +1,25 @@
+{
+  "id": "hktitan-skills-khe-auto",
+  "name": "khe-auto",
+  "description": "The mode that runs the rest. Reads a request, picks a playbook or the one or two skills that own it, says why in a line, then does the work in order. Covers every skill in this collection: the khe skills (UI craft, design tokens, SVG, diagrams, sound, launch films), the skills by Emil Kowalski and Benji Taylor linked beside them, Vercel's `ui-sdk`, `eve` and agent skills, and the engineering skills of Lauren Tan (poteto) and Matt Pocock. Use when a request names no skill, spans several, or someo",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HKTITAN",
+  "install_path": ".claude/skills/khe-auto/SKILL.md",
+  "source": {
+    "repo": "HKTITAN/skills",
+    "url": "https://github.com/HKTITAN/skills/blob/main/skills/khe-auto/SKILL.md",
+    "path": "skills/khe-auto/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T19:35:16.099Z",
+    "stars": 50,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-17T19:22:27Z",
+    "license": "MIT"
+  }
+}

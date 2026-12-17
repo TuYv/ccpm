@@ -1,7 +1,7 @@
 {
   "id": "microsoft-skills-for-fabric-eventschemaset-cli",
   "name": "eventschemaset-cli",
-  "description": "Governs Event Schema Sets, the Fabric registries of event types and message payload schemas. Covers create, rename, update and delete of a definition, and listing, property reads or base64 decoding. Every Event Schema Set task belongs here. Ingestion pipelines are eventstream-cli.",
+  "description": "Manages Fabric Event Schema Sets: create, rename, update, delete, list, inspect properties, and decode event type and payload schema definitions. Use eventstream-cli for ingestion pipelines, not schema registries.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/eventschemaset-cli/SKILL.md",
     "path": "skills/eventschemaset-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-17T13:58:22.186Z",
-    "stars": 1438,
+    "discovered_at": "2026-12-17T19:26:34.898Z",
+    "stars": 1439,
     "language": "Python",
-    "pushed_at": "2026-12-10T15:05:45Z",
+    "pushed_at": "2026-12-17T18:32:38Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于管理 Fabric 中事件类型与消息载荷结构的注册表，支持定义的增删改查及字段读取，适合维护事件数据规范。"
+  }
 }

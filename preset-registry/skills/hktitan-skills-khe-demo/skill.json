@@ -1,0 +1,25 @@
+{
+  "id": "hktitan-skills-khe-demo",
+  "name": "khe-demo",
+  "description": "Records a demo of the real running product: seeds its state, writes the flow as a script file, drives the actual web app or desktop app, and hands back a short clean take (mp4 or webm, plus a GIF for a README) in which one thing happens and every pointer move has a cause. Use when someone says \\\"record a demo of the app\\\", \\\"screen recording for the README\\\", \\\"walkthrough video\\\", \\\"GIF of the feature\\\", \\\"capture the real flow\\\", \\\"show it working\\\", or wants a product take to cut into a film.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HKTITAN",
+  "install_path": ".claude/skills/khe-demo/SKILL.md",
+  "source": {
+    "repo": "HKTITAN/skills",
+    "url": "https://github.com/HKTITAN/skills/blob/main/skills/khe-demo/SKILL.md",
+    "path": "skills/khe-demo/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T19:35:17.768Z",
+    "stars": 50,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-17T19:22:27Z",
+    "license": "MIT"
+  }
+}

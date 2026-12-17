@@ -1,0 +1,25 @@
+{
+  "id": "hktitan-skills-khe-eve",
+  "name": "khe-eve",
+  "description": "Builds, changes and verifies agents on Vercel's eve framework (npm `eve`) so they survive production: scaffolds with `npx eve@latest init`, reads the installed version and its bundled docs before writing, memoizes every read in `defineDynamic`, gates and keys every side effect in code, and proves a change with a real turn instead of a green build. Four jobs: `new`, `add`, `verify`, `ship`. Use when someone says \\\"build an eve agent\\\", \\\"add a tool to my agent\\\", \\\"npx eve init\\\", \\\"my eve agent ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "HKTITAN",
+  "install_path": ".claude/skills/khe-eve/SKILL.md",
+  "source": {
+    "repo": "HKTITAN/skills",
+    "url": "https://github.com/HKTITAN/skills/blob/main/skills/khe-eve/SKILL.md",
+    "path": "skills/khe-eve/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T19:35:18.375Z",
+    "stars": 50,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-17T19:22:27Z",
+    "license": "MIT"
+  }
+}

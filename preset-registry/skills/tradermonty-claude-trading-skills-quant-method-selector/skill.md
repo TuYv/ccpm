@@ -8,7 +8,7 @@ description: >-
   designing event studies, choosing methods for regime-filter research, judging
   whether a backtest improvement is statistically credible, or
   エッジ発掘・特徴量分析・統計と機械学習の使い分け. Not for running a backtest
-  review (backtest-expert), screening stocks, or detecting the current regime.
+  review, screening stocks, or detecting the current regime.
   Deliver a question-driven method recommendation and an executable experiment
   specification, including simpler alternatives, dependence-aware validation,
   costs, and rejection criteria. Do not claim an untested method is optimal.
@@ -23,8 +23,7 @@ Statistical models and ML overlap: distinguish their purpose, not their branding
 
 This skill supplies method selection and research specifications. It has no
 bundled data collector, model trainer, statistical calculator, or backtest engine.
-If execution is requested, continue with available tools and verified specialist
-contracts. Report design, execution, and evidence statuses separately. Never
+If the user wants to run the plan, hand it to their own tools. Report design, execution, and evidence statuses separately. Never
 invent results, sample counts, confidence intervals, data access, or compatibility.
 
 ## Choose an output mode
@@ -42,19 +41,20 @@ that prevents a useful next step. Do not access account data to select methods.
 
 ## Read the relevant references
 
-- Read [selection-workflow.md](references/selection-workflow.md) when selecting
+- Read `references/selection-workflow.md` when selecting
   methods or diagnosing why a previous choice was unsuitable.
-- Read relevant headings of [method-cards.md](references/method-cards.md) after
+- Read relevant headings of `references/method-cards.md` after
   identifying the question. Cards are conditional guidance, not profitability
   claims. Use text search to avoid loading irrelevant families.
-- Read [validation-protocol.md](references/validation-protocol.md) before
+- Read `references/validation-protocol.md` before
   recommending an experiment or assessing empirical evidence.
-- Read [worked-examples.md](references/worked-examples.md) for stock ranking,
+- Read `references/worked-examples.md` for stock ranking,
   news reactions, sparse trades, or regime-filter requests.
-- Read [integration.md](references/integration.md) before invoking another skill.
-- Read [plan-contract.md](references/plan-contract.md) and the
-  [plan template](assets/research-plan-template.json) for a structured handoff.
-- Use [sources.md](references/sources.md) for primary support and scope limits.
+- Other trading skills are not part of this edition. Return the plan only; do not invoke
+  or hand off to another skill.
+- Read `references/plan-contract.md` and the plan template
+  `assets/research-plan-template.json` for a structured handoff.
+- Use `references/sources.md` for primary support and scope limits.
   Check current official API documentation before generating executable code.
 
 ## 1. Specify the decision and the quantity to learn
@@ -74,7 +74,7 @@ Classify the task as one or more of:
 Do not turn prediction or a residual regression into proof of causation. Separate
 an economic mechanism, a statistical association, a predictive effect, a simulated
 net trading result, and a live outcome. Preserve existing strategy rules unless
-the user requests a redesign. Route missing hypothesis/rule design upstream.
+the user requests a redesign. If the hypothesis or rules are missing, ask the user to define them first.
 
 ## 2. Diagnose the information actually available
 
@@ -173,5 +173,5 @@ decision/fill timing or data-contamination caveats:
 6. Compatible next implementation/evaluation step.
 
 Keep unmeasured results null. Do not describe an exported specification or a
-review pass as a backtest. Only claim integration after reading the current
-target contract. Keep research planning separate from live trading actions.
+review pass as a backtest. Do not claim integration with any other
+tool or skill. Keep research planning separate from live trading actions.

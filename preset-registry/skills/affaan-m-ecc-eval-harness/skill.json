@@ -1,7 +1,7 @@
 {
   "id": "affaan-m-ecc-eval-harness",
   "name": "eval-harness",
-  "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles. Use when a Claude Code workflow needs a formal eval before it is trusted or changed.",
+  "description": "Define and run capability and regression evaluations for Codex tasks. Use when specifying success criteria, measuring reliability, or comparing baseline and candidate behavior.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/affaan-m/ECC/blob/main/.agents/skills/eval-harness/SKILL.md",
     "path": ".agents/skills/eval-harness/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-17T13:25:10.271Z",
-    "stars": 324167,
+    "discovered_at": "2026-12-17T18:51:48.377Z",
+    "stars": 324277,
     "language": "JavaScript",
-    "pushed_at": "2026-12-17T13:16:17Z",
+    "pushed_at": "2026-12-17T16:35:03Z",
     "license": "MIT"
-  },
-  "summary_zh": "面向 Claude Code 会话的正式评估框架，用于在工作流上线或变更前验证其可靠性，适合评估驱动开发场景。"
+  }
 }

@@ -1,8 +1,8 @@
 {
   "id": "microsoft-skills-for-fabric-eventstream-cli",
   "name": "eventstream-cli",
-  "description": "Owns Fabric Eventstream items end to end: sources, operators, destinations, routing, retention, throughput and connection strings, plus read-only topology checks. Pick it for anything that names an Eventstream, creating and listing included. Where the rows finally land is eventhouse-cli.",
-  "category": "开发编程",
+  "description": "Manages Fabric Eventstream sources, operators, destinations, routing, retention, throughput, and connections. Use for creating or inspecting Eventstreams. The Eventhouse where data lands is owned by eventhouse-cli.",
+  "category": "数据分析",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/microsoft/skills-for-fabric/blob/main/skills/eventstream-cli/SKILL.md",
     "path": "skills/eventstream-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-17T13:58:22.376Z",
-    "stars": 1438,
+    "discovered_at": "2026-12-17T19:26:35.053Z",
+    "stars": 1439,
     "language": "Python",
-    "pushed_at": "2026-12-10T15:05:45Z",
+    "pushed_at": "2026-12-17T18:32:38Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于端到端管理 Fabric Eventstream 的数据源、处理、路由和目标，适合创建、查询及检查事件流拓扑；数据最终落地请用 eventhouse-cli。"
+  }
 }
