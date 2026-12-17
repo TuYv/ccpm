@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-consenti-publish-terms",
+  "name": "consenti-publish-terms",
+  "description": "Publish machine-readable terms for a service so agents can discover, verify and accept them before transacting. Use when someone wants their API, MCP server, site or agent to have terms an agent can read — or mentions publishing terms of service for agents, `.well-known/agreements.json`, a terms directory, making T&Cs machine-readable, hash-addressed or canonical terms, RFC 8785 or JCS canonicalization, HTTP 409 for terms, an acceptance endpoint, versioning or superseding published terms, or bec",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/consenti-publish-terms/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/blocksee/consenti-publish-terms/SKILL.md",
+    "path": "vendored/blocksee/consenti-publish-terms/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T13:28:06.211Z",
+    "stars": 7360,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-17T08:30:57Z",
+    "license": null
+  }
+}

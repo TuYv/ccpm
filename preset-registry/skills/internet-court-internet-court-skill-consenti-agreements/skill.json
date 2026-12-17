@@ -1,0 +1,25 @@
+{
+  "id": "internet-court-internet-court-skill-consenti-agreements",
+  "name": "consenti-agreements",
+  "description": "Terms acceptance, agent authority, and the evidence record for agent-to-agent deals. Use when an agent is about to bind its principal to a counterparty's terms — before payment, escrow, or delivery — or when a user mentions terms of service, T&Cs, terms discovery, `.well-known/agreements.json`, HTTP 409, who authorized an agent to accept something, delegated signing authority, scope or spend limits on what an agent may agree to, routing an agreement to a human for signature, acceptance records, ",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "internet-court",
+  "install_path": ".claude/skills/consenti-agreements/SKILL.md",
+  "source": {
+    "repo": "internet-court/internet-court-skill",
+    "url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/blocksee/consenti-agreements/SKILL.md",
+    "path": "vendored/blocksee/consenti-agreements/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-17T13:28:06.034Z",
+    "stars": 7360,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-17T08:30:57Z",
+    "license": null
+  }
+}
