@@ -1,7 +1,7 @@
 {
   "id": "tencentcloudbase-cloudbase-ai-toolkit-cloudrun-development",
   "name": "cloudrun-development",
-  "description": "CloudBase Run backend development rules (Function mode/Container mode). Use this skill when deploying backend services that require long connections, multi-language support, custom environments, AI agent development, or migrating existing/GitHub apps that need VPC access to MySQL/PostgreSQL/Redis. Also use when diagnosing CloudRun container deploy failures (deploy_failed, readiness/probe failed, image won't start, docker.io pull loops) or a deploy stuck behind a running deploy task. For stateles",
+  "description": "CloudBase Run backend development rules (Function mode/Container mode). Use this skill when deploying backend services that require long connections, multi-language support, custom environments, or migrating existing/GitHub apps that need VPC access to MySQL/PostgreSQL/Redis. Also use when diagnosing CloudRun container deploy failures (deploy_failed, readiness/probe failed, image won't start, docker.io pull loops) or a deploy stuck behind a running deploy task. For stateless HTTP services, prefe",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit/blob/main/config/source/skills/cloudrun-development/SKILL.md",
     "path": "config/source/skills/cloudrun-development/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-17T01:03:47.088Z",
-    "stars": 1180,
+    "discovered_at": "2026-12-17T06:49:05.322Z",
+    "stars": 1179,
     "language": "TypeScript",
-    "pushed_at": "2026-12-16T13:39:53Z",
+    "pushed_at": "2026-12-17T04:57:56Z",
     "license": "MIT"
   }
 }
