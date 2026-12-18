@@ -1,0 +1,25 @@
+{
+  "id": "nexu-io-opengame-od-pre-pr-review",
+  "name": "od-pre-pr-review",
+  "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "nexu-io",
+  "install_path": ".claude/skills/od-pre-pr-review/SKILL.md",
+  "source": {
+    "repo": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/blob/main/.claude/skills/od-pre-pr-review/SKILL.md",
+    "path": ".claude/skills/od-pre-pr-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T09:20:39.825Z",
+    "stars": 7177,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T09:19:17Z",
+    "license": "Apache-2.0"
+  }
+}

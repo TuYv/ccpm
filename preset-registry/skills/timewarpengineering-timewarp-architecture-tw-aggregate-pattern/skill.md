@@ -127,15 +127,60 @@ mapper library and no projection or handler generator.
 
 ## Exemplar
 
-`web/features/profile/profile-domain.cs` + `profile-id-domain.cs` — read both before adding a
-new aggregate. Its EF mapping (`profile-entity-type-configuration-infrastructure.cs` —
-table/schema `profiles`, TypedId key conversion) is applied by `PostgresDbContext` via
-`ApplyConfigurationsFromAssembly`. `Version`'s `.IsConcurrencyToken()`
-is supplied for free by the `AggregateDbContext` `Version` convention — an aggregate's own
-mapping does not declare it.
+Read the Role model and its hand-written partial before adding an aggregate:
+`web/features/admin/roles/roles-model.cs` and `role-domain.cs`. Role is the model-sourced
+golden (next section), including owned child collections. Profile uses the same pattern for
+a scalar aggregate. `web/features/profile/profiles-model.cs` generates the structure and
+mapping for `profiles.profiles`. Its `Email` and `Notifications` columns use
+`OmitFromConstructor` to keep the private constructor limited to the id and required strings.
+EF loads those properties through their private setters. `PostgresDbContext` discovers the
+generated configuration via `ApplyConfigurationsFromAssembly`, and the separate
+`ProfileAvatar` mapping reads its `SchemaName`.
+<!-- why: task 636-001, 2026-12-18 -->
+`Version`'s `.IsConcurrencyToken()` is supplied for free by the `AggregateDbContext` `Version`
+convention — an aggregate's own mapping does not declare it.
 
-Profile is the hand-written exemplar. Roles is the model-sourced golden (next section) and the
-exemplar for owned child collections:
+## Which types are modelled
+
+Structure of a web aggregate comes from a Ramani class model. Behavior (`Create`, mutations,
+`Invariants`) stays in the hand-written partial. A shape the generators refuse (TWE021), or a
+facet the profile cannot express yet, stays hand-written until supported. Name the missing
+facet in the type’s Design region (Refused vs. not expressible, under Model-sourced aggregate).
+
+- **Web aggregate roots** (`IAggregateRoot` in the web app) are model-sourced. Profile,
+  AgentHumanLink, and FeedbackItem are that port. AgentHumanLink can now model its indexes, column
+  defaults, and jsonb string list. FeedbackItem needs enum-as-string and an owned activity
+  value object whose key is a subset of its attributes, with optional attributes, derived
+  members, and a private constructor (the emitter writes a public one).
+- **FeedbackAttachment** is a non-root «Entity». The domain generator emits its structural
+  partial and not `IAggregateRoot`. The generator does not yet emit EF mappings for
+  non-roots. The hand-written configuration specifies an optional cascade foreign key to
+  FeedbackItem and maps `Version` without a concurrency token.
+  A second root in `Features.Feedback` makes the `feedback` operation group ambiguous
+  (TWA0043). Link and unlink go through `ExecuteUpdateAsync`, so a nested `Invariants` class
+  does not run there and is not how that rule is enforced.
+
+Task 638 aims to model every remaining entity with Ramani. These types are **not modelled yet**.
+
+- **TimeWarp.Identity** needs access to the domain profile and generators. The profile is
+  currently internal to the web app. The library is EF-free and its consumers reference the
+  compiled assembly without taking a Ramani dependency. For `Principal`, `Credential`, and
+  `SiteSettings`, the model must preserve store-owned `Version` without a second increment
+  from `AggregateDbContext`. The generator also lacks copy-on-get byte arrays for
+  `Credential.Handle` and `PublicMaterial` and multi-valued attributes for `SiteSettings`.
+- **Plain rows** have no aggregate owner today. Task 638 will decide for each whether to
+  model it inside an aggregate or as a row of its own.
+  - `PrincipalRoleAssignment` and `PrincipalAgentScopeGrant` are host joins without foreign keys.
+  - `ProfileAvatar` and `FeedbackAttachmentBytes` keep payloads out of ordinary profile and
+    attachment reads.
+  - Only the secret store writes `ProtectedSecret` ciphertext.
+  - `CreditBalance`, `CreditDebit`, `CreditReceipt`, and `ConsumedPaymentReference` rely on
+    direct SQL writes outside aggregate `SaveChanges`. A SQL writer alone does not exclude
+    a type from the model.
+
+why: Steven, task 639 (2026-12-18), clarified the goal for task 638.
+
+Owned child collections follow Role:
 
 - Value-record children (`PermissionGrant`, `AgentScopeGrant`) sit over private backing lists.
   The mapping is `OwnsMany` with field access on those lists and keys made of the owner id plus
@@ -165,9 +210,26 @@ generated output checked in under `goldens/domain-model/roles/`.
   (`tw-feature-placement`, `sharedLayers`). The chain calls `.Records(RecordEmission.Off)` and
   `.ApplyProfile<DomainModel.DomainProfile>()`. Ramani types are written fully qualified.
 - **Stereotypes.** «AggregateRoot» (Table, Schema), «ValueObject», «Id» (an attribute named `Id`
-  whose type is a `[TypedId]`), «Column» (Name, MaxLength, Precision, Scale, NonBlank), and
+  whose type is a `[TypedId]`), «Column» (Name, MaxLength, Precision, Scale, NonBlank,
+  DefaultValue, DefaultValueSql, EnumAsString, Key, OmitFromConstructor), and
   «Owned» on a composition's whole end (Table, Field, NavigationRead). The part end is
   `NonNavigable()`. Profile types: `web/platform/domain-model/domain-profile-model.cs`.
+- **Enum storage.** Use `new DomainProfile.Column(EnumAsString: true, MaxLength: 32)` for
+  string conversion and a length limit. Omit the conversion to keep EF’s enum default.
+- **Owned records.** Use `new DomainProfile.ValueObject(PrivateConstructor: true)` to restrict
+  construction to the partial record. The default constructor visibility is public. Keep internal
+  factories and derived property bodies on the partial. Only stored attributes enter the constructor.
+  The owner id starts the key. Mark required stored attributes with `Column(Key: true)` to
+  select the rest in model order. With no marks, all required stored attributes join the key.
+  Optional (`0..1`) attributes and derived members never join it.
+- **Aggregate storage.** Apply «Index» to the root with comma-separated property names in key
+  order and optional `Unique: true`. For a filtered index, use either literal SQL in `Filter`
+  or `FilterMember: "OpenLinkIndexFilter"` to reference a static string member on the infrastructure
+  configuration partial. This lets the filter use `nameof` and enum casts.
+  On «Column» choose a Boolean `DefaultValue`
+  or a SQL `DefaultValueSql`. For `IReadOnlyList<string>` use `string` with multiplicity `0..*`
+  and «JsonbStringList» (`Converter`, `Comparer`). Name the two static members of the
+  infrastructure configuration partial. The generator maps the list as required `jsonb`.
 - **The hand-written partial** is `<name>-domain.cs`: `public sealed partial class <Name>` with
   no base list, plus the Purpose and Design regions. A partial member the generator declares and
   the author does not write is a compile error, so the model and the code cannot disagree.
@@ -187,8 +249,22 @@ generated output checked in under `goldens/domain-model/roles/`.
   build).
 - **Golden.** `dev regenerate-generated` writes `goldens/domain-model/<model>/`, and the fast CI
   group fails on a diff. After a model or generator change, run it and commit the result.
-- A shape the generators do not support yet (an abstract class, generalization, Pre/Post/guarded
-  operations, a single-valued owned part) is TWE021 at build. Keep that aggregate hand-written.
+- **Refused vs. not expressible.** Two kinds of gap, and only the first fails the build.
+  - *Refused* (TWE021 at build): the model states something the reader rejects. That is an
+    abstract class, generalization, Pre/Post/guarded operations, a single-valued owned part, a
+    many-valued attribute other than an entity’s «JsonbStringList» of strings, and an optional
+    key member or a value object with no required stored attribute.
+  - *Not expressible* (no diagnostic): the profile has no tag for the facet, so a model that
+    leaves it out compiles clean and the emitter writes its default. This includes shadow properties, check
+    constraints, copy-on-get `byte[]`, and generated EF configuration for a non-root «Entity».
+    A clean build is not mapping or API parity. When the hand-written type has
+    one of these, either keep it hand-written until supported or prove the port by asserting
+    the generated mapping and constructor: the member diff and `has-pending-model-changes`
+    under **Proof before switching an aggregate**, plus a generator test or golden line that
+    shows the enum conversion, key, or constructor accessibility.
+  - A generator task that adds a tag moves that facet from not expressible to supported, and
+    its tests assert the generated mapping or constructor. Refused shapes it does not add stay
+    TWE021.
 
 ## Persistence golden path (Postgres + EF)
 
@@ -272,10 +348,13 @@ yourself. Invalid state fails closed before SQL. Concurrent writers surface as
 | Direct `PostgresDbContext` / `DbSet<T>` | Product aggregate owned by this host; Profile teaching path |
 | Port (`IPrincipalStore`, …) | Multi-backend seam; in-memory + EF must share snapshot-on-get and CAS semantics |
 
-Identity Principal/Credential are **not** `IAggregateRoot`. The store owns optimistic
-concurrency (`EntityVersion.Next` + `ConcurrencyConflictException`). Host mapping still
-sets `.IsConcurrencyToken()` as a DB race belt, but `AggregateDbContext` does not
-auto-increment `Version` for those types — that avoids a double-bump.
+Identity Principal, Credential, and SiteSettings do not implement `IAggregateRoot` and are
+not modelled yet (**Which types are modelled**). The store owns optimistic concurrency
+(`EntityVersion.Next` + `ConcurrencyConflictException`). Host mapping still sets
+`.IsConcurrencyToken()` as a DB race belt, but `AggregateDbContext` does not auto-increment
+`Version` for those types — that avoids a double-bump. FeedbackAttachment is the same Version
+rule for a different reason: it is a non-root entity, and its configuration does not mark
+`Version` as a concurrency token.
 
 ### 7. Schema evolution
 

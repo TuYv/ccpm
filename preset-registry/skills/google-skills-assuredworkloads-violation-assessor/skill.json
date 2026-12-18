@@ -1,0 +1,25 @@
+{
+  "id": "google-skills-assuredworkloads-violation-assessor",
+  "name": "assuredworkloads-violation-assessor",
+  "description": ">- Read-only triage of Google Cloud Assured Workloads and Data Boundary compliance violations. Summarizes organization or workload violations across both monitoring views, narrows results with structured filters, and explains individual violations with their related findings. Use when asked to list, summarize, or filter compliance violations or inspect a violation ID. Do NOT use to fix or acknowledge violations (use assuredworkloads-violation-remediation), assess pre-onboarding readiness (use as",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "google",
+  "install_path": ".claude/skills/assuredworkloads-violation-assessor/SKILL.md",
+  "source": {
+    "repo": "google/skills",
+    "url": "https://github.com/google/skills/blob/main/skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
+    "path": "skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T08:39:21.354Z",
+    "stars": 26220,
+    "language": "Python",
+    "pushed_at": "2026-12-18T07:34:59Z",
+    "license": "Apache-2.0"
+  }
+}

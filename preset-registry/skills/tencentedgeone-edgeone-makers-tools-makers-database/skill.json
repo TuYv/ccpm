@@ -1,0 +1,25 @@
+{
+  "id": "tencentedgeone-edgeone-makers-tools-makers-database",
+  "name": "edgeone-makers-database",
+  "description": ">- EdgeOne Makers PostgreSQL — the managed relational database (Beta). Use when an app needs tables with filtering, sorting, joins, transactions, or per-user row isolation, or when the user asks to create, bind, inspect, or delete a database or run SQL from a conversation: the `makers db` CLI commands, creating and binding a database, the @edgeone/makers-pg SDK, GRANT + row-level security (RLS), user tokens, SQL migrations, quotas, and error codes.",
+  "category": "数据分析",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TencentEdgeOne",
+  "install_path": ".claude/skills/makers-database/SKILL.md",
+  "source": {
+    "repo": "TencentEdgeOne/edgeone-makers-tools",
+    "url": "https://github.com/TencentEdgeOne/edgeone-makers-tools/blob/main/skills/edgeone-makers-tools/references/makers-database/SKILL.md",
+    "path": "skills/edgeone-makers-tools/references/makers-database/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T09:27:32.287Z",
+    "stars": 1797,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-18T07:54:02Z",
+    "license": "MIT"
+  }
+}

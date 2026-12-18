@@ -1,7 +1,7 @@
 {
   "id": "prisma-skills-prisma-compute",
   "name": "prisma-compute",
-  "description": "Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use whenever the user mentions Prisma Compute, deploying or hosting an app on Prisma (\"deploy my app\", \"put it online\"), `prisma deploy`, the `service` section of `prisma.config.ts`, `prisma dev`, Prisma Composer apps (`module.ts`, `compute()`, the `composer` section of `prisma.config.ts`), preview environments, deploy on push (Prisma Builds, `prisma git connect`, `prisma/cloud-deploy-action`), `prisma build list`, `prisma service`",
+  "description": "Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use whenever the user mentions Prisma Compute, deploying or hosting an app on Prisma (\"deploy my app\", \"put it online\"), `prisma deploy`, the `service` section of `prisma.config.ts`, `prisma dev`, Prisma Composer apps (`module.ts`, `compute()`, `config()`, the `deploy` or `composer` section of `prisma.config.ts`), preview environments, deploy on push (Prisma Builds, `prisma git connect`, `prisma/cloud-deploy-action`), `prisma build",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/prisma/skills/blob/main/prisma-compute/SKILL.md",
     "path": "prisma-compute/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T03:24:52.201Z",
+    "discovered_at": "2026-12-18T09:26:07.610Z",
     "stars": 87,
     "language": "JavaScript",
-    "pushed_at": "2026-12-18T02:49:24Z",
+    "pushed_at": "2026-12-18T07:00:32Z",
     "license": "MIT"
   }
 }
