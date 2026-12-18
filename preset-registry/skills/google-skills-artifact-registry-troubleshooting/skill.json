@@ -1,0 +1,25 @@
+{
+  "id": "google-skills-artifact-registry-troubleshooting",
+  "name": "artifact-registry-troubleshooting",
+  "description": ">- Diagnoses push, pull, authentication, permission, remote/virtual repository, and cleanup policy failures on Google Cloud Artifact Registry. Use when Docker or package manager calls (`docker`, `helm`, `pip`, `npm`, `mvn`, `apt`, `yum`) return 401, 403 (`Unauthenticated request` or `Permission denied`), 404 (`MANIFEST_UNKNOWN`), 429, 502, or 504; when GKE (`ImagePullBackOff`), Cloud Run, Cloud Build, or Compute Engine fails to pull or push artifacts; when remote or virtual repositories fail ups",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "google",
+  "install_path": ".claude/skills/artifact-registry-troubleshooting/SKILL.md",
+  "source": {
+    "repo": "google/skills",
+    "url": "https://github.com/google/skills/blob/main/skills/cloud/artifact-registry-troubleshooting/SKILL.md",
+    "path": "skills/cloud/artifact-registry-troubleshooting/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T02:37:32.468Z",
+    "stars": 26209,
+    "language": "Python",
+    "pushed_at": "2026-12-18T00:21:12Z",
+    "license": "Apache-2.0"
+  }
+}
