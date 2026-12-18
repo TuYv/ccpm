@@ -1,7 +1,7 @@
 {
   "id": "cheaper-inference-omniroute-omni-auth",
   "name": "omni-auth",
-  "description": "Manage API key authentication and session tokens. Start here to authenticate requests via Bearer token, obtain session cookies, and configure login requirements for the OmniRoute API.",
+  "description": "Manage API key authentication and session tokens. Start here to authenticate requests via Bearer token, obtain session cookies, and configure login requirements for the OmniRoute API. Use when you need to log in, send an authenticated request, or find out which credential an OmniRoute endpoint accepts.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.56/skills/omni-auth/SKILL.md",
     "path": "skills/omni-auth/SKILL.md",
     "branch": "release/v3.8.56",
-    "discovered_at": "2026-12-17T19:30:21.897Z",
-    "stars": 94674,
+    "discovered_at": "2026-12-17T23:54:18.342Z",
+    "stars": 94696,
     "language": "TypeScript",
-    "pushed_at": "2026-12-17T19:26:38Z",
+    "pushed_at": "2026-12-17T23:52:17Z",
     "license": "MIT"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "jordan-gibbs-prosode",
   "name": "prosode",
-  "description": "Give your coding agent a private fine-tuned voice LoRA (pure pre-RLHF Qwen3.5-9B-Base + NLI semantic fact reranking) so messages to PMs, teammates, clients, and prospects read like you wrote them while preserving 100% of your technical facts, URLs, and numbers. Supports 1-command hosted MCP (https://prosode.dev/v1/mcp) or full local GPU self-hosting.",
+  "description": "Give your coding agent a private Prosode V2 writing-style model (100% pure-user pre-RLHF Qwen3.5-9B-Base LoRA + Cloud Voice Playbook + NLI semantic fact reranking) so emails, Slack replies, PR reviews, essays, and social posts read like you wrote them with zero invented facts. Supports 1-command hosted MCP (https://prosode.dev/v1/mcp) or full local GPU self-hosting.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/jordan-gibbs/prosode/blob/main/SKILL.md",
     "path": "SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-17T19:33:40.279Z",
+    "discovered_at": "2026-12-17T23:57:38.226Z",
     "stars": 97,
     "language": "JavaScript",
-    "pushed_at": "2026-12-17T15:56:34Z",
+    "pushed_at": "2026-12-17T23:32:52Z",
     "license": "MIT"
   }
 }

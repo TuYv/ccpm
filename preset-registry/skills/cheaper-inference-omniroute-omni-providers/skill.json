@@ -1,7 +1,7 @@
 {
   "id": "cheaper-inference-omniroute-omni-providers",
   "name": "omni-providers",
-  "description": "Manage provider connections, API keys, OAuth flows, and connection tests via the REST API. List, add, update, remove, and test AI provider integrations across OmniRoute's provider catalog.",
+  "description": "Manage provider connections, API keys, OAuth flows, and connection tests via the REST API. List, add, update, remove, and test AI provider integrations across OmniRoute's provider catalog. Use when you need to add, test or remove a provider connection, or check why a provider call fails.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.56/skills/omni-providers/SKILL.md",
     "path": "skills/omni-providers/SKILL.md",
     "branch": "release/v3.8.56",
-    "discovered_at": "2026-12-17T19:30:24.207Z",
-    "stars": 94674,
+    "discovered_at": "2026-12-17T23:54:20.735Z",
+    "stars": 94696,
     "language": "TypeScript",
-    "pushed_at": "2026-12-17T19:26:38Z",
+    "pushed_at": "2026-12-17T23:52:17Z",
     "license": "MIT"
   }
 }

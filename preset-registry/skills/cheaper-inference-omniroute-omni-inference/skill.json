@@ -1,7 +1,7 @@
 {
   "id": "cheaper-inference-omniroute-omni-inference",
   "name": "omni-inference",
-  "description": "The core OpenAI-compatible inference endpoints: chat completions, embeddings, images, audio (TTS/STT), moderations, rerank, and the Responses API. The primary integration surface for AI agents.",
+  "description": "The core OpenAI-compatible inference endpoints: chat completions, embeddings, images, audio (TTS/STT), moderations, rerank, and the Responses API. The primary integration surface for AI agents. Use when you need to call a model: chat, embeddings, images, speech, rerank, moderation, web search or web fetch.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.56/skills/omni-inference/SKILL.md",
     "path": "skills/omni-inference/SKILL.md",
     "branch": "release/v3.8.56",
-    "discovered_at": "2026-12-17T19:30:23.456Z",
-    "stars": 94674,
+    "discovered_at": "2026-12-17T23:54:20.169Z",
+    "stars": 94696,
     "language": "TypeScript",
-    "pushed_at": "2026-12-17T19:26:38Z",
+    "pushed_at": "2026-12-17T23:52:17Z",
     "license": "MIT"
   }
 }
