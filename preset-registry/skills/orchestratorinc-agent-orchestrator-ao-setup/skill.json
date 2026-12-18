@@ -1,7 +1,7 @@
 {
   "id": "orchestratorinc-agent-orchestrator-ao-setup",
   "name": "ao-setup",
-  "description": ">- First run of Orchestrator Bot: add the Orchestrator connector so the user can sign in and pick the computers this bot may use, find their computers and Orchestrator Cloud, get an empty computer ready, connect live events, and turn on routines. Use on the first chat, when memory has no \"AO hosts\" note or still has one from an earlier version, or when the user says \"set up AO\", \"connect Orchestrator\", \"add a computer\", \"check my AO setup\" or \"turn on live events\".",
+  "description": ">- Connect this bot to Orchestrator and turn on its extras: the connector, the user's computers and Orchestrator Cloud, live events and routines. Use on the first chat, when memory has no \"Orchestrator hosts\" note or one without a connector name, and for \"set up Orchestrator\", \"connect Orchestrator\", \"add a computer\", \"check my setup\", \"turn on live events\".",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-setup/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-setup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T08:43:00.985Z",
-    "stars": 15977,
+    "discovered_at": "2026-12-18T15:25:17.027Z",
+    "stars": 15980,
     "language": "TypeScript",
-    "pushed_at": "2026-12-18T08:42:03Z",
+    "pushed_at": "2026-12-18T15:24:44Z",
     "license": "Apache-2.0"
   }
 }

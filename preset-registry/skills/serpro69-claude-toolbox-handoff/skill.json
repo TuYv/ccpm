@@ -1,7 +1,7 @@
 {
   "id": "serpro69-claude-toolbox-handoff",
   "name": "handoff",
-  "description": "| Explicitly invoke $kk:handoff to publish active-task context and a fresh-session starter prompt to a new secret GitHub gist. For restarting a conversation or switching providers or machines; requires the GitHub CLI. Not a local save.",
+  "description": "| Explicitly invoke $kk:handoff to publish active-task context and a fresh-session starter prompt to a temporary private GitHub repository. Use a secret gist only on explicit request. The receiving agent deletes the handoff after reading.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/serpro69/claude-toolbox/blob/master/kodex-plugin/skills/handoff/SKILL.md",
     "path": "kodex-plugin/skills/handoff/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-18T09:33:09.808Z",
+    "discovered_at": "2026-12-18T16:00:35.216Z",
     "stars": 156,
     "language": "Python",
-    "pushed_at": "2026-12-18T08:29:26Z",
+    "pushed_at": "2026-12-18T12:26:38Z",
     "license": "Apache-2.0"
   }
 }

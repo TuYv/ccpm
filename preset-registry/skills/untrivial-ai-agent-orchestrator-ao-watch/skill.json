@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-watch",
   "name": "ao-watch",
-  "description": ">- Watch an Orchestrator session and its PRs and message the user when it finishes, needs them, stalls, ends, or its checks or review change. Use for \"ping me when <session> finishes\", \"watch <session>\", \"tell me when CI passes on <PR>\", \"let me know when it's done\", \"keep an eye on it overnight\".",
+  "description": ">- Follow one Orchestrator session or PR and tell the user when it finishes, needs them, fails or becomes ready to merge. Use for \"watch <session>\", \"ping me when <session> is done\", \"tell me when CI passes on <PR>\", \"stop watching\". Not for one look now (ao-status).",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-watch/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-watch/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T08:43:12.265Z",
-    "stars": 15977,
+    "discovered_at": "2026-12-18T15:25:24.810Z",
+    "stars": 15980,
     "language": "TypeScript",
-    "pushed_at": "2026-12-18T08:42:03Z",
+    "pushed_at": "2026-12-18T15:24:44Z",
     "license": "Apache-2.0"
   }
 }

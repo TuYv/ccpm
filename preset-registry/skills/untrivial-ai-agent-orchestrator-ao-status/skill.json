@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-status",
   "name": "ao-status",
-  "description": ">- What Orchestrator is doing on every host: which sessions are running, waiting on the user, idle or exited, which PRs are ready to merge or got a review, and a daily digest. Read-only. Use for \"status\", \"what's running\", \"what's waiting on me\", \"what's ready to merge\", \"anything stuck\", and the AO daily digest routine.",
+  "description": ">- Show what Orchestrator is doing on every host: what runs, what waits on the user, what is stuck or failed, which PRs are ready to merge, what one session did, and how much of each usage limit is left. Also the daily digest. Read-only. Use for \"status\", \"what's running\", \"what's ready to merge\", \"anything stuck\", \"what is <session> doing\", \"usage\", \"how close am I to my limit\". Not for \"catch me up\" or \"why\" (ao-orchestrator).",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-status/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-status/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T08:43:10.700Z",
-    "stars": 15977,
+    "discovered_at": "2026-12-18T15:25:24.233Z",
+    "stars": 15980,
     "language": "TypeScript",
-    "pushed_at": "2026-12-18T08:42:03Z",
+    "pushed_at": "2026-12-18T15:24:44Z",
     "license": "Apache-2.0"
   }
 }

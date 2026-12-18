@@ -1,7 +1,7 @@
 {
   "id": "orchestratorinc-agent-orchestrator-ao-update",
   "name": "ao-update",
-  "description": ">- Update this bot's ao-* skills to the latest published version: check what changed, show it, and after the user's yes download each changed skill, verify its sha256 against the published manifest, and rewrite it, keeping skills the user edited. Also the update mode (auto, notify, off) and the weekly update routine. Use for \"update Orchestrator Bot\", \"update the AO bot\", \"update my AO skills\", \"what's new in Orchestrator Bot\", \"update automatically\", \"just tell me about updates\", \"stop checking",
+  "description": ">- Update this bot's own ao-* skills to the latest published version, and set whether updates install by themselves. Use for \"update Orchestrator Bot\", \"what's new in Orchestrator Bot\", \"update automatically\", \"only tell me about updates\", \"stop checking for updates\", \"undo my change to <skill>\", and the Orchestrator Bot updates routine. Not for updating the Orchestrator app.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-update/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-update/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T08:43:01.832Z",
-    "stars": 15977,
+    "discovered_at": "2026-12-18T15:25:17.311Z",
+    "stars": 15980,
     "language": "TypeScript",
-    "pushed_at": "2026-12-18T08:42:03Z",
+    "pushed_at": "2026-12-18T15:24:44Z",
     "license": "Apache-2.0"
   }
 }

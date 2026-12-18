@@ -1,7 +1,7 @@
 {
   "id": "khasky-awesome-agent-skills-awesome-git-author-rewrite",
   "name": "awesome-git-author-rewrite",
-  "description": "Rewrites the author and committer on commits with a wrong identity, then force-pushes after access checks, a mirror backup and a confirmation gate. Use when a commit has the wrong name or email.",
+  "description": "Rewrites the author and committer on commits with a wrong identity, then force-pushes after access checks, a mirror backup and a confirmation gate. Use when asked to fix the name or email on commits.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/khasky/awesome-agent-skills/blob/main/skills/awesome-git-author-rewrite/SKILL.md",
     "path": "skills/awesome-git-author-rewrite/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T09:27:27.022Z",
+    "discovered_at": "2026-12-18T15:39:42.873Z",
     "stars": 50,
     "language": "Python",
-    "pushed_at": "2026-12-07T07:00:15Z",
+    "pushed_at": "2026-12-18T10:49:02Z",
     "license": "MIT"
   }
 }

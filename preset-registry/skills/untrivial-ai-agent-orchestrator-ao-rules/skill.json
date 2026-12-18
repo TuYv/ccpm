@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-rules",
   "name": "ao-rules",
-  "description": ">- Shared rules and the Orchestrator connector's tool reference for every ao-* skill (run Orchestrator from chat). Read before running any ao-* skill.",
+  "description": ">- Shared rules for every ao-* skill: how this bot reaches Orchestrator, which host to use, who decides, and what to keep secret. Read it before you follow any other ao-* skill.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-rules/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-rules/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T08:43:10.184Z",
-    "stars": 15977,
+    "discovered_at": "2026-12-18T15:25:23.767Z",
+    "stars": 15980,
     "language": "TypeScript",
-    "pushed_at": "2026-12-18T08:42:03Z",
+    "pushed_at": "2026-12-18T15:24:44Z",
     "license": "Apache-2.0"
   }
 }

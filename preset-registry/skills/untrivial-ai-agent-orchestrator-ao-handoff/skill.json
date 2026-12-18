@@ -1,7 +1,7 @@
 {
   "id": "untrivial-ai-agent-orchestrator-ao-handoff",
   "name": "ao-handoff",
-  "description": ">- Move a session's work from a computer to Orchestrator Cloud: read the session, write a handoff brief, and after the user's yes start it in the matching Cloud project. Use for \"hand this off to the cloud\", \"continue <session> in the cloud\", \"my laptop is going offline, keep this going\".",
+  "description": ">- Continue a computer session's work in Orchestrator Cloud, so the computer can go offline. Use for \"hand this off to the cloud\", \"continue <session> in the cloud\", \"I'm closing my laptop, keep this going\". Not for new work (ao-orchestrator).",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-handoff/SKILL.md",
     "path": "integrations/grok-bot/skills/ao-handoff/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T08:43:08.764Z",
-    "stars": 15977,
+    "discovered_at": "2026-12-18T15:25:23.270Z",
+    "stars": 15980,
     "language": "TypeScript",
-    "pushed_at": "2026-12-18T08:42:03Z",
+    "pushed_at": "2026-12-18T15:24:44Z",
     "license": "Apache-2.0"
   }
 }
