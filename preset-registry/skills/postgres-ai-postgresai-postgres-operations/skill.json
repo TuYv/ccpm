@@ -1,0 +1,25 @@
+{
+  "id": "postgres-ai-postgresai-postgres-operations",
+  "name": "postgres-operations",
+  "description": ">- Operate, troubleshoot, and tune PostgreSQL 17, 18, and 19 in production. Use for symptoms like disk full, could not extend file, oldest xmin, connections exhausted, standby stopped replaying, or restore to yesterday. Covers VACUUM and autovacuum tuning, table and index bloat, pg_repack and PG19 REPACK CONCURRENTLY, XID/MultiXact wraparound and xmin horizon blockers, blocking lock trees, wait events, pg_stat_io, PgBouncer connection pooling, WAL growth and checkpoint tuning, streaming and logi",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "postgres-ai",
+  "install_path": ".claude/skills/postgres-operations/SKILL.md",
+  "source": {
+    "repo": "postgres-ai/postgresai",
+    "url": "https://github.com/postgres-ai/postgresai/blob/main/skills/postgres-operations/SKILL.md",
+    "path": "skills/postgres-operations/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T20:51:30.779Z",
+    "stars": 151,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T18:01:13Z",
+    "license": "Apache-2.0"
+  }
+}

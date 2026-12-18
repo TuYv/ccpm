@@ -1,7 +1,7 @@
 {
   "id": "tt-a1i-archify-archify-pr",
   "name": "archify-pr",
-  "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+  "description": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build and attach Camo-safe dual-theme story or static diagrams when the user agrees or asks. Requires the core archify Skill.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
     "path": "archify-pr/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-18T15:21:46.652Z",
-    "stars": 112072,
+    "discovered_at": "2026-12-18T20:05:51.235Z",
+    "stars": 112126,
     "language": "JavaScript",
-    "pushed_at": "2026-12-18T14:21:13Z",
+    "pushed_at": "2026-12-18T19:22:02Z",
     "license": "Apache-2.0"
   }
 }

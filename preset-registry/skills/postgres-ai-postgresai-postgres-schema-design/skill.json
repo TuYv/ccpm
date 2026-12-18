@@ -1,0 +1,25 @@
+{
+  "id": "postgres-ai-postgresai-postgres-schema-design",
+  "name": "postgres-schema-design",
+  "description": ">- Design and review PostgreSQL schemas for OLTP and analytical workloads across PG 17, 18, and 19. Use when modeling new tables and relationships, choosing primary keys (BIGINT identity vs UUIDv7), picking data types (timestamptz vs timestamp, text + CHECK, numeric vs bigint, PG 18 virtual generated columns) or collations, ordering columns for alignment, designing foreign keys or temporal constraints, deciding on table partitioning, avoiding subtransaction and multixact stalls, modeling JSONB, ",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "postgres-ai",
+  "install_path": ".claude/skills/postgres-schema-design/SKILL.md",
+  "source": {
+    "repo": "postgres-ai/postgresai",
+    "url": "https://github.com/postgres-ai/postgresai/blob/main/skills/postgres-schema-design/SKILL.md",
+    "path": "skills/postgres-schema-design/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T20:51:31.168Z",
+    "stars": 151,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T18:01:13Z",
+    "license": "Apache-2.0"
+  }
+}

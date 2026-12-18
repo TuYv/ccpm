@@ -1,0 +1,25 @@
+{
+  "id": "postgres-ai-postgresai-dblab-cloud-setup",
+  "name": "dblab-cloud-setup",
+  "description": ">- Set up Cloud DBLab for a Postgres database: probe the source, show the price, get an explicit human yes on billing and credentials, then deploy DBLab + Joe in PostgresAI cloud. Use when the user asks for DBLab, thin clones, database branching, or a safe copy of prod for agents and tests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "postgres-ai",
+  "install_path": ".claude/skills/dblab-cloud-setup/SKILL.md",
+  "source": {
+    "repo": "postgres-ai/postgresai",
+    "url": "https://github.com/postgres-ai/postgresai/blob/main/skills/dblab-cloud-setup/SKILL.md",
+    "path": "skills/dblab-cloud-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T20:51:30.142Z",
+    "stars": 151,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T18:01:13Z",
+    "license": "Apache-2.0"
+  }
+}

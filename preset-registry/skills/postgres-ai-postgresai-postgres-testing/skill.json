@@ -1,0 +1,25 @@
+{
+  "id": "postgres-ai-postgresai-postgres-testing",
+  "name": "postgres-testing",
+  "description": ">- Verify PostgreSQL migrations, DDL lock behavior, and query plans before deployment across PG 17, 18, and 19. Use when proving lock modes and lock_timeout retries, testing new columns across three migration states, running EXPLAIN (ANALYZE, BUFFERS), imitating production planner stats, comparing cold and warm cache runs, diffing pg_stat_statements snapshots, or running reproducible pgbench benchmarks and thin-clone checks. Use for verification and benchmarking; for diagnosing slow queries or r",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "postgres-ai",
+  "install_path": ".claude/skills/postgres-testing/SKILL.md",
+  "source": {
+    "repo": "postgres-ai/postgresai",
+    "url": "https://github.com/postgres-ai/postgresai/blob/main/skills/postgres-testing/SKILL.md",
+    "path": "skills/postgres-testing/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T20:51:31.323Z",
+    "stars": 151,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T18:01:13Z",
+    "license": "Apache-2.0"
+  }
+}

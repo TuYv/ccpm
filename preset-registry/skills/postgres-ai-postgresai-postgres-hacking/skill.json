@@ -1,0 +1,25 @@
+{
+  "id": "postgres-ai-postgresai-postgres-hacking",
+  "name": "postgres-hacking",
+  "description": ">- Build PostgreSQL from source with Meson or autotools and assertions (or ASan/UBSan), write and run regress/isolation/TAP tests and injection points, create minimal bug reproducers, hunt core bugs on master and stable branches, format committer-ready patches with pgindent for cfbot and CommitFest, and follow pgsql-hackers mailing-list etiquette. Use when asked to \"review this PostgreSQL patch\", check \"which stable PostgreSQL branches are affected\", \"draft a pgsql-hackers reply\", debug a Postgr",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "postgres-ai",
+  "install_path": ".claude/skills/postgres-hacking/SKILL.md",
+  "source": {
+    "repo": "postgres-ai/postgresai",
+    "url": "https://github.com/postgres-ai/postgresai/blob/main/skills/postgres-hacking/SKILL.md",
+    "path": "skills/postgres-hacking/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-18T20:51:30.463Z",
+    "stars": 151,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-18T18:01:13Z",
+    "license": "Apache-2.0"
+  }
+}
