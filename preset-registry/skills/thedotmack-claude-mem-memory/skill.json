@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-memory",
+  "name": "memory",
+  "description": "Search and save Claude-Mem observations from a goose session.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/memory/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/integrations/goose-plugin/skills/memory/SKILL.md",
+    "path": "integrations/goose-plugin/skills/memory/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-19T11:04:15.457Z",
+    "stars": 123393,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-19T10:23:33Z",
+    "license": "Apache-2.0"
+  }
+}
