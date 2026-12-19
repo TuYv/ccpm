@@ -1,7 +1,7 @@
 {
   "id": "kenn-io-roborev-roborev-design-review",
   "name": "roborev-design-review",
-  "description": "Use only when the user explicitly invokes /roborev-design-review",
+  "description": "Use only when the user explicitly invokes $roborev-design-review",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/roborev-design-review/SKILL.md",
   "source": {
     "repo": "kenn-io/roborev",
-    "url": "https://github.com/kenn-io/roborev/blob/main/internal/skills/grok/roborev-design-review/SKILL.md",
-    "path": "internal/skills/grok/roborev-design-review/SKILL.md",
+    "url": "https://github.com/kenn-io/roborev/blob/main/internal/skills/codex/roborev-design-review/SKILL.md",
+    "path": "internal/skills/codex/roborev-design-review/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-19T16:19:10.218Z",
+    "discovered_at": "2026-12-19T20:13:42.455Z",
     "stars": 1872,
     "language": "Go",
-    "pushed_at": "2026-12-19T13:37:59Z",
+    "pushed_at": "2026-12-19T19:30:51Z",
     "license": "MIT"
-  },
-  "summary_zh": "这是一个按需触发的设计审查工具，适合在用户明确调用对应命令时检查设计方案。"
+  }
 }

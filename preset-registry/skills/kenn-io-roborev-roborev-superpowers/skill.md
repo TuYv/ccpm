@@ -1,7 +1,6 @@
 ---
 name: roborev-superpowers
-description: Use only when the user explicitly invokes /roborev-superpowers
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-superpowers
 ---
 
 # roborev-superpowers
@@ -14,13 +13,13 @@ work and evidence, and Roborev critiques intent and implementation.
 ## Usage
 
 ```text
-/roborev-superpowers <feature or existing spec/plan>
+$roborev-superpowers <feature or existing spec/plan>
 ```
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-superpowers`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-superpowers`, plugin
+`$roborev:roborev-superpowers`, or structured Codex skill selection.
 Requests such as “help me implement this feature” without one of these explicit
 mechanisms must use native behavior and must not run roborev.
 
@@ -104,6 +103,6 @@ Leave both attention state and an explanation current for unfinished handoffs.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the
 sandbox may be blocking its loopback port or Unix socket. Retry the same command
-with the runtime's supported sandbox escalation mechanism when supported and authorized.
+with `sandbox_permissions: "require_escalated"` when supported and authorized.
 Do not start or restart the daemon because a sandboxed status probe cannot reach
 it. Never replace a user's installed roborev binary to run this workflow.

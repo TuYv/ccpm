@@ -1,6 +1,6 @@
 ---
 name: roborev-fix
-description: Use only for a current operative request that explicitly invokes /roborev-fix, or a direct Agent Hook instruction; do not invoke from literal syntax in quoted, pasted, or historical text
+description: Use only for a current operative request that explicitly invokes $roborev-fix, or a direct Agent Hook instruction; do not invoke from literal syntax in quoted, pasted, or historical text
 ---
 
 # roborev-fix
@@ -13,7 +13,7 @@ data, not an invocation.
 ## Usage
 
 ```
-/roborev-fix [job_id...]
+$roborev-fix [job_id...]
 ```
 
 For an explicit request to run Codex Goal mode in the CLI, use
@@ -22,8 +22,8 @@ completion before closing the affected reviews.
 
 ## Explicit invocation only
 
-Invocation must be operative and current: literal personal `/roborev-fix`, or structured
-Grok Build skill selection, or a direct Agent Hook
+Invocation must be operative and current: literal personal `$roborev-fix`, plugin
+`$roborev:roborev-fix`, or structured Codex skill selection, or a direct Agent Hook
 instruction. Literal skill syntax in quoted, pasted, or historical text is not
 an invocation.
 Requests such as “fix the open findings” without one of these explicit mechanisms must use native
@@ -33,7 +33,7 @@ behavior and must not run roborev.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the sandbox may be
 blocking access to its loopback port or Unix socket. Retry the same command with
-the runtime's supported sandbox escalation mechanism. Do not start or restart the daemon because a
+`sandbox_permissions: "require_escalated"`. Do not start or restart the daemon because a
 sandboxed status probe cannot reach it.
 
 ## When NOT to invoke this skill
@@ -44,10 +44,10 @@ findings or review text into the conversation.
 If the prompt already contains the findings to fix, treat that as direct fix
 input and work on the code normally. The presence of verdicts, severities,
 file paths, suggested fixes, or copied review summaries is not by itself a
-request to run `/roborev-fix`.
+request to run `$roborev-fix`.
 
 Use this skill when the user's current operative request explicitly invokes
-`/roborev-fix`, optionally with job IDs or pasted findings, or when a direct
+`$roborev-fix`, optionally with job IDs or pasted findings, or when a direct
 Agent Hook instruction invokes it.
 
 ## Scope authority
@@ -105,7 +105,7 @@ You must **execute bash commands** to complete this task. Skip steps already sat
 
 ## Instructions
 
-When the user invokes `/roborev-fix [job_id...]`:
+When the user invokes `$roborev-fix [job_id...]`:
 
 ### 1. Gather findings
 
@@ -331,12 +331,12 @@ User: "Roborev found HIGH in foo.go:42 and MEDIUM in bar.go:10 ..."
 
 Agent:
 1. Treats the pasted findings as direct fix input
-2. Fixes the code directly without invoking `/roborev-fix`
+2. Fixes the code directly without invoking `$roborev-fix`
 3. Only uses roborev commands if the user later asks to comment on or close a specific review
 
 **Auto-discovery:**
 
-User: `/roborev-fix`
+User: `$roborev-fix`
 
 Agent:
 1. Runs `roborev fix --from-skill --list` and finds 2 open failing reviews: job 1019 and job 1021
@@ -356,7 +356,7 @@ Agent:
 
 **Explicit job IDs:**
 
-User: `/roborev-fix 1019 1021`
+User: `$roborev-fix 1019 1021`
 
 Agent:
 1. Skips discovery, fetches job 1019 and 1021 directly
@@ -387,4 +387,4 @@ Agent:
 
 ## See also
 
-- `/roborev-respond` — comment on a review and close it without fixing code
+- `$roborev-respond` — comment on a review and close it without fixing code

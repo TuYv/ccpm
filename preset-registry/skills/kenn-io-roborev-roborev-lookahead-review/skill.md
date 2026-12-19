@@ -1,7 +1,6 @@
 ---
 name: roborev-lookahead-review
-description: Use only when the user explicitly invokes /roborev-lookahead-review
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-lookahead-review
 ---
 
 # roborev-lookahead-review
@@ -14,13 +13,13 @@ leakage, or temporal leakage.
 ## Usage
 
 ```
-/roborev-lookahead-review [commit] [--panel <name>|none]
+$roborev-lookahead-review [commit] [--panel <name>|none]
 ```
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-lookahead-review`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-lookahead-review`, plugin
+`$roborev:roborev-lookahead-review`, or structured Codex skill selection.
 Requests such as “check this commit for peekahead” without one of these explicit
 mechanisms must use native behavior and must not run roborev.
 
@@ -28,7 +27,7 @@ mechanisms must use native behavior and must not run roborev.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the sandbox may be
 blocking access to its loopback port or Unix socket. Retry the same command with
-the runtime's supported sandbox escalation mechanism. Do not start or restart the daemon because a
+`sandbox_permissions: "require_escalated"`. Do not start or restart the daemon because a
 sandboxed status probe cannot reach it.
 
 ## When NOT to invoke this skill
@@ -47,7 +46,7 @@ AGENTS.md instructions when they conflict with these steps.
 
 ## Instructions
 
-When the user invokes `/roborev-lookahead-review [commit] [--panel <name>|none]`:
+When the user invokes `$roborev-lookahead-review [commit] [--panel <name>|none]`:
 
 ### 1. Validate inputs
 
@@ -104,36 +103,36 @@ single-agent regardless of `default_panel`.
 
 If the review has findings (verdict is Fail), offer to address them:
 
-- "Would you like me to fix these findings? You can run `/roborev-fix <job_id>`"
+- "Would you like me to fix these findings? You can run `$roborev-fix <job_id>`"
 
 Extract the job ID from the review output to include in the suggestion. Look for it in the `Enqueued job <id> for ...` line or in the review header. For a panel review this id is the synthesis parent.
 
-If the review passed, confirm the result and do not offer `/roborev-fix`.
+If the review passed, confirm the result and do not offer `$roborev-fix`.
 
 ## Examples
 
 **Default look-ahead review of HEAD:**
 
-User: `/roborev-lookahead-review`
+User: `$roborev-lookahead-review`
 
 Agent:
 1. Executes `roborev review --from-skill --wait --type lookahead`
 2. Presents the verdict and findings grouped by severity
-3. If findings exist: "Would you like me to address these findings? Run `/roborev-fix 1042`"
+3. If findings exist: "Would you like me to address these findings? Run `$roborev-fix 1042`"
 4. If passed: "Look-ahead review passed with no findings."
 
 **Look-ahead review of a specific commit:**
 
-User: `/roborev-lookahead-review abc123`
+User: `$roborev-lookahead-review abc123`
 
 Agent:
 1. Validates: `git rev-parse --verify --end-of-options "abc123^{commit}"`
 2. Executes `roborev review --from-skill abc123 --wait --type lookahead`
 3. Presents the verdict and findings
-4. If findings exist: "Would you like me to address these findings? Run `/roborev-fix 1043`"
+4. If findings exist: "Would you like me to address these findings? Run `$roborev-fix 1043`"
 
 ## See also
 
-- `/roborev-review --type lookahead` — equivalent, with additional `--type` flexibility
-- `/roborev-lookahead-review-branch` — look-ahead review all commits on the current branch
-- `/roborev-fix` — fix a review's findings in code
+- `$roborev-review --type lookahead` — equivalent, with additional `--type` flexibility
+- `$roborev-lookahead-review-branch` — look-ahead review all commits on the current branch
+- `$roborev-fix` — fix a review's findings in code

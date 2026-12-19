@@ -1,7 +1,6 @@
 ---
 name: roborev-setup-review
-description: Use only when the user explicitly invokes /roborev-setup-review
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-setup-review
 ---
 
 # roborev-setup-review
@@ -15,13 +14,13 @@ write files only after the user approves.
 ## Usage
 
 ```text
-/roborev-setup-review [what the review is for]
+$roborev-setup-review [what the review is for]
 ```
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-setup-review`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-setup-review`, plugin
+`$roborev:roborev-setup-review`, or structured Codex skill selection.
 Requests such as “set up a legal review for this repository” without one of
 these explicit mechanisms must use native behavior and must not run roborev.
 
@@ -34,7 +33,7 @@ and running a review each still need the user's approval.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the
 sandbox may be blocking its loopback port or Unix socket. Retry the same command
-with the runtime's supported sandbox escalation mechanism when supported and authorized.
+with `sandbox_permissions: "require_escalated"` when supported and authorized.
 Do not start or restart the daemon because a sandboxed status probe cannot reach
 it.
 
@@ -175,7 +174,7 @@ This mapping is for you, not the user. Use only what the conversation needs.
 | An agent handling findings through the Agent Hook knows sources and edit boundaries | `review_flow` under `[agent_hook]` in `.roborev.toml`: a bare DOT `graph` or `digraph`. See <https://roborev.io/docs/agent-hook/#repository-review-flow> |
 | Reviewers that see the task a commit is for, from Kata | `[kata_context]` with `mode = "current"`; commits name their issue, such as `Closes: kata#abc4` |
 | Failed reviews and findings filed as Kata issues | A `[[hooks]]` entry with `event = "review.*"` and `type = "kata"`; add `findings = "comments"` (or `"summary"`) with `[integrations.kata] enabled = true` to publish one comment per finding so replies feed into later fixes and reviews |
-| Several agents check each finding in Kata before anyone acts | A `type = "kata"` hook, then run `/roborev-kata-swarm` |
+| Several agents check each finding in Kata before anyone acts | A `type = "kata"` hook, then run `$roborev-kata-swarm` |
 | Reviewers that read changed PDFs, scans, or images | `[review] binary_evidence = true` for built-in reviews or `binary_evidence = true` on a custom type; see <https://roborev.io/docs/advanced/custom-review-types/#binary-evidence> |
 | A reviewer that looks things up through an outside service | A strict `tools` policy on the type that grants exact MCP tools; see <https://roborev.io/docs/advanced/custom-review-types/#granting-mcp-tools> |
 | Files reviewers should skip | `exclude_patterns` |
@@ -289,7 +288,7 @@ Rules that matter:
     that way before the guidelines take effect.
 - `fix` and `refine` are writable, code-framed workflows. For non-code
     material, the user or a writing agent corrects findings. Say so before the
-    user turns on the Agent Hook, which hands findings to `/roborev-fix`.
+    user turns on the Agent Hook, which hands findings to `$roborev-fix`.
 - Local reviews read custom types, panels, hook settings, and rubrics from the
     checkout. Review guidelines and `REVIEW.md` come from the default branch,
     which is `origin/<default>` when the repository has an `origin` remote, so

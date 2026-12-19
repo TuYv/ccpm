@@ -1,7 +1,7 @@
 {
   "id": "kenn-io-roborev-roborev-review",
   "name": "roborev-review",
-  "description": "Use only when the user explicitly invokes /roborev-review",
+  "description": "Use only when the user explicitly invokes $roborev-review",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/roborev-review/SKILL.md",
   "source": {
     "repo": "kenn-io/roborev",
-    "url": "https://github.com/kenn-io/roborev/blob/main/internal/skills/grok/roborev-review/SKILL.md",
-    "path": "internal/skills/grok/roborev-review/SKILL.md",
+    "url": "https://github.com/kenn-io/roborev/blob/main/internal/skills/codex/roborev-review/SKILL.md",
+    "path": "internal/skills/codex/roborev-review/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-19T16:19:11.557Z",
+    "discovered_at": "2026-12-19T20:13:43.668Z",
     "stars": 1872,
     "language": "Go",
-    "pushed_at": "2026-12-19T13:37:59Z",
+    "pushed_at": "2026-12-19T19:30:51Z",
     "license": "MIT"
-  },
-  "summary_zh": "一个按需触发的代码审查工具，仅在用户明确输入指定命令时启用，适合避免自动执行评审。"
+  }
 }

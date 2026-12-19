@@ -1,7 +1,7 @@
 {
   "id": "jimliu-baoyu-design-slides",
   "name": "slides",
-  "description": ">- Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a fixed 1920×1080 canvas (1440×1080 at 4:3), written as HTML with classes sharing project/deck.css or, in older decks, a closed subset of HTML and inline CSS. A local page shows the deck with a slide rail and an overview, lets people retype, move and restyle things, write speaker notes, add ",
+  "description": ">- Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing project/deck.css or, in older decks, a closed subset of HTML and inline CSS. A local page shows the deck with a slide rail and an overview, lets people retype, move and restyle things, write speaker not",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/JimLiu/baoyu-design/blob/main/artifact-types/slides/SKILL.md",
     "path": "artifact-types/slides/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-19T16:56:04.540Z",
-    "stars": 1727,
+    "discovered_at": "2026-12-19T20:51:29.888Z",
+    "stars": 1730,
     "language": "TypeScript",
-    "pushed_at": "2026-12-19T09:33:51Z",
+    "pushed_at": "2026-12-19T19:30:43Z",
     "license": "Apache-2.0"
   }
 }

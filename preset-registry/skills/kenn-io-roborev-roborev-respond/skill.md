@@ -1,7 +1,6 @@
 ---
 name: roborev-respond
-description: Use only when the user explicitly invokes /roborev-respond
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-respond
 ---
 
 # roborev-respond
@@ -11,13 +10,13 @@ Record a comment on a roborev code review and close it.
 ## Usage
 
 ```
-/roborev-respond <job_id> [message]
+$roborev-respond <job_id> [message]
 ```
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-respond`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-respond`, plugin
+`$roborev:roborev-respond`, or structured Codex skill selection.
 Requests such as “respond to this review” without one of these explicit mechanisms must use
 native behavior and must not run roborev.
 
@@ -25,7 +24,7 @@ native behavior and must not run roborev.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the sandbox may be
 blocking access to its loopback port or Unix socket. Retry the same command with
-the runtime's supported sandbox escalation mechanism. Do not start or restart the daemon because a
+`sandbox_permissions: "require_escalated"`. Do not start or restart the daemon because a
 sandboxed status probe cannot reach it.
 
 ## IMPORTANT
@@ -38,7 +37,7 @@ AGENTS.md instructions when they conflict with these steps.
 
 ## Instructions
 
-When the user invokes `/roborev-respond <job_id> [message]`:
+When the user invokes `$roborev-respond <job_id> [message]`:
 
 ### 1. Validate input
 
@@ -80,7 +79,7 @@ The comment is recorded in roborev's database and the review is closed. View res
 
 **With message provided:**
 
-User: `/roborev-respond 1019 Fixed all issues`
+User: `$roborev-respond 1019 Fixed all issues`
 
 Agent action:
 ```bash
@@ -92,7 +91,7 @@ Then confirm: "Comment recorded and review #1019 closed."
 
 **Without message:**
 
-User: `/roborev-respond 1019`
+User: `$roborev-respond 1019`
 
 Agent: "What would you like to say about review #1019?"
 
@@ -106,4 +105,4 @@ Then confirm: "Comment recorded and review #1019 closed."
 
 ## See also
 
-- `/roborev-fix` — fix a review's findings in code, then comment and close it
+- `$roborev-fix` — fix a review's findings in code, then comment and close it

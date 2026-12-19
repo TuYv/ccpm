@@ -1,7 +1,7 @@
 {
   "id": "kenn-io-roborev-roborev-review-branch",
   "name": "roborev-review-branch",
-  "description": "Use only when the user explicitly invokes /roborev-review-branch",
+  "description": "Use only when the user explicitly invokes $roborev-review-branch",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/roborev-review-branch/SKILL.md",
   "source": {
     "repo": "kenn-io/roborev",
-    "url": "https://github.com/kenn-io/roborev/blob/main/internal/skills/grok/roborev-review-branch/SKILL.md",
-    "path": "internal/skills/grok/roborev-review-branch/SKILL.md",
+    "url": "https://github.com/kenn-io/roborev/blob/main/internal/skills/codex/roborev-review-branch/SKILL.md",
+    "path": "internal/skills/codex/roborev-review-branch/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-19T16:19:11.374Z",
+    "discovered_at": "2026-12-19T20:13:43.517Z",
     "stars": 1872,
     "language": "Go",
-    "pushed_at": "2026-12-19T13:37:59Z",
+    "pushed_at": "2026-12-19T19:30:51Z",
     "license": "MIT"
-  },
-  "summary_zh": "一个仅在用户明确调用 /roborev-review-branch 时启用的分支代码审查工具。"
+  }
 }

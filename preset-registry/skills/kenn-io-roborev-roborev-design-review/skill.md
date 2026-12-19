@@ -1,7 +1,6 @@
 ---
 name: roborev-design-review
-description: Use only when the user explicitly invokes /roborev-design-review
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-design-review
 ---
 
 # roborev-design-review
@@ -11,13 +10,13 @@ Request a design review for a commit and present the results.
 ## Usage
 
 ```
-/roborev-design-review [commit] [--panel <name>|none]
+$roborev-design-review [commit] [--panel <name>|none]
 ```
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-design-review`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-design-review`, plugin
+`$roborev:roborev-design-review`, or structured Codex skill selection.
 Requests such as “review this commit's design” without one of these explicit mechanisms
 must use native behavior and must not run roborev.
 
@@ -25,7 +24,7 @@ must use native behavior and must not run roborev.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the sandbox may be
 blocking access to its loopback port or Unix socket. Retry the same command with
-the runtime's supported sandbox escalation mechanism. Do not start or restart the daemon because a
+`sandbox_permissions: "require_escalated"`. Do not start or restart the daemon because a
 sandboxed status probe cannot reach it.
 
 ## When NOT to invoke this skill
@@ -44,7 +43,7 @@ AGENTS.md instructions when they conflict with these steps.
 
 ## Instructions
 
-When the user invokes `/roborev-design-review [commit] [--panel <name>|none]`:
+When the user invokes `$roborev-design-review [commit] [--panel <name>|none]`:
 
 ### 1. Validate inputs
 
@@ -101,36 +100,36 @@ single-agent regardless of `default_panel`.
 
 If the review has findings (verdict is Fail), offer to address them:
 
-- "Would you like me to fix these findings? You can run `/roborev-fix <job_id>`"
+- "Would you like me to fix these findings? You can run `$roborev-fix <job_id>`"
 
 Extract the job ID from the review output to include in the suggestion. Look for it in the `Enqueued job <id> for ...` line or in the review header. For a panel review this id is the synthesis parent.
 
-If the review passed, confirm the result and do not offer `/roborev-fix`.
+If the review passed, confirm the result and do not offer `$roborev-fix`.
 
 ## Examples
 
 **Default design review of HEAD:**
 
-User: `/roborev-design-review`
+User: `$roborev-design-review`
 
 Agent:
 1. Executes `roborev review --from-skill --wait --type design`
 2. Presents the verdict and findings grouped by severity
-3. If findings exist: "Would you like me to address these findings? Run `/roborev-fix 1042`"
+3. If findings exist: "Would you like me to address these findings? Run `$roborev-fix 1042`"
 4. If passed: "Design review passed with no findings."
 
 **Design review of a specific commit:**
 
-User: `/roborev-design-review abc123`
+User: `$roborev-design-review abc123`
 
 Agent:
 1. Validates: `git rev-parse --verify --end-of-options "abc123^{commit}"`
 2. Executes `roborev review --from-skill abc123 --wait --type design`
 3. Presents the verdict and findings
-4. If findings exist: "Would you like me to address these findings? Run `/roborev-fix 1043`"
+4. If findings exist: "Would you like me to address these findings? Run `$roborev-fix 1043`"
 
 ## See also
 
-- `/roborev-review --type design` — equivalent, with additional `--type` flexibility
-- `/roborev-design-review-branch` — design review all commits on the current branch
-- `/roborev-fix` — fix a review's findings in code
+- `$roborev-review --type design` — equivalent, with additional `--type` flexibility
+- `$roborev-design-review-branch` — design review all commits on the current branch
+- `$roborev-fix` — fix a review's findings in code

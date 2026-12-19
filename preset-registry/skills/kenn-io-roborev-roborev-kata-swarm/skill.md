@@ -1,7 +1,6 @@
 ---
 name: roborev-kata-swarm
-description: Use only when the user explicitly invokes /roborev-kata-swarm
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-kata-swarm
 ---
 
 # roborev-kata-swarm
@@ -14,13 +13,13 @@ only after the user approves.
 ## Usage
 
 ```text
-/roborev-kata-swarm [brief path or reviewer preferences]
+$roborev-kata-swarm [brief path or reviewer preferences]
 ```
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-kata-swarm`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-kata-swarm`, plugin
+`$roborev:roborev-kata-swarm`, or structured Codex skill selection.
 Requests such as "set up a Kata swarm for review findings" without one of these
 explicit mechanisms must use native behavior and must not run roborev.
 
@@ -33,7 +32,7 @@ user's approval.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the
 sandbox may be blocking its loopback port or Unix socket. Retry the same command
-with the runtime's supported sandbox escalation mechanism when supported and authorized.
+with `sandbox_permissions: "require_escalated"` when supported and authorized.
 Do not start or restart the daemon because a sandboxed status probe cannot reach
 it.
 

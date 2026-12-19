@@ -1,7 +1,6 @@
 ---
 name: roborev-snooze
-description: Use only when the user explicitly invokes /roborev-snooze
-disable-model-invocation: true
+description: Use only when the user explicitly invokes $roborev-snooze
 ---
 
 # roborev-snooze
@@ -13,7 +12,7 @@ snoozed.
 ## Usage
 
 ```text
-/roborev-snooze [on|off] [duration]
+$roborev-snooze [on|off] [duration]
 ```
 
 `on` is the default action and the duration defaults to eight hours. A duration
@@ -21,8 +20,8 @@ uses Go duration syntax such as `30m`, `2h`, or `12h`.
 
 ## Explicit invocation only
 
-Invocation must be explicit: literal personal `/roborev-snooze`, or structured
-Grok Build skill selection.
+Invocation must be explicit: literal personal `$roborev-snooze`, plugin
+`$roborev:roborev-snooze`, or structured Codex skill selection.
 Requests such as “silence review notifications” without one of these explicit
 mechanisms must use native behavior and must not run roborev.
 
@@ -30,7 +29,7 @@ mechanisms must use native behavior and must not run roborev.
 
 roborev uses a local daemon. If a command fails with `permission denied`, the sandbox may be
 blocking access to its loopback port or Unix socket. Retry the same command with
-the runtime's supported sandbox escalation mechanism. Do not start or restart the daemon because a
+`sandbox_permissions: "require_escalated"`. Do not start or restart the daemon because a
 sandboxed status probe cannot reach it.
 
 ## Instructions

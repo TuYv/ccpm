@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-psionic-inference-hillclimb",
+  "name": "psionic-inference-hillclimb",
+  "description": ">- Scientific ceiling-first hill-climbing workflow for Psionic inference serving (psionic-qwen4-serve, psionic-inkling-serve, PQ4A, DFlash2, Metal 4, CUDA, Cloud TPU PJRT) and /rsi targetKind \"psionic_inference\": THEORY.md roofline gates, interleaved ctl -> cand -> ctl promotion, PLAN.md negative-result ledger, 3-strike plateau breakdown, 4-level lossless kernel verification, and #14680/#14688 hardware isolation.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/psionic-inference-hillclimb/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/psionic-inference-hillclimb/SKILL.md",
+    "path": ".agents/skills/psionic-inference-hillclimb/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-19T20:14:02.952Z",
+    "stars": 481,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-19T20:02:56Z",
+    "license": null
+  }
+}
