@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-blue-green-deploy",
+  "name": "blue-green-deploy",
+  "description": "Blue/green deploy procedure for a project with a two-colour, zero-downtime deploy script. Read-only preflight, a swap and a rollback that the operator runs, and post-swap health checks. The agent prints deploy commands for the operator and never runs a swap or rollback itself. Requires the project's own deploy script; this skill does not replace it.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/blue-green-deploy/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/blue-green-deploy/SKILL.md",
+    "path": "skills/blue-green-deploy/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-19T16:18:08.951Z",
+    "stars": 41398,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-19T15:01:59Z",
+    "license": "MIT"
+  }
+}

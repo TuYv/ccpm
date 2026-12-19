@@ -1,0 +1,25 @@
+{
+  "id": "tlgrcli-tlgr-tlgr",
+  "name": "tlgr",
+  "description": "Read and act on a personal Telegram account from the terminal with the tlgr CLI (MTProto user account, not a bot). Use when the user wants to check unread Telegram chats, read or search message history, send, reply to, edit, forward or schedule messages, manage chats, groups, channels, contacts, folders, reactions, polls, media or stories, or receive Telegram events through a webhook. Every command answers in JSON with stable exit codes.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tlgrcli",
+  "install_path": ".claude/skills/tlgr/SKILL.md",
+  "source": {
+    "repo": "tlgrcli/tlgr",
+    "url": "https://github.com/tlgrcli/tlgr/blob/main/plugin/skills/tlgr/SKILL.md",
+    "path": "plugin/skills/tlgr/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-19T17:07:28.101Z",
+    "stars": 205,
+    "language": "Python",
+    "pushed_at": "2026-12-19T14:46:32Z",
+    "license": "MIT"
+  }
+}
