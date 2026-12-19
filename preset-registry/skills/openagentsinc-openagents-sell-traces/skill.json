@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-sell-traces",
+  "name": "sell-traces",
+  "description": "Prepare, redact, value, and sell local Psionic Code coding trajectories (ATIF-v2.0) to the OpenAgents Data Broker for instant Bitcoin settlement into the embedded self-custodial Spark wallet (v0.4+ opt-in plugin).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/sell-traces/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/trace-seller/skills/sell-traces/SKILL.md",
+    "path": "packages/trace-seller/skills/sell-traces/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-19T00:04:28.936Z",
+    "stars": 480,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-19T00:04:06Z",
+    "license": "Apache-2.0"
+  }
+}
