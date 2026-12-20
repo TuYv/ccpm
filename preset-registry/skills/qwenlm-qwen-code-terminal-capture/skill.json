@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-terminal-capture",
   "name": "terminal-capture",
-  "description": "Automates terminal UI screenshot testing for CLI commands. Applies when reviewing PRs that affect CLI output, testing slash commands (/about, /context, /auth, /export), generating visual documentation, or when 'terminal screenshot', 'CLI test', 'visual test', or 'terminal-capture' is mentioned.",
+  "description": "Capture terminal screenshots for CLI visual tests, slash commands, PR reviews or docs.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/.qwen/skills/terminal-capture/SKILL.md",
     "path": ".qwen/skills/terminal-capture/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:25.116Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:41.231Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "自动化截取并对比命令行界面，适合验证 CLI 输出改动、测试斜杠命令及生成可视化文档。"
+  }
 }

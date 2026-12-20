@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-agent-reproduce-feature",
   "name": "agent-reproduce-feature",
-  "description": "Use when reproducing an existing Codex or Claude Code feature in Qwen Code or another agent CLI by choosing a reference agent, capturing HTTP request bodies, prompts, tool/function schemas, terminal output, and then implementing the matching behavior in the target repo.",
+  "description": "Trace and reproduce a Codex or Claude Code feature in another agent CLI.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/.qwen/skills/agent-reproduce-feature/SKILL.md",
     "path": ".qwen/skills/agent-reproduce-feature/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:22.184Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:38.957Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "用于复刻智能编程代理功能的工具，通过对比请求、提示词和工具调用，在其他代理命令行中实现一致行为。"
+  }
 }

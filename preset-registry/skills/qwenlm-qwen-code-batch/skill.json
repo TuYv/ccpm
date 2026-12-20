@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-batch",
   "name": "batch",
-  "description": "Execute batch operations on multiple files in parallel. Automatically discovers files, splits into chunks, and processes with parallel worker agents. Use `/batch` followed by operation and file pattern. For many independent single-turn transforms (translate/rewrite/extract each file into a new file) that can wait minutes to hours, you may suggest the user type `/batch-api` themselves for the half-price asynchronous Batch API — you cannot invoke it, and it is not suited to in-place edits or tasks",
+  "description": "Process files in parallel. For many independent single-turn new-file transforms that can wait hours, suggest user-only /batch-api at half price.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/batch/SKILL.md",
     "path": "packages/core/src/skills/bundled/batch/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:27.061Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:42.731Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-workflow-authoring",
   "name": "workflow-authoring",
-  "description": "Reference for writing a Workflow tool script (script API and gotchas, agent() options, pipeline() vs parallel(), verification and convergence patterns, resume, worked example). Load before authoring a script for a workflow the user already opted into; it does not itself authorize running one.",
+  "description": "Load before authoring a Workflow tool script after user opt-in; this does not itself authorize execution.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/workflow-authoring/SKILL.md",
     "path": "packages/core/src/skills/bundled/workflow-authoring/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:28.770Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:44.146Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "介绍 Workflow 工具脚本的编写方法，涵盖脚本 API、代理配置、并行与流水线、验证收敛及恢复机制，适合已获用户授权后设计工作流。"
+  }
 }

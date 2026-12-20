@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-prepare-pr",
   "name": "prepare-pr",
-  "description": "Prepare GitHub pull request title and body files from the current branch diff, especially for non-interactive CI/autofix flows that must follow the repository PR template without pushing or creating the PR.",
+  "description": "Draft PR title and body files from the branch diff without pushing or opening a PR.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/.qwen/skills/prepare-pr/SKILL.md",
     "path": ".qwen/skills/prepare-pr/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:24.548Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:40.710Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "根据当前分支差异生成符合仓库模板的 PR 标题和正文，适合无需推送或创建 PR 的 CI 自动修复流程。"
+  }
 }

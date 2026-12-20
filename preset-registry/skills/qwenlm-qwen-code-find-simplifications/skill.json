@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-find-simplifications",
   "name": "find-simplifications",
-  "description": "Use for a periodic repo-wide sweep of qwen-code for accumulated excess surface — dead components and files, orphaned locale keys, exports nothing consumes, added-then-removed scaffolding — filing candidates on a tracking issue and landing only what a maintainer has said yes to. Repo-wide and evidence-first; every consumer is named before anything is deleted. Not for tidying a diff you just wrote (that is bundled `/simplify`) and not for defects (that is `/review`).",
+  "description": "Find dead code and unused files repo-wide. For diffs use /simplify or /review. Remove only maintainer-approved items.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/.qwen/skills/find-simplifications/SKILL.md",
     "path": ".qwen/skills/find-simplifications/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:24.175Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:40.445Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "用于定期全仓扫描并清理无用组件、文件和本地化键，先确认没有消费者，再按维护者批准安全移除历史遗留代码。"
+  }
 }

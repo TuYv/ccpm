@@ -1,7 +1,7 @@
 {
   "id": "daymade-claude-code-skills-claude-switch-models-setup",
   "name": "claude-switch-models-setup",
-  "description": ">- Isolates profiles for multi-provider setup and switching models in separate terminal windows (Kimi, MiniMax, DeepSeek, GLM, StepFun, Anthropic). Use for provider switching, csk/csd/csg aliases, CLAUDE_CONFIG_DIR, ~/.claude-profiles, profile drift (missing skills/hooks, symlinks, settings), context-window setup ([1m], CLAUDE_CODE_MAX_CONTEXT_TOKENS), or reducing startup context from preloaded MCP tool schemas.",
+  "description": ">- Isolates profiles for provider/model switching in separate terminal windows (Kimi, MiniMax, DeepSeek, GLM, StepFun, Anthropic). Use for csk/csd/csg aliases, CLAUDE_CONFIG_DIR, ~/.claude-profiles, profile drift (skills/hooks, symlinks, settings, global CLAUDE.md imports), context windows ([1m], CLAUDE_CODE_MAX_CONTEXT_TOKENS), or reducing startup MCP schema context.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/daymade/claude-code-skills/blob/main/daymade-claude-code/claude-switch-models-setup/SKILL.md",
     "path": "daymade-claude-code/claude-switch-models-setup/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:30:28.158Z",
+    "discovered_at": "2026-12-20T19:45:43.205Z",
     "stars": 1575,
     "language": "Python",
-    "pushed_at": "2026-12-20T12:53:29Z",
+    "pushed_at": "2026-12-20T19:45:01Z",
     "license": "MIT"
   }
 }

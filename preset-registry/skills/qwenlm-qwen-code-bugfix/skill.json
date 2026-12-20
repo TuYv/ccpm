@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-bugfix",
   "name": "bugfix",
-  "description": "Fix a bug from a GitHub issue, following the reproduce-first workflow. Use when the user asks to fix a bug, investigate a GitHub issue, or debug a user-reported problem. Takes a GitHub issue URL or number as input.",
+  "description": "Investigate a GitHub issue or reported bug, reproduce it first, then fix and verify.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/.qwen/skills/bugfix/SKILL.md",
     "path": ".qwen/skills/bugfix/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:22.536Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:39.260Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "一款按“先复现、再修复”流程处理 GitHub Issue 的调试工具，适合排查并解决用户反馈的问题。"
+  }
 }

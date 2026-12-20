@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-agent-delegation",
   "name": "agent-delegation",
-  "description": "Reference for briefing a subagent or a fork — what to put in the prompt, what not to delegate, and a worked example. Load before writing a delegation prompt; the Agent tool's own description carries the launch rules and the background-agent rules.",
+  "description": "Load before writing a delegation prompt for a subagent or fork; follow the Agent tool's own description for launch rules.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/agent-delegation/SKILL.md",
     "path": "packages/core/src/skills/bundled/agent-delegation/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:26.490Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:42.312Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
   }
 }

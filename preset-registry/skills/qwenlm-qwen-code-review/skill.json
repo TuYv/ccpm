@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-review",
   "name": "review",
-  "description": "Review changed code for correctness, security, code quality, and performance. Use when the user asks to review code changes, a PR, or specific files. Invoke with `/review`, `/review <pr-number>`, `/review <file-path>`, `/review <pr-number> --comment` to post inline comments on the PR, `/review --fix` to apply the findings to your working tree, or `/review <pr-number> --resume` to continue an interrupted review of that PR at an unmoved head (a re-review after new commits is a plain `/review <pr-n",
+  "description": "Review local changes, files or PRs for correctness, security and performance. Use --resume only for interrupted reviews at an unmoved head (a re-review after new commits is a plain `/review <pr-number>`).",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/review/SKILL.md",
     "path": "packages/core/src/skills/bundled/review/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:28.250Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:43.740Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
   }
 }

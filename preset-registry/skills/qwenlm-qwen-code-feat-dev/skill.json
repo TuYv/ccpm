@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-feat-dev",
   "name": "feat-dev",
-  "description": "End-to-end workflow for implementing a non-trivial qwen-code feature. Covers requirements investigation, design, E2E test planning, baseline dry-run, implementation, verification, self-audit, code review, and iteration.",
+  "description": "Design, implement, test and review non-trivial Qwen Code features.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/.qwen/skills/feat-dev/SKILL.md",
     "path": ".qwen/skills/feat-dev/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:23.953Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:40.300Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "一套面向复杂 Qwen Code 功能开发的端到端工作流，适合规范需求分析、设计、实现、测试、审查与迭代全过程。"
+  }
 }

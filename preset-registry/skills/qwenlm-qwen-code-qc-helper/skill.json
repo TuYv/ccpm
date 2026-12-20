@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-qc-helper",
   "name": "qc-helper",
-  "description": "Answer any question about Qwen Code usage, features, configuration, and troubleshooting by referencing the official user documentation. Also helps users view or modify their settings.json. Invoke with `/qc-helper` followed by a question, e.g. `/qc-helper how do I configure MCP servers?` or `/qc-helper change approval mode to yolo`.",
+  "description": "Use official docs for Qwen Code usage, configuration, troubleshooting and settings.json edits.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/qc-helper/SKILL.md",
     "path": "packages/core/src/skills/bundled/qc-helper/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:27.983Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:43.569Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "面向 Qwen Code 用户的智能助手，可查询用法、功能、配置和故障排查，并查看或修改 settings.json。"
+  }
 }

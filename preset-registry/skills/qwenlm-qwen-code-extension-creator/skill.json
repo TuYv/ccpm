@@ -1,7 +1,7 @@
 {
   "id": "qwenlm-qwen-code-extension-creator",
   "name": "extension-creator",
-  "description": "Create, scaffold, customize, validate, and locally test Qwen Code extensions. Use when the user wants a new Qwen Code extension, needs help choosing an extension template, wants to add QWEN.md context, commands, skills, agents, MCP servers, settings, hooks, channels, or LSP servers, or asks how to link and test an extension locally. Invoke with `/extension-creator` followed by an extension path and optional template name.",
+  "description": "Scaffold, customize, link and test Qwen Code extensions with skills, hooks, MCP or LSP.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/core/src/skills/bundled/extension-creator/SKILL.md",
     "path": "packages/core/src/skills/bundled/extension-creator/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T15:35:27.586Z",
-    "stars": 31496,
+    "discovered_at": "2026-12-20T19:49:43.151Z",
+    "stars": 31497,
     "language": "TypeScript",
-    "pushed_at": "2026-12-20T15:28:20Z",
+    "pushed_at": "2026-12-20T19:06:46Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "用于创建、定制、校验并本地测试 Qwen Code 扩展，适合快速搭建模板及配置命令、智能体、MCP 等能力。"
+  }
 }
