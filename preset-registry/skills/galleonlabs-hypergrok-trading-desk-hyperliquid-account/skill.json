@@ -2,7 +2,7 @@
   "id": "galleonlabs-hypergrok-trading-desk-hyperliquid-account",
   "name": "hyperliquid-account",
   "description": "Read a Hyperliquid account from the desk computer - positions and margin, spot balances, open orders including trigger details, fills, funding paid, ledger updates, order status by oid or cloid, historical orders, portfolio history, fee tier, rate-limit budget, builder approvals, staking, lending, outcome balances, sub-accounts and vaults - with curl and Python SDK examples. Read-only, needs only the account address. Use for sizing inputs, book checks, reconciliation and reviews.",
-  "category": "测试调试",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-account/SKILL.md",
     "path": "skills/hyperliquid-account/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T03:06:04.432Z",
-    "stars": 760,
+    "discovered_at": "2026-12-20T09:15:43.112Z",
+    "stars": 761,
     "language": "Python",
-    "pushed_at": "2026-12-20T01:10:10Z",
+    "pushed_at": "2026-12-20T09:04:14Z",
     "license": "MIT"
   }
 }

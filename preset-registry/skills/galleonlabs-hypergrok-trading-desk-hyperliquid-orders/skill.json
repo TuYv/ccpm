@@ -2,7 +2,7 @@
   "id": "galleonlabs-hypergrok-trading-desk-hyperliquid-orders",
   "name": "hyperliquid-orders",
   "description": "Place, cancel and modify Hyperliquid orders correctly from the desk computer - limit and IOC (market-style) orders, take-profit and stop-loss trigger orders with grouping, client order ids, reduce-only, batch actions, price and size rounding, and how to read every response status; trailing stops, TWAP, scale, outcome, priority-fee and builder orders are in hyperliquid-advanced. Write path - Execution Trader only, on an approved ticket. Use for any order action and for reconciling by cloid.",
-  "category": "测试调试",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-orders/SKILL.md",
     "path": "skills/hyperliquid-orders/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T03:06:05.186Z",
-    "stars": 760,
+    "discovered_at": "2026-12-20T09:15:43.678Z",
+    "stars": 761,
     "language": "Python",
-    "pushed_at": "2026-12-20T01:10:10Z",
+    "pushed_at": "2026-12-20T09:04:14Z",
     "license": "MIT"
   }
 }

@@ -2,7 +2,7 @@
   "id": "galleonlabs-hypergrok-trading-desk-desk-risk-limits",
   "name": "desk-risk-limits",
   "description": "How the Risk Manager writes the desk's risk limits with the user, sizes every proposed trade from live account state and Hyperliquid's real constraints, checks the book, and issues a PASS or REJECT with exact ticket fields. Use for setting up or changing limits, sizing any trade, and answering \"how's the book\".",
-  "category": "测试调试",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-risk-limits/SKILL.md",
     "path": "skills/desk-risk-limits/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T03:06:03.841Z",
-    "stars": 760,
+    "discovered_at": "2026-12-20T09:15:42.448Z",
+    "stars": 761,
     "language": "Python",
-    "pushed_at": "2026-12-20T01:10:10Z",
+    "pushed_at": "2026-12-20T09:04:14Z",
     "license": "MIT"
   }
 }

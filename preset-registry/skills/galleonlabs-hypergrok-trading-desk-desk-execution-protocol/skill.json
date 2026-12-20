@@ -2,7 +2,7 @@
   "id": "galleonlabs-hypergrok-trading-desk-desk-execution-protocol",
   "name": "desk-execution-protocol",
   "description": "The Execution Trader's procedure for turning an approved ticket into one Hyperliquid action and reconciling it - the pre-send checklist, order construction rules, single-send discipline, unknown-result handling, the execution report, the other ticket actions (TWAP, trailing stop, scale, outcome split and merge, margin top-ups, priority and builder fees) and the guided procedures the user performs. Use before and after every send, cancel, modify, leverage change or close.",
-  "category": "测试调试",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-execution-protocol/SKILL.md",
     "path": "skills/desk-execution-protocol/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T03:06:03.077Z",
-    "stars": 760,
+    "discovered_at": "2026-12-20T09:15:41.494Z",
+    "stars": 761,
     "language": "Python",
-    "pushed_at": "2026-12-20T01:10:10Z",
+    "pushed_at": "2026-12-20T09:04:14Z",
     "license": "MIT"
   }
 }

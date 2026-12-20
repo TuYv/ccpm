@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-goal-draft",
+  "name": "goal-draft",
+  "description": "Turn a fuzzy intention into a /goal condition the Goal evaluator can judge: one Outcome, numbered binary Done when checks that leave evidence in the transcript, guardrails, a budget, and a block protocol. Explicit invocation only. Writes the condition for the user to apply; never sets the Goal and never starts the work.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/goal-draft/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/goal-draft/SKILL.md",
+    "path": "skills/goal-draft/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-20T08:26:38.885Z",
+    "stars": 41402,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-20T08:16:07Z",
+    "license": "MIT"
+  }
+}
