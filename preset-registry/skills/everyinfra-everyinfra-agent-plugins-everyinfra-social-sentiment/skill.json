@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-social-sentiment",
+  "name": "everyinfra-social-sentiment",
+  "description": "Monitor brand mentions, creator collaborations, and audience comment sentiment across Xiaohongshu (RedNote), Douyin, TikTok, Instagram, and Reddit via EveryInfra structured APIs. Use for brand crisis monitoring, KOL vetting, or campaign tracking.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-social-sentiment/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/plugins/everyinfra/skills/everyinfra-social-sentiment/SKILL.md",
+    "path": "plugins/everyinfra/skills/everyinfra-social-sentiment/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-20T03:04:36.615Z",
+    "stars": 1968,
+    "language": "Python",
+    "pushed_at": "2026-12-20T01:36:22Z",
+    "license": "Apache-2.0"
+  }
+}

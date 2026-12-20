@@ -1,7 +1,7 @@
 {
   "id": "galleonlabs-hypergrok-trading-desk-hyperliquid-api-reference",
   "name": "hyperliquid-api-reference",
-  "description": "Compact reference for the whole Hyperliquid API - endpoints and envelopes, every documented /info request type, every /exchange action with its signing scheme and how the desk supports it (ticket, read or guided user procedure), order and status vocabularies, asset ids including HIP-4 outcomes, tick and lot rules, rate limits, every WebSocket subscription, error strings, and where the official docs are. Use to look up an exact field, request type or limit before writing a call, and to map an err",
+  "description": "Look up Hyperliquid /info requests, /exchange actions, signing schemes, asset IDs, HIP-4 outcomes, tick and lot rules, rate limits and WebSocket subscriptions. Use before writing a call or to interpret an order status or error. Includes links to the official documentation.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/hyperliquid-api-reference/SKILL.md",
     "path": "skills/hyperliquid-api-reference/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T00:14:30.663Z",
+    "discovered_at": "2026-12-20T03:06:04.809Z",
     "stars": 760,
     "language": "Python",
-    "pushed_at": "2026-12-19T23:25:56Z",
+    "pushed_at": "2026-12-20T01:10:10Z",
     "license": "MIT"
   }
 }
