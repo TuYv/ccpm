@@ -1,7 +1,7 @@
 {
   "id": "sneg55-agent-starter-remember",
   "name": "remember",
-  "description": "Review auto-memory entries and propose promotions to CLAUDE.md, CLAUDE.local.md, or shared memory. Also detects outdated, conflicting, and duplicate entries across memory layers.",
+  "description": "Review auto-memory entries and propose promotions to CLAUDE.md, CLAUDE.local.md, a skill, or a path-scoped rule, and flag outdated, conflicting, and duplicate entries across memory layers. Use when the user wants to review, organize, promote, or clean up memory, or asks where a remembered fact belongs.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/sneg55/agent-starter/blob/main/skills/remember/SKILL.md",
     "path": "skills/remember/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T09:17:42.126Z",
+    "discovered_at": "2026-12-20T15:44:45.243Z",
     "stars": 77,
     "language": "Shell",
-    "pushed_at": "2026-12-04T09:22:51Z",
+    "pushed_at": "2026-12-20T14:44:48Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款 Claude 记忆管理工具，用于审核自动记忆、推荐持久化位置，并发现过期、冲突或重复内容。"
+  }
 }

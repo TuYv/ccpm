@@ -1,0 +1,25 @@
+{
+  "id": "sneg55-agent-starter-subagent-dispatch",
+  "name": "subagent-dispatch",
+  "description": "Use before every Agent tool call and whenever a subagent hits a rate limit. Covers choosing the model tier by decision content, the one-tier-up fallback after a session limit, one worker per worktree, and freezing a shared contract before parallel dispatch.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "sneg55",
+  "install_path": ".claude/skills/subagent-dispatch/SKILL.md",
+  "source": {
+    "repo": "sneg55/agent-starter",
+    "url": "https://github.com/sneg55/agent-starter/blob/main/skills/subagent-dispatch/SKILL.md",
+    "path": "skills/subagent-dispatch/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-20T15:44:45.395Z",
+    "stars": 77,
+    "language": "Shell",
+    "pushed_at": "2026-12-20T14:44:48Z",
+    "license": "MIT"
+  }
+}

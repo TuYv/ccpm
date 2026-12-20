@@ -1,8 +1,8 @@
 {
   "id": "sneg55-agent-starter-reflect",
   "name": "reflect",
-  "description": "Per-project self-improvement - reads the .harness ledger and feedback memories, then proposes gated rule/threshold/ADR changes so the project stops repeating mistakes. Run periodically.",
-  "category": "设计创意",
+  "description": "Turn the project's .harness ledger and feedback memories into proposed rule, threshold, lint, or ADR changes so the project stops repeating mistakes, applying only what the developer approves. Use when guardrail hooks keep firing on the same things, after a stretch of corrections from the developer, or on a periodic improvement pass.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/sneg55/agent-starter/blob/main/skills/reflect/SKILL.md",
     "path": "skills/reflect/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T09:17:41.991Z",
+    "discovered_at": "2026-12-20T15:44:45.097Z",
     "stars": 77,
     "language": "Shell",
-    "pushed_at": "2026-12-04T09:22:51Z",
+    "pushed_at": "2026-12-20T14:44:48Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款项目级自我改进工具，定期分析历史记录和反馈，提出受控的规则与决策调整，避免重复犯错。"
+  }
 }

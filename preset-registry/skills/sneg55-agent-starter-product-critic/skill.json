@@ -1,0 +1,25 @@
+{
+  "id": "sneg55-agent-starter-product-critic",
+  "name": "product-critic",
+  "description": "Use when asked to act as a product user, walk through / use / try out / critique a web app at a URL, or find gaps between what the UI promises and what it actually does. Symptoms it targets: unwired or dead buttons, actions that go nowhere, missing features a user would expect, inconsistent or incoherent behavior, and mismatches between expected and actual results. Works on any reachable URL. Needs the `agent-browser` CLI installed.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "sneg55",
+  "install_path": ".claude/skills/product-critic/SKILL.md",
+  "source": {
+    "repo": "sneg55/agent-starter",
+    "url": "https://github.com/sneg55/agent-starter/blob/main/skills/product-critic/SKILL.md",
+    "path": "skills/product-critic/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-20T15:44:44.948Z",
+    "stars": 77,
+    "language": "Shell",
+    "pushed_at": "2026-12-20T14:44:48Z",
+    "license": "MIT"
+  }
+}

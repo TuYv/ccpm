@@ -1,0 +1,25 @@
+{
+  "id": "orwa-mahmoud-nightshift-open",
+  "name": "open",
+  "description": "Open the Nightshift app in the browser at this project, or at one of its plans; starts no shift.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "orwa-mahmoud",
+  "install_path": ".claude/skills/open/SKILL.md",
+  "source": {
+    "repo": "orwa-mahmoud/nightshift",
+    "url": "https://github.com/orwa-mahmoud/nightshift/blob/main/plugins/nightshift/skills/open/SKILL.md",
+    "path": "plugins/nightshift/skills/open/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-20T15:39:08.011Z",
+    "stars": 399,
+    "language": "Rust",
+    "pushed_at": "2026-12-20T12:13:42Z",
+    "license": "MIT"
+  }
+}
