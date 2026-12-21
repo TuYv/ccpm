@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-metavr-cli",
+  "name": "metavr-cli",
+  "description": ">- Installs and uses metavr, the Meta VR CLI and MCP server for Meta VR and Horizon OS: device setup, app install, logs, screenshots, UI dumps/taps, perf capture, and docs search. Use when looking up a metavr command, flag, or capability, when scripting taps on a device, or when a device is not found, unauthorized, offline, or USB permissions fail.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/metavr-cli/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/metavr-cli/SKILL.md",
+    "path": "skills/metavr-cli/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:38.235Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

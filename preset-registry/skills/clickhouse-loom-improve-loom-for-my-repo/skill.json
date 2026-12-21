@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-improve-loom-for-my-repo",
+  "name": "improve-loom-for-my-repo",
+  "description": "> Use at the END of a session in which loom's code tools were used, when the user asks to improve loom, report what it got wrong, or asks \"why did loom miss that\". Harvests THIS session's own transcript — where loom answered, where you fell back to grep or whole-file reads, what you couldn't trust — and turns each gap into a reproducible finding the loom maintainers can act on. First sessions count most. NOT for filing bugs about repos loom doesn't index, and NOT for gaps this session did not ac",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/improve-loom-for-my-repo/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/improve-loom-for-my-repo/SKILL.md",
+    "path": "integrations/codex-plugin/skills/improve-loom-for-my-repo/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:57.499Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

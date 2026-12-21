@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-perfetto-debug",
+  "name": "hz-perfetto-debug",
+  "description": "Analyzes Meta VR and Horizon OS performance from Perfetto traces: frame timing, CPU/GPU bottlenecks, and render passes. Use when profiling frame drops, jank, or thermal issues on any build path.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-perfetto-debug/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-perfetto-debug/SKILL.md",
+    "path": "skills/hz-perfetto-debug/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:31.614Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

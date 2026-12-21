@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-change",
+  "name": "loom-change",
+  "description": "Lists what else a Loom change must touch in the same PR (generated files, snapshots, erasure classification, docs, manifests) for a new or changed op, field, table, column, migration, setting, flag, worker, provider, CLI command, plugin hook or dashboard page. Use before editing for any of those.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-change/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/.claude/skills/loom-change/SKILL.md",
+    "path": ".claude/skills/loom-change/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:52.805Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

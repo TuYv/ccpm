@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-status",
+  "name": "loom-status",
+  "description": "Use when Loom seems quiet or wrong: a Loom tool answers unauthenticated or finds nothing the user says was saved, or the user asks if Loom, its token or this skill is current. Names one cause.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-status/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/skills/loom-status/SKILL.md",
+    "path": "skills/loom-status/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:11:00.614Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

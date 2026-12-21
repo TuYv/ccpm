@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-openclips-video-review",
+  "name": "openclips-video-review",
+  "description": ">- Watch, inspect, or audit a generated AI clip, draft video, or reference video (MP4 or TikTok/YouTube/Instagram/X URL) for visual continuity bugs, unexpected mid-clip cuts, frozen hands/limbs, flashes, lighting/prop defects, audio loudness, pacing, or viral structure. Use before assembling generated clips, before publishing a draft, or whenever asked \"pregledaj video/klip\", \"šta ne valja u kadru\", \"da li se ruka čudno pomjera\", or \"analiziraj ovaj video\".",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/openclips-video-review/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/openclips-video-review/SKILL.md",
+    "path": "plugins/openclips/skills/openclips-video-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:12:05.170Z",
+    "stars": 68,
+    "language": "Python",
+    "pushed_at": "2026-12-21T11:13:30Z",
+    "license": "MIT"
+  }
+}

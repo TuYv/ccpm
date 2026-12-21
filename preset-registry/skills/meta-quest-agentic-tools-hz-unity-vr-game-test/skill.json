@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-vr-game-test",
+  "name": "hz-unity-vr-game-test",
+  "description": "Tests and iterates on Unity game phases for Meta VR and Horizon OS, records criterion evidence in the GDD, and routes creative changes back to the design skill. Use when the developer says 'test', 'run tests', 'iterate', 'fix', or provides gameplay feedback.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-vr-game-test/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-vr-game-test/SKILL.md",
+    "path": "skills/hz-unity-vr-game-test/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:37.275Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

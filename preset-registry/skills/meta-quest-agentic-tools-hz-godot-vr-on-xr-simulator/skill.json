@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-godot-vr-on-xr-simulator",
+  "name": "hz-godot-vr-on-xr-simulator",
+  "description": "Builds Godot 4 OpenXR games for Meta VR and Horizon OS on Meta XR Simulator on Linux with software rendering. Installs Godot, starts from a VR template, playtests through Meta XR Operator, and shows the session in a browser. Use when building, running, testing, or showing a Godot VR game on XR Simulator. Requires hz-xr-simulator-linux-vm.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-godot-vr-on-xr-simulator/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-godot-vr-on-xr-simulator/SKILL.md",
+    "path": "skills/hz-godot-vr-on-xr-simulator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:28.533Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

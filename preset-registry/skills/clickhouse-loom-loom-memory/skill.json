@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-memory",
+  "name": "loom-memory",
+  "description": "Loom memory, not code. Use before writing to Loom or explaining a decision, when the user states, decides or corrects a fact to keep, and when a task ends. NOT for duplicate or bisect checks.",
+  "category": "文档写作",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-memory/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/skills/loom-memory/SKILL.md",
+    "path": "skills/loom-memory/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:11:00.448Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

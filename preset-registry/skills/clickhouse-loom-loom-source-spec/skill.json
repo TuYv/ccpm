@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-source-spec",
+  "name": "loom-source-spec",
+  "description": "> Use when the user asks to connect an API or an MCP server to Loom as a document source, or to draft or fix a read mapping. Drafts the mapping from the API reference the user gives, then runs `loom-source-sync spec-check` until it passes. Writes no credential: a secret stays in a file the operator mounts.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-source-spec/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-source-spec/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-source-spec/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:59.425Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

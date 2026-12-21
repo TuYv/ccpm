@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-openclips-setup",
+  "name": "openclips-setup",
+  "description": ">- Set up OpenClips, connect an OPENCLIPS_API_KEY, diagnose why video generation, rendering, or URL analysis is unavailable, onboard a brand/channel/Account, register recurring characters/Cast and Consent, or choose a Style Pack and Board. Use on first run, when onboarding a brand or character, or whenever the user asks \"kako da podesim OpenClips\", \"dodaj ključ/brend/lika\", or \"zašto ne radi render/generisanje\".",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/openclips-setup/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/openclips-setup/SKILL.md",
+    "path": "plugins/openclips/skills/openclips-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:12:04.854Z",
+    "stars": 68,
+    "language": "Python",
+    "pushed_at": "2026-12-21T11:13:30Z",
+    "license": "MIT"
+  }
+}

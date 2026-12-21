@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-optimize",
+  "name": "loom-optimize",
+  "description": "> Use when the user says \"optimize my loom namespace\", \"audit memory\", \"my memory search is bad\", \"loom keeps abstaining\", or asks why recall over a namespace their agent writes to does not work, or when the mentor's `documents_as_memories` / `checkpoints_as_memory` / `records_for_identities` hint names rows to rework. Runs `namespace.audit`, turns each finding into a plan the owner approves, and reworks the rows with `memory.move` so every old key stays readable through a redirect. Retires noth",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-optimize/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-optimize/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-optimize/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:58.375Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

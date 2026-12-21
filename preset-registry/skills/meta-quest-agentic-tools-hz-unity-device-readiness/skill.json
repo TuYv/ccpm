@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-device-readiness",
+  "name": "hz-unity-device-readiness",
+  "description": "Audits Unity projects for Meta VR Glasses readiness on Horizon OS: controller-only input (OVRInput, XR Interaction Toolkit) needing hand tracking, eye gaze opportunities, and head-locked UI a narrower FoV clips. Use when adding hand tracking, pinch gestures, or gaze to a Unity app, or porting a Meta Quest app to Meta VR Glasses.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-device-readiness/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-device-readiness/SKILL.md",
+    "path": "skills/hz-unity-device-readiness/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:34.037Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-quest-verify-first",
+  "name": "hz-quest-verify-first",
+  "description": ">- Verifies Meta Quest, Meta VR Glasses, and Horizon OS facts against current Meta docs via metavr, not training data. Meta VR Glasses is not Ray-Ban Meta. Use first for any Horizon OS question or code: Oculus/OVR/Meta XR packages, com.oculus.* or com.meta.* IDs, manifests, store rules, .meta files, developers.meta.com URLs, or an unclear build path.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-quest-verify-first/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-quest-verify-first/SKILL.md",
+    "path": "skills/hz-quest-verify-first/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:32.353Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-release",
+  "name": "loom-release",
+  "description": "Cuts or verifies a Loom release from one request, including urgent releases, tags, container images, SDKs, release notes and the announcement. Use when asked to release, tag, publish, verify or announce a version, or to roll back a release.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-release/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/.claude/skills/loom-release/SKILL.md",
+    "path": ".claude/skills/loom-release/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:54.087Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

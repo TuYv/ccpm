@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-deep-research-x402",
+  "name": "deep-research-x402",
+  "description": "Run metered NIP-X402 multi-source deep research synthesis with USD-micros session budgets, buyer refund protection, and transitive DAG royalty clearing across upstream plugins and ATIF kind:3198 traces.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/deep-research-x402/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/reference/deep-research-x402/skills/deep-research-x402/SKILL.md",
+    "path": "apps/psionic-code/plugins/reference/deep-research-x402/skills/deep-research-x402/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T15:31:05.156Z",
+    "stars": 514,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T15:21:12Z",
+    "license": null
+  }
+}

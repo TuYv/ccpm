@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-api-upgrade",
+  "name": "hz-api-upgrade",
+  "description": "Upgrades Meta VR apps to newer Horizon OS SDK versions on any build path: migration guides, deprecated API replacements, and changelogs. Use when bumping SDK versions or fixing deprecation warnings. For Unity Meta XR SDK upgrades, use hz-unity-sdk-upgrade.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-api-upgrade/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-api-upgrade/SKILL.md",
+    "path": "skills/hz-api-upgrade/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:28.310Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

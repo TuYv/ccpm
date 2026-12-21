@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-session",
+  "name": "loom-session",
+  "description": "> Use only when asked to save, resume, restore or hand off a coding session. Examples: \"where was I on X\", \"load the last session\", \"restore full context\", \"restore the Loom session handoff\", \"save this session\". List and open the brief the user chooses, or save one. For durable facts use loom-memory. For code questions use loom-code.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-session/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-session/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-session/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:58.918Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

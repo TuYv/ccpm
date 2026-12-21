@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-data-analysis",
+  "name": "data-analysis",
+  "description": "Analyze CSV, Parquet, or JSON data with DuckDB SQL and Polars frames through Bash. Pushes filters and aggregates into the engine before loading, and reports the query, the input, the row count, and the elapsed time. Invoke manually with the file and the question.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/data-analysis/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/data-analysis/SKILL.md",
+    "path": "skills/data-analysis/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T15:29:35.262Z",
+    "stars": 41412,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T15:08:01Z",
+    "license": null
+  }
+}

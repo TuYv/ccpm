@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-code-review",
+  "name": "hz-unity-code-review",
+  "description": "Reviews Unity code for Meta VR and Horizon OS: performance, rendering practices, and common VR pitfalls. Use during Unity code review or to diagnose Meta VR performance problems in Unity.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-code-review/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-code-review/SKILL.md",
+    "path": "skills/hz-unity-code-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:33.857Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

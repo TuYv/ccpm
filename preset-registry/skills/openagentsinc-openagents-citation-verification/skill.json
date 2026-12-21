@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-citation-verification",
+  "name": "citation-verification",
+  "description": "Build SHA-256-pinned primary-source citation indexes and verify claim-level provenance before emitting research conclusions.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/citation-verification/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/reference/citation-graph-index/skills/citation-verification/SKILL.md",
+    "path": "apps/psionic-code/plugins/reference/citation-graph-index/skills/citation-verification/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T15:31:04.985Z",
+    "stars": 514,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T15:21:12Z",
+    "license": null
+  }
+}

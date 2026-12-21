@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-portal",
+  "name": "portal",
+  "description": "Builds and sideloads Android apps for Meta Portal devices with metavr, the Meta VR and Horizon OS development CLI: ADB enablement, no-GMS constraints, launcher manifest, PNG mipmap icons, camera capture, and the Gradle deployment loop. Use when targeting Portal, Portal+, Mini, Go, or Portal TV, or the com.facebook.portal package.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/portal/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/portal/SKILL.md",
+    "path": "skills/portal/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:38.413Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "zhouxiaoka-autoclip-autoclip",
+  "name": "autoclip",
+  "description": ">- 用 AutoClip 把一条 YouTube / B 站链接，或本地长视频（讲座、访谈、播客、课程），做成各平台成片、封面、发布文案和 ZIP 发布包。 当用户要「出片」「做封面」「写发布文案」「打包发布」「从这个链接做短视频」时使用。 只要原始高光切片、合集，或把旧切片发到 Upload-Post 时不要用这份说明，改读 references/legacy.md。",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "zhouxiaoka",
+  "install_path": ".claude/skills/autoclip/SKILL.md",
+  "source": {
+    "repo": "zhouxiaoka/autoclip",
+    "url": "https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md",
+    "path": "skills/autoclip/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:12:03.669Z",
+    "stars": 24759,
+    "language": "Python",
+    "pushed_at": "2026-12-21T15:52:25Z",
+    "license": "MIT"
+  }
+}

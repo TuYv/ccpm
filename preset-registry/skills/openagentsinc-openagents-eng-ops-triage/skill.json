@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-eng-ops-triage",
+  "name": "eng-ops-triage",
+  "description": "Triage Linear issues, structure GitHub PR reviews, and cut semver release manifests with RollbackToolRegistry LIFO compensating undo handlers.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/eng-ops-triage/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/reference/linear-github-ops/skills/eng-ops-triage/SKILL.md",
+    "path": "apps/psionic-code/plugins/reference/linear-github-ops/skills/eng-ops-triage/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T15:31:05.318Z",
+    "stars": 514,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T15:21:12Z",
+    "license": null
+  }
+}

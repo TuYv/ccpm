@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-meta-xr-operator-unity-test-mechanics",
+  "name": "hz-meta-xr-operator-unity-test-mechanics",
+  "description": "Runs AI-driven test attempts in Unity Meta VR and Horizon OS projects with a bounded 3-attempt retry loop: understand, set up, execute, evaluate, report. Use when asked to test a game mechanic or interaction in a Unity XR app with Meta XR Operator, including multiplayer behavior across a host and a client.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-meta-xr-operator-unity-test-mechanics/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator-unity-test-mechanics/SKILL.md",
+    "path": "skills/hz-meta-xr-operator-unity-test-mechanics/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:30.412Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

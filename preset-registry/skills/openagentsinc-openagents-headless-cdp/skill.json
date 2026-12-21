@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-headless-cdp",
+  "name": "headless-cdp",
+  "description": "Inspect, navigate, snapshot ARIA accessibility trees, and drive headless Chrome DevTools Protocol sessions on demand with zero Turn-0 token overhead.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/headless-cdp/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/reference/browser-cdp/skills/headless-cdp/SKILL.md",
+    "path": "apps/psionic-code/plugins/reference/browser-cdp/skills/headless-cdp/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T15:31:04.808Z",
+    "stars": 514,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T15:21:12Z",
+    "license": null
+  }
+}

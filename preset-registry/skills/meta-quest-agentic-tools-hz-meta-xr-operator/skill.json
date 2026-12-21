@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-meta-xr-operator",
+  "name": "hz-meta-xr-operator",
+  "description": "Drives Meta VR and Horizon OS XR apps from an agent via the Meta XR Operator OpenXR layer and openxr_* MCP tools: setup, head pose, controller input, runtime checks, and multiplayer runs with one connection per player. Use when an agent must play, test, or verify a running XR app, including a host and a client at once. Start here before the other hz-meta-xr-operator-* skills.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-meta-xr-operator/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator/SKILL.md",
+    "path": "skills/hz-meta-xr-operator/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:30.577Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-openclips-verdict",
+  "name": "openclips-verdict",
+  "description": ">- Record the user's approval, rejection, critique, or published results on any generated clip, image, rendered draft, or externally finished video, and persist lessons into Memory (`USER.md`/`ACCOUNT.md`) and Board rules so mistakes never repeat. Use whenever the user judges an output (\"ne valja\", \"odbaci kadar\", \"odlično\", \"zapamti za sledeći put\", \"objavljeno\", \"50k pregleda\"), regenerates a bad take, or shares post-publish metrics.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/openclips-verdict/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/openclips-verdict/SKILL.md",
+    "path": "plugins/openclips/skills/openclips-verdict/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:12:05.017Z",
+    "stars": 68,
+    "language": "Python",
+    "pushed_at": "2026-12-21T11:13:30Z",
+    "license": "MIT"
+  }
+}

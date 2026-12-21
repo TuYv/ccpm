@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-code",
+  "name": "loom-code",
+  "description": "Use before you grep or open files of a Loom-indexed codebase: where something is defined, how it works, who calls it, what a change touches, a Mermaid diagram of it. NOT for unindexed repositories.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-code/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/skills/loom-code/SKILL.md",
+    "path": "skills/loom-code/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:11:00.293Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-postgres-k8s-sre",
+  "name": "postgres-k8s-sre",
+  "description": "Diagnose PostgreSQL query plans and Kubernetes cluster incidents via Last-Hop /mcp/up/plugin secret injection and PluginCliShimBroker with zero credentials in child environments.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/postgres-k8s-sre/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/reference/postgres-k8s-ops/skills/postgres-k8s-sre/SKILL.md",
+    "path": "apps/psionic-code/plugins/reference/postgres-k8s-ops/skills/postgres-k8s-sre/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T15:31:05.661Z",
+    "stars": 514,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T15:21:12Z",
+    "license": null
+  }
+}

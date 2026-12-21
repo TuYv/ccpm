@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-runs",
+  "name": "loom-runs",
+  "description": "> Use when the person asks to see their Loom runs or the agent questions waiting for them (\"show my runs\", \"what are my agents doing\", \"any questions for me\"). Lists only: it never answers a question or changes a run.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-runs/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-runs/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-runs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:58.750Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

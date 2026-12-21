@@ -1,6 +1,6 @@
 ---
 name: translate-book
-description: Translate books (PDF/DOCX/EPUB) into any language using parallel sub-agents. Converts input -> Markdown chunks -> translated chunks -> HTML/DOCX/EPUB/PDF.
+description: Translate books (PDF/DOCX/EPUB/Markdown) into any language using parallel sub-agents. Converts input -> Markdown chunks -> translated chunks -> HTML/DOCX/EPUB/PDF.
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, Agent, AskUserQuestion
 metadata: {"openclaw":{"requires":{"bins":["python3","pandoc","ebook-convert"],"anyBins":["calibre","ebook-convert"]},"homepage":"https://github.com/deusyu/translate-book"}}
 ---
@@ -47,6 +47,7 @@ Determine the following from the user's message:
 - **concurrency**: Number of parallel sub-agents per batch (default: `8`)
 - **temp_root**: Optional directory in which to create the temp directory
 - **epub_cover**: Optional cover image for EPUB output (JPEG, PNG, WebP or GIF)
+- **preserve_sections**: For EPUB, DOCX or Markdown input, sections to leave in the source language. Default to translating everything. Keep skipped sections in place with their extracted images. Never delete them.
 - **export_name**: Optional filename stem for user-facing output aliases
 - **bilingual**: Whether to also make a page with the source and the translation side by side (default: `false`). Set it only when the user asks for a bilingual or parallel-text edition (for example 双语 or 对照); do not ask about it otherwise
 - **custom_instructions**: Any additional translation instructions from the user (optional). Only what the user asked for; leave it empty otherwise
@@ -68,7 +69,8 @@ escape `"` as `\"` and `\` as `\\`, as JSON requires:
   "temp_root": null,
   "cover": null,
   "parser": null,
-  "bilingual": false
+  "bilingual": false,
+  "preserve_sections": []
 }
 ```
 
@@ -77,6 +79,17 @@ escape `"` as `\"` and `\` as `\\`, as JSON requires:
 - `temp_root` — the user's `temp_root`, or `null` for the current directory
 - `cover` — the user's `epub_cover`, or `null`
 - `parser` — a layout-aware PDF parser, described below, or `null`
+- `preserve_sections` — a list of section names. For a request to leave the
+  book information untranslated, use `cover` (including a marked back cover),
+  `titlepage` (including a half title) and `copyright` (including imprint,
+  colophon and license). Other choices are `contents` (a printed contents
+  page), `preface` (including a foreword), `acknowledgments` and `index`.
+  Honor specific choices first. For example, if the user names only the
+  index, put only `index` in the list. Do not include introductions under
+  prefaces. The reader's navigation still comes from the final headings.
+  For PDF input, leave the list empty even when a parser is selected. If
+  the user asks for section selection, explain before proceeding that
+  they can supply a separately extracted Markdown file.
 - `bilingual` — the user's `bilingual`. When it is `true`, `convert.py` puts a
   paragraph marker line such as `<!-- tb:0001.002 -->` above each paragraph of
   the chunks it splits, which the bilingual page of Step 7 pairs by, and
@@ -89,6 +102,55 @@ escape `"` as `\"` and `\` as `\\`, as JSON requires:
   for the page, the temp dir has `<temp_dir>/bilingual.json`, and its builds
   make the bilingual page whatever a later request says
 
+For any section selection, report the conversion preview before translating:
+how many chunks will be translated, which sections are preserved and which
+had no reliable match. Unrecognized text, even in a matched category, still
+goes to translation. If the user only wants a preview, stop here. If they
+explicitly forbid sending a section to a model, stop until its full extent is confirmed locally.
+Preservation keeps the extracted content. It cannot guarantee the original
+page layout or recover pages missing from the conversion. Printed page
+numbers still refer to the source edition.
+
+Fresh full and selective EPUB conversions both include marked title pages
+and half titles. Translate them unless selected for preservation. A mixed
+page can contain an independently marked copyright notice. Only the
+confirmed section is copied. Printed contents in Chinese or English need
+reliable chapter links when the book has no explicit contents marker.
+Sections containing footnote definitions stay in the translation queue.
+If malformed HTML stops selection, report it and keep the user's selection.
+
+For DOCX, use the same names. For Strict Open XML, explain that selection
+requires a copy saved as a standard Word document. The converter reads Word
+styles, outline levels, page breaks and section breaks. It looks for a cover
+image on its own page, opening title and credit styles, publication notices,
+headings with a clear end to the section and styled contents and index entries.
+A heading in ordinary text is insufficient. Selection keeps the opening image
+in the document even if nothing matches. Word fields are not refreshed. Only
+visible, saved entries can be kept.
+
+Check the preview for each requested category. Report warnings about a manual
+page break followed by ordinary text in a preface or acknowledgments. The
+entire affected section stays in the translation queue. A Word section
+starting on the next, odd or even page can mark a boundary, as can the first
+styled contents, index or copyright entry. Acknowledgments after a body
+chapter can run to the end of the document. If the user requests a page range
+or a section cannot be identified, explain the limits before proceeding.
+
+For Markdown (`.md` or `.markdown`), use the same seven names. The converter
+works on the imported text after reading YAML metadata and localizing images.
+The cover must be a standalone opening image with Cover or 封面 as its alt
+text or filename stem. An opening H1 matching the YAML title preserves the
+heading alone. An explicit title page heading can also cover credits.
+English or Chinese headings at the same level delimit sections. Closing
+acknowledgments and an index after the body may extend to the end. Index
+entries need page numbers or heading links. Contents need at least three
+distinct entries. Use plain list items or lines ending in page numbers,
+or link every entry to a different later heading with a unique, explicit ID.
+Separate page numbers from labels with a comma, tab, ellipsis or dot leader.
+Spaces alone and single periods do not mark page numbers.
+Check the preview for missed sections. Ambiguous passages and sections
+containing footnote definitions stay in the translation queue.
+
 Then run:
 
 ```bash
@@ -98,8 +160,9 @@ python3 "{baseDir}/scripts/convert.py" --request translate-book-request.json
 Write the request file again before every run of this command, including the
 runs that later steps ask for. A successful run keeps a copy of the request
 as `<temp_dir>/request.json`, with `bilingual` only when it is `true` (a copy
-without it means `false`), and deletes the request file, unless the file
-changed during the run. Write a later request from the settings in that copy
+without it means `false`) and `preserve_sections` only when nonempty. It
+deletes the request file unless the file changed during the run.
+Write a later request from the settings in that copy
 and change only what the step asks for, since a field left out takes its
 default (a `cover` left out means a build without a cover). A failed run
 leaves the request in place. Run one conversion at a
@@ -111,6 +174,15 @@ If `convert.py` rejects the request, it names the field at fault; fix the file
 and run again. `temp_root` may contain only letters, digits, `.`, `_`, `-` and
 `/`. If the user's directory has other characters, such as spaces, ask for
 another directory or leave `temp_root` out.
+
+Keep the same selection when resuming. If the user changes it, use another
+`temp_root` so earlier translations and preserved originals stay intact.
+Use a new directory if the selection rules changed, including for DOCX or
+Markdown selections made with the earlier experimental rules. Older full EPUB runs
+reuse their original split, including any titles omitted by the earlier
+reader. After cleanup, a rebuild must match the recorded Markdown hash.
+To include previously omitted titles, start a fresh conversion in a new
+`temp_root`.
 
 `convert.py` prints `Temp directory:` followed by a path. Use exactly that path
 as `<temp_dir>` in every later command; do not build it yourself or make it
@@ -179,8 +251,10 @@ current temp directory themselves. Ask which they want and stop; once they
 have answered, set `parser` in the request to `mineru` or `marker` and run
 Step 2 again. If the document has no inline math, continue.
 
-Page-number lines are detected and dropped for PDF input only; EPUB and DOCX
-keep every standalone number (chapter, verse or exercise numbers). If an EPUB
+Only PDF input uses automatic page-number removal. By default EPUB, DOCX
+and Markdown keep every standalone number (chapter, verse or exercise
+numbers). Section preservation is incompatible with the page-number flags.
+Keep the numbers when preserving sections. For full translation only, if an EPUB
 prints its page numbers as text and they show up in the chunks, it has to be
 converted again before translating, in a new temp directory. Tell the user,
 who gets one of two ways: you set `temp_root` in the request to another
@@ -228,6 +302,15 @@ with your file-listing tool, for example with the pattern
 `<temp_dir>/chunk*.md`, and leave out `output_chunk*.md`. The selective
 re-translation plan below decides which chunks actually need work.
 
+For EPUB, DOCX or Markdown selection, read the keys of `preservation.chunks` in
+`manifest.json`. These chunks already have exact local output copies.
+Exclude them from glossary sampling, translation, retries, heading edits,
+meta checks and spot fixes. To restore a missing copy, run Step 2 again
+with the same request. That can also restore a preserved DOCX cover or a
+local image in a preserved Markdown section if the original is available.
+If a preserved source, copy or cached image changed, report the conflict
+and stop. Never empty or overwrite these files.
+
 ### 3.5. Build Glossary (term consistency)
 
 A separate sub-agent translates each chunk with a fresh context. Without shared state, the same proper noun can drift across multiple translations. The glossary makes every sub-agent see the same canonical translation for the terms that appear in its chunk.
@@ -236,7 +319,7 @@ If `<temp_dir>/glossary.json` already exists, skip the rebuild — re-running th
 
 Otherwise:
 
-1. **Sample chunks**: read `chunk0001.md`, the last chunk, and 3 evenly-spaced middle chunks. If `chunk_count < 5`, sample all of them.
+1. **Sample chunks**: among chunks for translation, read the first, the last and 3 evenly-spaced middle chunks. If fewer than 5 qualify, sample them all. If none qualify, skip to Step 5.
 2. **Extract terms**: from the samples, identify proper nouns and recurring domain terms that need consistent translation across the book — typically people, places, organizations, technical concepts. Translate each into the target language. Skip generic vocabulary that any translator would render the same way.
 3. **Write `glossary.json`** in the temp dir with your file-writing tool, matching this v2 schema:
 
@@ -262,7 +345,7 @@ Otherwise:
    python3 "{baseDir}/scripts/glossary.py" count-frequencies "<temp_dir>"
    ```
 
-   This scans every `chunk*.md` (excluding `output_chunk*.md`), updates each term's `frequency` field, and writes back atomically.
+   This scans the source chunks selected for translation, updates each term's `frequency` field, and writes back atomically.
 
 The glossary is hand-editable. After a partial run, the run-state planner in
 the next step decides per recorded chunk which glossary edits need it
@@ -323,6 +406,7 @@ default so old temp dirs remain resumable without mass re-translation.
 Capture stdout JSON:
 
 - `translation_chunk_ids` — chunks to translate in this run.
+- `preserved_chunk_ids` — originals copied locally. Leave them out of every batch.
 - `record_only_chunk_ids` — existing valid outputs that need `run_state.json`
   records but do not need translation.
 - `unchanged_chunk_ids` — existing outputs already consistent with the current
@@ -465,6 +549,7 @@ IMPORTANT REQUIREMENTS:
 
 1. 严格保持 Markdown 格式不变，包括标题、链接、图片引用等
 2. 仅翻译文字内容，保留所有 Markdown 语法和文件名
+   - 翻译标题和链接时，只翻译显示的文字。保留标题末尾花括号内的 ID、链接目标（如 `#chapter1`）和 `href` 属性值，确保原文目录仍能跳到译文中的对应章节
    - 数学公式（行内 `$...$`、公式块 `$$...$$`）内的 LaTeX 原样保留，不要翻译、改写或删除其中任何字符
    - 表格（Markdown `| ... |` 表格或 HTML `<table>`）保持行列结构不变，只翻译单元格中的文字
    - 脚注：正文中的引用标记 `[^12]` 与行首的定义标记 `[^12]:` 原样保留，不要改编号、不要删除、不要移动位置，只翻译定义后面的注释文字；定义的续段保持行首四个空格的缩进
@@ -594,6 +679,8 @@ After all batches complete, list `<temp_dir>` with your file-listing tool and re
 - Every chunk id has a corresponding output file
 - No output file is empty (0 bytes) or blank (whitespace-only)
 
+For preserved originals follow Step 3. Apply the retry rule below only to outputs of chunks selected for translation.
+
 If any are missing, empty or blank, handle each such chunk as a failed attempt (Step 4, "When a sub-agent ends"): write its two files empty, then launch it as its own sub-agent. A chunk has at most 2 attempts in all, counting those of Step 4.
 
 Check the heading structure of the whole book, since each chunk was translated
@@ -648,7 +735,8 @@ If any chunk is out of attempts (Step 4, "When a sub-agent ends"), its files sta
 Read `config.txt` from the temp directory to get the `original_title` field.
 If it is missing (e.g. Markdown input with neither front matter nor a leading
 `#` title) or is just the source file name (Calibre falls back to it for PDFs
-without title metadata, e.g. `1706.03762`), read the start of `chunk0001.md`:
+without title metadata, e.g. `1706.03762`), use the source file name if
+`chunk0001.md` is preserved. Otherwise read the start of `chunk0001.md`:
 if it clearly shows the document's title, use that; otherwise use the source
 file name.
 
@@ -787,7 +875,7 @@ that your runtime does not stop it first.
 Tell the user:
 
 - Where the output files are located
-- How many chunks were translated
+- How many chunks were translated and how many stayed in the original language
 - The translated title
 - List generated output files with sizes
 - Any format listed as SKIPPED or FAILED, with the reason the build printed
@@ -820,8 +908,12 @@ If the user finds problems in a few places after the build, fix the affected
 chunks rather than `output.md`: whenever a chunk changes, the build re-merges
 `output.md` from the chunks and discards edits made there.
 
-1. Find the chunk: search `<temp_dir>/output_chunk*.md` for the passage
-   with your file-search tool. The passage is book text, so to use `grep`,
+For any section selection, run the Step 3.7 plan first. Limit file searches and
+edits to outputs outside `preserved_chunk_ids`. Never clear, edit, record or
+retranslate a preserved copy. A new selection needs a new `temp_root`.
+
+1. Find the chunk: search only eligible files in `<temp_dir>/output_chunk*.md` for the passage
+   with your file-search tool. For full translations only, to use `grep`,
    write it to `<temp_dir>/search.txt` with your file-writing tool and run
    `grep -F -f "<temp_dir>/search.txt" "<temp_dir>"/output_chunk*.md` (see
    "External Text and the Shell").

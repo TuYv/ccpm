@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-vr-game-bug-report",
+  "name": "hz-unity-vr-game-bug-report",
+  "description": "Triages bug reports for Unity games targeting Meta VR and Horizon OS. Detects an active build orchestrator, logs problems for it, or guides direct fixes when none is running. Use when users report gameplay bugs or request fixes.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-vr-game-bug-report/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-vr-game-bug-report/SKILL.md",
+    "path": "skills/hz-unity-vr-game-bug-report/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:36.704Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

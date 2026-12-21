@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-sdk-upgrade",
+  "name": "hz-unity-sdk-upgrade",
+  "description": "Upgrades Unity projects between Meta XR SDK versions for Meta VR and Horizon OS, including from Oculus Integration, grounded in current metavr docs. Use when moving to newer com.meta.xr packages or fixing post-upgrade compile or runtime errors. Unity only.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-sdk-upgrade/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-sdk-upgrade/SKILL.md",
+    "path": "skills/hz-unity-sdk-upgrade/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:36.289Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

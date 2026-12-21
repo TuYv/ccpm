@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-meta-xr-operator-unity-cli-workflow",
+  "name": "hz-meta-xr-operator-unity-cli-workflow",
+  "description": "Runs a develop-test loop for Unity XR on Meta VR and Horizon OS in the XR Simulator: edits the live Editor with the `unity` CLI (scene edits, C# eval, compile, Play Mode) and verifies at runtime with Meta XR Operator. Use when iterating on a Unity XR scene without a physical device.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-meta-xr-operator-unity-cli-workflow/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator-unity-cli-workflow/SKILL.md",
+    "path": "skills/hz-meta-xr-operator-unity-cli-workflow/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:30.029Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

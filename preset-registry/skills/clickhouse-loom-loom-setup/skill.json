@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-setup",
+  "name": "loom-setup",
+  "description": "> Use only when the user asks to set Loom up in this repository, or to add, update or remove Loom's instruction block. In Claude Code: /clickhouse-loom:loom-setup. A line saying the block is missing is not a request. Prints the short block that says when to search Loom's code index and the file it belongs in; writes it only with --write. NOT for a Loom that is quiet for another reason (loom-status).",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-setup/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-setup/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:59.254Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

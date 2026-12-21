@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-project-analyzer",
+  "name": "hz-unity-project-analyzer",
+  "description": "Builds and maintains a `.agent-docs/` knowledge base for Unity projects targeting Meta VR and Horizon OS. Use when asked to scan project structure, explain how a Unity system works, or refresh project docs after structural changes.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-project-analyzer/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-project-analyzer/SKILL.md",
+    "path": "skills/hz-unity-project-analyzer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:36.134Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "trustabl-agent-reliability-analyzer-trustabl-enrich",
   "name": "trustabl-enrich",
-  "description": "Enriches source files flagged by a Trustabl scan — adds what is missing and corrects what is wrong, guided entirely by the scan's own explanation and fix text. Use after `trustabl scan` to apply findings directly to source files without manual editing.",
+  "description": "Enriches source files flagged by a Trustabl scan — adds what is missing and corrects what is wrong, guided entirely by the scan's own explanation and fix text. Use after `trustabl scan` to apply findings to source files. Edits files only after the user approves each change.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/skills/trustabl-enrich/SKILL.md",
     "path": "skills/trustabl-enrich/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-21T06:12:31.067Z",
+    "discovered_at": "2026-12-21T16:15:05.869Z",
     "stars": 94,
     "language": "Go",
-    "pushed_at": "2026-12-21T03:23:56Z",
+    "pushed_at": "2026-12-21T06:57:11Z",
     "license": "Apache-2.0"
   }
 }

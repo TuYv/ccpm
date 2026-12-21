@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-switch",
+  "name": "loom-switch",
+  "description": "Type `loom: off-record`, `loom: on-record`, `loom: no-recall <prompt>`, `loom: save`, `loom: save \\\"<sentence>\\\"`, `loom: work [new <name> | close | <name>]` or `loom: help`; the plugin's prompt hook applies it.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-switch/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-switch/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-switch/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:59.771Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

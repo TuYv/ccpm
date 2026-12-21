@@ -1,7 +1,7 @@
 {
   "id": "deusyu-translate-book",
   "name": "translate-book",
-  "description": "Translate books (PDF/DOCX/EPUB) into any language using parallel sub-agents. Converts input -> Markdown chunks -> translated chunks -> HTML/DOCX/EPUB/PDF.",
+  "description": "Translate books (PDF/DOCX/EPUB/Markdown) into any language using parallel sub-agents. Converts input -> Markdown chunks -> translated chunks -> HTML/DOCX/EPUB/PDF.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/deusyu/translate-book/blob/main/SKILL.md",
     "path": "SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-21T05:53:00.974Z",
-    "stars": 2614,
+    "discovered_at": "2026-12-21T15:26:28.626Z",
+    "stars": 2617,
     "language": "Python",
-    "pushed_at": "2026-12-21T05:52:14Z",
+    "pushed_at": "2026-12-21T13:45:31Z",
     "license": "MIT"
-  },
-  "summary_zh": "这是一个能把整本电子书快速翻译成各种语言的工具，它靠多智能体并行处理来提速，并支持PDF、EPUB等常见格式转换，适合需要高效翻译外文书籍或长文档的场景。"
+  }
 }

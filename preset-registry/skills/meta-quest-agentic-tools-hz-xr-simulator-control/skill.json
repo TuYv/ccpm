@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-xr-simulator-control",
+  "name": "hz-xr-simulator-control",
+  "description": "Drives a running Meta XR Simulator with `metavr xrsim` for Meta VR and Horizon OS (input, layers, runtime state) and picks between xrsim, ssim, capture, and tapedeck. Use when work targets a simulated device, xrsim fails to connect, or for Meta XR Operator issues in a simulator session. To install, use hz-xr-simulator-install-and-configure.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-xr-simulator-control/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-xr-simulator-control/SKILL.md",
+    "path": "skills/hz-xr-simulator-control/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:37.701Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

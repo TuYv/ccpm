@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-android-2d-readiness",
+  "name": "hz-android-2d-readiness",
+  "description": "Audits an Android 2D app's Meta VR and Horizon OS readiness before Store submission against the public 2D VRCs and Look and Pinch requirements. Use when asked whether a phone, tablet, or ported Android app is ready for Meta Quest or Meta VR Glasses. For fixes, use hz-android-2d-porting.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-android-2d-readiness/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-android-2d-readiness/SKILL.md",
+    "path": "skills/hz-android-2d-readiness/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:28.141Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

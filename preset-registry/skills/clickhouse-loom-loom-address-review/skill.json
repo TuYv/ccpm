@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-address-review",
+  "name": "loom-address-review",
+  "description": "Works through review comments on your own Loom PR — verifies each thread, fixes it or answers why not, replies with the fixing commit, and repeats until a fresh review is empty. Use for \"address the review\", requested changes, or reviewer or bot comments on your PR. Not for reviewing others' changes (loom-review).",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-address-review/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/.claude/skills/loom-address-review/SKILL.md",
+    "path": ".claude/skills/loom-address-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:52.443Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

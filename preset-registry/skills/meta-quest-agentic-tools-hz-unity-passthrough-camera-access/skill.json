@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-unity-passthrough-camera-access",
+  "name": "hz-unity-passthrough-camera-access",
+  "description": "Accesses the Quest 3 and 3S passthrough RGB cameras in Unity on Meta VR and Horizon OS for computer vision and ML: frames, camera pose, intrinsics, permissions, and pixel-to-world rays. Use when feeding camera frames to a model or placing detections in 3D. Not for casting; use Media Projection.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-unity-passthrough-camera-access/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-passthrough-camera-access/SKILL.md",
+    "path": "skills/hz-unity-passthrough-camera-access/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:35.592Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}

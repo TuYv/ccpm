@@ -1,0 +1,25 @@
+{
+  "id": "shifulegend-claude-ready-claude-ready",
+  "name": "claude-ready",
+  "description": "Audits a repository and scaffolds lean Claude Code configuration (CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks).",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "shifulegend",
+  "install_path": ".claude/skills/claude-ready/SKILL.md",
+  "source": {
+    "repo": "shifulegend/claude-ready",
+    "url": "https://github.com/shifulegend/claude-ready/blob/main/skills/claude-ready/SKILL.md",
+    "path": "skills/claude-ready/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:44.331Z",
+    "stars": 182,
+    "language": "Shell",
+    "pushed_at": "2026-12-18T04:02:15Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "clickhouse-loom-loom-promote",
+  "name": "loom-promote",
+  "description": "> Use when asked to put Loom's rules for this repo into AGENTS.md or CLAUDE.md, or after a plan: \"decline N\", \"keep N\", \"add N anyway\", or a closed rules PR.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "ClickHouse",
+  "install_path": ".claude/skills/loom-promote/SKILL.md",
+  "source": {
+    "repo": "ClickHouse/loom",
+    "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/loom-promote/SKILL.md",
+    "path": "integrations/codex-plugin/skills/loom-promote/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:10:58.582Z",
+    "stars": 348,
+    "language": "Python",
+    "pushed_at": "2026-12-21T16:10:01Z",
+    "license": "Apache-2.0"
+  }
+}

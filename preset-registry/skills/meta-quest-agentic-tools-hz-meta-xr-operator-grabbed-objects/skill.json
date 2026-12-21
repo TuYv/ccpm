@@ -1,0 +1,25 @@
+{
+  "id": "meta-quest-agentic-tools-hz-meta-xr-operator-grabbed-objects",
+  "name": "hz-meta-xr-operator-grabbed-objects",
+  "description": "Aims and positions objects held by Meta XR Operator's simulated controllers or hands in Meta VR and Horizon OS apps, with grip and aim pose-offset calibration and quaternion math. Use when a grabbed object must point at, touch, or land on a target.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "meta-quest",
+  "install_path": ".claude/skills/hz-meta-xr-operator-grabbed-objects/SKILL.md",
+  "source": {
+    "repo": "meta-quest/agentic-tools",
+    "url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator-grabbed-objects/SKILL.md",
+    "path": "skills/hz-meta-xr-operator-grabbed-objects/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T16:15:29.241Z",
+    "stars": 316,
+    "language": "Python",
+    "pushed_at": "2026-12-16T07:26:09Z",
+    "license": "Apache-2.0"
+  }
+}
