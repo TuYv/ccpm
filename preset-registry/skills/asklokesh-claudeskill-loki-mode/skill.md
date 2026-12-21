@@ -3,7 +3,7 @@ name: loki-mode
 description: Runs an autonomous software factory that knows what it is supposed to deliver and proves it did, with a signed receipt. Use when the user says Loki Mode or asks to build, fix or verify software autonomously.
 ---
 
-# Loki Mode v12.0.0
+# Loki Mode v12.1.0
 
 **What this skill does.** It hands the user's task to the Loki 10 engine, follows the run until it ends, and tells the user the outcome, the pull request (if any) and the signed receipt in plain words. The engine does the work: it derives a delivery contract from the task, writes checks from the task alone before touching code, implements, verifies, and seals a signed receipt at `.loki/runs/<run-id>/receipt.json`. This session does not plan, write code for the task, or run its own build loop; the engine owns the run. Guide: `docs/v10/GUIDE.md`.
 
@@ -63,7 +63,7 @@ loki status --json     # fields: run_id, state, stage, outcome, pr_url, receipt_
 While it runs:
 
 - Do not edit the repository or anything under `.loki/` yourself. The engine seals the diff it made; a later change to a sealed file makes `loki verify` read UNCHECKED (head drift).
-- **BLOCKED run:** the engine stops and asks one question when the task cannot be met as written. The question is in `blockers` (`loki status` prints it on its `Blockers:` line; MCP returns it as `blocked_question`). Show it to the user in plain words, then pass their answer with `loki answer [run-id] "<text>"` (or `--choice <n>`). `--decide` lets Loki decide from the issue and the project; the run is then labelled PARTIAL until a person confirms. The run continues under the same run id.
+- **BLOCKED run:** the engine stops and asks one question when the task cannot be met as written. The question is in `blockers` (`loki status` prints it on its `Blockers:` line; MCP returns it as `blocked_question`). Show it to the user in plain words, then pass their answer with `loki answer [run-id] "<text>"` (or `--choice <n>`). `--decide` lets Loki decide from the issue and the project; the run is then labelled NOT PROVEN until a person confirms. The run continues under the same run id.
 - **Stop:** `loki cancel` writes a cancel request the engine reads at the next stage boundary.
 
 ## Step 4: Report the outcome and the receipt
@@ -80,16 +80,16 @@ loki verify <run-id>   # or bare: loki verify (newest run)
 |---------|------|-----------------|
 | VERIFIED | 0 | Done, and the checks prove it. |
 | ALREADY_SATISFIED | 0 | The code already does what was asked; nothing changed. |
-| PARTIAL | 6 | The work is done but not fully proven; name what is not proven. |
+| NOT PROVEN | 6 | The work is done but not fully proven; name what is not proven. |
 | FAILED | 1 | The run failed; name the checks still failing. |
 | BUDGET_STOP | 3 | A cost or time cap ended the run. |
 | BLOCKED | 4 | The task cannot be met as written; relay the question and answer it to continue. |
 | STALLED | 5 | A fix round left the same failures, so fixing stopped. |
 | CANCELLED | 130 | Someone stopped the run. |
 
-Give the pull request link from `pr_url`; when it is empty, say the branch stayed local. A VERIFIED run opens a ready PR, a PARTIAL run a draft titled `[PARTIAL]`, and a FAILED run with committed work a draft titled `[FAILED: <check>]`, unless `--no-pr` was set.
+Give the pull request link from `pr_url`; when it is empty, say the branch stayed local. A VERIFIED run opens a ready PR, a NOT PROVEN run a draft titled `[NOT PROVEN]`, and a FAILED run with committed work a draft titled `[FAILED: <check>]`, unless `--no-pr` was set.
 
-Run outcomes and receipt verdicts are two vocabularies: the receipt seals one of VERIFIED, PARTIAL, ALREADY_SATISFIED, SPEC_CONFLICT or FAILED. For anything short of VERIFIED, read the receipt's `not_proven` and `checks` fields and name what was not proven; do not soften it. Full table: `docs/exit-codes.md`. Receipts and keys: `docs/SIGNED-RECEIPTS.md`.
+Run outcomes and receipt verdicts are two vocabularies: the receipt seals one of VERIFIED, NOT PROVEN, ALREADY_SATISFIED, SPEC_CONFLICT or FAILED. For anything short of VERIFIED, read the receipt's `not_proven` and `checks` fields and name what was not proven; do not soften it. Full table: `docs/exit-codes.md`. Receipts and keys: `docs/SIGNED-RECEIPTS.md`.
 
 ---
 
@@ -111,4 +111,4 @@ Commands (generated from `loki-ts/src/cli/registry.ts`; full reference in `docs/
 
 ---
 
-**v12.0.0 | [Autonomi](https://www.autonomi.dev/) flagship product | core skill**
+**v12.1.0 | [Autonomi](https://www.autonomi.dev/) flagship product | core skill**

@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-zealot-training",
+  "name": "zealot-training",
+  "description": ">- Use when implementing, pretraining, midtraining, distilling, quantizing (FeQ8), benchmarking, or wiring Zealot from-scratch specialist encoders (zealot-base-96m, zealot-gate-96m-q8-v1, Zealot-Watchdog, Zealot-Redact, Zealot-Select, Zealot-Span) and Phase-2 Dragoons across OpenAgentsInc/psionic and OpenAgentsInc/openagents.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/zealot-training/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/zealot-training/SKILL.md",
+    "path": ".agents/skills/zealot-training/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T23:00:11.184Z",
+    "stars": 514,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T22:52:44Z",
+    "license": null
+  }
+}

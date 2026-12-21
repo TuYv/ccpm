@@ -1,8 +1,8 @@
 {
   "id": "wiltodelta-remove-ai-watermarks-remove-ai-watermarks",
   "name": "remove-ai-watermarks",
-  "description": "Removes and identifies AI watermarks and provenance marks in images, video, audio, and text the user generated or edited. Covers Gemini sparkles, SynthID, Microsoft InvisMark, Meta Content Seal, C2PA, EXIF/XMP/IPTC metadata, compatible public AudioSeal/WavMark/Perth v1/SilentCipher audio, and Sora/Veo/Seedance/Doubao/Dola/Hailuo/Vidu/Kling and Wan labels. Use when the user wants to strip or clean AI watermarks and generation labels, or asks whether a file was AI-generated or carries AI provenanc",
-  "category": "文档写作",
+  "description": "Checks provenance and metadata without changing the original, removes AI watermarks from a separate copy, and compares reports for images, video, audio, and text the user generated or edited. Covers Gemini sparkles, SynthID, Microsoft InvisMark, Meta Content Seal, C2PA, EXIF/XMP/IPTC metadata, compatible public AudioSeal/WavMark/Perth v1/SilentCipher audio, and Sora/Veo/Seedance/Doubao/Dola/Hailuo/Vidu/Kling and Wan labels. Use when the user wants to strip or clean AI watermarks and generation l",
+  "category": "数据分析",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/wiltodelta/remove-ai-watermarks/blob/main/skills/remove-ai-watermarks/SKILL.md",
     "path": "skills/remove-ai-watermarks/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-21T16:16:28.206Z",
-    "stars": 6813,
+    "discovered_at": "2026-12-21T23:45:53.871Z",
+    "stars": 6814,
     "language": "Python",
-    "pushed_at": "2026-12-21T08:47:14Z",
+    "pushed_at": "2026-12-21T22:48:49Z",
     "license": "Apache-2.0"
   }
 }

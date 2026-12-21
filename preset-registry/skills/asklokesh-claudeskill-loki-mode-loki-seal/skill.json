@@ -1,7 +1,7 @@
 {
   "id": "asklokesh-claudeskill-loki-mode-loki-seal",
   "name": "loki-seal",
-  "description": "Use when finishing any coding task in a repo with tests. Loki Seal runs the repo's real test suite and refuses to let you declare done while tests newly fail, or while tests or CI config were deleted, skipped, xfailed or weakened. Runs locally with no model calls.",
+  "description": "Use when finishing any coding task in a repo with tests. Loki Seal checks the suite in your session and refuses done when tests newly fail or were weakened. For Claude Code only. Runs locally with no model calls.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/asklokesh/claudeskill-loki-mode/blob/main/packages/loki-seal/skills/loki-seal/SKILL.md",
     "path": "packages/loki-seal/skills/loki-seal/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-21T16:16:50.605Z",
-    "stars": 1141,
+    "discovered_at": "2026-12-21T23:46:12.512Z",
+    "stars": 1140,
     "language": "TypeScript",
-    "pushed_at": "2026-12-21T11:35:23Z",
+    "pushed_at": "2026-12-21T23:13:01Z",
     "license": null
   }
 }

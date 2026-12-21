@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-open-skill-hermes-migration",
+  "name": "open-skill-hermes-migration",
+  "description": "Open SKILL.md playbook for Hermes, Claude Code, Cursor, and Codex to query 138 structured public data platforms (1,142 APIs), 17 live web search tools, and 9 per-platform video transcript endpoints through EveryInfra, including zero-downtime drop-in migrations off TwitterAPI.io (HTTP 410), Google Custom Search JSON API (Jan 1, 2027 EOL), and Firecrawl v1 (HTTP 410). Use when migrating retired scraping or search APIs or connecting any coding agent to live social, e-commerce, and web data.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/open-skill-hermes-migration/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/plugins/everyinfra/skills/open-skill-hermes-migration/SKILL.md",
+    "path": "plugins/everyinfra/skills/open-skill-hermes-migration/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T23:46:03.482Z",
+    "stars": 2055,
+    "language": "Python",
+    "pushed_at": "2026-12-21T23:28:46Z",
+    "license": "Apache-2.0"
+  }
+}
