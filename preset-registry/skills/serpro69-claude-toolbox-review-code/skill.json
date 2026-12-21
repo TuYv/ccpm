@@ -1,7 +1,7 @@
 {
   "id": "serpro69-claude-toolbox-review-code",
   "name": "review-code",
-  "description": "| Code review of current git changes with an expert senior-engineer lens. Detects SOLID violations, security risks, and proposes actionable improvements. Use when performing code reviews.",
+  "description": "| Review implementation quality in a Git change. Check SOLID principles, architecture, maintainability, security, reliability and safe simplification.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/serpro69/claude-toolbox/blob/master/kodex-plugin/skills/review-code/SKILL.md",
     "path": "kodex-plugin/skills/review-code/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-20T20:18:25.093Z",
+    "discovered_at": "2026-12-21T00:29:14.526Z",
     "stars": 156,
     "language": "Python",
-    "pushed_at": "2026-12-20T19:44:57Z",
+    "pushed_at": "2026-12-20T21:26:52Z",
     "license": "Apache-2.0"
   }
 }

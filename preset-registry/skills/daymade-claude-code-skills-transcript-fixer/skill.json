@@ -1,7 +1,7 @@
 {
   "id": "daymade-claude-code-skills-transcript-fixer",
   "name": "transcript-fixer",
-  "description": ">- Corrects ASR/STT transcription errors — homophones, garbled terms, person-name errors, mixed Chinese/English — with dictionary rules plus Claude's built-in AI, no external API key required. Use to clean meeting notes, lecture transcripts, interviews or speech-recognition text, even when the user only says \"fix this transcript\". Not for structuring a clean transcript into minutes (use meeting-minutes-taker).",
+  "description": ">- Corrects ASR/STT transcription errors — homophones, garbled terms, person-name errors, mixed Chinese/English — with dictionary rules plus Claude's built-in AI, no external API key required. Use to clean meeting notes, lecture transcripts, interviews or speech-recognition text, even when the user only says \"fix this transcript\". On request, prepare a reading copy to remove filler (口水话、重复起句). For structured meeting minutes, use meeting-minutes-taker.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/daymade/claude-code-skills/blob/main/daymade-audio/transcript-fixer/SKILL.md",
     "path": "daymade-audio/transcript-fixer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-20T19:45:41.978Z",
+    "discovered_at": "2026-12-21T00:03:11.187Z",
     "stars": 1575,
     "language": "Python",
-    "pushed_at": "2026-12-20T19:45:01Z",
+    "pushed_at": "2026-12-20T23:53:06Z",
     "license": "MIT"
   }
 }
