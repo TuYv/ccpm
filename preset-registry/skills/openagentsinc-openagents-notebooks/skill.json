@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-notebooks",
+  "name": "notebooks",
+  "description": "Read and edit Jupyter .ipynb notebooks (nbformat v4 and v3, cell_id, cell_number, markdown/code cells, execution counts, and MIME outputs) with notebook_read and notebook_edit.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/notebooks/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/first-party/oa-notebooks/skills/notebooks/SKILL.md",
+    "path": "apps/psionic-code/plugins/first-party/oa-notebooks/skills/notebooks/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T05:57:13.932Z",
+    "stars": 512,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T05:42:28Z",
+    "license": null
+  }
+}

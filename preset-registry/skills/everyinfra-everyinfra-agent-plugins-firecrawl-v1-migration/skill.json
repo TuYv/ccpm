@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-firecrawl-v1-migration",
+  "name": "firecrawl-v1-migration",
+  "description": "Migrate Firecrawl v1 HTTP 410 workflows (/v1/scrape, /v1/map, /v1/crawl, /v1/search) to EveryInfra's unified search and extraction endpoints (read, map, crawl, web) via Remote MCP, REST API, CLI, LangChain, or n8n. Use whenever a codebase or agent hits Firecrawl v1 410 errors or needs clean Markdown extraction and site crawling.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/firecrawl-v1-migration/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md",
+    "path": "plugins/everyinfra/skills/firecrawl-v1-migration/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T06:13:56.220Z",
+    "stars": 2014,
+    "language": "Python",
+    "pushed_at": "2026-12-21T06:06:47Z",
+    "license": "Apache-2.0"
+  }
+}

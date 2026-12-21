@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-agent-topology",
+  "name": "agent-topology",
+  "description": "Audit whether a multi-agent setup earns its coordination cost — use before adding an agent, or when a workflow feels slow or agents agree without adding signal.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/agent-topology/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/agent-topology/SKILL.md",
+    "path": "skills/agent-topology/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T05:55:48.222Z",
+    "stars": 41409,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T05:15:19Z",
+    "license": null
+  }
+}

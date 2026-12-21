@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-scheduler",
+  "name": "scheduler",
+  "description": "Schedule 5-field cron tasks (cron_create, cron_list, cron_delete) and interruptible zero-process sleep waits (waking on user_input or task_notification).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/scheduler/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/first-party/oa-scheduler/skills/scheduler/SKILL.md",
+    "path": "apps/psionic-code/plugins/first-party/oa-scheduler/skills/scheduler/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-21T05:57:14.252Z",
+    "stars": 512,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-21T05:42:28Z",
+    "license": null
+  }
+}
