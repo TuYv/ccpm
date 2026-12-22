@@ -1,0 +1,25 @@
+{
+  "id": "trustabl-agent-reliability-analyzer-log-search",
+  "name": "log-search",
+  "description": "Use to log-search in this repo.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trustabl",
+  "install_path": ".claude/skills/log-search/SKILL.md",
+  "source": {
+    "repo": "trustabl/agent-reliability-analyzer",
+    "url": "https://github.com/trustabl/agent-reliability-analyzer/blob/main/testdata/corpus/static-batch18-fixture/safe/.claude/skills/log-search/SKILL.md",
+    "path": "testdata/corpus/static-batch18-fixture/safe/.claude/skills/log-search/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-22T12:13:00.957Z",
+    "stars": 94,
+    "language": "Go",
+    "pushed_at": "2026-12-22T06:18:46Z",
+    "license": "Apache-2.0"
+  }
+}
