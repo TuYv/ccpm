@@ -3,7 +3,7 @@ name: loki-mode
 description: Runs an autonomous software factory that knows what it is supposed to deliver and proves it did, with a signed receipt. Use when the user says Loki Mode or asks to build, fix or verify software autonomously.
 ---
 
-# Loki Mode v12.1.0
+# Loki Mode v13.6.0
 
 **What this skill does.** It hands the user's task to the Loki 10 engine, follows the run until it ends, and tells the user the outcome, the pull request (if any) and the signed receipt in plain words. The engine does the work: it derives a delivery contract from the task, writes checks from the task alone before touching code, implements, verifies, and seals a signed receipt at `.loki/runs/<run-id>/receipt.json`. This session does not plan, write code for the task, or run its own build loop; the engine owns the run. Guide: `docs/v10/GUIDE.md`.
 
@@ -45,7 +45,7 @@ Flags the engine accepts on this path:
 | `--max-time DUR` | Outer time limit, seconds or `90m` / `2h` |
 | `--provider opencode` | Use opencode instead of Claude Code |
 
-The engine refuses `--model` and `--parallel` with exit 2 (`--isolation worktree` runs the whole run in its own git worktree, leaving the user's checkout untouched; `--isolation container`, also spelled `docker`, runs each agent session in a fresh container). Use only the flags above unless the user names another one; check it with `loki route start` first.
+The engine refuses `--model` and `--parallel` with exit 2 (by default a run works in its own git worktree, leaving the user's checkout untouched, with Claude Code's sessions on this machine; `--isolation checkout` works in the checkout, `--isolation container` runs the sessions and checks in containers). Use only the flags above unless the user names another one; check it with `loki route start` first.
 
 **MCP alternative.** When the loki-mode MCP server is connected, `loki_v10_run(ref, repo_path)` starts the same engine in the background (it runs `loki <ref>` in `repo_path`, which must be inside the server's project root) and returns `run_id`, `pid` and `log_path` without blocking. `ref` is task text or an issue ref (`owner/repo#N` or an issue URL); a PRD file is not accepted there, so start a PRD with `loki start --detach ./prd.md`.
 
@@ -95,7 +95,7 @@ Run outcomes and receipt verdicts are two vocabularies: the receipt seals one of
 
 ## Providers
 
-Claude Code (the `claude` CLI) is the default. With only `ANTHROPIC_API_KEY` set and no CLI login, the same `--provider claude` runs on the bundled Anthropic Agent SDK. `--provider opencode` runs opencode, which reaches any model, including OpenRouter: set `LOKI_OPENCODE_MODEL=openrouter/<vendor>/<model>` and `OPENROUTER_API_KEY`. To keep the Claude harness on another endpoint, set `LOKI_MODEL_ROUTE=<kind>/<id>`. codex, cline, aider and gemini were removed and exit 2 with a migration line. Details: [providers.md](skills/providers.md).
+Claude Code (the `claude` CLI) is the default. With only `ANTHROPIC_API_KEY` set and no CLI login, the same `--provider claude` runs on the bundled Anthropic Agent SDK. `--provider opencode` runs opencode, which reaches any model, including OpenRouter: set `LOKI_OPENCODE_MODEL=openrouter/<vendor>/<model>` and `OPENROUTER_API_KEY`. To keep the Claude harness on another endpoint, set `LOKI_MODEL_ROUTE=<kind>/<id>`. cline and aider were removed and exit 2 with a migration line. Details: [providers.md](skills/providers.md).
 
 The previous bash loop was removed: `--engine legacy` and `LOKI_ENGINE=legacy` are refused with one line, and every input runs on Loki 10.
 
@@ -111,4 +111,4 @@ Commands (generated from `loki-ts/src/cli/registry.ts`; full reference in `docs/
 
 ---
 
-**v12.1.0 | [Autonomi](https://www.autonomi.dev/) flagship product | core skill**
+**v13.6.0 | [Autonomi](https://www.autonomi.dev/) flagship product | core skill**
