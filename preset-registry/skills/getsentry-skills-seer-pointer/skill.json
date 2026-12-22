@@ -1,0 +1,25 @@
+{
+  "id": "getsentry-skills-seer-pointer",
+  "name": "seer-pointer",
+  "description": "Put the Seer mascot on a screenshot so that its hands point at one or more spots. Use when asked to annotate a screenshot with Seer, to make Seer point at something in an image, or to show a reader where to look in a screenshot. Also use when another skill or instruction refers to the seer-pointer skill.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "getsentry",
+  "install_path": ".claude/skills/seer-pointer/SKILL.md",
+  "source": {
+    "repo": "getsentry/skills",
+    "url": "https://github.com/getsentry/skills/blob/main/skills/seer-pointer/SKILL.md",
+    "path": "skills/seer-pointer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-22T20:18:14.790Z",
+    "stars": 1269,
+    "language": "Python",
+    "pushed_at": "2026-12-22T13:24:16Z",
+    "license": "Apache-2.0"
+  }
+}

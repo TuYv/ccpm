@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-repo-index-trace",
+  "name": "repo-index-trace",
+  "description": ">- Locate code, check blast radius (dependents and dependencies), read line-numbered snippets, and see current reviewed checkout decisions in one call using the opt-in `repo_index_trace` MCP tool in enrolled local repositories. Skip in unenrolled repos.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/repo-index-trace/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/repo-index-trace/SKILL.md",
+    "path": "plugin/skills/repo-index-trace/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-22T19:37:56.046Z",
+    "stars": 123850,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-22T19:25:27Z",
+    "license": "Apache-2.0"
+  }
+}

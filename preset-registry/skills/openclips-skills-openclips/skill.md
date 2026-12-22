@@ -82,8 +82,8 @@ The tool enforces this, not the agent's goodwill: a paid call without a server-i
    - **Immediate wave cost AND Full plan total** formatted to two decimals (`$X.XX`) + approximate credits (`$0.0125/cr`),
    - What starts now vs which dependent waves wait for creative `pick`s,
    - Exact workspace files leaving the machine (`estimate.leaves`),
-   - A clear choice: *"Approve just Wave 1 (`$X.XX`), or approve the full plan (`$Y.YY`) once via `approve.ceiling_usd` (creative picks still pause for your visual choice without extra spend prompts)?"*
-3. **Honest `approve.said`:** Pass ONLY the person's explicit affirmative words from the current turn *after* seeing the quote. Never pass casual commands (`"novi v4"`) or negative phrases (`"no"`, `"ne"`). When `next` carries forward a previously approved ceiling, explicitly state what is starting and for how much.
+   - A clear choice: *"Approve just Wave 1 (`$X.XX`), or approve the full plan (`$Y.YY`) once via `approve.ceiling_usd` (creative picks still pause for your visual choice without extra spend prompts, and it covers later changes that stay under it, with the same providers and no new file)?"*
+3. **Honest `approve.said`:** Pass ONLY the person's explicit affirmative words from the current turn *after* seeing the quote. Never pass casual commands (`"novi v4"`) or negative phrases (`"no"`, `"ne"`). When `next` carries forward a previously approved ceiling, explicitly state what is starting and for how much, and what changed in the Plan since that yes.
 
 ## Resolution Honesty
 <!-- remove-when: native-draft-finalize -->
