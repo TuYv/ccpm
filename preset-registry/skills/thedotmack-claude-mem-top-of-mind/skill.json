@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-top-of-mind",
+  "name": "top-of-mind",
+  "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list Claude-Mem checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and tools fit its task.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/top-of-mind/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/top-of-mind/SKILL.md",
+    "path": "plugin/skills/top-of-mind/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T06:20:31.128Z",
+    "stars": 123888,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-23T06:08:23Z",
+    "license": "Apache-2.0"
+  }
+}

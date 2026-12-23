@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-share-session",
+  "name": "share-session",
+  "description": "Share this Claude Code session as a live page. Whoever opens the link reads it, watches it and talks to it, and can make changes in it once the user lets them.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/share-session/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/share-session/SKILL.md",
+    "path": "plugin/skills/share-session/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T06:37:57.707Z",
+    "stars": 11865,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-23T06:03:40Z",
+    "license": "MIT"
+  }
+}
