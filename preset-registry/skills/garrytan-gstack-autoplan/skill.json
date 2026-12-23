@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-autoplan",
   "name": "autoplan",
-  "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
+  "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX thinking in one pass, no model reviewers. Use for: autoplan, review plan. (gstack)",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/autoplan/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
     "path": "autoplan/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T06:22:07.132Z",
-    "stars": 145464,
+    "discovered_at": "2026-12-23T14:07:38.920Z",
+    "stars": 145500,
     "language": "TypeScript",
-    "pushed_at": "2026-12-23T06:21:29Z",
+    "pushed_at": "2026-12-23T14:07:09Z",
     "license": "MIT"
   }
 }
