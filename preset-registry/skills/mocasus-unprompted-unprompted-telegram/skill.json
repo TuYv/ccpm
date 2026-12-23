@@ -1,0 +1,25 @@
+{
+  "id": "mocasus-unprompted-unprompted-telegram",
+  "name": "unprompted-telegram",
+  "description": ">- Design and audit Telegram bots and Mini Apps: BOT.md specs, inline keyboard budgets, Rich Messages streaming, initData verification, Stars payments, and a 20-rule deterministic audit. Load whenever building or reviewing a Telegram bot, keyboard flow, or Mini App.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "4.3.3",
+  "author": "mocasus",
+  "install_path": ".claude/skills/unprompted-telegram/SKILL.md",
+  "source": {
+    "repo": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-telegram/SKILL.md",
+    "path": "skills/unprompted-telegram/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:00:38.216Z",
+    "stars": 742,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-05T14:11:12Z",
+    "license": "MIT"
+  }
+}

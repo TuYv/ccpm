@@ -1,7 +1,7 @@
 {
   "id": "everyinfra-everyinfra-agent-plugins-open-skill-hermes-migration",
   "name": "open-skill-hermes-migration",
-  "description": "Open SKILL.md playbook for Hermes, Claude Code, Cursor, and Codex to query 138 structured public data platforms (1,142 APIs), 17 live web search tools, and 9 per-platform video transcript endpoints through EveryInfra, including zero-downtime drop-in migrations off TwitterAPI.io (HTTP 410), Google Custom Search JSON API (Jan 1, 2027 EOL), and Firecrawl v1 (HTTP 410). Use when migrating retired scraping or search APIs or connecting any coding agent to live social, e-commerce, and web data.",
+  "description": "Open SKILL.md playbook for Hermes, Claude Code, Cursor, and Codex to query 138 structured public data platforms (1,595 APIs), 17 live web search tools, and 9 per-platform video transcript endpoints through EveryInfra, including zero-downtime drop-in migrations off TwitterAPI.io (HTTP 410), Google Custom Search JSON API (Jan 1, 2027 EOL), and Firecrawl v1 (HTTP 410). Use when migrating retired scraping or search APIs or connecting any coding agent to live social, e-commerce, and web data.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/plugins/everyinfra/skills/open-skill-hermes-migration/SKILL.md",
     "path": "plugins/everyinfra/skills/open-skill-hermes-migration/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T14:31:32.677Z",
-    "stars": 2173,
+    "discovered_at": "2026-12-23T21:12:18.512Z",
+    "stars": 2178,
     "language": "Python",
-    "pushed_at": "2026-12-23T05:25:54Z",
+    "pushed_at": "2026-12-23T17:58:03Z",
     "license": "Apache-2.0"
   }
 }

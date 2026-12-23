@@ -1,0 +1,25 @@
+{
+  "id": "mocasus-unprompted-unprompted-a11y",
+  "name": "unprompted-a11y",
+  "description": ">- WCAG 2.2 contrast verification, keyboard navigation, focus-visible rings, semantic landmarks, form label/error wiring, and human interaction affordances. Load whenever choosing colors, building forms, dialogs, menus, or auditing UI.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "4.3.3",
+  "author": "mocasus",
+  "install_path": ".claude/skills/unprompted-a11y/SKILL.md",
+  "source": {
+    "repo": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-a11y/SKILL.md",
+    "path": "skills/unprompted-a11y/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:00:37.235Z",
+    "stars": 742,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-05T14:11:12Z",
+    "license": "MIT"
+  }
+}

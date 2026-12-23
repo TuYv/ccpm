@@ -1,0 +1,25 @@
+{
+  "id": "jackwener-opencli-opencli-autofix",
+  "name": "opencli-autofix",
+  "description": "Automatically fix broken OpenCLI adapters when commands fail. Load this skill when an opencli command fails — it guides you through collecting a trace artifact, patching the adapter, retrying, and filing an upstream GitHub issue after a verified fix. Works with any AI agent.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jackwener",
+  "install_path": ".claude/skills/opencli-autofix/SKILL.md",
+  "source": {
+    "repo": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI/blob/main/skills/opencli-autofix/SKILL.md",
+    "path": "skills/opencli-autofix/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:02:21.591Z",
+    "stars": 33749,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-23T12:17:29Z",
+    "license": "Apache-2.0"
+  }
+}

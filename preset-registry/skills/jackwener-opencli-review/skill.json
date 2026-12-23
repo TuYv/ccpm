@@ -1,0 +1,25 @@
+{
+  "id": "jackwener-opencli-review",
+  "name": "review",
+  "description": "以 maintainer 身份审阅 PR 和 Issue：先做越界与安全审查（保护本机真实登录态 Browser Bridge），再用第一性原理独立判断需求与方案，直接改进合理实现、规范 Co-authored-by 归属，并果断关闭不成立或低质重复请求。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jackwener",
+  "install_path": ".claude/skills/review/SKILL.md",
+  "source": {
+    "repo": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI/blob/main/skills/review/SKILL.md",
+    "path": "skills/review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:02:22.401Z",
+    "stars": 33749,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-23T12:17:29Z",
+    "license": "Apache-2.0"
+  }
+}

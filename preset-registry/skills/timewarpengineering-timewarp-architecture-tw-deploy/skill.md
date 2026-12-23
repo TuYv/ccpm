@@ -118,8 +118,9 @@ does not print the connection string and does not stop the deploy.
 Smoke on the ingress is `GET /web-server/alive` and `GET /api/identity/sign-in-methods`. Without
 the yarp flag (aca, aca-neon) it hits web-server's FQDN: `GET /alive` and the same identity path
 (`/web-server/alive` is an ingress rewrite). It retries a cold start
-(a Neon wake-up or a scale-to-zero replica). It does not request `/api/health`. A target with no
-`platform/postgres/migrations` folder beside the AppHost skips migrate and says so.
+(a Neon wake-up or a scale-to-zero replica). It does not request `/api/health`. Apps generated
+without PostgreSQL skip migration. For a fresh PostgreSQL app, run `dev db init` before publishing
+or deploying. Both commands stop if migration history is missing.
 
 ### Operator steps
 
@@ -311,6 +312,8 @@ Observability__SigNoz__Url=https://observability.example dev run
 ```
 
 ## Secrets and parameters
+
+For EntraProvisioning, RegistrationHomeTenantId, delegated approval and password recovery, see [Entra provisioning](references/entra-provisioning.md).
 
 Every value that differs per deployment is an `AddParameter`, never a literal in code; a
 non-secret default every machine shares (the app's identity) is committed in the AppHost

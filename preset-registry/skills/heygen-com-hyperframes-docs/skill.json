@@ -1,0 +1,25 @@
+{
+  "id": "heygen-com-hyperframes-docs",
+  "name": "hyperframes-docs",
+  "description": "Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "heygen-com",
+  "install_path": ".claude/skills/docs/SKILL.md",
+  "source": {
+    "repo": "heygen-com/hyperframes",
+    "url": "https://github.com/heygen-com/hyperframes/blob/main/docs/skill.md",
+    "path": "docs/skill.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T20:19:40.156Z",
+    "stars": 112801,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-23T20:19:27Z",
+    "license": "Apache-2.0"
+  }
+}

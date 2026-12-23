@@ -1,7 +1,7 @@
 {
   "id": "aaronontheweb-dotnet-skills-akka-best-practices",
   "name": "akka-net-best-practices",
-  "description": "Critical Akka.NET best practices including EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability.",
+  "description": "Critical Akka.NET best practices including message protocol design with C# 15 closed hierarchies and unions, EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-best-practices/SKILL.md",
     "path": "skills/akka-best-practices/SKILL.md",
     "branch": "master",
-    "discovered_at": "2026-12-23T14:17:45.726Z",
+    "discovered_at": "2026-12-23T20:59:55.893Z",
     "stars": 1302,
     "language": "Shell",
-    "pushed_at": "2026-12-19T03:33:25Z",
+    "pushed_at": "2026-12-23T17:27:17Z",
     "license": "MIT"
-  },
-  "summary_zh": "一份 Akka.NET 实战最佳实践指南，帮助开发者正确处理消息分发、故障恢复、依赖注入及集群测试等常见问题。"
+  }
 }

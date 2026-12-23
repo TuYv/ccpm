@@ -1,0 +1,25 @@
+{
+  "id": "mocasus-unprompted-unprompted-copywriting",
+  "name": "unprompted-copywriting",
+  "description": ">- Write direct, honest, human-cadence interface copy, headlines, microcopy, changelogs, and documentation free of AI hype, invented metrics, emoji crutches, and LLM sentence patterns. Load whenever writing or editing text.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "4.3.3",
+  "author": "mocasus",
+  "install_path": ".claude/skills/unprompted-copywriting/SKILL.md",
+  "source": {
+    "repo": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-copywriting/SKILL.md",
+    "path": "skills/unprompted-copywriting/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:00:37.621Z",
+    "stars": 742,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-05T14:11:12Z",
+    "license": "MIT"
+  }
+}

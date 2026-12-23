@@ -1,0 +1,25 @@
+{
+  "id": "mocasus-unprompted-unprompted-direction",
+  "name": "unprompted-direction",
+  "description": ">- Create, extract, or validate a project's DESIGN.md specification and semantic CSS tokens so UI work has authentic, domain-grounded visual direction instead of generic defaults. Activate when DESIGN.md is missing or when defining a brand/design system.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "4.3.3",
+  "author": "mocasus",
+  "install_path": ".claude/skills/unprompted-direction/SKILL.md",
+  "source": {
+    "repo": "mocasus/unprompted",
+    "url": "https://github.com/mocasus/unprompted/blob/main/skills/unprompted-direction/SKILL.md",
+    "path": "skills/unprompted-direction/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:00:37.807Z",
+    "stars": 742,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-05T14:11:12Z",
+    "license": "MIT"
+  }
+}

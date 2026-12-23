@@ -1,0 +1,25 @@
+{
+  "id": "jackwener-opencli-lessons",
+  "name": "lessons",
+  "description": "增量复盘 main 分支新合入提交，提取返工、漏修兄弟端与薄弱验证暴露的共性缺陷写入 LESSONS.md，累加 Seen 自然日计数，并将满 3 次的规则晋升为确定性门禁（npm run check / vitest）或 AGENTS.md。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jackwener",
+  "install_path": ".claude/skills/lessons/SKILL.md",
+  "source": {
+    "repo": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI/blob/main/skills/lessons/SKILL.md",
+    "path": "skills/lessons/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:02:21.204Z",
+    "stars": 33749,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-23T12:17:29Z",
+    "license": "Apache-2.0"
+  }
+}

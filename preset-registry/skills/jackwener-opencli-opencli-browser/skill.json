@@ -1,0 +1,25 @@
+{
+  "id": "jackwener-opencli-opencli-browser",
+  "name": "opencli-browser",
+  "description": "Drive logged-in Chrome with OpenCLI via Playwright-aligned snapshots, semantic locators, multi-step run-code, API evidence capture, and fail-closed tab/session lifecycles. For reusable adapters, see opencli-adapter-author.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "jackwener",
+  "install_path": ".claude/skills/opencli-browser/SKILL.md",
+  "source": {
+    "repo": "jackwener/OpenCLI",
+    "url": "https://github.com/jackwener/OpenCLI/blob/main/skills/opencli-browser/SKILL.md",
+    "path": "skills/opencli-browser/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T21:02:22.036Z",
+    "stars": 33749,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-23T12:17:29Z",
+    "license": "Apache-2.0"
+  }
+}
