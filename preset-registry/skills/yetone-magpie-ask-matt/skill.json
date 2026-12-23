@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-ask-matt",
+  "name": "ask-matt",
+  "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/ask-matt/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/engineering/ask-matt/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/engineering/ask-matt/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:03.516Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

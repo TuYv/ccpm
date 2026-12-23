@@ -1,0 +1,25 @@
+{
+  "id": "kalarislabs-research-agent-skills-cloud-gpu-orchestration",
+  "name": "cloud-gpu-orchestration",
+  "description": "Rent and orchestrate GPUs for research jobs: Lambda Labs on-demand and reserved instances, or SkyPilot multi-cloud launches with spot recovery and cost control. Use when you need a GPU machine for training or inference, want to run a job across clouds, use spot instances with automatic recovery, or compare where to run. Covers the former lambda-labs-gpu-cloud and skypilot-multi-cloud-orchestration skills. Not for serverless functions (use modal), university clusters with Slurm (use hpc-slurm whe",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "KalarisLabs",
+  "install_path": ".claude/skills/cloud-gpu-orchestration/SKILL.md",
+  "source": {
+    "repo": "KalarisLabs/research-agent-skills",
+    "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/cloud-gpu-orchestration/SKILL.md",
+    "path": "skills/cloud-gpu-orchestration/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:14:32.101Z",
+    "stars": 325,
+    "language": "Python",
+    "pushed_at": "2026-12-22T21:38:36Z",
+    "license": null
+  }
+}

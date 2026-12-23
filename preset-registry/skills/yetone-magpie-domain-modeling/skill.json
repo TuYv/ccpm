@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-domain-modeling",
+  "name": "domain-modeling",
+  "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/domain-modeling/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/engineering/domain-modeling/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/engineering/domain-modeling/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:03.828Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

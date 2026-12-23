@@ -1,7 +1,7 @@
 {
   "id": "kalarislabs-research-agent-skills-dask",
   "name": "dask",
-  "description": "Distributed computing for larger-than-RAM pandas/NumPy workflows. Use when you need to scale existing pandas/NumPy code beyond memory or across clusters. Best for parallel file processing, distributed ML, integration with existing pandas code. For out-of-core analytics on single machine use vaex; for in-memory speed use polars.",
+  "description": "Distributed computing for larger-than-RAM pandas/NumPy workflows. Use when you need to scale existing pandas/NumPy code beyond memory or across clusters. Best for parallel file processing, distributed ML, integration with existing pandas code. For out-of-core analytics on a single machine or in-memory speed use polars.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/dask/SKILL.md",
     "path": "skills/dask/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-22T19:39:03.673Z",
+    "discovered_at": "2026-12-23T00:14:32.740Z",
     "stars": 325,
     "language": "Python",
-    "pushed_at": "2026-12-22T19:34:35Z",
+    "pushed_at": "2026-12-22T21:38:36Z",
     "license": null
   }
 }

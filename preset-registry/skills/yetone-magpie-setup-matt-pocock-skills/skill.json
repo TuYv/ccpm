@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-setup-matt-pocock-skills",
+  "name": "setup-matt-pocock-skills",
+  "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/setup-matt-pocock-skills/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:04.348Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

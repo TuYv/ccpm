@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-writing-skills",
+  "name": "writing-skills",
+  "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/writing-skills/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/superpowers/skills/writing-skills/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/superpowers/skills/writing-skills/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:06.414Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

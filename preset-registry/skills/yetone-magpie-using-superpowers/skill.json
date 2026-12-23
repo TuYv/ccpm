@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-using-superpowers",
+  "name": "using-superpowers",
+  "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/using-superpowers/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/superpowers/skills/using-superpowers/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/superpowers/skills/using-superpowers/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:05.670Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

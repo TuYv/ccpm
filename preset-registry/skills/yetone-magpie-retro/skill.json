@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-retro",
+  "name": "retro",
+  "description": "Conduct a retrospective on a coding session.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/retro/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/engineering/retro/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/engineering/retro/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:04.185Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-grilling",
+  "name": "grilling",
+  "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/grilling/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/productivity/grilling/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/productivity/grilling/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:04.788Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

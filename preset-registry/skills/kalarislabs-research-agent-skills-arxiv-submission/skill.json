@@ -1,7 +1,7 @@
 {
   "id": "kalarislabs-research-agent-skills-arxiv-submission",
   "name": "arxiv-submission",
-  "description": "Prepare and post preprints to arXiv without processing failures or leaks, covering TeX source packaging (.bbl, figures, case-sensitive paths), stripping private comments, choosing categories and license, endorsement, metadata (title, abstract, comments field), versioning and replacements, and linking the journal DOI later. Use when posting a paper to arXiv, when arXiv's TeX compilation fails, before uploading source, or when updating a preprint after acceptance. Includes a zero-dependency prefli",
+  "description": "Prepare a LaTeX paper's source for upload to arXiv and check it with a preflight script before the user submits, covering .bbl/.bib handling, figure formats, case-mismatched paths, private comments and files, hidden files, file size, license choice, endorsement, metadata, versions and replacements. Use when posting a preprint to arXiv, when arXiv's TeX processing fails, before uploading source, or when replacing a version after acceptance. Not for choosing a journal (use journal-selection), venu",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/arxiv-submission/SKILL.md",
     "path": "skills/arxiv-submission/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-22T19:38:58.798Z",
+    "discovered_at": "2026-12-23T00:14:29.129Z",
     "stars": 325,
     "language": "Python",
-    "pushed_at": "2026-12-22T19:34:35Z",
+    "pushed_at": "2026-12-22T21:38:36Z",
     "license": null
   }
 }

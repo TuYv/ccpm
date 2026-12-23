@@ -1,7 +1,7 @@
 {
   "id": "kalarislabs-research-agent-skills-abstract-and-title",
   "name": "abstract-and-title",
-  "description": "Write and sharpen research paper titles, abstracts (structured and unstructured), keywords, highlights, significance statements, graphical-abstract text and lay summaries. Use when drafting or revising an abstract to a word limit, turning results into a one-sentence contribution, choosing between candidate titles, writing Cell/Elsevier highlights, a PNAS significance statement or a plain-language summary, or optimizing discoverability (keywords, search terms).",
+  "description": "Write, cut or convert a paper's abstract (unstructured, or structured with Background/Methods/Results/Conclusions headings), candidate titles, keywords, Elsevier/Cell highlights, a PNAS significance statement or a plain-language lay summary for patients and the public, from the user's own results, within a stated word or character limit and without adding numbers or claims. Use when an abstract is over its word limit, when converting an abstract to structured headings, when choosing between titl",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/abstract-and-title/SKILL.md",
     "path": "skills/abstract-and-title/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-22T19:38:56.698Z",
+    "discovered_at": "2026-12-23T00:14:27.121Z",
     "stars": 325,
     "language": "Python",
-    "pushed_at": "2026-12-22T19:34:35Z",
+    "pushed_at": "2026-12-22T21:38:36Z",
     "license": null
   }
 }

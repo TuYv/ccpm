@@ -1,0 +1,25 @@
+{
+  "id": "kalarislabs-research-agent-skills-data-and-software-papers",
+  "name": "data-and-software-papers",
+  "description": "Write a data descriptor (Scientific Data style) or a software paper (JOSS style) so that every file name, checksum, version and claim of use comes from the repository or dataset, not from memory. Use when the user says \"JOSS paper\", \"paper.md for my package\", \"data descriptor\", \"Scientific Data\", \"Data in Brief\", \"describe my dataset\", \"Data Records section\", or \"software paper for SoftwareX or JORS\". Runs joss_check.py and inventory_from_repo.py. Not for research articles that use a dataset or ",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "KalarisLabs",
+  "install_path": ".claude/skills/data-and-software-papers/SKILL.md",
+  "source": {
+    "repo": "KalarisLabs/research-agent-skills",
+    "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/data-and-software-papers/SKILL.md",
+    "path": "skills/data-and-software-papers/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:14:32.898Z",
+    "stars": 325,
+    "language": "Python",
+    "pushed_at": "2026-12-22T21:38:36Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "omnigent-ai-omnigent-omnigent-extension",
+  "name": "omnigent-extension",
+  "description": "Build, check and install an Omnigent extension, a Python package that adds a sandboxed page and a sidebar link to the Omnigent web app. Use when asked for a new Omnigent page or panel (\"a page of my open PRs\", \"a board of sessions by project\"), or to change, debug or package an existing extension.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "omnigent-ai",
+  "install_path": ".claude/skills/omnigent-extension/SKILL.md",
+  "source": {
+    "repo": "omnigent-ai/omnigent",
+    "url": "https://github.com/omnigent-ai/omnigent/blob/main/.claude/skills/omnigent-extension/SKILL.md",
+    "path": ".claude/skills/omnigent-extension/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:16:10.145Z",
+    "stars": 11900,
+    "language": "Python",
+    "pushed_at": "2026-12-23T00:16:00Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-writing-for-agents",
+  "name": "writing-for-agents",
+  "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/writing-for-agents/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/productivity/writing-for-agents/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/productivity/writing-for-agents/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:05.117Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

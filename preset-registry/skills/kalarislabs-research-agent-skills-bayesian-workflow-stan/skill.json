@@ -1,0 +1,25 @@
+{
+  "id": "kalarislabs-research-agent-skills-bayesian-workflow-stan",
+  "name": "bayesian-workflow-stan",
+  "description": "Runs a disciplined Bayesian workflow with Stan (CmdStanPy or brms/cmdstanr) - prior predictive checks, a fitting run, a hard diagnostics gate (divergences, treedepth, E-BFMI, rank-normalised R-hat, bulk and tail ESS), posterior predictive checks, and LOO model comparison - and reports posteriors honestly. Use when the user says Stan, CmdStanPy, cmdstanr, brms, NUTS, divergent transitions, R-hat, ESS, prior predictive, posterior predictive, LOO, ArviZ, or hierarchical Bayesian model. Not for freq",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "KalarisLabs",
+  "install_path": ".claude/skills/bayesian-workflow-stan/SKILL.md",
+  "source": {
+    "repo": "KalarisLabs/research-agent-skills",
+    "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/bayesian-workflow-stan/SKILL.md",
+    "path": "skills/bayesian-workflow-stan/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:14:29.732Z",
+    "stars": 325,
+    "language": "Python",
+    "pushed_at": "2026-12-22T21:38:36Z",
+    "license": null
+  }
+}

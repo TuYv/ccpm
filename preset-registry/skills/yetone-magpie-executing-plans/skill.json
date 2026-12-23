@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-executing-plans",
+  "name": "executing-plans",
+  "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/executing-plans/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/superpowers/skills/executing-plans/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/superpowers/skills/executing-plans/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:05.253Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

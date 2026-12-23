@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-test-driven-development",
+  "name": "test-driven-development",
+  "description": "Use when implementing any feature or bugfix, before writing implementation code",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/test-driven-development/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/superpowers/skills/test-driven-development/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/superpowers/skills/test-driven-development/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:05.515Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

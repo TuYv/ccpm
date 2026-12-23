@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-handoff",
+  "name": "handoff",
+  "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/handoff/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/productivity/handoff/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/productivity/handoff/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:04.963Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

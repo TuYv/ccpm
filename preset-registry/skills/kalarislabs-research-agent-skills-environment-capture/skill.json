@@ -1,0 +1,25 @@
+{
+  "id": "kalarislabs-research-agent-skills-environment-capture",
+  "name": "environment-capture",
+  "description": "Record the computational environment of a research project (OS, CPU, RAM, GPU/driver/CUDA, Python and packages, tool versions, git commit, lockfiles) into a JSON record plus a Markdown table, and check that the project environment is actually pinned (uv.lock, requirements ==, renv.lock, Docker digests, flake.lock). Use when the user says \"record my environment\", \"what hardware did I run this on\", \"pin my dependencies\", \"make this reproducible\", asks for the compute or software section of a metho",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "KalarisLabs",
+  "install_path": ".claude/skills/environment-capture/SKILL.md",
+  "source": {
+    "repo": "KalarisLabs/research-agent-skills",
+    "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/environment-capture/SKILL.md",
+    "path": "skills/environment-capture/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:14:35.370Z",
+    "stars": 325,
+    "language": "Python",
+    "pushed_at": "2026-12-22T21:38:36Z",
+    "license": null
+  }
+}

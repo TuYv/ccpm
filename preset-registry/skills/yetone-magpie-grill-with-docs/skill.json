@@ -1,0 +1,25 @@
+{
+  "id": "yetone-magpie-grill-with-docs",
+  "name": "grill-with-docs",
+  "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "yetone",
+  "install_path": ".claude/skills/grill-with-docs/SKILL.md",
+  "source": {
+    "repo": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/engineering/grill-with-docs/SKILL.md",
+    "path": "internal/library/testdata/skillcalls/mattpocock/skills/engineering/grill-with-docs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:56:04.063Z",
+    "stars": 51339,
+    "language": "Go",
+    "pushed_at": "2026-12-23T00:54:35Z",
+    "license": "MIT"
+  }
+}

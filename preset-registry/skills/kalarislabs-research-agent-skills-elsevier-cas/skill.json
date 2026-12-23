@@ -1,0 +1,25 @@
+{
+  "id": "kalarislabs-research-agent-skills-elsevier-cas",
+  "name": "elsevier-cas",
+  "description": "Prepare submissions to Elsevier journals (including The Lancet family style notes, Cell-independent Elsevier titles, and thousands of society journals) using the elsarticle LaTeX class, the CAS single/double-column templates or Word, covering highlights, graphical abstracts, keywords, CRediT author statements, declarations of interest, generative-AI disclosure, data availability, reference styles per journal, Editorial Manager submission and \"Your Paper Your Way\" format-free first submission. Us",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "KalarisLabs",
+  "install_path": ".claude/skills/elsevier-cas/SKILL.md",
+  "source": {
+    "repo": "KalarisLabs/research-agent-skills",
+    "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/elsevier-cas/SKILL.md",
+    "path": "skills/elsevier-cas/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-23T00:14:35.234Z",
+    "stars": 325,
+    "language": "Python",
+    "pushed_at": "2026-12-22T21:38:36Z",
+    "license": null
+  }
+}
