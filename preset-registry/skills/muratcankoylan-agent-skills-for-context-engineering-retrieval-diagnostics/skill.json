@@ -1,0 +1,25 @@
+{
+  "id": "muratcankoylan-agent-skills-for-context-engineering-retrieval-diagnostics",
+  "name": "retrieval-diagnostics",
+  "description": "Diagnose incomplete evidence in a RAG pipeline. Trace multi-hop support through access checks, indexing, retrieval, packing and the final model input.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "muratcankoylan",
+  "install_path": ".claude/skills/retrieval-diagnostics/SKILL.md",
+  "source": {
+    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/retrieval-diagnostics/SKILL.md",
+    "path": "skills/retrieval-diagnostics/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T06:28:27.197Z",
+    "stars": 18571,
+    "language": "Python",
+    "pushed_at": "2026-12-24T05:35:55Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "muratcankoylan-agent-skills-for-context-engineering-evidence-reconciliation",
+  "name": "evidence-reconciliation",
+  "description": "Resolve conflicting agent reports, documents or tool results. Trace claims to independent observations, check scope and revisions, and identify what the evidence leaves unresolved.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "muratcankoylan",
+  "install_path": ".claude/skills/evidence-reconciliation/SKILL.md",
+  "source": {
+    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/evidence-reconciliation/SKILL.md",
+    "path": "skills/evidence-reconciliation/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T06:28:25.868Z",
+    "stars": 18571,
+    "language": "Python",
+    "pushed_at": "2026-12-24T05:35:55Z",
+    "license": "MIT"
+  }
+}

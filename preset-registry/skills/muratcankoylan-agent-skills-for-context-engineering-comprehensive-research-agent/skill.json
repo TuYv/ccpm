@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-comprehensive-research-agent",
   "name": "comprehensive-research-agent",
-  "description": "Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls",
-  "category": "设计创意",
+  "description": "Verifies claims in a research report against retrieved sources. Use when research spans several documents, a fetch fails, or sources disagree about a result.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md",
     "path": "examples/interleaved-thinking/generated_skills/comprehensive-research-agent/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:00.997Z",
+    "discovered_at": "2026-12-24T06:28:24.582Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "这是一个研究型智能体，专门解决复杂任务中多次调用工具容易出错且过程不透明的问题，让研究更严谨可靠，适合需要深度追溯的调研场景。"
+  }
 }

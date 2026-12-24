@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-compaction-control-profiling",
   "name": "compaction-control-profiling",
-  "description": "This skill should be used when deciding, for a specific model and workload, whether the harness or the model should control compaction, and when qualifying or calibrating that choice with measurements: context-budget sweeps that compare harness-driven and model-driven compaction on one harness, the context-pressure regime where delegation pays, a per-model compaction behavior profile (interface uptake, compression factor per call, reopen rate of archived content, context fill at first compaction",
-  "category": "设计创意",
+  "description": "Profile when a model compacts context across workloads and budgets. Measure timing, compression, archive retrieval and serving cost to choose between model and harness control.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/compaction-control-profiling/SKILL.md",
     "path": "skills/compaction-control-profiling/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:01.765Z",
+    "discovered_at": "2026-12-24T06:28:25.173Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
   }
 }

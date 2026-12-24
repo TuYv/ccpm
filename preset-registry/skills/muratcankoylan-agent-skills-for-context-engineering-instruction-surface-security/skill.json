@@ -1,7 +1,7 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-instruction-surface-security",
   "name": "instruction-surface-security",
-  "description": "Hardens agent runtimes against persistent prompt injection or unauthorized changes to instructions and permissions. Use to audit what agents auto-load, design reviewed activation for project rules, skills, memory, or tool configuration, and test whether trust boundaries hold after reload, restart, or delegation.",
+  "description": "Audit how persistent instructions and capabilities reach an agent. Design and test approval for changes to auto-loaded rules, memory, skills or tools across reloads, restarts and delegation.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/instruction-surface-security/SKILL.md",
     "path": "skills/instruction-surface-security/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:03.230Z",
+    "discovered_at": "2026-12-24T06:28:26.311Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
   }
 }

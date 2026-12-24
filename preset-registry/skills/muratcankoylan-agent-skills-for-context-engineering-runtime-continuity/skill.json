@@ -1,0 +1,25 @@
+{
+  "id": "muratcankoylan-agent-skills-for-context-engineering-runtime-continuity",
+  "name": "runtime-continuity",
+  "description": "Prepare a handover or resume interrupted work. Check the working revision, verify which worker owns pending writes and decide what can safely continue after a crash or timeout.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "muratcankoylan",
+  "install_path": ".claude/skills/runtime-continuity/SKILL.md",
+  "source": {
+    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/runtime-continuity/SKILL.md",
+    "path": "skills/runtime-continuity/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T06:28:27.301Z",
+    "stars": 18571,
+    "language": "Python",
+    "pushed_at": "2026-12-24T05:35:55Z",
+    "license": "MIT"
+  }
+}

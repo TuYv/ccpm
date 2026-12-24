@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-self-improvement-loops",
   "name": "self-improvement-loops",
-  "description": "This skill should be used when the harness, scaffold, workflow, or optimizer itself is the optimization target: recursive self-improvement (RSI) loops, meta-harnesses, self-improving harnesses that mine their own failures and propose bounded edits, evolutionary or population-based search over agent scaffolds, acceptance gates for self-modifying systems, and agentic context evolution where the mechanism that produces context is versioned and evolved. Route governance of a single autonomous loop (",
-  "category": "设计创意",
+  "description": "Turn recurring agent failures into bounded edits to the agent's own harness, workflow or context policy. Compare candidate revisions with their parent and decide whether to retain an edit or continue evolutionary search.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-improvement-loops/SKILL.md",
     "path": "skills/self-improvement-loops/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:04.041Z",
+    "discovered_at": "2026-12-24T06:28:27.447Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于构建能从失败中持续改进自身的智能体工作流，适合受控的递归优化、自动演化和自修改系统治理。"
+  }
 }

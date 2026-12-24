@@ -1,7 +1,7 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-context-fundamentals",
   "name": "context-fundamentals",
-  "description": "This skill should be used to explain or reason about the foundational concepts of context engineering: what context is, the anatomy of a context window, how attention mechanics work, the U-shaped attention curve, why context quality matters more than quantity, and the mental models needed to interpret every other context-engineering decision. Use this for conceptual explanation, onboarding, and background reading. Route operational work to the specialized skills: debugging attention failures goe",
+  "description": "Explain how context windows and attention affect recall, what an agent can see at each turn, and when to retrieve evidence on demand.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-fundamentals/SKILL.md",
     "path": "skills/context-fundamentals/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:02.252Z",
+    "discovered_at": "2026-12-24T06:28:25.501Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "用通俗的方式讲清楚上下文工程的底层原理，比如上下文窗口结构、注意力机制、U 型注意力曲线等，适合入门学习或在动手优化前打好概念基础。"
+  }
 }

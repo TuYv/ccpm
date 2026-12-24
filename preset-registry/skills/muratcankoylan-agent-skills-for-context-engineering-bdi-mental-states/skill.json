@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-bdi-mental-states",
   "name": "bdi-mental-states",
-  "description": "This skill should be used when modeling agent mental states with BDI concepts: beliefs, desires, intentions, RDF-to-belief transformations, rational agency traces, cognitive agents, BDI ontologies, and neuro-symbolic AI integration.",
-  "category": "设计创意",
+  "description": "Model an agent's beliefs, desires and intentions from RDF observations. Explain its commitments, revise plans when evidence expires and test the explanation with SPARQL.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/bdi-mental-states/SKILL.md",
     "path": "skills/bdi-mental-states/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:01.592Z",
+    "discovered_at": "2026-12-24T06:28:25.061Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "用 BDI（信念-愿望-意图）框架建模智能体心智状态，支持 RDF 数据转信念、理性决策追踪与神经符号 AI 集成，适合开发认知智能体或研究形式化推理。"
+  }
 }

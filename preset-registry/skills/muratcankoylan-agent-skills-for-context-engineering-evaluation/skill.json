@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-evaluation",
   "name": "evaluation",
-  "description": "This skill should be used when building agent evaluation systems: deterministic checks, regression suites, multi-dimensional rubrics, quality gates, production monitoring, baseline comparison, and outcome measurement for agent pipelines.",
-  "category": "设计创意",
+  "description": "Build an agent evaluation suite or scoring rubric. Define weighted criteria, test outcomes and side effects, compare against a baseline and investigate production regressions.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/evaluation/SKILL.md",
     "path": "skills/evaluation/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:02.569Z",
+    "discovered_at": "2026-12-24T06:28:25.741Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于搭建智能体评测体系的工具集，涵盖确定性检查、回归测试、多维评分、质量门禁和线上监控，适合需要持续衡量和对比 agent 流水线效果的团队。"
+  }
 }

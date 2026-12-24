@@ -1,7 +1,7 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering",
   "name": "context-engineering-collection",
-  "description": "A comprehensive collection of Agent Skills for context engineering, harness engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, evaluating, or debugging agent systems that require effective context management and reliable operating loops.",
+  "description": "Selects a context engineering skill for a concrete agent problem. Use when choosing between context management, coordination, runtime controls and evaluation.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md",
     "path": "SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:01.289Z",
+    "discovered_at": "2026-12-24T06:28:24.825Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套面向智能体开发的技能合集，涵盖上下文管理、运行环境、多智能体协作等方面，适合在构建、优化或排查生产级 Agent 系统时参考使用。"
+  }
 }

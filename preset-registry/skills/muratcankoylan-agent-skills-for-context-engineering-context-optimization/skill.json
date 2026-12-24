@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-context-optimization",
   "name": "context-optimization",
-  "description": "This skill should be used for improving context efficiency: context budgeting, observation masking, prefix or KV-cache strategy, partitioning, token-cost reduction, retrieval scoping, and extending effective context capacity without lowering answer quality.",
-  "category": "设计创意",
+  "description": "Reduce token cost, latency or peak context size in an agent trace. Compare masking tool outputs, narrowing retrieval, reusing cached prefixes and partitioning work across subagents.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/context-optimization/SKILL.md",
     "path": "skills/context-optimization/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:02.392Z",
+    "discovered_at": "2026-12-24T06:28:25.597Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套优化大模型上下文使用效率的方法集合，涵盖预算控制、缓存复用、检索范围裁剪等手段，适合在不牺牲回答质量的前提下降低 token 成本、扩展可用上下文长度的场景。"
+  }
 }

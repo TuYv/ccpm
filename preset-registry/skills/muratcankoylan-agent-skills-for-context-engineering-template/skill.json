@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-template",
-  "name": "skill-template",
-  "description": "Template for creating new Agent Skills for context engineering. Use this template when adding new skills to the collection.",
-  "category": "设计创意",
+  "name": "release-handoff",
+  "description": "Prepare a release handoff when a build changed after testing. Match each check to its revision and name what the next maintainer must verify.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/template/SKILL.md",
     "path": "template/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:04.482Z",
+    "discovered_at": "2026-12-24T06:28:27.781Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "用于上下文工程的技能开发模板，适合需要给Agent扩充新技能时使用，帮你免去从零搭建的麻烦。"
+  }
 }

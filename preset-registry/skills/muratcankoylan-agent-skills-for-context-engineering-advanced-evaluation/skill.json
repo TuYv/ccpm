@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-advanced-evaluation",
   "name": "advanced-evaluation",
-  "description": "This skill should be used for advanced LLM evaluation: LLM-as-judge systems, direct scoring, pairwise comparison, rubric calibration, evaluator bias mitigation, confidence scoring, and automated quality assessment.",
-  "category": "设计创意",
+  "description": "Calibrate an LLM judge for subjective criteria. Choose direct scoring or pairwise comparison, test for position bias and decide which judgments require human review.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/advanced-evaluation/SKILL.md",
     "path": "skills/advanced-evaluation/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:01.444Z",
+    "discovered_at": "2026-12-24T06:28:24.939Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套面向大模型评估的进阶方案，涵盖让模型当评审、直接打分、两两比较、评分标准校准、消除评审偏差和置信度估计，适合需要自动化、可靠地衡量生成质量的团队。"
+  }
 }

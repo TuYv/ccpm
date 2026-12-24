@@ -1,8 +1,8 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-self-managed-context",
   "name": "self-managed-context",
-  "description": "This skill should be used when a model gets read-write control over its own live context window instead of a harness-scheduled compaction policy: the context exposed as an editable file the model rewrites with code tools, model-driven eviction and in-place updates, the harness invariants that keep self-editing safe (pinned prefix, edit gate, edit receipts, budget readouts, rollback on overflow), the prefix-cache cost of mid-context edits, and steering or training the model's own context-editing ",
-  "category": "设计创意",
+  "description": "Implement or train an agent to edit its own live context. Design the editable transcript, enforce rollback, steer the model's editing strategy and account for prefix cache loss.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/self-managed-context/SKILL.md",
     "path": "skills/self-managed-context/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:04.175Z",
+    "discovered_at": "2026-12-24T06:28:27.556Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
   }
 }

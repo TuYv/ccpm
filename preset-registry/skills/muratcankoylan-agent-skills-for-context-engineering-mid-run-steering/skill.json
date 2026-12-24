@@ -1,0 +1,25 @@
+{
+  "id": "muratcankoylan-agent-skills-for-context-engineering-mid-run-steering",
+  "name": "mid-run-steering",
+  "description": "Handle a user correction, new constraint or cancellation while agents are working. Reuse unaffected results, stop obsolete work and reconcile actions already in flight.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "muratcankoylan",
+  "install_path": ".claude/skills/mid-run-steering/SKILL.md",
+  "source": {
+    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/skills/mid-run-steering/SKILL.md",
+    "path": "skills/mid-run-steering/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T06:28:26.829Z",
+    "stars": 18571,
+    "language": "Python",
+    "pushed_at": "2026-12-24T05:35:55Z",
+    "license": "MIT"
+  }
+}

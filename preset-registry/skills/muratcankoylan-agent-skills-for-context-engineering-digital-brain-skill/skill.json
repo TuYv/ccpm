@@ -1,14 +1,14 @@
 {
   "id": "muratcankoylan-agent-skills-for-context-engineering-digital-brain-skill",
   "name": "digital-brain",
-  "description": "This skill should be used for personal operating-system workflows: content creation, voice consistency, relationship lookup, meeting preparation, weekly review, goal tracking, personal brand management, and network management.",
-  "category": "设计创意",
+  "description": "Use a personal workspace to prepare a meeting, draft in the owner’s voice, capture an idea or review weekly commitments against recorded activity.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "",
   "author": "muratcankoylan",
   "install_path": ".claude/skills/digital-brain-skill/SKILL.md",
   "source": {
@@ -16,11 +16,10 @@
     "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/examples/digital-brain-skill/SKILL.md",
     "path": "examples/digital-brain-skill/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T00:40:00.829Z",
+    "discovered_at": "2026-12-24T06:28:24.445Z",
     "stars": 18571,
     "language": "Python",
-    "pushed_at": "2026-11-27T00:05:25Z",
+    "pushed_at": "2026-12-24T05:35:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一个面向个人的操作系统化工作流工具，覆盖内容创作、风格统一、人脉查询、会议准备、周复盘、目标追踪和个人品牌管理，适合想系统化打理日常事务和人际网络的人使用。"
+  }
 }

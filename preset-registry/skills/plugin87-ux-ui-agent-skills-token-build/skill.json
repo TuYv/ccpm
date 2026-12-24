@@ -2,7 +2,7 @@
   "id": "plugin87-ux-ui-agent-skills-token-build",
   "name": "token-build",
   "description": "Set up or run the token build pipeline. Transform the DTCG tokens/*.json (source of truth) into platform artifacts (CSS variables, Tailwind @theme, JS/TS, iOS Asset Catalog, Android, Compose) with Style Dictionary / Tokens Studio / W3C DTCG export. Use when the user wants to generate platform theme files from tokens, wire token CI, or multi-platform token output.",
-  "category": "浏览器自动化",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/token-build/SKILL.md",
     "path": ".claude/skills/token-build/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T01:17:47.512Z",
+    "discovered_at": "2026-12-24T06:38:21.565Z",
     "stars": 3346,
     "language": "JavaScript",
-    "pushed_at": "2026-11-18T07:37:51Z",
+    "pushed_at": "2026-12-24T06:34:12Z",
     "license": "MIT"
   }
 }
