@@ -1,8 +1,8 @@
 {
   "id": "wondelai-skills-clean-architecture",
   "name": "clean-architecture",
-  "description": "Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions \"architecture layers\", \"dependency rule\", \"ports and adapters (hexagonal)\", \"onion architecture\", \"screaming architecture\", \"where should business logic go\", \"decouple from the database\", \"swap the framework without a rewrite\", or \"keep business rules independent\". Also trigger when deciding which layer code belongs in, isolating core logic fro",
-  "category": "设计创意",
+  "description": "Decide where logic belongs in the code, so business rules don''t depend on the framework or database. Use for ''where should this logic go'', fat controllers, untestable code tied to the ORM, folder structure, or switching frameworks. Modeling the business itself: domain-driven-design.",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/clean-architecture/SKILL.md",
     "path": "clean-architecture/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:27.284Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:18.073Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一种以依赖规则划分软件层次的架构方法，适合隔离业务核心、解耦数据库与框架并判断代码归属。"
+  }
 }

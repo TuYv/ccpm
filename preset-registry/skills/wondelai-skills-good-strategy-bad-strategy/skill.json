@@ -1,8 +1,8 @@
 {
   "id": "wondelai-skills-good-strategy-bad-strategy",
   "name": "good-strategy-bad-strategy",
-  "description": "Formulate and audit real strategy using Richard Rumelt''s \"Good Strategy Bad Strategy\": an honest diagnosis, a guiding policy, and coherent action instead of goals, vision, and wishful thinking. Use when the user mentions \"good strategy bad strategy\", \"strategy kernel\", \"diagnosis guiding policy coherent action\", \"our strategy is just goals\", \"strategic planning\", \"mission vs strategy\", \"annual plan\", or \"is this actually a strategy\". Also trigger when auditing a strategy doc or pitch deck for f",
-  "category": "测试调试",
+  "description": "Turn a list of goals into a real strategy, or check whether a plan is one: name the obstacle, choose an approach, list what to stop. Use for \"our strategy is just goals\", \"review our strategy doc\", \"annual plan\", \"too many priorities\". To find new market space, use blue-ocean-strategy.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/good-strategy-bad-strategy/SKILL.md",
     "path": "good-strategy-bad-strategy/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:30.643Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:20.894Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "基于鲁梅尔战略内核框架，帮助制定或审查真正的战略，避免把目标、愿景和年度计划误当成战略。"
+  }
 }

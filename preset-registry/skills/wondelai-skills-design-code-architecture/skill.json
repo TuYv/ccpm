@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-design-code-architecture",
   "name": "design-code-architecture",
-  "description": "Guided journey from an app idea to a deliberate architecture: boundaries, domain model, data decisions, and resilience, making only the expensive-to-reverse decisions and deferring the rest. Orchestrates eight skills phase by phase - clean-architecture, domain-driven-design, system-design, ddia-systems, software-design-philosophy, release-it, pragmatic-programmer, 37signals-way - asking the user questions at every decision point and recording results in the project docs/ folder (ARCHITECTURE.md,",
+  "description": "Decide the architecture of a new app before the code exists. Use when someone asks \"how should I structure this app\", wants module boundaries or a data model, or must choose monolith or microservices, SQL or NoSQL. For a codebase that already works but is messy, use improve-code-quality.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/design-code-architecture/SKILL.md",
     "path": "design-code-architecture/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:29.617Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:20.053Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套引导式软件架构设计流程，通过分阶段提问梳理边界、领域模型、数据与韧性，适合把应用想法转化为可追踪的架构决策文档。"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-working-with-legacy-code",
   "name": "working-with-legacy-code",
-  "description": "Safely change and test untested codebases using Feathers'' \"Working Effectively with Legacy Code\". Use when the user mentions \"legacy code\", \"no tests\", \"untested codebase\", \"how do I test this\", \"seams\", \"characterization tests\", \"golden master\", \"sprout method\", \"afraid to change this code\", \"monster method\", \"dependency breaking\", or \"inherited a messy codebase\". Also trigger when changing code without tests safely, getting a class under test when constructors, statics, or singletons block it",
+  "description": "Change code that has no tests without breaking it: pin what it does now, isolate its dependencies, then edit. Use for \"legacy code\", \"no tests\", \"afraid to touch this\", or \"how do I test this class\". For restructuring code that already has tests, see refactoring-patterns.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/working-with-legacy-code/SKILL.md",
     "path": "plugins/code-craftsmanship/skills/working-with-legacy-code/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:37.297Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:27.063Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套基于经典实践的遗留代码改造指南，帮助你为无测试代码补上安全网，逐步拆解依赖并放心修改。"
+  }
 }

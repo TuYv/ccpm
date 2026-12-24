@@ -1,0 +1,25 @@
+{
+  "id": "uipath-coder-eval-probe-skill",
+  "name": "probe-skill",
+  "description": "Use when the user asks for the probe word.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "UiPath",
+  "install_path": ".claude/skills/probe-skill/SKILL.md",
+  "source": {
+    "repo": "UiPath/coder_eval",
+    "url": "https://github.com/UiPath/coder_eval/blob/main/tasks/skills/probe_plugin/skills/probe-skill/SKILL.md",
+    "path": "tasks/skills/probe_plugin/skills/probe-skill/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T01:27:42.482Z",
+    "stars": 169,
+    "language": "Python",
+    "pushed_at": "2026-12-23T22:02:41Z",
+    "license": "Apache-2.0"
+  }
+}

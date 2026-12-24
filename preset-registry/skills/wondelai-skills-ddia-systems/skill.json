@@ -1,8 +1,8 @@
 {
   "id": "wondelai-skills-ddia-systems",
   "name": "ddia-systems",
-  "description": "Design data systems by understanding storage engines, replication, partitioning, transactions, and consistency models. Use when the user mentions \"database choice\", \"which database should I use\", \"SQL or NoSQL\", \"replication lag\", \"partitioning strategy\", \"consistency vs availability\", \"stream processing\", \"ACID transactions\", \"eventual consistency\", \"my queries are slow at scale\", or \"data is inconsistent across replicas\". Also trigger when choosing a datastore, designing data pipelines, or deb",
-  "category": "测试调试",
+  "description": "Choose and check how an app stores and moves data. Use for ''which database should I use'', SQL or NoSQL, stale or inconsistent reads between replicas, double bookings and other races, splitting a huge table, or syncing data to another system. Sizing the whole architecture: system-design.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/ddia-systems/SKILL.md",
     "path": "ddia-systems/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:29.449Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:19.877Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套数据系统设计指南，帮助理解存储、复制、分区、事务与一致性，适合数据库选型、性能扩展和数据管道设计。"
+  }
 }

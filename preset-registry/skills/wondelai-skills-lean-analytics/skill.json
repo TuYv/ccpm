@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-lean-analytics",
   "name": "lean-analytics",
-  "description": "Choose and audit startup metrics using Croll and Yoskovitz''s \"Lean Analytics\". Use when the user mentions \"what metrics should we track\", \"KPIs\", \"north star metric\", \"One Metric That Matters (OMTM)\", \"vanity metrics\", \"analytics dashboard\", \"DAU/MAU\", \"churn benchmark\", or \"measure product-market fit\". Also trigger when choosing metrics for a startup or feature, auditing a dashboard for vanity metrics, setting metric targets and baselines, or instrumenting a product by business model and stage",
+  "description": "Choose the one number a startup should focus on, set its target, and clean up dashboards. Use for \"which KPIs should we track\", \"north star metric\", \"is our churn or DAU/MAU good\", or \"do we have product-market fit\". To fix weak retention itself, see improve-retention.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/lean-analytics/SKILL.md",
     "path": "lean-analytics/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:34.024Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:24.049Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "帮助创业团队按业务模式和发展阶段选择、审计关键指标，识别虚荣指标并衡量产品市场匹配度。"
+  }
 }

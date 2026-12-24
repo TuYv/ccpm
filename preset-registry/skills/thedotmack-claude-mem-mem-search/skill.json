@@ -1,7 +1,7 @@
 {
   "id": "thedotmack-claude-mem-mem-search",
   "name": "mem-search",
-  "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use when user asks \"did we already solve this?\", \"how did we do X last time?\", or needs work from previous sessions.",
+  "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use before any other search, including files, code, apps, the web and other memory.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/mem-search/SKILL.md",
     "path": "plugin/skills/mem-search/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:21:23.391Z",
-    "stars": 123958,
+    "discovered_at": "2026-12-24T00:41:04.913Z",
+    "stars": 123972,
     "language": "TypeScript",
-    "pushed_at": "2026-12-23T20:20:57Z",
+    "pushed_at": "2026-12-24T00:29:27Z",
     "license": "Apache-2.0"
   }
 }

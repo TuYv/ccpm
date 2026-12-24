@@ -1,7 +1,7 @@
 {
   "id": "orchestratorinc-agent-orchestrator-pr-description",
   "name": "pr-description",
-  "description": "Write and maintain pull request descriptions in this repository, including the required change-count header, the before-and-after section, and screenshots or recordings for visible changes.",
+  "description": "Write and maintain pull request descriptions in this repository, including the required change-count header, the impact line, the before-and-after section, and screenshots or recordings for visible changes.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/.agents/skills/pr-description/SKILL.md",
     "path": ".agents/skills/pr-description/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:24:26.153Z",
-    "stars": 16134,
+    "discovered_at": "2026-12-24T00:43:42.264Z",
+    "stars": 16142,
     "language": "TypeScript",
-    "pushed_at": "2026-12-23T20:22:57Z",
+    "pushed_at": "2026-12-24T00:38:31Z",
     "license": "Apache-2.0"
   }
 }

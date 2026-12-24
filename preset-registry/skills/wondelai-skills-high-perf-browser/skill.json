@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-high-perf-browser",
   "name": "high-perf-browser",
-  "description": "Optimize web performance through network protocols, resource loading, and browser rendering internals. Use when the user mentions \"my site is slow\", \"Core Web Vitals\", \"HTTP/2 or HTTP/3\", \"resource hints\", \"network latency\", \"render blocking\", \"TCP/TLS optimization\", \"service worker\", \"Cache-Control or caching strategy\", or \"critical rendering path\". Also trigger when diagnosing slow page loads, optimizing time to first byte, choosing between WebSocket and SSE, or reducing bundle sizes. For UI v",
+  "description": "Find out why a web page loads or responds slowly and fix it. Use for ''my site is slow'', a bad PageSpeed or Core Web Vitals score, slow first load, laggy clicks, layout jumps, browser or CDN caching, or picking WebSockets vs server-sent events. Backend or database overload: system-design.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/high-perf-browser/SKILL.md",
     "path": "high-perf-browser/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:31.774Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:21.908Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套网页性能诊断与优化工具，适合排查加载缓慢、核心指标不佳，并改善网络、缓存和渲染效率。"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-improve-code-quality",
   "name": "improve-code-quality",
-  "description": "Guided journey from a working-but-untested vibe-coded prototype to a production-ready product with tests, clean structure, a business-rules boundary, and resilience at scale. Orchestrates nine skills phase by phase - working-with-legacy-code, clean-code, refactoring-patterns, software-design-philosophy, clean-architecture, pragmatic-programmer, release-it, system-design, ddia-systems - asking the user questions at every decision point and recording results in the project docs/ folder (TESTING.md",
+  "description": "Turn a working but untested, often AI-generated prototype into production-ready code. Use when someone built an app with AI, is scared to change it, wants tests before refactoring, or asks if it is safe to launch. For an old, large codebase nobody dares touch, use remove-technical-debt.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/improve-code-quality/SKILL.md",
     "path": "improve-code-quality/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:32.810Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:22.913Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套分阶段的代码改进指南，帮助把能跑但缺测试的原型重构为结构清晰、稳定可扩展的生产级产品。"
+  }
 }

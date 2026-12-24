@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-microinteractions",
   "name": "microinteractions",
-  "description": "Design the small details -- triggers, rules, feedback, loops and modes -- that separate good products from great ones. Use when the user mentions \"microinteraction\", \"button feedback\", \"loading state\", \"toggle design\", \"animation detail\", \"state transitions\", \"input feedback\", \"the interface feels dead\", \"make the UI feel responsive\", or \"add polish to interactions\". Also trigger when designing form-validation responses, progress indicators, confirmation dialogs, or any element where the user ex",
+  "description": "Design how a single control responds: buttons, toggles, loading states, inline validation, pull-to-refresh, undo, haptics. Use for \"the interface feels dead\", \"add button feedback\", \"what to show while it loads\", or when taps seem ignored. For static visual polish, use refactoring-ui.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/microinteractions/SKILL.md",
     "path": "microinteractions/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:34.773Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:24.737Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套微交互设计指南，用于优化按钮反馈、加载状态、切换动画和表单验证，让界面响应更自然、更有质感。"
+  }
 }

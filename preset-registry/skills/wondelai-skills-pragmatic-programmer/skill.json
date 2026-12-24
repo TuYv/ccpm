@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-pragmatic-programmer",
   "name": "pragmatic-programmer",
-  "description": "Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when the user mentions \"best practices\", \"pragmatic approach\", \"broken windows\", \"tracer bullet\", \"software craftsmanship\", \"avoid technical debt\", \"code ownership\", or \"how do I become a better developer\". Also trigger when evaluating build-vs-buy decisions, designing estimation approaches, or choosing between reversible and irreversible architectural decisions. Covers estimation, do",
+  "description": "Engineering judgment calls: estimating work with ranges, building a thin end-to-end slice first, keeping vendor and database choices reversible. Use for \"how long will this take\", \"are we locked in\", or \"where do we start\". For readability of existing code, see clean-code.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/pragmatic-programmer/SKILL.md",
     "path": "plugins/code-craftsmanship/skills/pragmatic-programmer/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:36.473Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:26.371Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套实用主义软件开发方法论，帮助改进架构决策、工作量估算与代码质量，减少技术债并提升开发能力。"
+  }
 }

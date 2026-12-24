@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-improve-retention",
   "name": "improve-retention",
-  "description": "Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions \"users sign up but dont stick around\", \"activation rate\", \"onboarding friction\", \"retention metrics\", \"why users dont complete\", \"churn analysis\", or \"aha moment\". Also trigger when analyzing cohort retention curves, designing activation milestones, reducing time-to-value for new users, or investigating why users quit after their first session. Covers the Ability Chain, prompt design, and tiny behaviors",
+  "description": "Find why users do not do what you hoped and make it easier. Use when people sign up but do not stick around, quit after the first session, stall in onboarding, ignore notifications, or churn. For streaks, rewards, and engagement loops, see hooked-ux.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/improve-retention/SKILL.md",
     "path": "improve-retention/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:32.960Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:23.076Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一套基于行为设计的用户留存诊断方法，适合优化新手引导、激活路径与流失分析，帮助用户更快感受到产品价值。"
+  }
 }

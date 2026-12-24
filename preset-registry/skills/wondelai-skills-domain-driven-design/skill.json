@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-domain-driven-design",
   "name": "domain-driven-design",
-  "description": "Model software around the business domain using bounded contexts, aggregates, and ubiquitous language. Use when the user mentions \"domain modeling\", \"bounded context\", \"aggregate root\", \"ubiquitous language\", \"anti-corruption layer\", \"context mapping\", \"domain events\", \"strategic design\", \"the code doesnt match the business\", or \"how do we split this big system\". Also trigger when breaking a monolith into services, defining service boundaries, or aligning code structure with business processes. ",
+  "description": "Make code match how the business works. Use for ''the same word means different things to different teams'', one huge Customer or Order class, splitting a big system into parts, which rules must always hold, or naming code. Layers and framework independence: clean-architecture.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/domain-driven-design/SKILL.md",
     "path": "plugins/code-craftsmanship/skills/domain-driven-design/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:36.071Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:25.929Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "一种围绕业务领域设计软件的方法，适合拆分复杂系统、划分服务边界，让代码结构与业务流程保持一致。"
+  }
 }

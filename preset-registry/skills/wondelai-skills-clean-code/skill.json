@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-clean-code",
   "name": "clean-code",
-  "description": "Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions \"clean up this code\", \"this function is too long\", \"code smells\", \"naming conventions\", \"boy scout rule\", \"single responsibility\", or \"unit test quality\". Also trigger when reviewing a pull request for readability, untangling a messy function, debating comment styles, or improving error-handling patterns. Covers SRP, comment discipline, formatting, and unit testing.",
+  "description": "Review or tidy code for readability: names, function size, comments, error handling, tests. Use for \"clean up this code\", \"tidy this function\", \"make these tests readable\", \"better names\", or reviewing a pull request. For step-by-step restructuring of tested code, see refactoring-patterns.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/clean-code/SKILL.md",
     "path": "plugins/code-craftsmanship/skills/clean-code/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-23T20:20:35.892Z",
-    "stars": 3779,
+    "discovered_at": "2026-12-24T00:40:25.759Z",
+    "stars": 3785,
     "language": "Shell",
-    "pushed_at": "2026-12-19T17:00:48Z",
+    "pushed_at": "2026-12-24T00:24:55Z",
     "license": "MIT"
-  },
-  "summary_zh": "通过规范命名、拆分函数和优化错误处理，提升代码可读性与可维护性，适合代码重构和评审场景。"
+  }
 }
