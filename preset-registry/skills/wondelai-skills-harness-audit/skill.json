@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-harness-audit",
   "name": "harness-audit",
-  "description": "Set up or audit a repository for AI coding agents such as Claude Code or Codex. Use to write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, when agents hang, drift or break tests, or before they run unattended or merge. For the quality of the code itself, use improve-code-quality.",
+  "description": "Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, audit a repo for AI coding agents or let them run unattended, even with all the facts given. Use for \"my agent hangs or breaks tests\" or \"review our CLAUDE.md\". Code quality itself: improve-code-quality.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/harness-audit/SKILL.md",
     "path": "plugins/code-craftsmanship/skills/harness-audit/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T06:28:46.495Z",
-    "stars": 3793,
-    "language": "Shell",
-    "pushed_at": "2026-12-24T00:24:55Z",
+    "discovered_at": "2026-12-24T14:07:18.810Z",
+    "stars": 3815,
+    "language": "Python",
+    "pushed_at": "2026-12-24T11:18:41Z",
     "license": "MIT"
   }
 }

@@ -4,9 +4,10 @@ description: >-
   Create, direct, revise, or finish a video, Reel, Short, TikTok, YouTube episode
   or documentary, ad creative, thumbnail, carousel, or visual post with OpenClips.
   Load before the first OpenClips production call and whenever the user
-  asks to script, storyboard, generate video clips, direct Kling keyframes, fix a shot, or assemble visual
+  asks to script, storyboard, generate video clips, direct Kling keyframes, fix a shot, edit a recording of
+  themselves talking (cut pauses, repeated takes, add captions), or assemble visual
   content (e.g., "napravi video", "napravi reel/klip/epizodu", "izgeneriši kadrove",
-  "sredi kadar") — even if they do not mention OpenClips, Accounts, or Boards.
+  "sredi kadar", "montiraj moj snimak") — even if they do not mention OpenClips, Accounts, or Boards.
 ---
 
 # OpenClips Production Director
@@ -101,6 +102,15 @@ After every generated video clip finishes (`job` `action: wait` auto-records `ma
 2. **Inspect the `$0` 4-fps contact sheet visually:** Open the generated `contact_sheets` PNGs (or capture a dense cut strip with `render` `action: snapshot`, `inspect: {range_s: [t0, t1], step_s: 0.25}`) using your own vision before assembling or spending on dependent shots.
 3. **Check eight concrete things:** (a) unplanned mid-clip cuts, (b) appearing/disappearing props and a prop that changes between shots (a cup keeps its handle), (c) stray studio/window light or flashes, (d) hand-prop physical contact & gesture chronology, (e) face/eye identity, eye colour & gaze direction, (f) garbled on-screen text, each label read letter by letter, (g) anything that moves with no hand or cause, (h) between takes: the same room, light, skin and clothes. Say each fault to the person with its second before the next step, also when `verify` is `ready`.
 4. **Cannot open images or hear audio in this session?** Report that part as unreviewed. Never guess a pass.
+
+## Storyboard Before the Finished Film (`$0`)
+
+When somebody speaks in the film, or it has more than three shots, make the page that a person can judge in a minute, before `render` with `action: both`:
+
+1. Call `render` with `action: snapshot` and `inspect: {"storyboard": true}`. Each spoken line is a row with its still, the words on the screen, the sounds, and the other takes of a line that was said more than once.
+2. Look at the page yourself and fix what is plainly wrong. Then give the person the link and ask for notes by row, or a go.
+3. Change only the rows that the notes name, with the seconds of each row's `edit_s` (with `tight_cut` the plan counts the time before the cuts, and the page shows the film), and make the storyboard again. It marks what changed. A marked row that nobody asked about is a mistake: put it back.
+4. When a note is a rule for every film ("captions always below my chin"), record it through `openclips-verdict`, so that the next film starts from it.
 
 ## Directing Dark Narrative, Dialogue & Native Audio
 

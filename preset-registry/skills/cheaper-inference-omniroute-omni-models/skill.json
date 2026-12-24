@@ -1,7 +1,7 @@
 {
   "id": "cheaper-inference-omniroute-omni-models",
   "name": "omni-models",
-  "description": "Query available AI models across all configured providers. List models, resolve model aliases, and browse the full model catalog including provider-specific variants.",
+  "description": "Query available AI models across all configured providers. List models, resolve model aliases, and browse the full model catalog including provider-specific variants. Use when you need to find out which models and aliases exist, or which provider serves a model id.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.57/skills/omni-models/SKILL.md",
     "path": "skills/omni-models/SKILL.md",
     "branch": "release/v3.8.57",
-    "discovered_at": "2026-12-24T06:42:46.653Z",
-    "stars": 95971,
+    "discovered_at": "2026-12-24T14:49:55.662Z",
+    "stars": 96056,
     "language": "TypeScript",
-    "pushed_at": "2026-12-24T05:24:38Z",
+    "pushed_at": "2026-12-24T14:44:09Z",
     "license": "MIT"
   }
 }

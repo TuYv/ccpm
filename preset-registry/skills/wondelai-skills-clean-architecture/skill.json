@@ -1,8 +1,8 @@
 {
   "id": "wondelai-skills-clean-architecture",
   "name": "clean-architecture",
-  "description": "Decide where logic belongs in the code, so business rules don''t depend on the framework or database. Use for ''where should this logic go'', fat controllers, untestable code tied to the ORM, folder structure, or switching frameworks. Modeling the business itself: domain-driven-design.",
-  "category": "测试调试",
+  "description": "Load before you move business rules out of a view, framework or database, share one rule between several entry points, or review a rewrite that does. Use for \"where should this logic go\", fat controllers or switching databases. Modeling the business itself: domain-driven-design.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/clean-architecture/SKILL.md",
     "path": "clean-architecture/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T06:28:39.943Z",
-    "stars": 3793,
-    "language": "Shell",
-    "pushed_at": "2026-12-24T00:24:55Z",
+    "discovered_at": "2026-12-24T14:07:09.759Z",
+    "stars": 3815,
+    "language": "Python",
+    "pushed_at": "2026-12-24T11:18:41Z",
     "license": "MIT"
   }
 }

@@ -1,8 +1,8 @@
 {
   "id": "deusyu-translate-book",
   "name": "translate-book",
-  "description": "Translate books (PDF/DOCX/EPUB/Markdown) into any language using parallel sub-agents. Converts input -> Markdown chunks -> translated chunks -> HTML/DOCX/EPUB/PDF.",
-  "category": "设计创意",
+  "description": "Translate DRM-free books (EPUB, MOBI, AZW, AZW3, PRC, KEPUB, FB2, FBZ, LIT, LRF, PDF, DOCX, ODT, RTF, TXT or Markdown) into any language using parallel sub-agents. Export HTML, DOCX, EPUB, PDF and optional bilingual HTML.",
+  "category": "文档写作",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/deusyu/translate-book/blob/main/SKILL.md",
     "path": "SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T06:28:48.127Z",
+    "discovered_at": "2026-12-24T14:07:20.718Z",
     "stars": 2623,
     "language": "Python",
-    "pushed_at": "2026-12-24T06:18:26Z",
+    "pushed_at": "2026-12-24T08:00:16Z",
     "license": "MIT"
   }
 }

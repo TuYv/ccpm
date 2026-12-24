@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-working-with-legacy-code",
   "name": "working-with-legacy-code",
-  "description": "Change code that has no tests without breaking it: pin what it does now, isolate its dependencies, then edit. Use for \"legacy code\", \"no tests\", \"afraid to touch this\", or \"how do I test this class\". For restructuring code that already has tests, see refactoring-patterns.",
+  "description": "Load before you change or fix code that has no tests, add tests to a tangled class, or review such a change, even when the user supplies all the facts. Use for \"legacy code\", \"afraid to touch this\" or \"how do I test this class\". Restructuring tested code: refactoring-patterns.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/plugins/code-craftsmanship/skills/working-with-legacy-code/SKILL.md",
     "path": "plugins/code-craftsmanship/skills/working-with-legacy-code/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T06:28:47.145Z",
-    "stars": 3793,
-    "language": "Shell",
-    "pushed_at": "2026-12-24T00:24:55Z",
+    "discovered_at": "2026-12-24T14:07:19.560Z",
+    "stars": 3815,
+    "language": "Python",
+    "pushed_at": "2026-12-24T11:18:41Z",
     "license": "MIT"
   }
 }

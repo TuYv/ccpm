@@ -1,7 +1,7 @@
 {
   "id": "wondelai-skills-design-code-architecture",
   "name": "design-code-architecture",
-  "description": "Decide the architecture of a new app before the code exists. Use when someone asks \"how should I structure this app\", wants module boundaries or a data model, or must choose monolith or microservices, SQL or NoSQL. For a codebase that already works but is messy, use improve-code-quality.",
+  "description": "Load before you structure a new app, split it into modules, plan its data model or review its design before coding, even when the user supplies all the facts. Use for \"how should I structure this app\" or \"monolith or microservices\". Working but messy code: improve-code-quality.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/wondelai/skills/blob/main/design-code-architecture/SKILL.md",
     "path": "design-code-architecture/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T06:28:41.652Z",
-    "stars": 3793,
-    "language": "Shell",
-    "pushed_at": "2026-12-24T00:24:55Z",
+    "discovered_at": "2026-12-24T14:07:11.678Z",
+    "stars": 3815,
+    "language": "Python",
+    "pushed_at": "2026-12-24T11:18:41Z",
     "license": "MIT"
   }
 }
