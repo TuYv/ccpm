@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-captain",
   "name": "captain",
-  "description": "Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack)",
-  "category": "浏览器自动化",
+  "description": "Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack)",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/captain/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md",
     "path": "captain/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T14:09:47.124Z",
-    "stars": 145623,
+    "discovered_at": "2026-12-24T20:22:18.612Z",
+    "stars": 145658,
     "language": "TypeScript",
-    "pushed_at": "2026-12-24T11:14:21Z",
+    "pushed_at": "2026-12-24T20:20:36Z",
     "license": "MIT"
   }
 }

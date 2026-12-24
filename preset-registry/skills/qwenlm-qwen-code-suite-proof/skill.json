@@ -1,0 +1,25 @@
+{
+  "id": "qwenlm-qwen-code-suite-proof",
+  "name": "suite-proof",
+  "description": "Prove the Skill inside the Suite was loaded from its source archive.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "QwenLM",
+  "install_path": ".claude/skills/suite-proof/SKILL.md",
+  "source": {
+    "repo": "QwenLM/qwen-code",
+    "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/verification/example-e2e/fixtures/suite/skills/suite-proof/SKILL.md",
+    "path": "packages/managed-agent-server/verification/example-e2e/fixtures/suite/skills/suite-proof/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T21:04:46.373Z",
+    "stars": 31565,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-24T21:00:55Z",
+    "license": "Apache-2.0"
+  }
+}

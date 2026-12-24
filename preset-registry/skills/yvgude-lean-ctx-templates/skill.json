@@ -2,7 +2,7 @@
   "id": "yvgude-lean-ctx-templates",
   "name": "lean-ctx",
   "description": "Use LeanCTX Context Gateway tools to select task-relevant code context, apply supported controls, reuse local knowledge and inspect recorded evidence. Use when lean-ctx MCP tools (ctx_*) are available or file, search or command output needs a focused view.",
-  "category": "文档写作",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/yvgude/lean-ctx/blob/main/rust/src/templates/SKILL.md",
     "path": "rust/src/templates/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-24T14:50:53.145Z",
-    "stars": 4005,
+    "discovered_at": "2026-12-24T21:04:47.001Z",
+    "stars": 4024,
     "language": "Rust",
-    "pushed_at": "2026-12-24T14:32:16Z",
+    "pushed_at": "2026-12-24T19:06:51Z",
     "license": "Apache-2.0"
   }
 }

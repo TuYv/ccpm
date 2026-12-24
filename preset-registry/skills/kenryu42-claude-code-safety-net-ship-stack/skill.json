@@ -1,0 +1,25 @@
+{
+  "id": "kenryu42-claude-code-safety-net-ship-stack",
+  "name": "ship-stack",
+  "description": "Ship a large implementation, refactor, or batch of fixes as a stack of small PRs, one layer at a time. Plan the split into a resumable plan doc and get the user's approval. Then, as the manager, hand each layer to an implementation subagent (or run one Workflow per layer with \"/ship-stack workflow\"), submit the layer, and drive it to green with the babysit skill before starting the next layer. Use this whenever the user wants work broken into multiple PRs, asks to ship or deliver something as a ",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kenryu42",
+  "install_path": ".claude/skills/ship-stack/SKILL.md",
+  "source": {
+    "repo": "kenryu42/claude-code-safety-net",
+    "url": "https://github.com/kenryu42/claude-code-safety-net/blob/main/.agents/skills/ship-stack/SKILL.md",
+    "path": ".agents/skills/ship-stack/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T21:01:50.833Z",
+    "stars": 2287,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-24T17:33:47Z",
+    "license": "MIT"
+  }
+}

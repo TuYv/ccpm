@@ -1,0 +1,25 @@
+{
+  "id": "furkankly-zoetrope-verify-zoe",
+  "name": "verify-zoe",
+  "description": "Verify zoetrope (`zoe`) against real Claude Code and Codex sessions: record fresh sessions from fixed scenarios, prove zoe reads them right through `zoe inspect` and the TUI, and promote a capture to an anonymized fixture with golden files. Use after upgrading Claude Code or Codex, after changing anything in src/provider/, before a release, whenever zoe shows an agent running, a missing tool call or a wrong status and you need to know whether the format moved, or to add a fixture to assets/.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "furkankly",
+  "install_path": ".claude/skills/verify-zoe/SKILL.md",
+  "source": {
+    "repo": "furkankly/zoetrope",
+    "url": "https://github.com/furkankly/zoetrope/blob/main/.claude/skills/verify-zoe/SKILL.md",
+    "path": ".claude/skills/verify-zoe/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T21:04:10.869Z",
+    "stars": 1254,
+    "language": "Rust",
+    "pushed_at": "2026-12-24T21:00:57Z",
+    "license": "MIT"
+  }
+}

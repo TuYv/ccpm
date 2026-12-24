@@ -1,0 +1,25 @@
+{
+  "id": "kenryu42-claude-code-safety-net-commit-with-context",
+  "name": "commit-with-context",
+  "description": "Create a coherent Conventional Commit with concise, high-signal context. Use when the user explicitly asks to commit current work or invokes $commit-with-context. Keep unrelated changes out and avoid splitting one task into artificial micro-commits.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kenryu42",
+  "install_path": ".claude/skills/commit-with-context/SKILL.md",
+  "source": {
+    "repo": "kenryu42/claude-code-safety-net",
+    "url": "https://github.com/kenryu42/claude-code-safety-net/blob/main/.agents/skills/commit-with-context/SKILL.md",
+    "path": ".agents/skills/commit-with-context/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-24T21:01:50.200Z",
+    "stars": 2287,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-24T17:33:47Z",
+    "license": "MIT"
+  }
+}
