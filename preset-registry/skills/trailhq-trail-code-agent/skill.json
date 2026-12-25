@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-trail-code-agent",
+  "name": "agent",
+  "description": "Make, start or stop the user's own room agent, a helper that sits under them in the room and answers for them while they're away. Use when the user asks to make, start, stop or remove \"my room agent\" (the room pane's New agent starts that sentence for them).",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/agent/SKILL.md",
+  "source": {
+    "repo": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code/blob/main/plugin/skills/agent/SKILL.md",
+    "path": "plugin/skills/agent/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:40.245Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

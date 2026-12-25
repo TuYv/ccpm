@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-graft-start",
+  "name": "start",
+  "description": "Start a room for this project and get an invite to send a teammate.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/start/SKILL.md",
+  "source": {
+    "repo": "trailhq/Graft",
+    "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/start/SKILL.md",
+    "path": "plugin/skills/start/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:49.630Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

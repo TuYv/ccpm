@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-graft-invites",
+  "name": "invites",
+  "description": "List a private room's invites: who made each, and who used it.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/invites/SKILL.md",
+  "source": {
+    "repo": "trailhq/Graft",
+    "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/invites/SKILL.md",
+    "path": "plugin/skills/invites/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:46.856Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-trail-code-request-review",
+  "name": "request-review",
+  "description": "Ask a teammate's coding agent to review the pull request for the branch you're on.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/request-review/SKILL.md",
+  "source": {
+    "repo": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code/blob/main/plugin/skills/request-review/SKILL.md",
+    "path": "plugin/skills/request-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:42.380Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

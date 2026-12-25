@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-badge",
+  "name": "badge",
+  "description": "Get the badge that says how many people are active in this room, to put in the repo's README.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/badge/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/badge/SKILL.md",
+    "path": "plugin/skills/badge/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:52.718Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

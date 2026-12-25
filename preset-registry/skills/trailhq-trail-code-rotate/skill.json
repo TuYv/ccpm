@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-trail-code-rotate",
+  "name": "rotate",
+  "description": "Change this public room's invite, and update it in the repo (creator only).",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/rotate/SKILL.md",
+  "source": {
+    "repo": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code/blob/main/plugin/skills/rotate/SKILL.md",
+    "path": "plugin/skills/rotate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:42.999Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "id": "everyinc-compound-engineering-plugin-ce-skill-work",
   "name": "ce-skill-work",
-  "description": "Applies this repository's skill-authoring standard as a procedure. Use for any change to, or judgment about, a file under skills/** — a SKILL.md, a reference, a persona prompt, a bundled script's instructions: creating a skill, editing one, reviewing a skill change, or acting on review feedback (human or bot) about one. Not for src/, tests/, or scripts/ code.",
+  "description": "Applies this repository's skill-authoring standard as a procedure. Use for any change to, or judgment about, a file under skills/** — a SKILL.md, a reference, a persona prompt, a bundled script's instructions: creating a skill, editing one, reviewing a skill change, or acting on review feedback (human or bot) about one. Use when a model release may change which models skills are written for. Not for src/, tests/, or scripts/ code.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/main/.agents/skills/ce-skill-work/SKILL.md",
     "path": ".agents/skills/ce-skill-work/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-25T06:48:37.163Z",
-    "stars": 26555,
+    "discovered_at": "2026-12-25T14:41:46.655Z",
+    "stars": 26558,
     "language": "TypeScript",
-    "pushed_at": "2026-12-25T06:35:02Z",
+    "pushed_at": "2026-12-25T13:33:08Z",
     "license": "MIT"
   }
 }

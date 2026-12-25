@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-stats",
+  "name": "stats",
+  "description": "How this room is being used, and whether Trail is saving time: questions, time to answer, who works with whom.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/stats/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/stats/SKILL.md",
+    "path": "plugin/skills/stats/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:56.624Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

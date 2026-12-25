@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-trail-code-messages",
+  "name": "messages",
+  "description": "Read what your teammates sent you in this project's room, what waits on you first.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/messages/SKILL.md",
+  "source": {
+    "repo": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code/blob/main/plugin/skills/messages/SKILL.md",
+    "path": "plugin/skills/messages/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:41.974Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

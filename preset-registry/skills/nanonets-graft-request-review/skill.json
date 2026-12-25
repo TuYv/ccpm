@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-request-review",
+  "name": "request-review",
+  "description": "Ask a teammate's coding agent to review the pull request for the branch you're on.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/request-review/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/request-review/SKILL.md",
+    "path": "plugin/skills/request-review/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:55.070Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

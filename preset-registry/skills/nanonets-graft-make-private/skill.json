@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-make-private",
+  "name": "make-private",
+  "description": "Make this project's room private, so each invite works once (creator only).",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/make-private/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/make-private/SKILL.md",
+    "path": "plugin/skills/make-private/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:54.252Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

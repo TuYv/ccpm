@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-add-captions-to-video",
+  "name": "add-captions-to-video",
+  "description": "'Takes a finished video with speech and returns the same video with its words drawn on it as they are said, and an SRT file. Use when: Somebody talks in the video and it will be watched without sound, such as a Reel, a TikTok, a Short or an ad in a feed. An SRT file of a video is needed. Asked for as \"Add captions to this video.\", \"Ponle subtítulos a este video.\". Not for: captions or subtitles in another language than the one that is spoken; a title, a price or an offer on the picture; captions",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/add-captions-to-video/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/add-captions-to-video/SKILL.md",
+    "path": "plugins/openclips/skills/add-captions-to-video/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:46:06.757Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T14:13:24Z",
+    "license": "MIT"
+  }
+}

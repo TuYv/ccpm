@@ -1,7 +1,7 @@
 {
   "id": "chrisryugj-kordoc-kordoc",
   "name": "kordoc",
-  "description": "Use when the user requests reading a Korean HWP, HWPX or HWPML file, creating HWPX from Markdown, filling or editing a Korean form, comparing documents, validating or previewing HWPX, or converting a specified Korean office PDF, DOCX, XLS or XLSX to Markdown. A filename, attachment or general question about Hangul alone does not request file processing.",
+  "description": "Use when the user requests reading a Korean HWP, HWPX or HWPML file, creating HWPX from Markdown, filling or editing an HWPX or HWP file, reusing the format of an existing HWPX or HWP document, placing a seal or signature image the user supplies in one, comparing two versions of a Korean office document, validating or previewing HWPX, or converting a specified Korean office PDF, DOCX, XLS or XLSX to Markdown. It does not author Word or Excel files. A filename, attachment or general question abou",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/chrisryugj/kordoc/blob/main/plugins/kordoc/skills/kordoc/SKILL.md",
     "path": "plugins/kordoc/skills/kordoc/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-25T06:54:59.367Z",
-    "stars": 3402,
+    "discovered_at": "2026-12-25T14:46:40.410Z",
+    "stars": 3408,
     "language": "TypeScript",
-    "pushed_at": "2026-12-25T06:39:02Z",
+    "pushed_at": "2026-12-25T14:08:37Z",
     "license": "MIT"
   }
 }

@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-graft-join",
+  "name": "join",
+  "description": "Join a teammate's room, or a session they shared, from the invite they sent or its code.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/join/SKILL.md",
+  "source": {
+    "repo": "trailhq/Graft",
+    "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/join/SKILL.md",
+    "path": "plugin/skills/join/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:47.047Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

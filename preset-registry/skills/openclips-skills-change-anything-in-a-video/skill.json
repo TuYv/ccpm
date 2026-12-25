@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-change-anything-in-a-video",
+  "name": "change-anything-in-a-video",
+  "description": "'Takes a finished clip and one plain sentence, and returns the same clip with that one change, with its own length, frames and sound. Use when: Someone likes a clip, but one thing in it is wrong, such as the color of a shirt, an object on the table, the weather or the wall behind. The same clip is needed in another version, such as with the product in another color. Asked for as \"Make her shirt red, keep everything else.\", \"Cámbiale la camisa a rojo y deja todo lo demás igual.\". Not for: making ",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/change-anything-in-a-video/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/change-anything-in-a-video/SKILL.md",
+    "path": "plugins/openclips/skills/change-anything-in-a-video/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:46:06.876Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T14:13:24Z",
+    "license": "MIT"
+  }
+}

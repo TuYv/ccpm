@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-graft-status",
+  "name": "status",
+  "description": "Show who is in this project's room and what's unread.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/status/SKILL.md",
+  "source": {
+    "repo": "trailhq/Graft",
+    "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/status/SKILL.md",
+    "path": "plugin/skills/status/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:50.024Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

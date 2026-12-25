@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-graft-back",
+  "name": "back",
+  "description": "Mark yourself back in the room after /trail:away.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/back/SKILL.md",
+  "source": {
+    "repo": "trailhq/Graft",
+    "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/back/SKILL.md",
+    "path": "plugin/skills/back/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:45.640Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

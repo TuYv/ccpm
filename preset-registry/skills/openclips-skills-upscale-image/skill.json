@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-upscale-image",
+  "name": "upscale-image",
+  "description": "'Takes a small or soft picture and returns the same one larger and clearer, with a short side of 1080, 1440 or 2160 pixels. Use when: A photo looks soft next to the others, or a platform or a printer asks for a larger one. Only a small copy is left, such as one that came through a chat. Asked for as \"This photo is too small for the ad. Make it larger.\", \"Esta foto es muy pequeña para el anuncio. Hazla más grande.\". Not for: a video or an animation; changing what is in the picture; another shape,",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/upscale-image/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/upscale-image/SKILL.md",
+    "path": "plugins/openclips/skills/upscale-image/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:46:07.661Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T14:13:24Z",
+    "license": "MIT"
+  }
+}

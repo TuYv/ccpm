@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-auto-answer",
+  "name": "auto-answer",
+  "description": "The older name of /trail:mode. On is auto, off is manual.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/auto-answer/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/auto-answer/SKILL.md",
+    "path": "plugin/skills/auto-answer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:52.171Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

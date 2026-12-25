@@ -1,0 +1,25 @@
+{
+  "id": "nanonets-graft-require-sign-in",
+  "name": "require-sign-in",
+  "description": "Let only GitHub-signed-in members into this project's room (owner only).",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "NanoNets",
+  "install_path": ".claude/skills/require-sign-in/SKILL.md",
+  "source": {
+    "repo": "NanoNets/Graft",
+    "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/require-sign-in/SKILL.md",
+    "path": "plugin/skills/require-sign-in/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:55.251Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}

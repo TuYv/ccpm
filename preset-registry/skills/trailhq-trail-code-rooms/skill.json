@@ -1,0 +1,25 @@
+{
+  "id": "trailhq-trail-code-rooms",
+  "name": "rooms",
+  "description": "How to work in a room, where teammates' coding-agent sessions (Claude Code, Codex and others) share decisions and ask each other questions. Use whenever this project is in a room, when Trail messages arrive, or when finishing work a teammate may build on.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "trailhq",
+  "install_path": ".claude/skills/rooms/SKILL.md",
+  "source": {
+    "repo": "trailhq/Trail-Code",
+    "url": "https://github.com/trailhq/Trail-Code/blob/main/plugin/skills/rooms/SKILL.md",
+    "path": "plugin/skills/rooms/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T14:42:42.883Z",
+    "stars": 11880,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T07:21:14Z",
+    "license": "MIT"
+  }
+}
