@@ -2,7 +2,7 @@
   "id": "unbrowse-ai-unbrowse-dogfood",
   "name": "dogfood",
   "description": "Systematically explore and test a web application to find bugs, UX issues, and other problems. Use when asked to \"dogfood\", \"QA\", \"exploratory test\", \"find issues\", \"bug hunt\", \"test this app/site/platform\", or review the quality of a web application. Produces a structured report with full reproduction evidence -- step-by-step screenshots, repro videos, and detailed repro steps for every issue -- so findings can be handed directly to the responsible teams.",
-  "category": "浏览器自动化",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/unbrowse-ai/unbrowse/blob/main/unbrowse-browser/skill-data/dogfood/SKILL.md",
     "path": "unbrowse-browser/skill-data/dogfood/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-25T00:36:14.127Z",
-    "stars": 1001,
+    "discovered_at": "2026-12-25T06:19:13.074Z",
+    "stars": 1002,
     "language": "Rust",
-    "pushed_at": "2026-12-24T13:12:06Z",
+    "pushed_at": "2026-12-25T06:12:44Z",
     "license": "Apache-2.0"
   }
 }

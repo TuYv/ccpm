@@ -35,7 +35,7 @@ Check `workspace_path` before creating an Account, especially when the user has 
 
 | Capability | What It Needs | If Missing |
 |---|---|---|
-| **AI Generation** (image, video, voice, music, SFX, ASR) | **`OPENCLIPS_API_KEY` only** | The person creates a key at `https://openclips.ai/settings/api` and adds `OPENCLIPS_API_KEY` in their client's own secret settings. Never write a key to a file or ask for it in chat, and **never ask for `BYTEPLUS_API_KEY`**. |
+| **AI Generation** (image, video, voice, music, SFX, ASR) | **`OPENCLIPS_API_KEY` only** | The person creates a key at `https://openclips.ai/settings/api` and adds `OPENCLIPS_API_KEY` in their client's own secret settings. A command in a shell, such as `openclips upscale-image`, does not see those settings: for it the person sets the key in the shell, or where the answer of the command says. Never write a key to a file or ask for it in chat, and **never ask for `BYTEPLUS_API_KEY`**. |
 | **Local Video Render** | `ffmpeg`/`ffprobe` + `HyperFrames` | If `capabilities.local_render.ready` is false, surface its `fix`. A successful build confirms rendering. |
 | **`$0.00` Local Telemetry, Spectral Audio DNA & 4-fps Vision QA** | `ffmpeg` and `ffprobe` | Check `media_tools.ok`. If `installing` is true, retry `context` once after setup. Otherwise show `media_tools.fix`. |
 | **Remote TikTok/YouTube/IG URLs** | Optional `yt-dlp` | Local MP4s work without it. If `context.media_tools.yt_dlp.ok` is false, show its `fix` to the person. |
