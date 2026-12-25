@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-runaway-stopper",
   "name": "runaway-stopper",
-  "description": "Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats. Use for: find runaway threads, stop runaway jobs. (gstack)",
-  "category": "浏览器自动化",
+  "description": "See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)",
+  "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "0.1.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/runaway-stopper/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md",
     "path": "runaway-stopper/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-14T16:07:28.279Z",
-    "stars": 143987,
+    "discovered_at": "2026-12-25T00:37:42.120Z",
+    "stars": 145680,
     "language": "TypeScript",
-    "pushed_at": "2026-12-14T16:06:29Z",
+    "pushed_at": "2026-12-24T23:29:34Z",
     "license": "MIT"
   }
 }
