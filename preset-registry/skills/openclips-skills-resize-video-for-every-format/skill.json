@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-resize-video-for-every-format",
+  "name": "resize-video-for-every-format",
+  "description": "'Takes one finished video and returns it in 9:16, 4:5, 1:1 and 16:9, one file for each, with the person or product kept in the frame and no words cut off. Use when: One finished video has to run in places with another shape, such as a wide film as a Reel, a TikTok or a feed post. A plain cut out of the middle loses the person, the product or a caption. Asked for as \"I need this in 9:16, 1:1 and 4:5.\", \"Necesito este video en 9:16, 1:1 y 4:5.\". Not for: a picture in other shapes; a smaller file f",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/resize-video-for-every-format/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/resize-video-for-every-format/SKILL.md",
+    "path": "plugins/openclips/skills/resize-video-for-every-format/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:57:35.900Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T20:56:18Z",
+    "license": "MIT"
+  }
+}

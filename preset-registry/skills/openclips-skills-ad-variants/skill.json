@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-ad-variants",
+  "name": "ad-variants",
+  "description": "'Takes one finished video ad and returns up to five versions of it with new first seconds, and leaves every frame and sound after them as it was. Use when: An ad worked and gets tired, or people scroll past its first seconds, and the rest of it is good. Someone wants to test openings against each other, and only the opening may differ. Asked for as \"This ad is getting tired. Give me three new hooks.\", \"Este anuncio ya no funciona como antes. Dame tres comienzos nuevos.\". Not for: another headlin",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/ad-variants/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/ad-variants/SKILL.md",
+    "path": "plugins/openclips/skills/ad-variants/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:57:34.160Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T20:56:18Z",
+    "license": "MIT"
+  }
+}

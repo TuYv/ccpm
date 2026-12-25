@@ -1,8 +1,8 @@
 {
   "id": "danoszz-penthera-penthera",
   "name": "penthera",
-  "description": "> Offline cyber security agent for the user's own apps and AI coding tools, run locally with the Penthera CLI; open R&D, measured in public. Sets it up in one command (\"set up penthera in this repo\"). Scans the user's own live URL and repo (TLS, headers, auth, OpenAPI, secrets incl. AI keys, opt-in injection); checks npm and Python dependencies offline (\"is this dependency safe?\", \"what changed in my deps?\", \"install X safely\", \"any AGPL in our deps?\"); blocks secrets and risky agent config befo",
-  "category": "数据分析",
+  "description": "> Rule-based cyber security agent for the user's own apps and AI coding tools, run locally with the Penthera CLI. Code checks work offline; URL scans use the network. Sets it up in one command (\"set up penthera in this repo\"). Scans the user's own live URL and repo (TLS, headers, auth, OpenAPI, secrets incl. AI keys, opt-in injection); checks npm and Python dependencies offline (\"is this dependency safe?\", \"what changed in my deps?\", \"install X safely\", \"any AGPL in our deps?\"); blocks secrets a",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/danoszz/penthera/blob/main/skills/penthera/SKILL.md",
     "path": "skills/penthera/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-25T14:49:42.586Z",
+    "discovered_at": "2026-12-25T21:02:07.597Z",
     "stars": 145,
     "language": "JavaScript",
-    "pushed_at": "2026-12-25T14:36:40Z",
+    "pushed_at": "2026-12-25T20:05:05Z",
     "license": "MIT"
   }
 }

@@ -39,7 +39,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips upscale-image --input photo.jpg --size 4k --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `upscale-image` because it is older, put `uvx --from 'openclips-core>=0.13.0'` before the line.
+When `openclips` is not found, or does not know `upscale-image` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -71,12 +71,12 @@ A real answer, shortened:
 ```
 
 ## The hosted calls
-
-1. `upload_media`: The file is on the person's device. Send `{"workspace_id": "<workspace id>", "slots": [{"key": "original", "label": "The picture to enlarge", "accept": "image"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": "<workspace id>", "upload_slot": "<uploadSlot>"}`. Gives: The creative id. When the size of the original is not in the answer, ask for it or look at the file.
-3. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": "<workspace id>", "family": "enhance_proxy", "body": {"model": "topaz-image-enhance", "parentId": "<creative id>", "params": {"model": "Text Refine", "faceEnhancement": false, "cropToFill": true, "outputFormat": "jpeg", "outputWidth": "<the new short side>"}}}`. Gives: tokenCost. Show it and wait for a yes to it. The new short side is the number 1080, 1440 or 2160. Send one side and never both, and the shape stays by itself. For an upright picture that is `outputWidth`, for a wide one `outputHeight` in its place. Go by how the picture looks, because a phone stores a photo turned and the server reports the stored sides. With both sides such a photo comes back cut. For the sharp setting, `model` inside `params` is Low Resolution V2.
-4. `enhance_asset_proxy`: Once, after the yes. Send `{"workspace_id": "<workspace id>", "model": "<the same model>", "parentId": "<creative id>", "params": "<the same params>"}`. Gives: The id of the new creative.
-5. `wait_for_creative`: Until it is no longer processing. Send `{"workspace_id": "<workspace id>", "creative_id": "<id of the new creative>"}`. Gives: The link to the file. The small preview in a chat can show a phone photo lying on its side while the file itself is upright. Open the file before you call it wrong, and never pay a second time for that.
+The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The file is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "original", "label": "The picture to enlarge", "accept": "image"}]}`. Gives: uploadSlot. The person picks the file in the panel.
+2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id. When the size of the original is not in the answer, ask for it or look at the file.
+3. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": 1234, "family": "enhance_proxy", "body": {"model": "topaz-image-enhance", "parentId": 5678, "params": {"model": "Text Refine", "faceEnhancement": false, "cropToFill": true, "outputFormat": "jpeg", "outputWidth": 1440}}}`. Gives: tokenCost. Show it and wait for a yes to it. The new short side is the number 1080, 1440 or 2160. Send one side and never both, and the shape stays by itself. For an upright picture that is `outputWidth`, for a wide one `outputHeight` in its place. Go by how the picture looks, because a phone stores a photo turned and the server reports the stored sides. With both sides such a photo comes back cut. For the sharp setting, `model` inside `params` is Low Resolution V2.
+4. `enhance_asset_proxy`: Once, after the yes. Send `{"workspace_id": 1234, "model": "<the same model>", "parentId": 5678, "params": "<the same params>"}`. Gives: The id of the new creative.
+5. `wait_for_creative`: Until it is no longer processing. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the file. The small preview in a chat can show a phone photo lying on its side while the file itself is upright. Open the file before you call it wrong, and never pay a second time for that.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 

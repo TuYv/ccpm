@@ -1,0 +1,25 @@
+{
+  "id": "danoszz-penthera-check-my-app",
+  "name": "check-my-app",
+  "description": "Reads the user's own project and finds security mistakes before launch, such as secret keys in code or in the browser, pages and data that open for the wrong person, payments and webhooks that trust the sender, unsafe input, risky dependencies and AI features with too much power. Names file and line, explains each point in plain words, says what was not checked. Use when the user asks to check the security of their own app before launch, asks whether it is ready to launch, asks if one user can s",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "danoszz",
+  "install_path": ".claude/skills/check-my-app/SKILL.md",
+  "source": {
+    "repo": "danoszz/penthera",
+    "url": "https://github.com/danoszz/penthera/blob/main/plugin/skills/check-my-app/SKILL.md",
+    "path": "plugin/skills/check-my-app/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T21:02:07.433Z",
+    "stars": 145,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-25T20:05:05Z",
+    "license": "MIT"
+  }
+}

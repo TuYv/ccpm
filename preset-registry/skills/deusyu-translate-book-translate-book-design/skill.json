@@ -1,0 +1,25 @@
+{
+  "id": "deusyu-translate-book-translate-book-design",
+  "name": "translate-book-design",
+  "description": "Design and visually verify translate-book frontend changes, including offline HTML readers, bilingual layout, contents navigation, typography, shared styles and ebook templates. Use for creating, changing or reviewing pages in this repository. Ordinary book translation does not need this workflow.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "deusyu",
+  "install_path": ".claude/skills/translate-book-design/SKILL.md",
+  "source": {
+    "repo": "deusyu/translate-book",
+    "url": "https://github.com/deusyu/translate-book/blob/main/.agents/skills/translate-book-design/SKILL.md",
+    "path": ".agents/skills/translate-book-design/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:11:54.243Z",
+    "stars": 2629,
+    "language": "Python",
+    "pushed_at": "2026-12-25T16:35:17Z",
+    "license": "MIT"
+  }
+}

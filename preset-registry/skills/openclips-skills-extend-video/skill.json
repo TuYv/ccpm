@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-extend-video",
+  "name": "extend-video",
+  "description": "'Takes a finished clip and one sentence about what happens next, and returns one longer clip, with your part as it was and new seconds that go on in the same shot. Use when: A clip is too short for its placement, or stops in the middle of a movement. The same shot should go on, with the same people, light and camera. Asked for as \"It ends too early, I need 15 seconds.\", \"Se corta demasiado pronto, necesito 15 segundos.\". Not for: a person who goes on speaking to the camera; the same seconds once",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/extend-video/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/extend-video/SKILL.md",
+    "path": "plugins/openclips/skills/extend-video/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:57:34.640Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T20:56:18Z",
+    "license": "MIT"
+  }
+}

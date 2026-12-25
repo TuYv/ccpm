@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-upscale-video",
+  "name": "upscale-video",
+  "description": "'Takes a small or soft clip and returns the same one larger and clearer, at 1080p, 2K or 4K. Use when: A clip looks soft next to the others, or a platform asks for a larger one. Only a small copy is left, such as one that came through a chat. Asked for as \"This clip is too soft for the ad. Make it 4K.\", \"Este video se ve borroso para el anuncio. Pásalo a 4K.\". Not for: changing what is in the clip; another shape, such as a wide clip made tall; work in another program that the person names, such ",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/upscale-video/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/upscale-video/SKILL.md",
+    "path": "plugins/openclips/skills/upscale-video/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:57:36.472Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T20:56:18Z",
+    "license": "MIT"
+  }
+}

@@ -39,7 +39,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.13.0'` before the line.
+When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -81,15 +81,15 @@ A real answer, shortened:
 ```
 
 ## The hosted calls
-
-1. `upload_media`: The video is on the person's device. Send `{"workspace_id": "<workspace id>", "slots": [{"key": "video", "label": "The video to caption", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": "<workspace id>", "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the video.
-3. `preview_cost`: Always, before the transcript is paid. Send `{"workspace_id": "<workspace id>", "family": "media_transcripts", "body": {"creativeId": "<creative id>", "language": "en"}}`. Gives: tokenCost. Show it, say that drawing the words has its own price later and that a word can be misheard, and wait for a yes to it.
-4. `transcribe_media`: Once, after the yes. Send `{"workspace_id": "<workspace id>", "creativeId": "<creative id>", "language": "en", "expectedCredits": 7}`. Gives: job. expectedCredits is a number, not text. In the place of 7, send the tokenCost that the person said yes to.
-5. `wait_for_job`: Until the status is done. Send `{"workspace_id": "<workspace id>", "job": "<job>", "waitS": 20}`. Gives: The words with their times. Put the names right in them yourself, and show the person the words and numbers before you draw.
-6. `make_captions`: After the words are right. Send `{"workspace_id": "<workspace id>", "language": "en", "sources": [{"words": "<the corrected words>"}]}`. Gives: The SRT file and the caption cards.
-7. `add_text_to_video`: To draw the cards. Without expected_credits it says its price and draws nothing. Send `{"workspace_id": "<workspace id>", "creative_id": "<creative id>", "texts": [{"text": "<the words of one card>", "startS": 0.4, "durationS": 1.8, "position": "lower"}]}`. Gives: The price. Show it and wait for a second yes.
-8. `add_text_to_video`: Once, after the second yes. Send `{"workspace_id": "<workspace id>", "creative_id": "<creative id>", "texts": "<the same texts>", "expected_credits": 15}`. Gives: expected_credits is a number too, the price of the second yes in the place of 15. You get the link to the video, or a jobRef for wait_for_job while it is still being made.
+The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The video is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "video", "label": "The video to caption", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
+2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the video.
+3. `preview_cost`: Always, before the transcript is paid. Send `{"workspace_id": 1234, "family": "media_transcripts", "body": {"creativeId": 5678, "language": "en"}}`. Gives: tokenCost. Show it, say that drawing the words has its own price later and that a word can be misheard, and wait for a yes to it.
+4. `transcribe_media`: Once, after the yes. Send `{"workspace_id": 1234, "creativeId": 5678, "language": "en", "expectedCredits": 7}`. Gives: job. expectedCredits is a number, not text. In the place of 7, send the tokenCost that the person said yes to.
+5. `wait_for_job`: Until the status is done. Send `{"workspace_id": 1234, "job": "<job>", "waitS": 20}`. Gives: The words with their times. Put the names right in them yourself, and show the person the words and numbers before you draw.
+6. `make_captions`: After the words are right. Send `{"workspace_id": 1234, "language": "en", "sources": [{"words": "<the corrected words>"}]}`. Gives: The SRT file and the caption cards.
+7. `add_text_to_video`: To draw the cards. Without expected_credits it says its price and draws nothing. Send `{"workspace_id": 1234, "creative_id": 5678, "texts": [{"text": "<the words of one card>", "startS": 0.4, "durationS": 1.8, "position": "lower"}]}`. Gives: The price. Show it and wait for a second yes.
+8. `add_text_to_video`: Once, after the second yes. Send `{"workspace_id": 1234, "creative_id": 5678, "texts": "<the same texts>", "expected_credits": 15}`. Gives: expected_credits is a number too, the price of the second yes in the place of 15. You get the link to the video, or a jobRef for wait_for_job while it is still being made.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 

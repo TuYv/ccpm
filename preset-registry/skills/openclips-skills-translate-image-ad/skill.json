@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-translate-image-ad",
+  "name": "translate-image-ad",
+  "description": "'Takes one finished picture with words on it and a list of languages, and returns the same picture once for each language, with only the words changed. Use when: A static ad, a banner, a poster or a social post works in one country and is needed in others. The layered design file is gone, and only the finished picture is left. Asked for as \"Same ad in German, French and Spanish.\", \"El mismo anuncio en inglés, francés y alemán.\". Not for: knowing what a sign, a menu or a screenshot says; a video ",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/translate-image-ad/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/translate-image-ad/SKILL.md",
+    "path": "plugins/openclips/skills/translate-image-ad/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:57:36.197Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T20:56:18Z",
+    "license": "MIT"
+  }
+}

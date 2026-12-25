@@ -42,7 +42,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips change-anything-in-a-video --input serum.mp4 --change "Make the purple rubber bulb matte black" --keep "the purple logo and all words on the label" --people same --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `change-anything-in-a-video` because it is older, put `uvx --from 'openclips-core>=0.13.0'` before the line.
+When `openclips` is not found, or does not know `change-anything-in-a-video` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -85,14 +85,14 @@ A real answer, shortened:
 ```
 
 ## The hosted calls
-
-1. `upload_media`: The clip is on the person's device. Send `{"workspace_id": "<workspace id>", "slots": [{"key": "clip", "label": "The clip to change", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": "<workspace id>", "upload_slot": "<uploadSlot>"}`. Gives: The creative id and the address of the clip.
-3. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": "<workspace id>", "family": "marketplace_proxy", "body": {"model": "seedance-2.6-edit", "prompt": "<the change in the person's words>. Everything else stays exactly the same - <what you see close to it>, the faces, all words and logos, the background, the light, the camera, the cuts and all movements.", "videoUrls": ["<address of the clip>"], "params": {"resolution": "720p", "generateAudio": false}}}`. Gives: tokenCost. resolution is 720p, 1080p or 4K. Take the clip's own, because the file comes back in this size. When the clip has sound, ask preview_cost for the two small steps after it too, with the family media_tools_extract_audio and the body {creativeId}, and the family media_tools_replace_audio and the body {creativeId, mode remove}, both with the id of the clip. Show the sum and wait for a yes to it.
-4. `generate_marketplace_video`: Once, after the yes. Send `{"workspace_id": "<workspace id>", "model": "seedance-2.6-edit", "prompt": "<the same prompt>", "videoUrls": ["<address of the clip>"], "params": "<the same params>"}`. Gives: The id of the new creative.
-5. `wait_for_creative`: Until it is no longer processing. It can take some minutes. Send `{"workspace_id": "<workspace id>", "creative_id": "<id of the new creative>"}`. Gives: The link to the clip. It has no sound yet.
-6. `extract_audio`: The clip had sound, and the new one is finished. The yes covers it. Send `{"workspace_id": "<workspace id>", "creativeId": "<id of the first clip>", "expectedCredits": "<its price>"}`. Gives: The id of the clip's own sound. Wait for it with wait_for_creative.
-7. `replace_audio`: After extract_audio. Send `{"workspace_id": "<workspace id>", "creativeId": "<id of the new creative>", "mode": "replace", "audioCreativeId": "<id of the sound>", "expectedCredits": "<its price>"}`. Gives: The new clip with the first one's sound. Wait for it with wait_for_creative, and give the person this one. When its price is another one by now, it does nothing and says the price, so ask for a yes to that.
+The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The clip is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "clip", "label": "The clip to change", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
+2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id and the address of the clip.
+3. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "seedance-2.6-edit", "prompt": "<the change in the person's words>. Everything else stays exactly the same - <what you see close to it>, the faces, all words and logos, the background, the light, the camera, the cuts and all movements.", "videoUrls": ["<address of the clip>"], "params": {"resolution": "720p", "generateAudio": false}}}`. Gives: tokenCost. resolution is 720p, 1080p or 4K. Take the clip's own, because the file comes back in this size. When the clip has sound, ask preview_cost for the two small steps after it too, with the family media_tools_extract_audio and the body {creativeId}, and the family media_tools_replace_audio and the body {creativeId, mode remove}, both with the id of the clip. Show the sum and wait for a yes to it.
+4. `generate_marketplace_video`: Once, after the yes. Send `{"workspace_id": 1234, "model": "seedance-2.6-edit", "prompt": "<the same prompt>", "videoUrls": ["<address of the clip>"], "params": "<the same params>"}`. Gives: The id of the new creative.
+5. `wait_for_creative`: Until it is no longer processing. It can take some minutes. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the clip. It has no sound yet.
+6. `extract_audio`: The clip had sound, and the new one is finished. The yes covers it. Send `{"workspace_id": 1234, "creativeId": 5678, "expectedCredits": 5}`. Gives: The id of the clip's own sound. Wait for it with wait_for_creative.
+7. `replace_audio`: After extract_audio. Send `{"workspace_id": 1234, "creativeId": 5679, "mode": "replace", "audioCreativeId": 5680, "expectedCredits": 5}`. Gives: The new clip with the first one's sound. Wait for it with wait_for_creative, and give the person this one. When its price is another one by now, it does nothing and says the price, so ask for a yes to that.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 

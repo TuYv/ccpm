@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-remove-background",
+  "name": "remove-background",
+  "description": "'Takes a photo and the name of one thing in it, and returns that thing alone as a PNG with a transparent background, or on white or a color you name. Use when: A product, a person or an animal has to stand alone, for a shop listing, an ad, a slide or a video. The thing stands on or among other things, such as a bag on a sideboard, and only the bag should stay. The same photo is needed on white or on a brand color. Asked for as \"Cut out this product.\", \"Recorta este producto.\". Not for: a new sce",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/remove-background/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/remove-background/SKILL.md",
+    "path": "plugins/openclips/skills/remove-background/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-25T20:57:35.735Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-25T20:56:18Z",
+    "license": "MIT"
+  }
+}
