@@ -1,7 +1,7 @@
 {
   "id": "daymade-claude-code-skills-cloudflare-troubleshooting",
   "name": "cloudflare-troubleshooting",
-  "description": "Investigate and resolve Cloudflare configuration issues using API-driven evidence gathering. Use when troubleshooting ERR_TOO_MANY_REDIRECTS, SSL errors, DNS issues, or any Cloudflare-related problems. Focus on systematic investigation using Cloudflare API to examine actual configuration rather than making assumptions.",
+  "description": ">- Investigate and resolve Cloudflare configuration issues using API-driven evidence gathering. Use when troubleshooting ERR_TOO_MANY_REDIRECTS, SSL errors, DNS issues, Workers Custom Domain binding conflicts (error 100117), or any Cloudflare-related problems. Focus on systematic investigation using Cloudflare API to examine actual configuration rather than making assumptions.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/daymade/claude-code-skills/blob/main/cloudflare-troubleshooting/SKILL.md",
     "path": "cloudflare-troubleshooting/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-26T06:50:02.783Z",
-    "stars": 1580,
+    "discovered_at": "2026-12-26T13:57:43.539Z",
+    "stars": 1582,
     "language": "Python",
-    "pushed_at": "2026-12-26T06:46:56Z",
+    "pushed_at": "2026-12-26T13:03:22Z",
     "license": "MIT"
-  },
-  "summary_zh": "通过 Cloudflare API 检查真实配置并定位故障，适合排查重定向循环、SSL、DNS 等问题。"
+  }
 }

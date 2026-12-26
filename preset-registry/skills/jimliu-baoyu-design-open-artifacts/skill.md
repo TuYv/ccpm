@@ -116,8 +116,7 @@ that alone is no reason to refuse an artifact they asked for.
 
 1. **Type.** Take the type id from the first word after `/open-artifacts`, or from the request (see above). A
    type's address in the request (`open-artifacts://type/<id>`, or `open-artifacts://type/<slug>@<marketplace>` for a
-   marketplace's template, as the prompt in a template's start form or details on the home page gives it) names that
-   type exactly: create it with that `type_url` as given, skip `quickstart`, and choose no other. If a named
+   marketplace's template, as the prompt in a template's start form or details gives it) names that type exactly: create it with that `type_url` as given, skip `quickstart`, and choose no other. If a named
    template or `<slug>@open-artifacts` is not installed on this computer yet, Open Artifacts automatically searches
    the official marketplace (`open-artifacts`), installs an exact match, and starts using it (mention in one line of
    your reply that you installed it from the official marketplace). When a non-official marketplace entry answers
@@ -263,6 +262,13 @@ For local sharing or administration, check `node <skill>/scripts/open-artifacts.
 - To share it, `Artifact {action: "open", url, panel: "share"}` opens its Share panel for the person; to export
   (PDF, PPTX, PNG, …), `panel: "export"`. A live address alone grants no access. Deleting a shared artifact keeps its link live:
   tell the person when the delete answer says `web_share`.
+- **An artifact published to a site** (its results have `cloud`) keeps a whole copy on this computer: work on it as on
+  any other. `view_url` opens the copy here; to give someone a link, use `cloud.view_url`, its address on the
+  site. It syncs by itself after your turn. Call `Artifact {action: "sync", url}` when the person wants it there
+  now. When the result lists `conflicts`, do what its `next` says: read what each side has, join them (a file at
+  its path; a place in a doc or a sheet with the type's own actions) and answer `mine`, or ask the person when a
+  choice would drop what someone wrote. Pass `mode` only when they ask to edit it on the site (`live`) or here
+  (`local`). `open-artifacts pull <link>` makes the copy on this computer of an artifact they made on another.
 - **Library folders** (`open-artifacts folder …`, the folders of the library page, not places on disk):
   `Artifact {action: "list"}` gives each artifact's `library_folder` (its id and path), `{action: "list", scope:
   "folders"}` lists the folders (id, name, path, parent, shared), and `{action: "move", url, library_folder: "fld_…" |

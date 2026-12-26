@@ -1,0 +1,25 @@
+{
+  "id": "shifulegend-claude-ready-rules",
+  "name": "rules",
+  "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "shifulegend",
+  "install_path": ".claude/skills/rules/SKILL.md",
+  "source": {
+    "repo": "shifulegend/claude-ready",
+    "url": "https://github.com/shifulegend/claude-ready/blob/main/.claude/rules/skill.md",
+    "path": ".claude/rules/skill.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T14:06:09.850Z",
+    "stars": 296,
+    "language": "Shell",
+    "pushed_at": "2026-12-26T12:58:29Z",
+    "license": "MIT"
+  }
+}

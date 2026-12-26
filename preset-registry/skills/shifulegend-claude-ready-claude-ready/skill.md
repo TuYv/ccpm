@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 ## Live Repo Snapshot
 - Root: !`git rev-parse --show-toplevel 2>/dev/null || pwd`
-- Status: !`(git status --short 2>/dev/null || echo "not a git repo") | head -n 50`
+- Status: !`git status --short 2>/dev/null | head -n 50; git status --short >/dev/null 2>&1 || echo "not a git repo"`
 - Top-level files: !`ls -1Aq | head -n 50`
 
 ## Untrusted input
@@ -59,7 +59,7 @@ Write ONLY approved files. For existing `CLAUDE.md`, `.claude/settings.json`, or
 2. Instruct the user to run:
    - `/context all` to verify `CLAUDE.md` loaded and check token footprint.
    - `/doctor prompt-audit` to catch conflicting, outdated, or redundant instructions (re-run after major model upgrades).
-   - `/auto-mode-setup` (optional) to configure trusted repos, buckets, and domains in `~/.claude/settings.json`.
+   - `/auto-mode-setup` (optional) to configure trusted repos, buckets, and domains in the `settings.json` in the `.claude` folder of your home directory.
    - `/verify` to check a change end to end on the verify surface found in Phase 1; it records `.claude/skills/verify/SKILL.md` (per package in a monorepo). Use `/run-skill-generator` (`.claude/skills/run-<name>/`) when the app needs complex launch steps. Do not write a custom verify skill.
 3. Point to built-in review: `/code-review <effort>` before pushing, then `/ship` or `/steward` (v2.1.333+ on GitHub) to watch a PR. A person still reviews and merges risky changes.
 4. Suggest, but never create, `/schedule` maintenance tasks (dead code, flaky tests, CI time, docs drift) with a self-contained prompt and a branch-plus-PR rule. Every six months, prune `CLAUDE.md`, rules, and hooks and add back only rules for failures that recur.
