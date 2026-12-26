@@ -7,7 +7,8 @@ description: >-
   'delegate to codex'. Also route here for local Codex upgrades (including prereleases),
   shared app-server daemon lifecycle and fault recovery:
   daemon restart, Codex hooks or spawns failing with 'Too many open files', fd exhaustion
-  diagnostics; phrases like 'codex daemon', 'daemon 重启', 'Too many open files'.
+  diagnostics; phrases like 'codex daemon', 'daemon 重启', 'Too many open files',
+  'Automatic reconnect timed out', or multiple Codex tabs losing the server.
 ---
 
 # Local Codex
@@ -135,6 +136,10 @@ Keep the key path unquoted, as in `-c mcp_servers.my-server.enabled=false`.
 `-c 'mcp_servers={}'` leaves individually declared `[mcp_servers.<name>]` tables
 from `~/.codex/config.toml` in effect.
 
+For an enabled/disabled comparison of one server's tool discovery, use the
+[isolated App Server probe](references/mcp-discovery-probe.md) with a fresh
+stdio process for each sample.
+
 #### Headless read-only reviews and stateful Stop hooks
 
 When delegating an automated read-only review (`codex exec --ephemeral -s read-only`),
@@ -197,6 +202,9 @@ rather than a second parameter or output-field table.
   the scan or flood its output.
 
 ## Session Management
+
+For reconnect timeouts or several Codex clients losing their connection,
+start with [local App Server versus upstream failure](references/shared-daemon-maintenance.md#classify-reconnect-failures-at-the-local-boundary).
 
 For a session reporting `400 Bad Request` or another model-request failure, use
 [model-request diagnostics](references/model-request-diagnostics.md) before

@@ -1,7 +1,7 @@
 {
   "id": "talkstream-ru-text-ru-score",
   "name": "ru-score",
-  "description": "> Score Russian text 0.0–10.0 across five dimensions: typography, clean language, grammar, structure, precision for the reader. Triggers: оцени текст, ru-score, оценка качества текста, насколько хорош текст, балл за текст. Use when the user wants a number rather than a list of findings. Never edits a file.",
+  "description": "> Score Russian text 0–10 across five dimensions: typography, clean language, grammar, structure, precision for the reader. Triggers: оцени текст, ru-score, оценка качества текста, насколько хорош текст, балл за текст. Use when the user wants a number rather than a list of findings. Never edits a file.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/talkstream/ru-text/blob/main/skills/ru-score/SKILL.md",
     "path": "skills/ru-score/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-26T13:24:09.807Z",
+    "discovered_at": "2026-12-26T18:28:11.040Z",
     "stars": 331,
     "language": "Shell",
-    "pushed_at": "2026-12-25T07:22:55Z",
+    "pushed_at": "2026-12-26T17:50:28Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款俄语文本质量评分工具，从排版、语言、语法、结构和表达准确性等维度给出0到10分，适合快速量化文稿质量。"
+  }
 }

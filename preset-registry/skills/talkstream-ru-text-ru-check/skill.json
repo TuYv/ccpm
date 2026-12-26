@@ -1,7 +1,7 @@
 {
   "id": "talkstream-ru-text-ru-check",
   "name": "ru-check",
-  "description": "> Full Russian text quality check against the whole corpus. Triggers: вычитай, вычитай через ru-text, прогони ru-text, проверь текст по ru-text, ru-check, полная вычитка. Use when the user asks to proofread Russian text, or when a project gate names ru-text. Returns findings with the rule behind each and a proposed replacement; never edits a file. Self-initiated runs start with a fast triage and escalate on evidence; an explicit request always runs the full corpus.",
+  "description": "> Full Russian text quality check against the whole corpus. Triggers: прогони ru-text, полная вычитка, вычитай через ru-text, проверь по ru-text, ru-check. Use only when the user asks for this full check by such words, or when the user's standing instructions or a project gate require a ru-text check. A plain «вычитай» or «проверь текст» belongs to the ru-text skill, not to this one. Returns findings with the rule behind each and a proposed replacement; never edits a file. A check that standing ",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/talkstream/ru-text/blob/main/skills/ru-check/SKILL.md",
     "path": "skills/ru-check/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-26T13:24:09.686Z",
+    "discovered_at": "2026-12-26T18:28:10.907Z",
     "stars": 331,
     "language": "Shell",
-    "pushed_at": "2026-12-25T07:22:55Z",
+    "pushed_at": "2026-12-26T17:50:28Z",
     "license": "MIT"
-  },
-  "summary_zh": "一款俄语文本质量检查工具，可基于完整语料库发现问题并给出规则依据和替换建议，适合全文校对和项目质量门禁。"
+  }
 }

@@ -430,7 +430,8 @@ Before committing:
 
 - Transcript parser tracks byte offset, only reads new bytes since last parse
 - Full re-parse only on first load or file truncation
-- Shared across tool/agent/todo widgets
+- Parses 16 MB at a time and saves after each, so a render killed by the next refresh leaves its progress to the one after
+- Shared across tool/agent/todo widgets and the cost a session started with (`utils/inherited-cost.ts`)
 
 ### Cleanup Behavior
 
