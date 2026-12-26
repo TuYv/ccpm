@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-connectors",
+  "name": "connectors",
+  "description": "Read-only source routing for ops and content work. Maps public sources through Agent-Reach and GitHub, scores maturity, writes an ops brief, and records publish drafts in an audit log against owner consent (a record, not enforcement). Requires OMC_CONNECTORS=1. Manual invocation only.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/connectors/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/connectors/SKILL.md",
+    "path": "skills/connectors/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:49.643Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

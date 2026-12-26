@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-debate",
+  "name": "debate",
+  "description": "Multi-model debate on one decision. Stances from different model families answer through omc ask in rounds, a script tallies the verdicts with quorum and panel-independence checks, and the synthesis names the strongest surviving argument. Runs only when the user asks for it.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/debate/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/debate/SKILL.md",
+    "path": "skills/debate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:50.612Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

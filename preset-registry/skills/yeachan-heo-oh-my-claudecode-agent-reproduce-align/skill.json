@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-agent-reproduce-align",
+  "name": "agent-reproduce-align",
+  "description": "Align the current project with a reference agent (codex or claude-code) after a feature exists: run both under one scenario, capture HTTP and terminal traces, compare request bodies, tool schemas and outputs, then iterate until the observable contract matches.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/agent-reproduce-align/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/agent-reproduce-align/SKILL.md",
+    "path": "skills/agent-reproduce-align/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:45.957Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

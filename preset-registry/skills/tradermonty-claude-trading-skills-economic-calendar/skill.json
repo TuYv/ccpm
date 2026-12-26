@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-economic-calendar",
+  "name": "economic-calendar",
+  "description": "Build a calendar of upcoming high- and medium-impact economic releases and central bank events (CPI, jobs, GDP, FOMC, ECB, BoJ and similar), with previous values and consensus estimates, using the Financial Modeling Prep (FMP) connector. Use when the user asks what economic data or central bank events are coming up this week or next week, or wants to plan around macro events.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/economic-calendar/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/directory/openai/economic-calendar/SKILL.md",
+    "path": "directory/openai/economic-calendar/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:16:46.800Z",
+    "stars": 11274,
+    "language": "Python",
+    "pushed_at": "2026-12-26T05:29:15Z",
+    "license": "MIT"
+  }
+}

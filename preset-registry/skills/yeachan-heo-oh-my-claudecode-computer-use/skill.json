@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-computer-use",
+  "name": "computer-use",
+  "description": "Desktop control through the qwen-cua-driver MCP server, opt-in with OMC_COMPUTER=1: read the window state before acting, verify after, and stop at guard denials.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/computer-use/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/computer-use/SKILL.md",
+    "path": "skills/computer-use/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:49.430Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

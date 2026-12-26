@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-agent-reproduce-feature",
+  "name": "agent-reproduce-feature",
+  "description": "Reproduce an existing Codex or Claude Code feature in the current project: choose a reference agent, capture HTTP request bodies, prompts, tool schemas, terminal output and local state, then implement the matching behavior.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/agent-reproduce-feature/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/agent-reproduce-feature/SKILL.md",
+    "path": "skills/agent-reproduce-feature/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:46.066Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

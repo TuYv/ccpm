@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-attach-debugger",
+  "name": "attach-debugger",
+  "description": "Attach a debugger to a running or freshly started Node or Python process when console output does not explain the bug. Manual only; loopback only; never attaches to production without consent.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/attach-debugger/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/attach-debugger/SKILL.md",
+    "path": "skills/attach-debugger/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:47.481Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

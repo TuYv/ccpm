@@ -1,7 +1,7 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-doc-delivery",
   "name": "doc-delivery",
-  "description": "Export a Markdown document to PPTX, DOCX, PDF or Markdown with pandoc, after the user confirms it.",
+  "description": "Export a Markdown document to PPTX, DOCX, PDF, XLSX or Markdown after the user confirms it. An advertised document skill renders it; otherwise omc docs export (pandoc) does. XLSX needs an advertised skill.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/doc-delivery/SKILL.md",
     "path": "skills/doc-delivery/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-26T00:24:46.665Z",
-    "stars": 41435,
+    "discovered_at": "2026-12-26T06:13:51.681Z",
+    "stars": 41436,
     "language": "TypeScript",
-    "pushed_at": "2026-12-25T15:56:34Z",
+    "pushed_at": "2026-12-26T05:52:41Z",
     "license": null
   }
 }

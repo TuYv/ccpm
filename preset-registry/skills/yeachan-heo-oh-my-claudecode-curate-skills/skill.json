@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-curate-skills",
+  "name": "curate-skills",
+  "description": "Manual review of learned skills: proposes merges and patches for overlapping or stale skills, applies them only after the user agrees, backs up first and archives instead of deleting.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/curate-skills/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/curate-skills/SKILL.md",
+    "path": "skills/curate-skills/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:50.417Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

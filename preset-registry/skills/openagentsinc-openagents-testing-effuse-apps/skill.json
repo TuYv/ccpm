@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-testing-effuse-apps",
+  "name": "testing-effuse-apps",
+  "description": "Test Effuse HTTP routes, models, queues, durable workflows, AI agents, and OTel PII scrubbing with @openagentsinc/effuse/testing and @anomaly/tear.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/testing-effuse-apps/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/effuse/templates/starter/.agents/skills/testing-effuse-apps/SKILL.md",
+    "path": "packages/effuse/templates/starter/.agents/skills/testing-effuse-apps/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:15:01.173Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:32:10Z",
+    "license": null
+  }
+}

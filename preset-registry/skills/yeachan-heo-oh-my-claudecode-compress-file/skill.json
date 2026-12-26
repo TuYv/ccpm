@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-compress-file",
+  "name": "compress-file",
+  "description": "Compress one prompt, skill, or spec file for a model reader, then run a checker script that flags lost placeholders, code blocks, frontmatter, tags, numbers, and modal or negation words",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/compress-file/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/compress-file/SKILL.md",
+    "path": "skills/compress-file/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:49.330Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-aside",
+  "name": "aside",
+  "description": "Run the external Aside CLI via `omc aside` for a prompt, account status or the MCP registration line, with no raw CLI assembly; OMC does not install Aside",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/aside/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/aside/SKILL.md",
+    "path": "skills/aside/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:47.116Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

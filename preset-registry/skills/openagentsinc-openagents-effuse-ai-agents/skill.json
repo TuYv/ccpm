@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-effuse-ai-agents",
+  "name": "effuse-ai-agents",
+  "description": "Build provider-agnostic AI agents, schema-typed tools, workflow human approvals, and vector search with @openagentsinc/effuse/ai.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/effuse-ai-agents/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/effuse/templates/starter/.agents/skills/effuse-ai-agents/SKILL.md",
+    "path": "packages/effuse/templates/starter/.agents/skills/effuse-ai-agents/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:15:00.696Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:32:10Z",
+    "license": null
+  }
+}

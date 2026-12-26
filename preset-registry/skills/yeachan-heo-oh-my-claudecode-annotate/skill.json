@@ -1,0 +1,25 @@
+{
+  "id": "yeachan-heo-oh-my-claudecode-annotate",
+  "name": "annotate",
+  "description": "Act on the user's numbered notes about a file or about the last reply. The notes are rendered as feedback first; nothing is edited unless the user asks. Needs the `omc` CLI on PATH and OMC_ANNOTATE=1 in the session environment; the arguments are split on spaces, so paths must not contain spaces.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Yeachan-Heo",
+  "install_path": ".claude/skills/annotate/SKILL.md",
+  "source": {
+    "repo": "Yeachan-Heo/oh-my-claudecode",
+    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/annotate/SKILL.md",
+    "path": "skills/annotate/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:13:46.387Z",
+    "stars": 41436,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:52:41Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-upgrading-effuse",
+  "name": "upgrading-effuse",
+  "description": "Upgrade @openagentsinc/effuse, @openagentsinc/effuse-cli, and effect safely across minor and major releases and verify forward-only migrations.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/upgrading-effuse/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/effuse/templates/starter/.agents/skills/upgrading-effuse/SKILL.md",
+    "path": "packages/effuse/templates/starter/.agents/skills/upgrading-effuse/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T06:15:01.295Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T05:32:10Z",
+    "license": null
+  }
+}
