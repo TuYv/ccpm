@@ -1,7 +1,7 @@
 {
   "id": "himself65-finance-skills-hyperliquid-reader",
   "name": "hyperliquid-reader",
-  "description": "> Read Hyperliquid (app.hyperliquid.xyz) perp and spot market data through opencli and Hyperliquid's public info API: mark, oracle, and mid prices, 24h change, funding rates (hourly and annualized APR), open interest, volume, the L2 order book, OHLCV candles, funding history, and cross-venue funding comparisons (Hyperliquid vs Binance vs Bybit) for funding arbitrage. Use this skill whenever the user mentions Hyperliquid (HL, HL DEX, hyperliquid.xyz) or asks about its perps, spot pairs such as PU",
+  "description": "> Read Hyperliquid (app.hyperliquid.xyz) perp and spot market data through opencli and Hyperliquid's public info API: mark, oracle, and mid prices, 24h change, funding rates (hourly and annualized APR), open interest, volume, the L2 order book, OHLCV candles, funding history, and cross-venue funding comparisons (Hyperliquid vs Binance vs Bybit) for funding arbitrage. Covers crypto perps, spot pairs such as HYPE/USDC, and builder-dex (HIP-3) perps on stocks, indices, and commodities such as xyz:N",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/himself65/finance-skills/blob/main/plugins/data-providers/skills/hyperliquid-reader/SKILL.md",
     "path": "plugins/data-providers/skills/hyperliquid-reader/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-26T19:03:45.913Z",
+    "discovered_at": "2026-12-26T22:45:26.924Z",
     "stars": 3738,
     "language": "JavaScript",
-    "pushed_at": "2026-11-04T06:45:41Z",
+    "pushed_at": "2026-12-26T22:45:23Z",
     "license": "MIT"
   }
 }
