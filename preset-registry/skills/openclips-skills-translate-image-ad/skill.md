@@ -20,7 +20,6 @@ Not for:
 - Work in another program that the person names, such as one in which they have the layered file: use that program, and do not offer this as a second way.
 
 ## Which way
-
 - **A shell, and a key in `OPENCLIPS_API_KEY`:** use the command. A key spends top-up credits only.
 - **No shell, or no key:** use the hosted server at `https://mcp.openclips.ai`. It also spends plan and sign-up credits.
 
@@ -31,7 +30,6 @@ One yes covers every step, up to the sum that was shown: one picture for each la
 **Say this in the same message as the price, before the yes, and leave none of it out:** Your agent wrote the translations and no native speaker has read them, so let somebody who speaks the language read them, above all the slogan and each promise. Changing a line later costs a new picture.
 
 ## The command
-
 ```bash
 openclips translate-image-ad --input ad.png --languages de,fr,es --words ad-words.json
 ```
@@ -42,7 +40,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips translate-image-ad --input ad.png --languages de,fr,es --words ad-words.json --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `translate-image-ad` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `translate-image-ad` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -75,20 +73,17 @@ A real answer, shortened:
 ```
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The ad is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "ad", "label": "The ad to translate", "accept": "image"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the ad.
-3. `view_creatives`: Before you translate. Send `{"workspace_id": 1234, "creative_ids": [5678], "width_px": 1280}`. Gives: The picture. Write down every text on it with its translation in each language, and what has to stay, such as the words on the product. Show the person this list.
-4. `preview_cost`: Always, once for each language, before anything is paid. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "gpt-image-2.6-sunburst", "prompt": "Edit this finished ad. Replace its words with their German version and change nothing else. 1. \"<old text>\" becomes \"<new text>\". 2. ... Write each new text letter for letter, once, in the place of the old one, in its typeface, weight, color, slant and alignment. Where it is longer, break the line at a space or set it a little smaller. These words stay exactly as they are - <what stays>. The photo, the product, its label, the shapes, the colors and the crop stay exactly as they are. Add no other text.", "images": [5678], "params": {"size": "1632x2048", "quality": "high"}}}`. Gives: tokenCost. size has the shape of the ad, with both sides divisible by 16. Show the translations and the sum of all languages in one message, and wait for a yes to it.
-5. `generate_marketplace_image`: Once for each language, after the yes. Send `{"workspace_id": 1234, "model": "gpt-image-2.6-sunburst", "prompt": "<the same prompt>", "images": [5678], "params": "<the same params>"}`. Gives: The id of the new creative.
-6. `wait_for_creative`: Until it is no longer processing. It takes about a minute. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the picture. Look at it with view_creatives at 1280 pixels, and at the picture behind the link for the small print. Read every word back, and tell the person each one that differs from the list, above all prices and dates.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The ad is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "ad", "label": "The ad to translate", "accept": "image"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the ad.
+2. `view_creatives`: Before you translate. Send `{"workspace_id": 1234, "creative_ids": [5678], "width_px": 1280}`. Gives: The picture. Write down every text on it with its translation in each language, and what has to stay, such as the words on the product. Show the person this list.
+3. `preview_cost`: Always, once for each language, before anything is paid. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "gpt-image-2.6-sunburst", "prompt": "Edit this finished ad. Replace its words with their German version and change nothing else. 1. \"<old text>\" becomes \"<new text>\". 2. ... Write each new text letter for letter, once, in the place of the old one, in its typeface, weight, color, slant and alignment. Where it is longer, break the line at a space or set it a little smaller. These words stay exactly as they are - <what stays>. The photo, the product, its label, the shapes, the colors and the crop stay exactly as they are. Add no other text.", "images": [5678], "params": {"size": "1632x2048", "quality": "high"}}}`. Gives: tokenCost. size has the shape of the ad, with both sides divisible by 16. Show the translations and the sum of all languages in one message, and wait for a yes to it.
+4. `generate_marketplace_image`: Once for each language, after the yes. Send `{"workspace_id": 1234, "model": "gpt-image-2.6-sunburst", "prompt": "<the same prompt>", "images": [5678], "params": "<the same params>"}`. Gives: The id of the new creative. Then `wait_for_creative`: Until it is no longer processing. It takes about a minute. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the picture. Look at it with view_creatives at 1280 pixels, and at the picture behind the link for the small print. Read every word back, and tell the person each one that differs from the list, above all prices and dates.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
 On the hosted route the whole picture is drawn anew, so the photo and the label can move or change a little, and nobody but you reads the words back. The command puts the original's own pixels back everywhere but behind the texts, and compares every word by itself.
 
 ## Look before you hand it over
-
 - Translate for an ad and not word for word. Keep each text about as long as the first one, write prices, dates and percentages as that country does, and never turn a currency, a date, a size or a claim into another one.
 - Before you ask for the price, look in each line for a promise that has become bigger or different, because no check of numbers finds it. "36 hours in the making" is no 36 hours of handwork. Mend such a line, and show the person one that you are not sure of beside the first one.
 - Portuguese is not the same in Brazil and in Portugal, and Spanish not in Mexico and in Spain. When the country is not clear, ask which one, and take pt-BR, pt-PT, es-MX or es-ES.
@@ -109,7 +104,6 @@ On the hosted route the whole picture is drawn anew, so the photo and the label 
 - When the same line stands in the ad and on the product, the command cannot tell the two places apart and says so before the price.
 
 ## When something stops
-
 - **The answer gives a file to fill in:** Nothing was paid. Look at the ad yourself, save the file, mend what was read wrong, move what stays to `keep`, write the translations, and make the call again with --words.
 - **Words of the ad stand neither in `lines` nor in `keep`:** Nothing was paid. Look at the ad. Add each of them to one of the two lists.
 - **The question says that a line has other numbers than the ad:** Nothing was paid. Mend the file, or tell the person why it differs, such as 6 p.m. that is 18 Uhr in German.

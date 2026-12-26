@@ -1,8 +1,6 @@
 ---
 name: oma-image
-description: Generate raster images, reference-guided variations, or one
-  described change to a picture through the OMA image CLI. Use for image assets
-  or vendor comparisons; masks, crops, and resizing use an editor.
+description: "Generate raster images, reference-guided variations, or one described change to a picture through the OMA image CLI. Use for image assets or vendor comparisons; masks, crops, and resizing use an editor."
 ---
 
 # Image Agent - Multi-Vendor Image Router

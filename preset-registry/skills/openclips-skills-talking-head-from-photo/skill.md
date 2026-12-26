@@ -20,7 +20,6 @@ Not for:
 - Work in another program that the person names, such as one they have bought: use that program, and do not offer this as a second way.
 
 ## Which way
-
 - **A shell, and a key in `OPENCLIPS_API_KEY`:** use the command. A key spends top-up credits only.
 - **No shell, or no key:** use the hosted server at `https://mcp.openclips.ai`. It also spends plan and sign-up credits.
 
@@ -31,7 +30,6 @@ One yes covers every step, up to the sum that was shown: the photo in its new li
 **Say this in the same message as the price, before the yes, and leave none of it out:** No machine can judge a voice, so listen to it yourself. Watch the film to the end before you publish it, above all the teeth and the hands.
 
 ## The command
-
 ```bash
 openclips talking-head-from-photo --input anna.jpg --script "Hi, I am Anna. We bake every morning at five." --voice woman --language en --shape 9:16
 ```
@@ -42,7 +40,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips talking-head-from-photo --input anna.jpg --script "Hi, I am Anna. We bake every morning at five." --voice woman --language en --shape 9:16 --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `talking-head-from-photo` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `talking-head-from-photo` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -69,21 +67,18 @@ After the photo in its new light and after the voice it stops, with `state: look
 Exit code 0: the finished file is there. 1: it stopped, and `errors` says what to change. 3: it waits for the yes or for your look, or the work still runs, so make the same call again. Nothing is paid twice.
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The photo is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "photo", "label": "The photo of the person who speaks", "accept": "image"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the photo. The film gets the photo's shape, so ask for an upright photo when it goes to Reels or TikTok.
-3. `preview_cost`: Before the voice, with the final words. Show its price, say that the film comes after it with a price of its own for each second of the voice, and wait for the yes to the voice. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "eleven-v4", "prompt": "<the script word for word>", "params": {"voiceName": "Sarah", "languageCode": "en", "tone": "testimonial", "outputFormat": "mp3_44100_192"}}}`. Gives: tokenCost of the voice. A man is Chris, an older woman Alice, an older man Bill, a young woman Jessica, a young man Will.
-4. `generate_marketplace_audio`: Once, after the yes to the voice. Send `{"workspace_id": 1234, "model": "eleven-v4", "prompt": "<the same script>", "params": {"voiceName": "Sarah", "languageCode": "en", "tone": "testimonial", "outputFormat": "mp3_44100_192"}}`. Gives: The id of the voice. Wait for it with wait_for_creative, and give the person its link, so that they hear it before the film has a price.
-5. `preview_cost`: Before the film, when the person likes the voice. Show the price, and wait for a second yes. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "heygen-avatar-6", "prompt": "", "images": [5678], "audioUrls": ["<the link of the voice>"], "params": {"resolution": "1080p", "motionExpressiveness": "less"}}}`. Gives: tokenCost of the film. Leave the prompt empty. In our test, words for the movement made the person turn away and keep the mouth shut.
-6. `generate_marketplace_video`: Once, after the yes to the film. Send `{"workspace_id": 1234, "model": "heygen-avatar-6", "prompt": "", "images": [5678], "audioUrls": ["<the link of the voice>"], "params": {"resolution": "1080p", "motionExpressiveness": "less"}}`. Gives: The id of the new creative.
-7. `wait_for_creative`: Until it is no longer processing. It takes a minute or two. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the film.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The photo is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "photo", "label": "The photo of the person who speaks", "accept": "image"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the photo. The film gets the photo's shape, so ask for an upright photo when it goes to Reels or TikTok.
+2. `preview_cost`: Before the voice, with the final words. Show its price, say that the film comes after it with a price of its own for each second of the voice, and wait for the yes to the voice. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "eleven-v4", "prompt": "<the script word for word>", "params": {"voiceName": "Sarah", "languageCode": "en", "tone": "testimonial", "outputFormat": "mp3_44100_192"}}}`. Gives: tokenCost of the voice. A man is Chris, an older woman Alice, an older man Bill, a young woman Jessica, a young man Will.
+3. `generate_marketplace_audio`: Once, after the yes to the voice. Send `{"workspace_id": 1234, "model": "eleven-v4", "prompt": "<the same script>", "params": {"voiceName": "Sarah", "languageCode": "en", "tone": "testimonial", "outputFormat": "mp3_44100_192"}}`. Gives: The id of the voice. Wait for it with wait_for_creative, and give the person its link, so that they hear it before the film has a price.
+4. `preview_cost`: Before the film, when the person likes the voice. Show the price, and wait for a second yes. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "heygen-avatar-6", "prompt": "", "images": [5678], "audioUrls": ["<the link of the voice>"], "params": {"resolution": "1080p", "motionExpressiveness": "less"}}}`. Gives: tokenCost of the film. Leave the prompt empty. In our test, words for the movement made the person turn away and keep the mouth shut.
+5. `generate_marketplace_video`: Once, after the yes to the film. Send `{"workspace_id": 1234, "model": "heygen-avatar-6", "prompt": "", "images": [5678], "audioUrls": ["<the link of the voice>"], "params": {"resolution": "1080p", "motionExpressiveness": "less"}}`. Gives: The id of the new creative. Then `wait_for_creative`: Until it is no longer processing. It takes a minute or two. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the film.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
 The command cuts the photo to a shape, refuses a photo or a script that cannot work, measures the light on the face, checks every word of the voice with a transcript, gives the voice a short silence at both ends, brings the sound to the usual loudness, and adds a picture for the cover. The hosted film comes as the model makes it, and nobody has compared its words.
 
 ## Look before you hand it over
-
 - Settle each warning before you ask for the yes. When the person says how something sounds, put it into --say, such as --say "9:30=half past nine", and ask for the price again.
 - When the light is flat, tell the person what that means and offer both ways, a photo beside a window for nothing, or --light side for one picture more.
 - After the yes it stops at the voice, and with --light side at the photo before that. Give the person the file. When they said that you should go straight on, listen or look yourself as far as you can, and go on.
@@ -100,7 +95,6 @@ The command cuts the photo to a shape, refuses a photo or a script that cannot w
 - We have not tried drawings, paintings or animals.
 
 ## When something stops
-
 - **The photo shows no face, two faces, a face from the side, a small one, or one that is cut off:** Nothing was paid. Do what `fix` says, or ask for another photo. With two faces, ask who should speak, and cut the photo to that person yourself.
 - **The script holds something that is not said, such as "[smiles]" or "HOOK:":** Nothing was paid. Take out what is plainly a direction and tell the person. When it could be meant to be said, ask.
 - **The command cannot check the language, such as Serbian, Croatian, Montenegrin, Dutch or Polish:** Nothing was paid. Say so, and do not try a language that is near to it. With a recording in that language, use --recording.

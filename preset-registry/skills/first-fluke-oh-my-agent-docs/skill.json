@@ -1,0 +1,25 @@
+{
+  "id": "first-fluke-oh-my-agent-docs",
+  "name": "docs",
+  "description": "Documentation drift detection and sync via `oma-docs`. Verify mode finds broken refs in all repo markdown (default glob `**/*.md`), sync mode proposes patches for docs affected by a git diff, i18n mode surfaces stale translations, and lint mode checks CJK em-dash style plus wrong-language placeholders across all locales.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "first-fluke",
+  "install_path": ".claude/skills/docs/SKILL.md",
+  "source": {
+    "repo": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/docs/SKILL.md",
+    "path": ".agents/skills/docs/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:08:12.837Z",
+    "stars": 1549,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:52:48Z",
+    "license": null
+  }
+}

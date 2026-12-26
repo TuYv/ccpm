@@ -19,19 +19,17 @@ Not for:
 - A cut to an exact box that the person names in pixels: use ffmpeg with its crop filter, because this chooses the place itself.
 
 ## Which way
-
 - **A shell:** use the command. It works on this computer, costs nothing, needs no key and no yes, and sends no file away.
 - **No shell:** use the hosted server at `https://mcp.openclips.ai`. There it costs credits, so show the price that comes back and wait for the person's yes.
 
 **Tell the person this with the file:** The command chose the frame by itself. Look at each file once, and where it stands wrong, name the place with `--focus`. It costs nothing.
 
 ## The command
-
 ```bash
 openclips resize-video-for-every-format --input clip.mp4 --formats "9:16, 1:1, 4:5"
 ```
 
-When `openclips` is not found, or does not know `resize-video-for-every-format` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `resize-video-for-every-format` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -46,19 +44,16 @@ You get: One MP4 for each format, 1080 x 1920, 1080 x 1350, 1080 x 1080 or 1920 
 Exit code 0: the finished files are there. 1: it stopped, and `errors` says what to change. 3: it is still at work, so make the same call again.
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The video is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "video", "label": "The video to resize", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the video.
-3. `preview_cost`: Once for each format, before anything is paid. Send `{"workspace_id": 1234, "family": "media_tools_reframe", "body": {"creativeId": 5678, "aspectRatio": "9:16", "fit": "fill", "follow": true}}`. Gives: tokenCost for one format. Show the sum for all of them and wait for one yes to it.
-4. `reframe_media`: After the yes, once for each format. Send `{"workspace_id": 1234, "creativeId": 5678, "aspectRatio": "9:16", "fit": "fill", "follow": true, "expectedCredits": 10}`. Gives: The id of the new video and a job for wait_for_job. Where words or a product would be cut, send fit blur and leave follow out. That has another price, so ask preview_cost for it first.
-5. `wait_for_job`: Until each one is done. Send `{"workspace_id": 1234, "job": "<job>", "waitS": 20}`. Gives: The link to the finished video.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The video is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "video", "label": "The video to resize", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the video.
+2. `preview_cost`: Once for each format, before anything is paid. Send `{"workspace_id": 1234, "family": "media_tools_reframe", "body": {"creativeId": 5678, "aspectRatio": "9:16", "fit": "fill", "follow": true}}`. Gives: tokenCost for one format. Show the sum for all of them and wait for one yes to it.
+3. `reframe_media`: After the yes, once for each format. Send `{"workspace_id": 1234, "creativeId": 5678, "aspectRatio": "9:16", "fit": "fill", "follow": true, "expectedCredits": 10}`. Gives: The id of the new video and a job for wait_for_job. Where words or a product would be cut, send fit blur and leave follow out. That has another price, so ask preview_cost for it first. Then `wait_for_job`: Until each one is done. Send `{"workspace_id": 1234, "job": "<job>", "waitS": 20}`. Gives: The link to the finished video.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
 The hosted route costs credits for each format and makes one format in a call. With follow it keeps a person in the frame, also one who walks or rides by, much as the command does. But it uses one way for the whole video: it fills the frame, or it shows everything over a blurred copy. It does not look for words that would be cut, and does not decide shot by shot. The command does both, for nothing, on the person's computer.
 
 ## Look before you hand it over
-
 - Look at a few frames of each file before you hand it over. The answer says for each format and shot what was done and why, and `measured` has the seconds of every shot.
 - When something important stands outside the frame, make the same call with `--formats` for that one format and `--focus` for that one shot. It costs nothing, so ask for no price and no yes.
 - Ask which formats are needed only when the person named none and four files would be too many. Otherwise make them.
@@ -73,7 +68,6 @@ The hosted route costs credits for each format and makes one format in a call. W
 - Black bars and lines at the edges of the video are taken off. HDR videos come back in standard colors. A video with an uneven rate, as phones film it, comes back even, with its length and sound. Slow motion above 60 pictures a second loses some of them there, and the command says how many.
 
 ## When something stops
-
 - **The answer says running:** The computer is still at work. Make the same call again. It costs nothing.
 - **The person or the product is not in the frame:** Name the place for that shot with `--focus`, by a second in it, and make only that format again.
 - **The picture stands smaller and the person wants it to fill the frame:** Run the command from `also`, with `--fit crop`. Say what is cut off then.

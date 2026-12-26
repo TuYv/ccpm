@@ -1,0 +1,25 @@
+{
+  "id": "first-fluke-oh-my-agent-design",
+  "name": "design",
+  "description": "Design workflow that scopes a design task, selects the applicable design guidance, and delivers findings, DESIGN.md, or design tokens through oma-design",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "first-fluke",
+  "install_path": ".claude/skills/design/SKILL.md",
+  "source": {
+    "repo": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/design/SKILL.md",
+    "path": ".agents/skills/design/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:08:12.658Z",
+    "stars": 1549,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:52:48Z",
+    "license": null
+  }
+}

@@ -1,7 +1,6 @@
 ---
 name: oma-refactor
-description: Restructure existing code while preserving observable behavior. Use
-  for targeted technical debt or hotspot work with characterization tests.
+description: "Restructure existing code while preserving observable behavior. Use for targeted technical debt or hotspot work with characterization tests."
 ---
 
 # Refactoring

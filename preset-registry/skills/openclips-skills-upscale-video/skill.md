@@ -17,7 +17,6 @@ Not for:
 - Work in another program that the person names, such as one they have bought: use that program, and do not offer this as a second way. A file that lies on their computer is fine here.
 
 ## Which way
-
 - **A shell, and a key in `OPENCLIPS_API_KEY`:** use the command. A key spends top-up credits only.
 - **No shell, or no key:** use the hosted server at `https://mcp.openclips.ai`. It also spends plan and sign-up credits.
 
@@ -26,7 +25,6 @@ Either way, show the price that comes back and wait for the person's yes. A wish
 **Say this in the same message as the price, before the yes, and leave none of it out:** Letters lower than about 12 pixels can change, and in other than Latin scripts nobody checks them, so look at labels afterwards. Letters that nobody could read in the clip stay unreadable. A caption that leaves can shine through for a frame or two after a cut. The surface of a thing can change once within a shot. Skin can gain small spots and fine lines.
 
 ## The command
-
 ```bash
 openclips upscale-video --input clip.mp4 --size 4k
 ```
@@ -37,7 +35,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips upscale-video --input clip.mp4 --size 4k --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `upscale-video` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `upscale-video` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -50,19 +48,16 @@ You get: The same clip as MP4. It keeps its length, its frames and its own sound
 Exit code 0: the finished file is there. 1: it stopped, and `errors` says what to change. 3: it waits for the yes, or the work still runs, so make the same call again. Nothing is paid twice.
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The file is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "original", "label": "The clip to enlarge", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id and the size of the original.
-3. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": 1234, "family": "enhance_proxy", "body": {"model": "p-video-upscale", "parentId": 5678, "params": {"resolution": "4k"}}}`. Gives: tokenCost. Show it, say the sentences on letters, shadows, surfaces and skin that stand above, and that on this route nobody checks any letters, and wait for a yes to it. resolution is 1080p, 2k or 4k.
-4. `enhance_asset_proxy`: Once, after the yes. Send `{"workspace_id": 1234, "model": "<the same model>", "parentId": 5678, "params": "<the same params>"}`. Gives: The id of the new creative.
-5. `wait_for_creative`: Until it is no longer processing. A clip can take some minutes. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the file.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The file is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "original", "label": "The clip to enlarge", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id and the size of the original.
+2. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": 1234, "family": "enhance_proxy", "body": {"model": "p-video-upscale", "parentId": 5678, "params": {"resolution": "4k"}}}`. Gives: tokenCost. Show it, say the sentences on letters, shadows, surfaces and skin that stand above, and that on this route nobody checks any letters, and wait for a yes to it. resolution is 1080p, 2k or 4k.
+3. `enhance_asset_proxy`: Once, after the yes. Send `{"workspace_id": 1234, "model": "<the same model>", "parentId": 5678, "params": "<the same params>"}`. Gives: The id of the new creative. Then `wait_for_creative`: Until it is no longer processing. A clip can take some minutes. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The link to the file.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
 The hosted server does not refuse a file that is large enough already, so look at its size first. In a clip from it, a caption that has gone can stay as a dark shadow for a few frames, a light strip can stand on the right or lower edge, and a full yellow can come out pale. Small letters come out crisp and often wrong there, and nobody is warned. The command checks the size, puts the original's small letters where it sees that the model spelled them differently, repairs the three faults, and puts the clip's own sound back untouched. Whether the hosted server leaves the sound untouched has not been checked, so do not promise it. A clip with captions or with a label belongs to the command.
 
 ## Look before you hand it over
-
 - The command looks for lines of small letters with a reader on this computer, which is fetched on first use, 13 MB. Before the price it names the seconds, the place and the height of the lines that it found. Afterwards it names the places where it took the original's letters. It does this where the reader spells the two films differently, or cannot tell. It is a reader and no proof, so pass both on word for word.
 - The reader knows Latin letters. It misses other scripts, letters on their head, a sign far away, a single 0 or 1, and most smudges. It cannot tell a 0 from the letter O. So look at a frame of the result yourself when a product, a price or a sign is in the clip.
 - When the answer says that the letters were not looked after, compare every label with the original before anybody uses the file. Then make the same call again. It finishes the clip anew, with the reader, and pays nothing.
@@ -80,7 +75,6 @@ The hosted server does not refuse a file that is large enough already, so look a
 - It does not fix a picture that is badly out of focus or shaken.
 
 ## When something stops
-
 - **The file is as large already:** Nothing was paid. Say so. Offer a larger size only when the person needs one.
 - **The clip is too long for the size:** Nothing was paid. Offer the next smaller size, or a shorter part of the clip.
 - **The clip is too heavy for the service:** Nothing was paid. Offer a shorter part of the clip.

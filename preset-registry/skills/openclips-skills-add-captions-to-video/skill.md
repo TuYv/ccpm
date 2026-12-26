@@ -19,7 +19,6 @@ Not for:
 - Work in another program that the person names, such as one they have bought: use that program, and do not offer this as a second way.
 
 ## Which way
-
 - **A shell, and a key in `OPENCLIPS_API_KEY`:** use the command. A key spends top-up credits only.
 - **No shell, or no key:** use the hosted server at `https://mcp.openclips.ai`. It also spends plan and sign-up credits.
 
@@ -28,7 +27,6 @@ Either way, show the price that comes back and wait for the person's yes. A wish
 **Say this in the same message as the price, before the yes, and leave none of it out:** Read the captions once before you publish. A name, a number or a comma can be wrong. The command sets it right for nothing. In a shot with a face from the side or under a hat, look whether words stand on it.
 
 ## The command
-
 ```bash
 openclips add-captions-to-video --input clip.mp4 --names "OpenClips"
 ```
@@ -39,7 +37,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -81,22 +79,19 @@ A real answer, shortened:
 ```
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The video is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "video", "label": "The video to caption", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the video.
-3. `preview_cost`: Always, before the transcript is paid. Send `{"workspace_id": 1234, "family": "media_transcripts", "body": {"creativeId": 5678, "language": "en"}}`. Gives: tokenCost. Show it, say that drawing the words has its own price later and that a word can be misheard, and wait for a yes to it.
-4. `transcribe_media`: Once, after the yes. Send `{"workspace_id": 1234, "creativeId": 5678, "language": "en", "expectedCredits": 7}`. Gives: job. expectedCredits is a number, not text. In the place of 7, send the tokenCost that the person said yes to.
-5. `wait_for_job`: Until the status is done. Send `{"workspace_id": 1234, "job": "<job>", "waitS": 20}`. Gives: The words with their times. Put the names right in them yourself, and show the person the words and numbers before you draw.
-6. `make_captions`: After the words are right. Send `{"workspace_id": 1234, "language": "en", "sources": [{"words": "<the corrected words>"}]}`. Gives: The SRT file and the caption cards.
-7. `add_text_to_video`: To draw the cards. Without expected_credits it says its price and draws nothing. Send `{"workspace_id": 1234, "creative_id": 5678, "texts": [{"text": "<the words of one card>", "startS": 0.4, "durationS": 1.8, "position": "lower"}]}`. Gives: The price. Show it and wait for a second yes.
-8. `add_text_to_video`: Once, after the second yes. Send `{"workspace_id": 1234, "creative_id": 5678, "texts": "<the same texts>", "expected_credits": 15}`. Gives: expected_credits is a number too, the price of the second yes in the place of 15. You get the link to the video, or a jobRef for wait_for_job while it is still being made.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The video is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "video", "label": "The video to caption", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id of the video.
+2. `preview_cost`: Always, before the transcript is paid. Send `{"workspace_id": 1234, "family": "media_transcripts", "body": {"creativeId": 5678, "language": "en"}}`. Gives: tokenCost. Show it, say that drawing the words has its own price later and that a word can be misheard, and wait for a yes to it.
+3. `transcribe_media`: Once, after the yes. Send `{"workspace_id": 1234, "creativeId": 5678, "language": "en", "expectedCredits": 7}`. Gives: job. expectedCredits is a number, not text. In the place of 7, send the tokenCost that the person said yes to. Then `wait_for_job`: Until the status is done. Send `{"workspace_id": 1234, "job": "<job>", "waitS": 20}`. Gives: The words with their times. Put the names right in them yourself, and show the person the words and numbers before you draw.
+4. `make_captions`: After the words are right. Send `{"workspace_id": 1234, "language": "en", "sources": [{"words": "<the corrected words>"}]}`. Gives: The SRT file and the caption cards.
+5. `add_text_to_video`: To draw the cards. Without expected_credits it says its price and draws nothing. Send `{"workspace_id": 1234, "creative_id": 5678, "texts": [{"text": "<the words of one card>", "startS": 0.4, "durationS": 1.8, "position": "lower"}]}`. Gives: The price. Show it and wait for a second yes.
+6. `add_text_to_video`: Once, after the second yes. Send `{"workspace_id": 1234, "creative_id": 5678, "texts": "<the same texts>", "expected_credits": 15}`. Gives: expected_credits is a number too, the price of the second yes in the place of 15. You get the link to the video, or a jobRef for wait_for_job while it is still being made.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
 The hosted route has two prices, one for the transcript and one for drawing, and it takes at most 40 texts in one call. It shows a whole line and not word by word, does not look for faces, and does not promise the video's own size or its untouched sound. A correction after the words are drawn costs the drawing again there. With the command only the transcript costs something, and a correction is free.
 
 ## Look before you hand it over
-
 - "The price is wrong" or "that name is wrong", said after the captions are there, means the words on the picture. Look for them in the SRT file first, and do not talk about the charge.
 - To correct a word, a number or a whole phrase, change the SRT file and run the same command again with `--words <that file>`. It costs nothing, so ask for no price and no yes. That makes a new file beside the first one, such as clip-captions-2.mp4. Tell the person which one is right, by the path in `files`.
 - Show the person the numbers and prices that the answer lists. One with two readings stands in words, such as "eleven ninety-nine" for 11.99 or 1,199, or "ten to seven" for a time or a range. A warning gives both. Ask which one is meant. A warning can also name a question mark or an accent that the voice may not have meant, with its second and its line in the SRT file. Tell the person, and change it there when they say so.
@@ -108,7 +103,6 @@ The hosted route has two prices, one for the transcript and one for drawing, and
 - Two people who talk at once become one line of words, and nobody is named. It keeps clear of faces and not of products, so a caption can stand on a label for a moment.
 
 ## When something stops
-
 - **The video has no sound, or nobody speaks in it:** Without sound nothing was paid. When the transcript found no speech, it was paid. Say so, and ask whether it is the right file.
 - **The video has captions already, as a track or from this command:** Nothing was paid. Do what `fix` says. For another look, start from the original.
 - **The language cannot be drawn:** Nothing was paid when `--language` named it. Say that the letters are missing here, and do not try another code.

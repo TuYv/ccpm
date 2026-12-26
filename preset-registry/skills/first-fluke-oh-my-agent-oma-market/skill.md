@@ -1,7 +1,6 @@
 ---
 name: oma-market
-description: Research customer pain points, trends, and competitors through the
-  OMA market engine. Use for market discovery or voice-of-customer analysis.
+description: "Research customer pain points, trends, and competitors through the OMA market engine. Use for market discovery or voice-of-customer analysis."
 ---
 
 # Market Research Agent - Community Signal Intelligence

@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-upgrading-coalesce",
+  "name": "upgrading-coalesce",
+  "description": "Upgrade @openagentsinc/coalesce and @openagentsinc/ui safely across minor and major releases, verify forward-only migrations, and check Coax persisted wire compatibility.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/upgrading-coalesce/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/coalesce/templates/starter/.agents/skills/upgrading-coalesce/SKILL.md",
+    "path": "packages/coalesce/templates/starter/.agents/skills/upgrading-coalesce/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T00:26:30.133Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:07:14Z",
+    "license": null
+  }
+}

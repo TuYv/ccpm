@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-psionic-3tier-ml",
+  "name": "psionic-3tier-ml",
+  "description": "Build AI agents, typed tools, approval workflows, and vector search on Coalesce's unified 3-tier PsionicService SDK (@openagentsinc/coalesce/ai).",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/psionic-3tier-ml/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/coalesce/templates/starter/.agents/skills/psionic-3tier-ml/SKILL.md",
+    "path": "packages/coalesce/templates/starter/.agents/skills/psionic-3tier-ml/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T00:26:29.585Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:07:14Z",
+    "license": null
+  }
+}

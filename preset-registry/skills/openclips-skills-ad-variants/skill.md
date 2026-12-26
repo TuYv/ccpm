@@ -21,7 +21,6 @@ Not for:
 **Ask first:** When a face is seen in the frames that go to the model, ask "Do you have the rights to show this person in new pictures?" before you ask for a price, and pass their answer on with `--rights`.
 
 ## Which way
-
 - **A shell, and a key in `OPENCLIPS_API_KEY`:** use the command. A key spends top-up credits only.
 - **No shell, or no key:** use the hosted server at `https://mcp.openclips.ai`. It also spends plan and sign-up credits.
 
@@ -32,7 +31,6 @@ One yes covers every step, up to the sum that was shown: the first frame of open
 **Say this in the same message as the price, before the yes, and leave none of it out:** The first seconds are drawn by a model from frames of the ad. Three of ten openings in our own tests were wrong in a way that nobody would publish. Order two and choose. Before you publish, compare the product with the real one, and see that it does what your ad says.
 
 ## How to make it good
-
 1. **Run it with the ad alone.** It is free, and it gives you `sheet.jpg`, with a row for each shot, and `end-of-opening.jpg`. Open both. See what the ad sells, what its words say and where its first thought ends.
 2. Set `--until` to the end of that thought. When words of the old opening are still on the right half of `end-of-opening.jpg`, take a later second, or they flash up after the cut.
 3. Read the first words that stay. They are often the second half of a sentence ("See the pothole. / Before it sees you."), so your words have to lead into them. And look at the first picture that stays: an opening in the same place from the same side jumps at the cut.
@@ -46,7 +44,6 @@ One yes covers every step, up to the sum that was shown: the first frame of open
 11. Watch each finished file from its start to a few seconds after the cut, and stop on the last half second of the opening: does the product still do what the ad says? If not, do not hand that file over. A new take is one new call with that one shot, written anew, and `--number` for its place. For water, cloth and cars that must not touch, take `--model seedance-2.6`. Say its price first. Give the person the files and the plan, and say which opening you would bet on, and why.
 
 ## The command
-
 ```bash
 openclips ad-variants --input bakery.mp4 --until 3.5 --sound new --shots "A bread knife presses into the dark crust, the crust cracks and steam rises. / A hand takes the last round loaf from an empty wooden shelf." --promise "the loaf is whole or freshly cut, with a dark open crust" --words "Hear that? / Last one."
 ```
@@ -57,7 +54,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips ad-variants --input bakery.mp4 --until 3.5 --sound new --shots "A bread knife presses into the dark crust, the crust cracks and steam rises. / A hand takes the last round loaf from an empty wooden shelf." --promise "the loaf is whole or freshly cut, with a dark open crust" --words "Hear that? / Last one." --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `ad-variants` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `ad-variants` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -85,20 +82,23 @@ After the first pictures it stops, with `state: look`. That question is for you 
 Exit code 0: the finished file is there. 1: it stopped, and `errors` says what to change. 3: it waits for the yes or for your look, or the work still runs, so make the same call again. Nothing is paid twice.
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The ad is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "ad", "label": "The finished ad", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel, and await_media_upload gives the id of the ad.
-2. `frames_from_video`: First, to see the ad. Without expectedCredits it says its small price. Send `{"workspace_id": 1234, "creativeId": 5678, "count": 12}`. Gives: Frames with their seconds. Choose the end of the opening, two frames that show the product and the place, and write the openings as described above.
-3. `preview_cost`: Before anything else is paid, once for one picture and once for one clip, with the bodies of the two calls below. For the clip leave `images` out. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "minimax-h3", "prompt": "<the movement>", "params": {"resolution": "768P", "duration": 4, "aspectRatio": "9:16"}}}`. Gives: tokenCost. Show the sum for all openings, with the joining, and wait for a yes to it.
-4. `generate_marketplace_image`: Once for each opening, after the yes. Send `{"workspace_id": 1234, "model": "gpt-image-2.6-sunburst", "prompt": "<the first frame of the new opening>", "images": ["<address of a frame>", "<address of the other>"], "params": {"size": "1152x2048", "quality": "high"}}`. Gives: The id of the picture. Wait for it with wait_for_creative and compare the product with the ad before you go on.
-5. `generate_marketplace_video`: Once for each opening whose picture is right. Send `{"workspace_id": 1234, "model": "minimax-h3", "prompt": "<what happens and its sound>", "images": [5679], "params": {"resolution": "768P", "duration": 4, "imageRole": "first-frame"}}`. Gives: The id of the clip. Wait for it with wait_for_creative.
-6. `edit_video`: Once for each opening. It puts the new opening in front of the rest of the ad. Send `loudness` as null too, or the ad gets another loudness. Send `{"workspace_id": 1234, "segments": [{"creativeId": 5680, "inS": 0, "outS": 3.5}, {"creativeId": 5678, "inS": 3.5, "outS": 15}], "format": "source", "reframe": "none", "cleanVoice": false, "snapToSpeech": false, "name": "<ad>-hook-01-<its idea>"}`. Gives: The version. In this call 3.5 is the second at which the old opening ends, and 15 the length of the ad. Wait for it with wait_for_job. For words on it use add_text_to_video afterwards, which has its own price.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The ad is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "ad", "label": "The finished ad", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The id of the ad.
+2. `frames_from_video`: First, to see the ad. Send `{"workspace_id": 1234, "creativeId": 5678, "count": 12, "expectedCredits": 2}`. Gives: Frames with their seconds and addresses. They lie almost a second apart, so they do not show where the opening ends.
+3. `frames_from_video`: Then close around the end of the opening. Send `{"workspace_id": 1234, "creativeId": 5678, "atS": [3.1, 3.2, 3.3, 3.4, 3.5, 3.6], "expectedCredits": 2}`. Gives: The end of the opening. Choose two frames that show the product and the place, and write the openings as described above.
+4. `preview_cost`: Before the first yes, once with the body of the picture and once with the body of the clip. While there is no picture yet, put a frame of the ad in its place in `images`: the price is the same. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "minimax-h3", "prompt": "<what happens and its sound>", "images": [5679], "params": {"resolution": "768P", "duration": 4, "imageRole": "first-frame"}}}`. Gives: tokenCost. Add the steps below, show the sum for all openings, and wait for a yes to it. The other steps have a family of their own: media_frames, media_edits, media_mixes, media_tools_reframe and media_tools_replace_audio.
+5. `generate_marketplace_image`: Once for each opening, after the yes. Send `{"workspace_id": 1234, "model": "gpt-image-2.6-sunburst", "prompt": "<the first frame of the new opening>", "images": ["<address of a frame>", "<address of the other>"], "params": {"size": "1152x2048", "quality": "high"}}`. Gives: The id of the picture. Then `wait_for_creative`: Until the picture is no longer processing. What is not ready is refused in the next call. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The picture. Look at it and compare the product with the ad before you pay for its clip.
+6. `generate_marketplace_video`: Once for each opening whose picture is right. Send `{"workspace_id": 1234, "model": "minimax-h3", "prompt": "<what happens and its sound>", "images": [5679], "params": {"resolution": "768P", "duration": 4, "imageRole": "first-frame"}}`. Gives: The id of the clip. Then `wait_for_creative`: Until the clip is no longer processing. What is not ready is refused in the next call. Send `{"workspace_id": 1234, "creative_id": 5680}`. Gives: The clip.
+7. `add_text_to_video`: Before the join, on the short clip, when the opening has words. Without expected_credits the call says its price and draws nothing. Send `{"workspace_id": 1234, "creative_id": 5680, "texts": [{"text": "Last one.", "startS": 0, "durationS": 4, "position": "upper", "size": "headline"}], "expected_credits": 5}`. Gives: The clip with its words, or a jobRef for wait_for_job while it is still being made.
+8. `edit_video`: Once for each opening. It puts the new opening in front of the rest of the ad. `loudness` is null, or the server makes the whole ad louder. Send `{"workspace_id": 1234, "segments": [{"creativeId": 5681, "inS": 0, "outS": 3.5}, {"creativeId": 5678, "inS": 3.5, "outS": 10}], "format": "source", "reframe": "none", "cleanVoice": false, "snapToSpeech": false, "loudness": null, "name": "<ad>-hook-01-<its idea>", "expectedCredits": 10}`. Gives: An edit id. In this call 3.5 is the second at which the old opening ends, and 10 the length of the ad. Then `wait_for_job`: Until the status is done. Send `{"workspace_id": 1234, "job": "edit:<id>"}`. Gives: The id of the version.
+9. `mix_audio`: The new clip is nearly silent, so the ad's own sound goes under the whole film. The sounds of the old opening come with it. Send `{"workspace_id": 1234, "stems": [{"id": "ad", "creativeId": 5678, "startS": 0}], "durationS": 10, "expectedCredits": 3}`. Gives: A job. Then `wait_for_job`: Until the status is done. Send `{"workspace_id": 1234, "job": "<job>"}`. Gives: The id of the sound.
+10. `replace_audio`: Once for each version. Send `{"workspace_id": 1234, "creativeId": 5682, "mode": "replace", "audioCreativeId": 5683, "expectedCredits": 10}`. Gives: The id of the finished version, and a job. Then `wait_for_job`: Until the status is done. Send `{"workspace_id": 1234, "job": "<job>"}`. Gives: The finished version. Watch the seconds after the cut before you hand it over.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
-On the hosted route nobody compares the rest of the ad with the original, so look at the seconds after the cut yourself. The ad's own music cannot go on under the new opening there, and words on it cost extra. The command does both, measures every frame after the opening, and writes the names and the plan for the test.
+On the hosted route nobody compares the rest of the ad with the original, so look at the seconds after the cut yourself. The film comes back with 30 frames a second, also when the ad has 24. The new clip is nearly silent there, so the ad's own sound is laid under the whole film, and the sounds of the old opening come with it. Looking, joining, words and sound are paid there. The command includes them, measures every frame after the opening, and writes the names and the plan for the test.
 
 ## Look before you hand it over
-
 - The command cannot read or hear what the ad says. You see its frames, and the person knows its sound. So ask them whether somebody speaks in the first seconds.
 - Without its folder in the Workspace (`agent-tools`) the same call is paid again. Other words cost nothing, and another shot is a new request.
 - Only the first seconds change, between one and eight of them. The new opening is exactly as long as the old one, so nothing after it moves.
@@ -110,7 +110,6 @@ On the hosted route nobody compares the rest of the ad with the original, so loo
 - An ad in HDR colors or with an uneven frame rate is refused before any price. So is one that is longer than three minutes. Of several sound tracks the first one is kept.
 
 ## When something stops
-
 - **The answer asks for the rights:** Nothing was paid. Ask the person the question in the answer, word for word, and wait. Or name frames without a face in --frames.
 - **Words cannot be read in time:** Nothing was paid. Shorten them. The answer says how many words fit.
 - **The ad has an uneven frame rate or HDR colors:** Nothing was paid. Ask for an export at a constant rate, in standard colors.

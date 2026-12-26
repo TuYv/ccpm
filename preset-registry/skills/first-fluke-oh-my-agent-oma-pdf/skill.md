@@ -1,8 +1,6 @@
 ---
 name: oma-pdf
-description: Extract PDF text, headings, tables, and images into Markdown with
-  opendataloader-pdf; Korean and English scans with kordoc. Use for PDF parsing,
-  not PDF layout creation.
+description: "Extract PDF text, headings, tables, and images into Markdown with opendataloader-pdf; Korean and English scans with kordoc. Use for PDF parsing, not PDF layout creation."
 ---
 
 # PDF Skill - PDF to Markdown Conversion

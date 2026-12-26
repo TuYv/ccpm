@@ -1,10 +1,11 @@
 ---
 name: oma-security
-description: Check application source, agent skills, MCP components, leaked
-  keys, packages, and images for security problems, validate findings, and
-  configure scan gates. Penetration tests of a scoped web test deployment run
-  only on a user-supplied, reviewed runtime platform. Use oma-qa for broad
-  quality reviews and domain skills for remediation.
+description: >
+  Check application source, agent skills, MCP components, leaked keys, packages, and
+  images for security problems, validate findings, and configure scan gates.
+  Penetration tests of a scoped web test deployment run only on a user-supplied,
+  reviewed runtime platform. Use oma-qa for broad quality reviews and domain skills
+  for remediation.
 ---
 
 # Security Scanning and Validation

@@ -20,7 +20,6 @@ Not for:
 - Seconds before the beginning: use nothing here. It goes on from the end only.
 
 ## Which way
-
 - **A shell, and a key in `OPENCLIPS_API_KEY`:** use the command. A key spends top-up credits only.
 - **No shell, or no key:** use the hosted server at `https://mcp.openclips.ai`. It also spends plan and sign-up credits.
 
@@ -29,7 +28,6 @@ Either way, show the price that comes back and wait for the person's yes. A wish
 **Say this in the same message as the price, before the yes, and leave none of it out:** The new seconds are invented, so people in them do what they never did. Use it only with people who agreed to that. A plain shirt can get a small sports mark that was not there. Look at clothes, hands, faces and words before you publish. The new sound is made up as well, and it can bring music.
 
 ## The command
-
 ```bash
 openclips extend-video --input pour.mp4 --what "She finishes pouring, sets the pot down and looks up at him" --seconds 5
 ```
@@ -40,7 +38,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips extend-video --input pour.mp4 --what "She finishes pouring, sets the pot down and looks up at him" --seconds 5 --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `extend-video` because it is older, put `uvx --from 'openclips-core>=0.17.0'` before the line.
+When `openclips` is not found, or does not know `extend-video` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -56,20 +54,17 @@ You get: One MP4 with the clip and the new part, in the clip's own size and rate
 Exit code 0: the finished file is there. 1: it stopped, and `errors` says what to change. 3: it waits for the yes, or the work still runs, so make the same call again. Nothing is paid twice.
 
 ## The hosted calls
-The numbers in these calls are examples. 1234 stands for the id of the workspace, 5678 for the id of the person's file, and 5679 and 5680 for ids that an earlier step gave. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
-1. `upload_media`: The clip is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "clip", "label": "The clip to make longer", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel.
-2. `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id and the address of the clip.
-3. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "seedance-2.6-extend", "prompt": "Extend this video. The same shot goes on from its last frame, with no cut. <what happens next>. The people, the place, the light, the colors and all words stay as they are, and the camera goes on as it moves now. Nobody speaks and there is no music.", "videoUrls": ["<address of the clip>"], "params": {"duration": 5, "resolution": "720p", "generateAudio": true}}}`. Gives: tokenCost. duration is the new seconds, 4 to 30. resolution is 720p or 1080p. Ask join_clips without expected_credits for its price only when the new part is there. Until then say that joining costs a little more, and wait for a yes to this price.
-4. `generate_marketplace_video`: Once, after the yes. Send `{"workspace_id": 1234, "model": "seedance-2.6-extend", "prompt": "<the same prompt>", "videoUrls": ["<address of the clip>"], "params": "<the same params>"}`. Gives: The id of the new creative. It holds the new part only.
-5. `wait_for_creative`: Until it is no longer processing. It can take some minutes. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The new part.
-6. `join_clips`: After that, once without expected_credits for the price, and once with it after a second yes. Send `{"workspace_id": 1234, "creative_ids": [5678, 5679], "resolution": "720p", "expected_credits": 12}`. Gives: The one longer clip, or a jobRef while it is still being made.
+The numbers in these calls are examples. 1234 stands for the workspace, 5678 for the person's file, and 5679 and the numbers after it for ids that an earlier step gave. `list_my_workspaces` gives the id of the workspace. For expected credits send the price that the person said yes to. Send your own numbers in their place, without quotation marks.
+1. `upload_media`: The clip is on the person's device. Send `{"workspace_id": 1234, "slots": [{"key": "clip", "label": "The clip to make longer", "accept": "video"}]}`. Gives: uploadSlot. The person picks the file in the panel. Then `await_media_upload`: After upload_media. Send `{"workspace_id": 1234, "upload_slot": "<uploadSlot>"}`. Gives: The creative id and the address of the clip.
+2. `preview_cost`: Always, before anything is paid. Send `{"workspace_id": 1234, "family": "marketplace_proxy", "body": {"model": "seedance-2.6-extend", "prompt": "Extend this video. The same shot goes on from its last frame, with no cut. <what happens next>. The people, the place, the light, the colors and all words stay as they are, and the camera goes on as it moves now. Nobody speaks and there is no music.", "videoUrls": ["<address of the clip>"], "params": {"duration": 5, "resolution": "720p", "generateAudio": true}}}`. Gives: tokenCost. duration is the new seconds, 4 to 30. resolution is 720p or 1080p. Ask join_clips without expected_credits for its price only when the new part is there. Until then say that joining costs a little more, and wait for a yes to this price.
+3. `generate_marketplace_video`: Once, after the yes. Send `{"workspace_id": 1234, "model": "seedance-2.6-extend", "prompt": "<the same prompt>", "videoUrls": ["<address of the clip>"], "params": "<the same params>"}`. Gives: The id of the new creative. It holds the new part only. Then `wait_for_creative`: Until it is no longer processing. It can take some minutes. Send `{"workspace_id": 1234, "creative_id": 5679}`. Gives: The new part.
+4. `join_clips`: After that, once without expected_credits for the price, and once with it after a second yes. Send `{"workspace_id": 1234, "creative_ids": [5678, 5679], "resolution": "720p", "expected_credits": 12}`. Gives: The one longer clip, or a jobRef while it is still being made.
 
 **On the hosted route only, before the yes:** If the account has never bought anything, the file carries an OpenClips watermark over the whole picture. The first purchase of any kind ends that. You cannot see whether it applies, so say it with that "if" before you ask for the yes. Files from the command never carry one, so do not mention it there.
 
 The hosted route joins the two parts as they come. The last picture stands twice, the light can change for a moment at the join, and a moving camera can stutter in the new part. It has two prices, and the whole clip is counted. The command sends only the end of the clip, takes the double picture out, evens the movement and the light, and lets the two sounds run into each other.
 
 ## Look before you hand it over
-
 - The answer names the second and the frame where the new part begins. Look at the frames around it and at the last one.
 - Only the end of the clip leaves the computer. The question before the yes says how many seconds of it.
 - Write what goes on, and not a new scene. One or two things in four seconds are enough. What cannot be seen from where the camera stands, such as pouring into a bowl that is not in the picture, makes the model cut to another view.
@@ -88,7 +83,6 @@ The hosted route joins the two parts as they come. The last picture stands twice
 - A clip with 50 or 60 pictures a second keeps them. The new part has half as many, each shown twice.
 
 ## When something stops
-
 - **The clip ends in black, on an empty picture or in a fade:** Nothing was paid. Give the part before that, and add the ending again afterwards.
 - **The sentence asks for speech:** Nothing was paid. Say what happens without words, or take a tool for talking heads.
 - **The clip is in HDR colors:** Nothing was paid. Ask for a copy in standard colors. An iPhone makes one when the clip is sent as Most Compatible.

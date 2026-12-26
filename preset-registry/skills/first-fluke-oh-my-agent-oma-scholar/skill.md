@@ -1,7 +1,6 @@
 ---
 name: oma-scholar
-description: Search academic literature and generate, validate, or compare Knows
-  paper sidecars. Use for claim/evidence analysis and literature synthesis.
+description: "Search academic literature and generate, validate, or compare Knows paper sidecars. Use for claim/evidence analysis and literature synthesis."
 ---
 
 # Scholar - Research Paper Sidecar Companion
@@ -233,4 +232,4 @@ The `oma scholar` CLI always uses `https://knows.academy` and reads no config fi
 - Checks to run after Generate or Review: `resources/checklist.md`
 - CLI subcommands: `oma scholar search|resolve|get|cite|lint`
 - Context loading: `../_shared/core/context-loading.md`
-- i18n rules: `../_shared/rules/i18n-guide.md`
+- i18n rules: `../../rules/i18n-guide.md`

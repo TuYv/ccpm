@@ -1,0 +1,25 @@
+{
+  "id": "first-fluke-oh-my-agent-architecture",
+  "name": "architecture",
+  "description": "Software architecture workflow that diagnoses architecture problems, selects the right analysis method, compares options, synthesizes stakeholder input, and produces a recommendation, review, or ADR",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "first-fluke",
+  "install_path": ".claude/skills/architecture/SKILL.md",
+  "source": {
+    "repo": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/architecture/SKILL.md",
+    "path": ".agents/skills/architecture/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:08:11.781Z",
+    "stars": 1549,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:52:48Z",
+    "license": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-queues-and-workflows",
+  "name": "queues-and-workflows",
+  "description": "Dispatch background jobs, chains, batches, unique locks, isolated cron schedules, and 5-table durable replay workflows in Coalesce.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/queues-and-workflows/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/coalesce/templates/starter/.agents/skills/queues-and-workflows/SKILL.md",
+    "path": "packages/coalesce/templates/starter/.agents/skills/queues-and-workflows/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T00:26:29.778Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:07:14Z",
+    "license": null
+  }
+}

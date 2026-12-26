@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-validation-and-auth",
+  "name": "validation-and-auth",
+  "description": "Validate requests with isomorphic Effect.Schema + regex-free Precognition, authenticate sessions/Passkeys/OA3E/PATs, authorize with Policy.define, and apply IPv6 /64 rate limiting.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/validation-and-auth/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/coalesce/templates/starter/.agents/skills/validation-and-auth/SKILL.md",
+    "path": "packages/coalesce/templates/starter/.agents/skills/validation-and-auth/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T00:26:30.309Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:07:14Z",
+    "license": null
+  }
+}

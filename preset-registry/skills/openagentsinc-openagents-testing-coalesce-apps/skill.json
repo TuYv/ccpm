@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-testing-coalesce-apps",
+  "name": "testing-coalesce-apps",
+  "description": "Test Coalesce HTTP routes, models, queues, durable workflows, 3-tier AI agents, native bridge slots, and OTel PII scrubbing with @openagentsinc/coalesce/testing and @anomaly/tear.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/testing-coalesce-apps/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/coalesce/templates/starter/.agents/skills/testing-coalesce-apps/SKILL.md",
+    "path": "packages/coalesce/templates/starter/.agents/skills/testing-coalesce-apps/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T00:26:29.961Z",
+    "stars": 518,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:07:14Z",
+    "license": null
+  }
+}

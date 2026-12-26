@@ -1,8 +1,6 @@
 ---
 name: oma-hwp
-description: "Read HWP, HWPX, HWPML, DOCX, XLSX, and PPTX files as Markdown with
-  kordoc: text, tables, images. Reads only, never creates or edits these files;
-  a PPTX that is to become a deck belongs to oma-slide."
+description: "Read HWP, HWPX, HWPML, DOCX, XLSX, and PPTX files as Markdown with kordoc: text, tables, images. Reads only, never creates or edits these files; a PPTX that is to become a deck belongs to oma-slide."
 ---
 
 # HWP Skill - HWP and Office Files to Markdown

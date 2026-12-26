@@ -1,7 +1,6 @@
 ---
 name: oma-search
-description: Find external documentation, web sources, or remote code with
-  citations. Local code navigation uses the configured code tools.
+description: "Find external documentation, web sources, or remote code with citations. Local code navigation uses the configured code tools."
 ---
 
 # Search Router

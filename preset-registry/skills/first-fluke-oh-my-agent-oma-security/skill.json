@@ -1,7 +1,7 @@
 {
   "id": "first-fluke-oh-my-agent-oma-security",
   "name": "oma-security",
-  "description": "Check application source, agent skills, MCP components, leaked keys, packages, and images for security problems, validate findings, and configure scan gates. Penetration tests of a scoped web test deployment run only on a user-supplied, reviewed runtime platform. Use oma-qa for broad quality reviews and domain skills for remediation.",
+  "description": "> Check application source, agent skills, MCP components, leaked keys, packages, and images for security problems, validate findings, and configure scan gates. Penetration tests of a scoped web test deployment run only on a user-supplied, reviewed runtime platform. Use oma-qa for broad quality reviews and domain skills for remediation.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/oma-security/SKILL.md",
   "source": {
     "repo": "first-fluke/oh-my-agent",
-    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.claude-plugin/directory/skills/oma-security/SKILL.md",
-    "path": ".claude-plugin/directory/skills/oma-security/SKILL.md",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/oma-security/SKILL.md",
+    "path": ".agents/skills/oma-security/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-25T20:59:51.264Z",
+    "discovered_at": "2026-12-26T01:08:17.159Z",
     "stars": 1549,
     "language": "TypeScript",
-    "pushed_at": "2026-12-25T14:18:29Z",
+    "pushed_at": "2026-12-26T00:52:48Z",
     "license": null
   }
 }

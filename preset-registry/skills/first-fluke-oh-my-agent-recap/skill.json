@@ -1,0 +1,25 @@
+{
+  "id": "first-fluke-oh-my-agent-recap",
+  "name": "recap",
+  "description": "Daily or period recap via `oma-recap`. Resolves a date or period from natural language, invokes `oma recap --json`, delegates theme analysis and Markdown formatting to the skill, and reports a TL;DR plus saved path.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "first-fluke",
+  "install_path": ".claude/skills/recap/SKILL.md",
+  "source": {
+    "repo": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/recap/SKILL.md",
+    "path": ".agents/skills/recap/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:08:18.548Z",
+    "stars": 1549,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:52:48Z",
+    "license": null
+  }
+}

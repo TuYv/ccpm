@@ -1,0 +1,25 @@
+{
+  "id": "luongnv89-asm-adapt-skill-to-model",
+  "name": "adapt-skill-to-model",
+  "description": "Migrate an existing skill to a new AI model or agent using the vendor's prompting guide. Use when a model is released, a skill got worse after a switch, or moves to Codex. Don't use for new skills, API code, or shortening.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "luongnv89",
+  "install_path": ".claude/skills/adapt-skill-to-model/SKILL.md",
+  "source": {
+    "repo": "luongnv89/asm",
+    "url": "https://github.com/luongnv89/asm/blob/main/skills/adapt-skill-to-model/SKILL.md",
+    "path": "skills/adapt-skill-to-model/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:03:05.507Z",
+    "stars": 981,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-25T21:55:26Z",
+    "license": "MIT"
+  }
+}

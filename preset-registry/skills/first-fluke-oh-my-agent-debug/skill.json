@@ -1,0 +1,25 @@
+{
+  "id": "first-fluke-oh-my-agent-debug",
+  "name": "debug",
+  "description": "Structured bug diagnosis and fixing workflow that reproduces, diagnoses root cause, applies a minimal fix, writes regression tests, and scans for similar patterns",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "first-fluke",
+  "install_path": ".claude/skills/debug/SKILL.md",
+  "source": {
+    "repo": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/debug/SKILL.md",
+    "path": ".agents/skills/debug/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:08:12.319Z",
+    "stars": 1549,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:52:48Z",
+    "license": null
+  }
+}

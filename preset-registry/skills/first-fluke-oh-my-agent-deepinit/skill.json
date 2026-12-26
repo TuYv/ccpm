@@ -1,0 +1,25 @@
+{
+  "id": "first-fluke-oh-my-agent-deepinit",
+  "name": "deepinit",
+  "description": "Write the AGENTS.md a project needs (commands, decisions with their reasons, what is forbidden), and other harness documents when asked",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "first-fluke",
+  "install_path": ".claude/skills/deepinit/SKILL.md",
+  "source": {
+    "repo": "first-fluke/oh-my-agent",
+    "url": "https://github.com/first-fluke/oh-my-agent/blob/main/.agents/skills/deepinit/SKILL.md",
+    "path": ".agents/skills/deepinit/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-26T01:08:12.490Z",
+    "stars": 1549,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-26T00:52:48Z",
+    "license": null
+  }
+}
