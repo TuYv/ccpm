@@ -1,0 +1,25 @@
+{
+  "id": "evermind-ai-everos-add-memory-kind",
+  "name": "add-memory-kind",
+  "description": "Add a new business memory kind end-to-end. Pick the storage combination (Markdown / SQLite / LanceDB), pick the markdown strategy (daily-log / skill-named / single-file), then wire up the schema(s), repo(s), and writer(s).",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "EverMind-AI",
+  "install_path": ".claude/skills/add-memory-kind/SKILL.md",
+  "source": {
+    "repo": "EverMind-AI/EverOS",
+    "url": "https://github.com/EverMind-AI/EverOS/blob/main/.claude/skills/add-memory-kind/SKILL.md",
+    "path": ".claude/skills/add-memory-kind/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:51:16.166Z",
+    "stars": 14219,
+    "language": "Python",
+    "pushed_at": "2026-12-27T08:13:17Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "evermind-ai-everos-release",
+  "name": "release",
+  "description": "Cut a versioned release and publish everos to PyPI via the tag-triggered workflow",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "EverMind-AI",
+  "install_path": ".claude/skills/release/SKILL.md",
+  "source": {
+    "repo": "EverMind-AI/EverOS",
+    "url": "https://github.com/EverMind-AI/EverOS/blob/main/.claude/skills/release/SKILL.md",
+    "path": ".claude/skills/release/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:51:16.889Z",
+    "stars": 14219,
+    "language": "Python",
+    "pushed_at": "2026-12-27T08:13:17Z",
+    "license": "Apache-2.0"
+  }
+}

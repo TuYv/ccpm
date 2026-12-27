@@ -43,7 +43,7 @@ openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --where ser
 
 When this computer cannot run the free way, the first command shows this price by itself and waits. It never pays without a yes. It needs macOS 11 or newer, Windows on an x64 processor, or Linux with glibc 2.28 or newer, with Python 3.12 to 3.14.
 
-When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.19.0'` before the line.
+When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.21.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
@@ -75,11 +75,12 @@ The hosted route has two prices, one for the transcript and one for drawing, whe
 
 ## Look before you hand it over
 - Say the language with `--language` when you know it. Serbian and Croatian are often taken for each other or for a neighbor.
-- The free transcript was tried in 17 languages. It is good in English, Spanish, Portuguese, German, French, Italian and Russian. In Dutch, Polish, Swedish, Turkish and Ukrainian about one word in five is wrong, and in Serbian, Croatian, Greek, Romanian and Czech one in three. For those, say so and offer the paid way.
+- When the video is in a language in which the free captions are weak, say so before you start, and offer the paid way. The list below names them. No other language was tried, so say that too.
 - "The price is wrong" or "that name is wrong", said after the captions are there, means the words on the picture. Look for them in the SRT file first, and do not talk about the charge.
 - To correct a word, a number or a whole phrase, change the SRT file and run the same command again with `--words <that file>`. It costs nothing on both ways, so ask for no price and no yes. That makes a new file beside the first one, such as clip-captions-2.mp4. Tell the person which one is right, by the path in `files`.
 - Show the person the numbers and prices that the answer lists. One with two readings stands in words, such as "eleven ninety-nine" for 11.99 or 1,199, or "ten to seven" for a time or a range. A warning gives both. Ask which one is meant. A warning can also name a question mark or an accent that the voice may not have meant, with its second and its line in the SRT file. Tell the person, and change it there when they say so.
 - A video of several minutes takes some minutes. After 100 seconds the call answers that it is still at work. Make the same call again.
+- The free captions are good in English, Spanish, German, Portuguese, French, Italian and Russian. In Turkish, Dutch, Polish, Swedish and Ukrainian about one word in five came out wrong when we tried them, so read every line before you publish. In Serbian, Croatian, Greek, Romanian and Czech it was about one in three, too much to publish without correcting it, so the paid transcript is the better choice there.
 - The words are heard on your computer by an open model. Names, and prices that are spoken in words, go wrong there more often than in the paid transcript, so read those first.
 - A spoken number can be a time or a price. The command lists every number with its second, and a correction costs nothing there.
 - Look for captions in the video first. The command finds most of those that are part of the picture and says so, but it can miss some, such as dark words on a light plate, words at one side, or Hindi.

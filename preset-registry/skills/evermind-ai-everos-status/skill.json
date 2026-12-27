@@ -1,0 +1,25 @@
+{
+  "id": "evermind-ai-everos-status",
+  "name": "status",
+  "description": "Report whether EverOS memory is working for Claude Code - server health, the identity used for capture and recall, effective configuration, and recent errors. Use when memory seems to be missing, when the user asks whether EverOS is on, or when setting the plugin up for the first time.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "EverMind-AI",
+  "install_path": ".claude/skills/status/SKILL.md",
+  "source": {
+    "repo": "EverMind-AI/EverOS",
+    "url": "https://github.com/EverMind-AI/EverOS/blob/main/plugins/claude-code/skills/status/SKILL.md",
+    "path": "plugins/claude-code/skills/status/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:51:17.689Z",
+    "stars": 14219,
+    "language": "Python",
+    "pushed_at": "2026-12-27T08:13:17Z",
+    "license": "Apache-2.0"
+  }
+}

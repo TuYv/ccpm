@@ -1,0 +1,25 @@
+{
+  "id": "hyhmrright-brooks-lint-brooks-verify",
+  "name": "brooks-verify",
+  "description": "> Use Lean 4 for explicit proofs or certified counterexamples covering Python integer predicates, stable deduplication, batch writes, Bash/xargs failures, Go handles or loop capture, Fibonacci caching, Java date races or JavaScript word lists. Explain defects using fourteen classic engineering books. Do NOT trigger for: general PR reviews, architecture, debt, test reviews, health dashboards, fixes or Lean tutorials.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "hyhmrright",
+  "install_path": ".claude/skills/brooks-verify/SKILL.md",
+  "source": {
+    "repo": "hyhmrright/brooks-lint",
+    "url": "https://github.com/hyhmrright/brooks-lint/blob/main/skills/brooks-verify/SKILL.md",
+    "path": "skills/brooks-verify/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:48:45.837Z",
+    "stars": 1628,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-24T17:39:41Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hyhmrright-brooks-lint-brooks-harness",
+  "name": "brooks-harness",
+  "description": "> Maintenance orchestrator for the brooks-lint plugin itself. Runs a sequential subagent pipeline — author → eval → QA → trigger-audit → release — to add or edit a skill, refresh the eval suite, keep the four manifests + all README translations + CHANGELOG + AGENTS/GEMINI in sync, audit trigger boundaries, and cut releases. Drives the five agents in .claude/agents/ (skill-author, eval-curator, consistency-qa, trigger-boundary-auditor, release-manager). Triggers when the maintainer asks to work O",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "hyhmrright",
+  "install_path": ".claude/skills/brooks-harness/SKILL.md",
+  "source": {
+    "repo": "hyhmrright/brooks-lint",
+    "url": "https://github.com/hyhmrright/brooks-lint/blob/main/.claude/skills/brooks-harness/SKILL.md",
+    "path": ".claude/skills/brooks-harness/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:48:44.698Z",
+    "stars": 1628,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-24T17:39:41Z",
+    "license": "MIT"
+  }
+}

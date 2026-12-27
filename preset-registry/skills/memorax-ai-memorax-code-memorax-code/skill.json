@@ -1,0 +1,25 @@
+{
+  "id": "memorax-ai-memorax-code-memorax-code",
+  "name": "memorax-code",
+  "description": ">- Use this single router for persistent coding, repository-local, work, and user-global personal memory across conversations and agents. If key context is missing, invoke it BEFORE answering or seeking clarification: (1) recalling what was asked, discussed, tried, written, or decided, even without the word \"memory\"; (2) continuing previous work when the request relies on information from earlier tasks, deliverables, or templates that is not provided in the current conversation or attachments; o",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "memorax-ai",
+  "install_path": ".claude/skills/memorax-code/SKILL.md",
+  "source": {
+    "repo": "memorax-ai/memorax-code",
+    "url": "https://github.com/memorax-ai/memorax-code/blob/main/packages/ts/memorax-code-codex-adapter/skills/memorax-code/SKILL.md",
+    "path": "packages/ts/memorax-code-codex-adapter/skills/memorax-code/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:51:15.421Z",
+    "stars": 2180,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-26T13:09:13Z",
+    "license": "MIT"
+  }
+}

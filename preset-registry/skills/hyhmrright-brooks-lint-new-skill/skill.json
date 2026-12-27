@@ -1,0 +1,25 @@
+{
+  "id": "hyhmrright-brooks-lint-new-skill",
+  "name": "new-skill",
+  "description": "> Scaffold a new brooks-lint analysis skill so it passes `npm run validate` and `npm run evals` on the first try — generates skills/{name}/SKILL.md (with the mandatory \"Do NOT trigger for:\" clause and a Process section citing guide step ranges) plus skills/{name}/{name}-guide.md (sequentially numbered steps), then appends paired eval scenarios. Triggers when the maintainer asks to \"add a new skill\", \"scaffold a skill\", or \"create a brooks-lint mode\". Do NOT trigger for: editing an existing skill",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "hyhmrright",
+  "install_path": ".claude/skills/new-skill/SKILL.md",
+  "source": {
+    "repo": "hyhmrright/brooks-lint",
+    "url": "https://github.com/hyhmrright/brooks-lint/blob/main/.claude/skills/new-skill/SKILL.md",
+    "path": ".claude/skills/new-skill/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:48:44.835Z",
+    "stars": 1628,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-24T17:39:41Z",
+    "license": "MIT"
+  }
+}

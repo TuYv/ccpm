@@ -1,0 +1,25 @@
+{
+  "id": "hyhmrright-brooks-lint-brooks-test",
+  "name": "brooks-test",
+  "description": "> Review existing tests and suites for obscurity, brittleness, duplication, mock abuse, escaped defects and slow feedback using fourteen classic engineering books. Include production failures exposed during test review. Do NOT trigger for: diff-only PR reviews (use brooks-review), writing tests from scratch or framework help.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "hyhmrright",
+  "install_path": ".claude/skills/brooks-test/SKILL.md",
+  "source": {
+    "repo": "hyhmrright/brooks-lint",
+    "url": "https://github.com/hyhmrright/brooks-lint/blob/main/skills/brooks-test/SKILL.md",
+    "path": "skills/brooks-test/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:48:45.698Z",
+    "stars": 1628,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-24T17:39:41Z",
+    "license": "MIT"
+  }
+}

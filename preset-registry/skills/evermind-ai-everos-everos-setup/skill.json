@@ -1,0 +1,25 @@
+{
+  "id": "evermind-ai-everos-everos-setup",
+  "name": "everos-setup",
+  "description": "Set up EverOS locally or connect an AI agent to EverOS Cloud memory via MCP or plugins. Use when the user asks to install, configure, or troubleshoot EverOS memory.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "EverMind-AI",
+  "install_path": ".claude/skills/everos-setup/SKILL.md",
+  "source": {
+    "repo": "EverMind-AI/EverOS",
+    "url": "https://github.com/EverMind-AI/EverOS/blob/main/skills/everos-setup/SKILL.md",
+    "path": "skills/everos-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:51:18.144Z",
+    "stars": 14219,
+    "language": "Python",
+    "pushed_at": "2026-12-27T08:13:17Z",
+    "license": "Apache-2.0"
+  }
+}

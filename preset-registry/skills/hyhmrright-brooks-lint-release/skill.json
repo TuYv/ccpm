@@ -1,0 +1,25 @@
+{
+  "id": "hyhmrright-brooks-lint-release",
+  "name": "release",
+  "description": "> Cut a brooks-lint release: set the version in package.json, propagate it across all four plugin manifests and every version-bearing text file (README badges, docs site metadata), write the CHANGELOG entry, validate, then commit, push, tag, and publish the GitHub release. Triggers when the maintainer asks to \"release\", \"cut a release\", \"ship a new version\", or \"bump and publish\" brooks-lint. Do NOT trigger for: propagating an already-decided version without releasing (use `npm run bump` directl",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "hyhmrright",
+  "install_path": ".claude/skills/release/SKILL.md",
+  "source": {
+    "repo": "hyhmrright/brooks-lint",
+    "url": "https://github.com/hyhmrright/brooks-lint/blob/main/.claude/skills/release/SKILL.md",
+    "path": ".claude/skills/release/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:48:44.983Z",
+    "stars": 1628,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-24T17:39:41Z",
+    "license": "MIT"
+  }
+}

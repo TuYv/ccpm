@@ -1,0 +1,25 @@
+{
+  "id": "hyhmrright-brooks-lint-brooks-health",
+  "name": "brooks-health",
+  "description": "> Produce an overall code quality dashboard covering PR, architecture, debt and tests using fourteen classic engineering books. Do NOT trigger for: codebase tours alone (use brooks-audit), infrastructure health, uptime, probes, running CI, or single-dimension requests.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "hyhmrright",
+  "install_path": ".claude/skills/brooks-health/SKILL.md",
+  "source": {
+    "repo": "hyhmrright/brooks-lint",
+    "url": "https://github.com/hyhmrright/brooks-lint/blob/main/skills/brooks-health/SKILL.md",
+    "path": "skills/brooks-health/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T21:48:45.418Z",
+    "stars": 1628,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-24T17:39:41Z",
+    "license": "MIT"
+  }
+}
