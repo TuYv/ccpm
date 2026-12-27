@@ -1,0 +1,25 @@
+{
+  "id": "basicmachines-co-basic-memory-memory-save-doc",
+  "name": "memory-save-doc",
+  "description": "Save a Claude Docs document as a new Basic Memory note, with a link back to the doc. Use when the user asks to save, copy, or remember a Claude doc in Basic Memory.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "basicmachines-co",
+  "install_path": ".claude/skills/memory-save-doc/SKILL.md",
+  "source": {
+    "repo": "basicmachines-co/basic-memory",
+    "url": "https://github.com/basicmachines-co/basic-memory/blob/main/skills/memory-save-doc/SKILL.md",
+    "path": "skills/memory-save-doc/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T16:30:42.544Z",
+    "stars": 5119,
+    "language": "Python",
+    "pushed_at": "2026-12-27T16:29:52Z",
+    "license": "AGPL-3.0"
+  }
+}

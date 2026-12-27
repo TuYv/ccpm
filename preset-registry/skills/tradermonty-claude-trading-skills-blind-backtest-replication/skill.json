@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-blind-backtest-replication",
+  "name": "blind-backtest-replication",
+  "description": "Prepare separate reviewer and author bundles, freeze each independent backtest submission before opening results, and compare dated selections, signals, orders, fills, weights and NAV. Use for a blind replication, first-divergence investigation or A1 replay handoff to trading-strategy-auditor. Offline research only. Does not run submitted code, evaluate economic edge or authorize trades.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/blind-backtest-replication/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/blind-backtest-replication/SKILL.md",
+    "path": "plugins/backtesting/skills/blind-backtest-replication/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T16:35:46.262Z",
+    "stars": 11316,
+    "language": "Python",
+    "pushed_at": "2026-12-27T16:23:42Z",
+    "license": "MIT"
+  }
+}
