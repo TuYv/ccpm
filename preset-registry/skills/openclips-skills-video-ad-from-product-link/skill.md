@@ -51,7 +51,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips video-ad-from-product-link --link https://shop.example.com/products/assam --claim "There are 40 cups in every tin." --words "40 cups in every tin. / That was one." --start "A full, steaming cup stands on the counter close beside the tin, and the fingers of one hand are at its handle." --action "A hand takes the full, steaming cup beside the tin by its handle and carries it out of the picture." --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `video-ad-from-product-link` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
+When `openclips` is not found, or does not know `video-ad-from-product-link` because it is older, put `uvx --from 'openclips-core>=0.19.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

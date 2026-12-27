@@ -37,7 +37,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips upscale-image --input photo.jpg --size 4k --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `upscale-image` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
+When `openclips` is not found, or does not know `upscale-image` because it is older, put `uvx --from 'openclips-core>=0.19.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

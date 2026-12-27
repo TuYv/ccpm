@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-edit-video-file",
+  "name": "edit-video-file",
+  "description": "'Takes a video file and returns it cut, joined with others, made smaller, without its sound, as a GIF, or only its sound as MP3, WAV or M4A. Use when: The sound of a video is needed as an MP3, WAV or M4A file. A video is too large for an email, a chat or a form, and has to fit in a size such as 10 MB. Only a part of a video should stay, or several parts one behind the other, cut on the exact frame. Several clips have to become one video, also when their sizes, their rates and their sound are dif",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/edit-video-file/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/edit-video-file/SKILL.md",
+    "path": "plugins/openclips/skills/edit-video-file/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-27T09:55:07.477Z",
+    "stars": 73,
+    "language": "Python",
+    "pushed_at": "2026-12-27T03:57:26Z",
+    "license": "MIT"
+  }
+}

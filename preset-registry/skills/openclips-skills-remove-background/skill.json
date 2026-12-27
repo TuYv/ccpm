@@ -1,7 +1,7 @@
 {
   "id": "openclips-skills-remove-background",
   "name": "remove-background",
-  "description": "'Takes a photo and the name of one thing in it, and returns that thing alone as a PNG with a transparent background, or on white or a color you name. Use when: A product, a person or an animal has to stand alone, for a shop listing, an ad, a slide or a video. The thing stands on or among other things, such as a bag on a sideboard, and only the bag should stay. The same photo is needed on white or on a brand color. Asked for as \"Cut out this product.\", \"Recorta este producto.\". Not for: a new sce",
+  "description": "'Takes a photo and returns what stands out in it as a PNG with a transparent background, or on white or a color you name. Use when: A product, a person or an animal has to stand alone, for a shop listing, an ad, a slide or a video. The thing stands among other things, such as a bag beside a vase, and has to stand alone. The same photo is needed on white or on a brand color. Asked for as \"Cut out this product.\", \"Recorta este producto.\". Not for: a new scene behind the subject; a video without it",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/remove-background/SKILL.md",
     "path": "plugins/openclips/skills/remove-background/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-27T02:21:26.463Z",
+    "discovered_at": "2026-12-27T09:55:08.746Z",
     "stars": 73,
     "language": "Python",
-    "pushed_at": "2026-12-25T21:41:27Z",
+    "pushed_at": "2026-12-27T03:57:26Z",
     "license": "MIT"
   }
 }

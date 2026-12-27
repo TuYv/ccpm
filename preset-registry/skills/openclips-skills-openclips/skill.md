@@ -22,6 +22,8 @@ Use the first rung that works. Call the tools by their bare names, never by a se
 2. **Shell present.** Otherwise run `openclips <tool> --json '{...}'`. It takes the same argument object and prints the same six-key answer (`ok`, `did`, `errors`, `warnings`, `files`, `next`). For a large plan use `--json @args.json`.
 3. **Neither.** Ask the person to add the hosted OAuth connector at `https://mcp.openclips.ai` in their client's connector settings. That connector lists its own tools; when the nine names are not among them, follow its own instructions instead of this playbook.
 
+**One plain job on a file that exists** needs none of these tools and no Account. With a shell, run its command: `openclips edit-video-file` (cut, join, make smaller, take the sound out or away, GIF), `openclips resize-video-for-every-format`, `openclips add-captions-to-video` or `openclips remove-background`. They work on this computer, cost nothing and need no key. `openclips <command> --help` lists their options.
+
 If no rung works, say plainly that the OpenClips tools are not connected. Never fabricate outputs.
 
 ## Quick Start (Zero Friction)

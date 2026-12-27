@@ -14,12 +14,12 @@ Takes one finished video and returns it in 9:16, 4:5, 1:1 and 16:9, one file for
 
 Not for:
 - A picture in other shapes: use the free resizer at https://openclips.ai/tools/ad-aspect-ratio-resizer, because this takes films only.
-- A smaller file for email or WhatsApp: use a video compressor, because this changes the shape and not the weight.
-- A shorter or longer video: use a video editor to shorten it, or extend-video to add seconds, because this keeps the length.
+- A smaller file for email or WhatsApp: use edit-video-file with `--do compress`, because this changes the shape and not the weight.
+- A shorter or longer video: use edit-video-file with `--do trim` to shorten it, or extend-video to add seconds, because this keeps the length.
 - A cut to an exact box that the person names in pixels: use ffmpeg with its crop filter, because this chooses the place itself.
 
 ## Which way
-- **A shell:** use the command. It works on this computer, costs nothing, needs no key and no yes, and sends no file away.
+- **A shell:** use the command. It works on this computer, costs nothing, needs no key, no account and no yes, and sends no file away.
 - **No shell:** use the hosted server at `https://mcp.openclips.ai`. There it costs credits, so show the price that comes back and wait for the person's yes.
 
 **Tell the person this with the file:** The command chose the frame by itself. Look at each file once, and where it stands wrong, name the place with `--focus`. It costs nothing.
@@ -29,7 +29,7 @@ Not for:
 openclips resize-video-for-every-format --input clip.mp4 --formats "9:16, 1:1, 4:5"
 ```
 
-When `openclips` is not found, or does not know `resize-video-for-every-format` because it is older, put `uvx --from 'openclips-core>=0.17.1'` before the line.
+When `openclips` is not found, or does not know `resize-video-for-every-format` because it is older, put `uvx --from 'openclips-core>=0.19.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
