@@ -1,0 +1,25 @@
+{
+  "id": "thedotmack-claude-mem-me",
+  "name": "me",
+  "description": "Build and use the owner's long-term memory of what they like, how they like things done, and the life it came from. Use when they type /me, ask to follow a thread through old email or files, want one of their stories found or told, say to remember a personal preference, ask \"do I like this\" or \"what do I usually\", or mention something they used to love. Also use when they ask who keeps showing up in their life, what could be found out about them, or to change what you may look at.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "thedotmack",
+  "install_path": ".claude/skills/me/SKILL.md",
+  "source": {
+    "repo": "thedotmack/claude-mem",
+    "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/me/SKILL.md",
+    "path": "plugin/skills/me/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T08:22:56.749Z",
+    "stars": 124370,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T07:33:12Z",
+    "license": "Apache-2.0"
+  }
+}

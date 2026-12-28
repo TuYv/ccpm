@@ -1,7 +1,7 @@
 {
   "id": "anomalyco-opencode-pull-request",
   "name": "pull-request",
-  "description": "Use when preparing, opening, or editing a GitHub pull request in this repository (before running gh pr create or gh pr edit). Enforces PR title format, linked-issue rules, the PR template sections checked by .github/workflows/triage-pr-standards.yml, PR sizing, and pre-push checks including bun run lint:changed.",
+  "description": "Use when preparing, opening, or editing a GitHub pull request in this repository (before running gh pr create or gh pr edit). Enforces PR title format, linked-issue rules checked by .github/workflows/triage-pr-standards.yml, PR sizing, and pre-push checks including bun run lint:changed.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/anomalyco/opencode/blob/dev/.opencode/skills/pull-request/SKILL.md",
     "path": ".opencode/skills/pull-request/SKILL.md",
     "branch": "dev",
-    "discovered_at": "2026-12-28T02:08:13.069Z",
-    "stars": 236943,
+    "discovered_at": "2026-12-28T08:54:26.178Z",
+    "stars": 237031,
     "language": "Rust",
-    "pushed_at": "2026-12-28T00:30:48Z",
+    "pushed_at": "2026-12-28T08:46:44Z",
     "license": "MIT"
   }
 }
