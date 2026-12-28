@@ -251,6 +251,9 @@ Grep-verified 2026-11-05 (`npm run docs:verify` re-checks every path). This is t
 - **Prefixing an agent's New Session Message:** `prependNewSessionMessageOnFirstTurn(prompt, message, agentSessionId)` for a turn that may be RESUMING, `prependNewSessionMessage(prompt, message)` for a spawn that is always a new provider session, both in `src/shared/newSessionMessage.ts`.
 - **Who SENT this turn (Web Login attribution):** `getActingUser()` in `src/main/web-server/auth/acting-user.ts`, `noteTurnActor()` / `resolveTurnActor()` / `forgetAgentActors()` in `src/main/web-server/auth/turn-attribution.ts`.
 - **Args an env var switches on or off (Claude's `Monitor` denial), and the env a spawn inherits:** `envGatedArgs` on the agent definition, applied by `applyAgentConfigOverrides()` over `inheritedSpawnEnv()` in `src/main/utils/agent-args.ts`.
+- **Every CLI argument of one desktop agent turn (first spawn and quota replay):** `assembleTurnArgs()` in `src/main/ipc/handlers/process/assemble-turn-args.ts`.
+- **Spawning an agent turn that keeps the computer awake until it exits:** `spawnTurn()` in `src/main/ipc/handlers/process/spawn-turn.ts`.
+- **Saving an agent's resolved Claude mode (`claudeInteractive`) from a process id:** `writeClaudeInteractiveState()` in `src/main/ipc/handlers/process/persist-claude-interactive-mode.ts`; the renderer maps the same ids with `agentIdFromProcessSessionId()` in `src/renderer/hooks/agent/internal/useOwnedSessionGate.ts`.
 - **An agent's effective environment:** `resolveAgentEnvironment()`, `isSecretEnvKey()`, `maskEnvValue()`, `envSourceLabel()` in `src/shared/agentEnvironment.ts`, rendered by `<EnvVarList>` in `src/renderer/components/ui/EnvVarList.tsx`.
 - **Tiny uppercase state chip:** `<MiniBadge>` in `src/renderer/components/ui/MiniBadge.tsx`.
 - **"How this works" text for a surface (never a permanent footer paragraph):** `<HelpHoverIcon>` in `src/renderer/components/ui/HelpHoverIcon.tsx`.
@@ -322,6 +325,9 @@ Grep-verified 2026-11-05 (`npm run docs:verify` re-checks every path). This is t
 - **Cmd/Ctrl+Shift+[ / ] on a surface with its own tabs:** `useBracketTabCycle()` (a list of tabs) or `useBracketCycle()` (any other step) in `src/renderer/hooks/utils/useBracketTabCycle.ts`; never a hand-rolled keydown listener (a source-scan test fails on one).
 - **Rendering raw terminal output (ANSI):** `useAnsiConverter(theme)` in `src/renderer/hooks/ui/useAnsiConverter.ts` for the theme-aware `ansi-to-html` converter, then `getCachedAnsiHtml(text, theme.id, converter)` in `src/renderer/utils/textProcessing.ts` to convert, sanitize (DOMPurify), and cache.
 - **Any CLI verb that can move the Maestro view:** `resolveBackgroundFlag()` (CLI side) / `readBackgroundField()` (handler side) in `src/shared/focusPlacement.ts`.
+- **Repairing a client's tab selection after its tabs changed under it:** `getValidTabSelection()` in `src/renderer/utils/tabHelpers/index.ts`
+- **Settling a desktop tab frame (`tabs_changed`) against what a browser user changed:** `reconcileTabInventory(session, frame, { lastFrame, isActiveAgent, heldUnreadTabIds })` in `src/renderer/utils/tabHelpers/inventorySync.ts`.
+- **Renaming, starring, or marking an AI tab read / unread from the browser:** `renameTabThroughDesktop()`, `starTabThroughDesktop()`, `markTabUnreadThroughDesktop()` in `src/renderer/services/desktopTabEdit.ts`, only behind `isWebDesktop()`.
 - **Making a tab the visible one:** the four `*FocusFields` helpers in `src/renderer/utils/tabHelpers/focusFields.ts` (`aiTabFocusFields`, `fileTabFocusFields`, `browserTabFocusFields`, `terminalTabFocusFields`), re-exported from `tabHelpers`.
 - **Record view for one table row:** `<RecordDetailModal>` in `src/renderer/components/ui/RecordDetailModal.tsx`.
 - **A dropdown that picks one of many options by typing (filterable select):** `<FilterableSelect>` in `src/renderer/components/ui/FilterableSelect.tsx`
@@ -634,7 +640,7 @@ src/
 │
 ├── web-desktop/            # Browser build of the renderer (WebSocket IPC bridge)
 │
-├── web/                    # PWA assets (public/) + utils/serviceWorker.ts; the rest is legacy, unimported
+├── web/                    # PWA assets (public/) + service worker registration (utils/)
 │
 ├── cli/                    # maestro-cli: commands/ and services/ (playbooks, batch, spawner)
 │

@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-chatgpt",
+  "name": "chatgpt",
+  "description": "Use when interacting with the ChatGPT Android app (com.openai.chatgpt) to start new or temporary chats, submit text prompts, attach files or images, switch conversation modes, or read assistant replies.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/chatgpt/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/chatgpt/SKILL.md",
+    "path": "skills-unverified/chatgpt/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:40.176Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

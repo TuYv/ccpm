@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-apple-health",
+  "name": "apple-health",
+  "description": "Log one body weight in the Apple Health app on iPhone and prove it saved exactly once. Use when the task asks to add, record or check a weight entry in Health, including for a past date or time.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/apple-health/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/apple-health/SKILL.md",
+    "path": "skills-unverified/apple-health/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:39.272Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

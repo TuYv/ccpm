@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-phone-setup",
+  "name": "phone-setup",
+  "description": "Use when the user has no phone connected to Lusor yet, wants to pair their own iPhone or Android phone, hits an offline, paused, busy, or unavailable phone, or asks how to get started with Lusor MCP.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone-setup/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/phone-setup/SKILL.md",
+    "path": "plugins/lusor/skills/phone-setup/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:38.039Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

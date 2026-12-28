@@ -1,7 +1,7 @@
 {
   "id": "openagentsinc-openagents-validation-and-auth",
   "name": "validation-and-auth",
-  "description": "Validate requests with isomorphic Effect.Schema + regex-free Precognition, authenticate sessions/Passkeys/PATs, authorize with Policy.define, and apply IPv6 /64 rate limiting in Effuse.",
+  "description": "Validate requests with isomorphic Effect.Schema + regex-free Precognition, authenticate sessions/Passkeys/OA3E/PATs, authorize with Policy.define, and apply IPv6 /64 rate limiting.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/validation-and-auth/SKILL.md",
   "source": {
     "repo": "OpenAgentsInc/openagents",
-    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/effuse/templates/starter/.agents/skills/validation-and-auth/SKILL.md",
-    "path": "packages/effuse/templates/starter/.agents/skills/validation-and-auth/SKILL.md",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/coalesce/templates/starter/.agents/skills/validation-and-auth/SKILL.md",
+    "path": "packages/coalesce/templates/starter/.agents/skills/validation-and-auth/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-28T08:26:11.114Z",
+    "discovered_at": "2026-12-28T19:28:12.261Z",
     "stars": 519,
     "language": "TypeScript",
-    "pushed_at": "2026-12-28T07:02:55Z",
+    "pushed_at": "2026-12-28T19:27:43Z",
     "license": null
   }
 }

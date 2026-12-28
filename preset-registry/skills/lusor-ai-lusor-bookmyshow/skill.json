@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-bookmyshow",
+  "name": "bookmyshow",
+  "description": "Find films in the BookMyShow Android app and read ratings, languages, formats, cinemas, showtimes and seat availability for a city and date. Use for looking up what is playing and when in India, without booking.",
+  "category": "文档写作",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/bookmyshow/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/bookmyshow/SKILL.md",
+    "path": "skills-unverified/bookmyshow/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:39.819Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

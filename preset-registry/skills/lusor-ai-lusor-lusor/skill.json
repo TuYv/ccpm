@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-lusor",
+  "name": "lusor",
+  "description": "Use when the user asks to control an iPhone or Android phone, run a task in a mobile app, read or search app data, check phone connections or account entitlements, manage a phone fleet, inspect a screen, use saved login references, or pair a phone with Lusor MCP tools.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/lusor/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/lusor/SKILL.md",
+    "path": "plugins/lusor/skills/lusor/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:36.966Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-mobile-qa-checkout",
+  "name": "mobile-qa-checkout",
+  "description": "Run an end-to-end checkout QA check in Swag Labs using deterministic phone.snapshot() and generational ref taps with StaleRefError recovery, falling back to the AI agent on unexpected screens.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/mobile-qa-checkout/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/kits/mobile-qa-checkout/SKILL.md",
+    "path": "kits/mobile-qa-checkout/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:36.022Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

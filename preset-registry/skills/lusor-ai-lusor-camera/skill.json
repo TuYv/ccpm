@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-camera",
+  "name": "camera",
+  "description": "Camera app (com.android.camera2); take photos and record videos. Use whenever the task takes a photo or records a video.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/camera/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/benchmarks/androidworld/skills/camera/SKILL.md",
+    "path": "benchmarks/androidworld/skills/camera/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:32.245Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

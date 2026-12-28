@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-rexphone",
+  "name": "rexphone",
+  "description": "Open, watch, control, screenshot, focus, and close live Android, iPhone, Emulator, Simulator, and Lusor Cloud phone blocks and panes inside Superlogical Rex on macOS and Linux with the rexphone CLI and native ai.lusor.phone block plugin. Use when running inside a Rex terminal and you need to inspect or show a phone screen beside the session.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/rexphone/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/integrations/rex/skills/rexphone/SKILL.md",
+    "path": "integrations/rex/skills/rexphone/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:35.271Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

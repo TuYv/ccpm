@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-chat-forensics",
+  "name": "chat-forensics",
+  "description": "Transcript loop, stagnation, and RE auditor for Antigravity and Psionic Code JSONL/ATIF-E traces (/forensics, /handoff, /re-audit) routed through Zeratul verbatim read-only S2 pass-through.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/chat-forensics/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/first-party/oa-chat-forensics/skills/chat-forensics/SKILL.md",
+    "path": "apps/psionic-code/plugins/first-party/oa-chat-forensics/skills/chat-forensics/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T19:28:07.479Z",
+    "stars": 519,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T19:27:43Z",
+    "license": null
+  }
+}

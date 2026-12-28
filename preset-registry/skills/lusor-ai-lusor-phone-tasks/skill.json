@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-phone-tasks",
+  "name": "phone-tasks",
+  "description": "Use when handing a multi-step job on an iPhone or Android phone to Lusor's autonomous phone agent (lusor_agent, lusor_agent_status, lusor_agent_reply, lusor_stop), installing free apps, recovering running tasks, or coordinating human approval and takeover.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone-tasks/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/phone-tasks/SKILL.md",
+    "path": "plugins/lusor/skills/phone-tasks/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:38.220Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-mobile-app-qa",
+  "name": "mobile-app-qa",
+  "description": "Inspect and test your own iOS and Android mobile apps step by step on dedicated cloud test phones in your Lusor workspace using Lusor's 9-tool Claude MCP server.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/mobile-app-qa/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor-claude/skills/mobile-app-qa/SKILL.md",
+    "path": "plugins/lusor-claude/skills/mobile-app-qa/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:36.793Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

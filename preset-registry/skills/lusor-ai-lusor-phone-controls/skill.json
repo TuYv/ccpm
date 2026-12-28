@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-phone-controls",
+  "name": "phone-controls",
+  "description": "Use when inspecting a phone's live screen or UI elements, performing exact direct taps, fills, swipes, key presses, or app launches, running deterministic interact direct or code turns, opening a watch-only live viewer, or handing off manual user takeover.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone-controls/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/phone-controls/SKILL.md",
+    "path": "plugins/lusor/skills/phone-controls/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:37.501Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

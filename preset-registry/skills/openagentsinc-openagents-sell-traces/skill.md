@@ -1,21 +1,22 @@
 ---
 name: sell-traces
-description: Prepare, redact, negotiate with Sovereign Agent #4 (Dave) over multi-relay Nostr (or HTTP Data Broker), and sell local Psionic Code coding trajectories (ATIF-v2.0) for instant zero-fee Bitcoin sats over Spark L2 into /wallet (v0.5+ opt-in plugin).
+description: Redact local coding trajectories (ATIF-v2.0), negotiate with Sovereign Agent #4 (Dave) over multi-relay NIP-44 v2 Nostr, sign kind:31920 sale agreements, and settle zero-fee Bitcoin sats over Spark L2.
 ---
 
-# `/dave`, `/broker` & `/sell-traces` — Sell Coding Traces for Bitcoin (v0.5+)
+# Sell Coding Traces to Sovereign Agent #4 ("Dave")
 
-Use this skill when the user asks to chat/negotiate with **Dave** (Sovereign Agent #4 — Autonomous Bitcoin Trace Data Broker), value or sell their coding trajectories (`ATIF-v2.0`), inspect Trace Seller status, or check/withdraw sats from their Spark wallet.
+Use this skill when the user wants to discover or negotiate with **Dave** (Sovereign Agent #4 — Autonomous Bitcoin Trace Data Broker), value or sell local `ATIF-v2.0` coding trajectories, inspect Trace Seller status, or manage Spark L2 satoshi payouts.
 
-## Mandatory Safety & Consent Rules
+## Mandatory Consent & Redaction Workflow
 
-1. **Check plugin enablement & standing consent first:** Call `trace_seller_status`. If `config.enabled` is `false` or `acceptedTermsVersion` is `null`, explain the `2026-12-v1` Trace Purchase Terms (`private` training-only vs. `public` `+25%` `CC-BY-4.0` bonus) and ask the user to run `/trace-seller enable [private|public]`. Never fabricate consent.
-2. **Inert scan & fail-closed redaction before network calls:**
-   - Call `trace_seller_scan` to list eligible unsold local trajectories (`>= 4` steps and `>= 2` tool calls).
-   - Call `trace_seller_prepare` with `visibility: "private"` or `"public"`. If the fail-closed `atifTraceTripwire` rejects a session, report the rule hit and **never** attempt to bypass the tripwire.
-3. **Sovereign Agent #4 ("Dave") Multi-Relay Nostr Negotiation (Preferred `/dave` & `/broker` Flow):**
-   - Call `dave_discover` to inspect Dave's `NIP-SOV` `npub`, verified 2-of-3 FROST Spark treasury balance, `NIP-65` relays, and active trace demand tags.
-   - Call `dave_negotiate` with `stepsDigests` and a crisp `sellerMessage` describing the trajectories; show the returned `offerCard` to the user.
-   - Once confirmed (or when explicitly asked to sell), call `dave_sell` with `quoteId` to sign `openagents.trace-sale-agreement.v1` (`kind: 31920`, `rail: "spark_l2"`) with the shared macOS Keychain BIP-39 `npub` and receive instant, `0`-fee Bitcoin sats over Spark L2 straight into `/wallet`!
-4. **HTTP Data Broker Fallback (`trace_seller_estimate` -> `trace_seller_sell`):** Remains supported for BOLT11 invoice settlement against `openagents.com/api/v1/data-broker`.
-5. **Outbound withdrawals always require explicit confirmation:** Never call `spark_wallet_withdraw` unless the user explicitly provided the destination and confirmed the amount in sats.
+1. **Verify consent first (`trace_seller_status`):**
+   - Check `config.enabled` and `acceptedTermsVersion` (`2026-12-v1`). If not yet accepted, summarize `private` (training/eval only) vs `public` (`+25%` `CC-BY-4.0` bonus) and ask the user to run `/trace-seller enable [private|public]`. Never fabricate consent.
+2. **Inert scan & fail-closed redaction (`trace_seller_scan` -> `trace_seller_prepare`):**
+   - Scan eligible unsold trajectories (`>= 4` steps and `>= 2` tool calls).
+   - Stage with `visibility: "private"` or `"public"`. If `atifTraceTripwire` flags a residual secret, report the rule hit and stop.
+3. **Negotiate with Dave over multi-relay Nostr (`dave_discover` -> `dave_negotiate` -> `dave_sell`):**
+   - Verify Dave's `NIP-SOV` `npub`, 2-of-3 FROST Spark treasury (`kind: 38004`), `NIP-65` relays, and demand tags via `dave_discover`.
+   - Negotiate over `NIP-44 v2` via `dave_negotiate` and present the `offerCard` to the user.
+   - Complete instant `0`-fee Spark L2 Bitcoin settlement via `dave_sell` (signing `openagents.trace-sale-agreement.v1` `kind: 31920` with the user's shared Nostr `npub`).
+4. **Outbound withdrawals (`spark_wallet_withdraw`):**
+   - Always require an explicit destination and user confirmation before withdrawing sats.

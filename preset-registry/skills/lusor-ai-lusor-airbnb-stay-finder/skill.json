@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-airbnb-stay-finder",
+  "name": "airbnb-stay-finder",
+  "description": "Search Airbnb by destination, dates, guests, and nightly price cap, distinguishing displayed multi-night totals from per-night prices and returning ranked stays as JSON.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/airbnb-stay-finder/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/kits/airbnb-stay-finder/SKILL.md",
+    "path": "kits/airbnb-stay-finder/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:35.466Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

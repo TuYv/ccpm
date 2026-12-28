@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-fleet-ops",
+  "name": "fleet-ops",
+  "description": "Safe Ironwood TPU, GCS, and Tailnet Mira operations (/fleet, /tpu-status, /mira) enforcing CLOUDSDK_ACTIVE_CONFIG_NAME=tpu-ops, SSH_CONNECTION=1, oa-gpu-lease, hard timeouts, and fail-closed #14680 prod-VM protection.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/fleet-ops/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/first-party/oa-fleet-ops/skills/fleet-ops/SKILL.md",
+    "path": "apps/psionic-code/plugins/first-party/oa-fleet-ops/skills/fleet-ops/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T19:28:08.010Z",
+    "stars": 519,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T19:27:43Z",
+    "license": null
+  }
+}

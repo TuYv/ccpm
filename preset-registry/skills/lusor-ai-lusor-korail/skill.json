@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-korail",
+  "name": "korail",
+  "description": "Look up KTX, ITX, and Mugunghwa train schedules, routes, fares, and seat availability in the KORAIL+ (코레일톡 / 코레일+) app on Android and iPhone. Strictly read-only lookup; forbids automated booking, seat sniping, rapid refresh polling, or scalping.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/korail/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/korail/SKILL.md",
+    "path": "skills-unverified/korail/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:42.792Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

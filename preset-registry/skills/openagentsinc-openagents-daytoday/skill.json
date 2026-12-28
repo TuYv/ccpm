@@ -1,0 +1,25 @@
+{
+  "id": "openagentsinc-openagents-daytoday",
+  "name": "daytoday",
+  "description": "Day-to-Day Zeratul hybrid engineering mode with $0 ReAnchor profiles (Frugal, Balanced, Max-Speed) over oa.zealot.route-agy.v2 and RunBudgetLedger published-GA cost accounting.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "OpenAgentsInc",
+  "install_path": ".claude/skills/daytoday/SKILL.md",
+  "source": {
+    "repo": "OpenAgentsInc/openagents",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/first-party/oa-daytoday-dev/skills/daytoday/SKILL.md",
+    "path": "apps/psionic-code/plugins/first-party/oa-daytoday-dev/skills/daytoday/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T19:28:07.840Z",
+    "stars": 519,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T19:27:43Z",
+    "license": null
+  }
+}

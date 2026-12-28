@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-github-mobile",
+  "name": "github-mobile",
+  "description": "Read-only triage of one public GitHub Mobile repository on iPhone. Inspect open PRs and issues, cite visible checks and reviews, and recommend next actions.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/github-mobile/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/github-mobile/SKILL.md",
+    "path": "skills-unverified/github-mobile/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:41.221Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

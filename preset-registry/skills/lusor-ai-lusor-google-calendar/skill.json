@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-google-calendar",
+  "name": "google-calendar",
+  "description": "Find a 60-minute meeting slot next workweek in Google Calendar for Android, or explain why availability cannot be verified.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/google-calendar/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/google-calendar/SKILL.md",
+    "path": "skills-unverified/google-calendar/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:41.556Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

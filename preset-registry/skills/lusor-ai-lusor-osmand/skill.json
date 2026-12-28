@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-osmand",
+  "name": "osmand",
+  "description": "OsmAnd maps (net.osmand); search places and create, order and save tracks. Use whenever the task involves OsmAnd.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/osmand/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/benchmarks/androidworld/skills/osmand/SKILL.md",
+    "path": "benchmarks/androidworld/skills/osmand/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:32.611Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

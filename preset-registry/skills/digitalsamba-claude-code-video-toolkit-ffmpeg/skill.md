@@ -433,6 +433,8 @@ ffmpeg -v error -i input.mp4 -f null - 2>&1 | head -20
 | "height not divisible by 2" | Odd dimensions | Add scale filter with trunc |
 | "encoder not found" | Missing codec | Install FFmpeg with full codecs |
 | Output 0 bytes | Silent failure | Check full ffmpeg output for errors |
+| `Unable to parse "d" option value ".04"` | A duration in a filter with no leading zero | Write `0.04`; format numbers with `f"{x:.3f}"` |
+| Ducked music stops when the voice ends | `sidechaincompress` ends with its shorter input | Pad the voice to the full length first: `apad=whole_dur=60` |
 
 ---
 

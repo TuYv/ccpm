@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-apple-clock",
+  "name": "apple-clock",
+  "description": "Create a labeled alarm in the Clock app on iPhone. Use when the task asks to set an alarm for a given time with a label, or to check that an alarm exists. Deletes or changes other alarms only after asking the user.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/apple-clock/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/apple-clock/SKILL.md",
+    "path": "skills-unverified/apple-clock/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:38.925Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-authenticated-purchase",
+  "name": "authenticated-purchase",
+  "description": "Complete an authenticated purchase in a shopping app using workspace Vault secrets that never reach the model, pausing at a mandatory human approval gate before placing the order.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/authenticated-purchase/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/kits/authenticated-purchase/SKILL.md",
+    "path": "kits/authenticated-purchase/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:35.849Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

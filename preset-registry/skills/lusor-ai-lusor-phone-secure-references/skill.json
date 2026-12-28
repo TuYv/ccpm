@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-phone-secure-references",
+  "name": "phone-secure-references",
+  "description": "Use when an app requires signing in with a saved login reference, inspecting workspace resources like phone numbers, Agent Mail inboxes, Lusor Internet location, or eSIM, or safely handing off credentials and private settings without exposing secrets in chat.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone-secure-references/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/phone-secure-references/SKILL.md",
+    "path": "plugins/lusor/skills/phone-secure-references/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:37.847Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

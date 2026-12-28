@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-phone-account",
+  "name": "phone-account",
+  "description": "Use when checking Lusor account entitlements, plan limits, credit or phone-minute allowances, extra credit packs, bonus credits, Ambassadors, Affiliates, OAuth versus API-key tool availability, keyless limits, or billing boundaries before starting a cloud phone or reporting an account issue.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone-account/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/phone-account/SKILL.md",
+    "path": "plugins/lusor/skills/phone-account/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:37.160Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

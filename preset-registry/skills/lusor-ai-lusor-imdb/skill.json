@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-imdb",
+  "name": "imdb",
+  "description": "Look up a movie or TV title in the IMDb Android app and read its year, IMDb rating, vote count, director or creator, and top cast. Use for read-only title lookups, including when several titles share the same name. Works signed out: never signs in, rates, reviews or edits a watchlist.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/imdb/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/imdb/SKILL.md",
+    "path": "skills-unverified/imdb/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:42.617Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

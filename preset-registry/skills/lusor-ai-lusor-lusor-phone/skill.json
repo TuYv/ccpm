@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-lusor-phone",
+  "name": "lusor-phone",
+  "description": "Drive and read iPhones and Android phones through Lusor with the lusor_* tools, in Lusor Cloud or attached to this computer, iOS Simulators and Android emulators included. Use when the user asks to do something on a phone, read an app screen, crawl or map an app, search TikTok, Instagram or YouTube, take a phone screenshot, run a task on their iPhone or Android, check their Lusor credits, connect a phone, install a catalog app, or add, remove or wipe a Lusor Phone.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/lusor-phone/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/packages/pi/skills/lusor-phone/SKILL.md",
+    "path": "packages/pi/skills/lusor-phone/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:36.611Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-phone-app-data",
+  "name": "phone-app-data",
+  "description": "Use when extracting text, structured JSON, screenshots, videos, or multi-page listings from real iPhone or Android apps with grounded on-screen evidence using Lusor app-data MCP tools (lusor_map, lusor_scrape, lusor_search, lusor_crawl, lusor_check_crawl_status, lusor_interact, lusor_interact_stop).",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone-app-data/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/plugins/lusor/skills/phone-app-data/SKILL.md",
+    "path": "plugins/lusor/skills/phone-app-data/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:37.333Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}

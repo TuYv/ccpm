@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-antennapod",
+  "name": "antennapod",
+  "description": "Find podcasts and read episode details in the AntennaPod Android app without an account, and stream, queue or subscribe when asked. Use when the task involves looking up a podcast, its latest episodes, show notes or durations, or controlling AntennaPod playback, queue and subscriptions.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/antennapod/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/antennapod/SKILL.md",
+    "path": "skills-unverified/antennapod/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-28T20:12:38.732Z",
+    "stars": 2475,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-28T20:10:45Z",
+    "license": "MIT"
+  }
+}
