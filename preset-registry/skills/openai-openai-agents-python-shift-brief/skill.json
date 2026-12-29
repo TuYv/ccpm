@@ -1,0 +1,25 @@
+{
+  "id": "openai-openai-agents-python-shift-brief",
+  "name": "shift-brief",
+  "description": "Prepare a technical incident brief for the next support shift.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openai",
+  "install_path": ".claude/skills/shift-brief/SKILL.md",
+  "source": {
+    "repo": "openai/openai-agents-python",
+    "url": "https://github.com/openai/openai-agents-python/blob/main/examples/skills/assets/incident/shift-brief/SKILL.md",
+    "path": "examples/skills/assets/incident/shift-brief/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-29T02:44:25.225Z",
+    "stars": 31640,
+    "language": "Python",
+    "pushed_at": "2026-12-29T02:34:06Z",
+    "license": "MIT"
+  }
+}

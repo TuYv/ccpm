@@ -1,0 +1,25 @@
+{
+  "id": "kinlace-parent-recap-verify",
+  "name": "verify",
+  "description": "Run a whole evening on the fakes and try to break your change. Use before shipping any change to what the program does or what a family sees, not for a change to documents or tests alone.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kinlace",
+  "install_path": ".claude/skills/verify/SKILL.md",
+  "source": {
+    "repo": "kinlace/parent-recap",
+    "url": "https://github.com/kinlace/parent-recap/blob/main/.claude/skills/verify/SKILL.md",
+    "path": ".claude/skills/verify/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-29T03:32:09.456Z",
+    "stars": 50,
+    "language": "Python",
+    "pushed_at": "2026-12-28T21:42:56Z",
+    "license": "MIT"
+  }
+}

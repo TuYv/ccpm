@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-document-release",
   "name": "document-release",
-  "description": "Release documentation audit. Use for: update docs after ship, document what changed. (gstack)",
+  "description": "Makes a project's docs true again after a change or a whole release: goes commit by commit, finds each sentence the code made false, and corrects it. (gstack)",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/document-release/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md",
     "path": "document-release/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-28T19:25:44.087Z",
-    "stars": 146200,
+    "discovered_at": "2026-12-29T02:45:03.478Z",
+    "stars": 146248,
     "language": "TypeScript",
-    "pushed_at": "2026-12-28T19:19:22Z",
+    "pushed_at": "2026-12-29T02:44:55Z",
     "license": "MIT"
   }
 }

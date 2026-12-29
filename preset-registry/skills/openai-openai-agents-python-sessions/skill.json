@@ -1,0 +1,25 @@
+{
+  "id": "openai-openai-agents-python-sessions",
+  "name": "sessions",
+  "description": "Build a personal conference schedule from the day's talks and workshops.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openai",
+  "install_path": ".claude/skills/sessions/SKILL.md",
+  "source": {
+    "repo": "openai/openai-agents-python",
+    "url": "https://github.com/openai/openai-agents-python/blob/main/examples/plugins/assets/conference/skills/sessions/SKILL.md",
+    "path": "examples/plugins/assets/conference/skills/sessions/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-29T02:44:24.233Z",
+    "stars": 31640,
+    "language": "Python",
+    "pushed_at": "2026-12-29T02:34:06Z",
+    "license": "MIT"
+  }
+}

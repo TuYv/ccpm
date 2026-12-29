@@ -1,7 +1,7 @@
 {
   "id": "evermind-ai-everos-everos-memory",
   "name": "everos-memory",
-  "description": "Use EverOS long-term Markdown memory when the user asks to save something, asks what EverOS remembers, refers to an earlier conversation or decision, or asks to forget specific memories or sessions.",
+  "description": "Use EverOS local-first Markdown memory over MCP when the user asks to remember a preference or decision, asks what EverOS recalls from earlier sessions, or asks to list or forget stored memories and sessions.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/EverMind-AI/EverOS/blob/main/skills/everos-memory/SKILL.md",
     "path": "skills/everos-memory/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-28T20:13:03.832Z",
-    "stars": 14222,
+    "discovered_at": "2026-12-29T03:34:29.434Z",
+    "stars": 14224,
     "language": "Python",
-    "pushed_at": "2026-12-28T08:37:05Z",
+    "pushed_at": "2026-12-29T03:22:00Z",
     "license": "Apache-2.0"
   }
 }
