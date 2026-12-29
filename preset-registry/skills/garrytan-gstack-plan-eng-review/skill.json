@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-plan-eng-review",
   "name": "plan-eng-review",
-  "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
-  "category": "测试调试",
+  "description": "Makes a plan ready to build: checks it against the code, finds what it forgot (existing data, parallel runs, half-failed steps) and fixes the plan. (gstack)",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/plan-eng-review/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md",
     "path": "plan-eng-review/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-29T02:45:06.722Z",
-    "stars": 146248,
+    "discovered_at": "2026-12-29T11:15:40.452Z",
+    "stars": 146318,
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T02:44:55Z",
+    "pushed_at": "2026-12-29T09:41:24Z",
     "license": "MIT"
   }
 }

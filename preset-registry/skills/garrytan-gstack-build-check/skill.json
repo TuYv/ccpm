@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-build-check",
   "name": "build-check",
-  "description": "Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green. (gstack)",
+  "description": "Use when coding: run every check CI runs on a pull request, here, until green. Use for: run the checks, make the tests pass, make it green. (gstack)",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "garrytan",
   "install_path": ".claude/skills/build-check/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md",
     "path": "build-check/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-29T02:45:00.457Z",
-    "stars": 146248,
+    "discovered_at": "2026-12-29T11:15:34.901Z",
+    "stars": 146318,
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T02:44:55Z",
+    "pushed_at": "2026-12-29T09:41:24Z",
     "license": "MIT"
   }
 }

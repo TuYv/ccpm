@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updated_at": "2026-12-29T03:41:09.572Z",
+  "updated_at": "2026-12-29T12:00:31.784Z",
   "bundles": [
     {
       "id": "mattpocock-skills",
@@ -77,7 +77,7 @@
       "name": "ECC",
       "url": "https://github.com/affaan-m/ECC/blob/main/.agents/skills/agent-introspection-debugging/SKILL.md",
       "kind": "skill",
-      "stars": 331127,
+      "stars": 331382,
       "category": "测试调试",
       "skill_ids": [
         "affaan-m-ecc-agent-introspection-debugging",
@@ -174,7 +174,7 @@
       "name": "Opencode",
       "url": "https://github.com/anomalyco/opencode/blob/dev/packages/core/src/plugin/skill/opencode/api/skill.md",
       "kind": "skill",
-      "stars": 237302,
+      "stars": 237431,
       "category": "开发编程",
       "skill_ids": [
         "anomalyco-opencode-api",
@@ -212,7 +212,7 @@
       "name": "Skills",
       "url": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
       "kind": "skill",
-      "stars": 213212,
+      "stars": 213332,
       "category": "设计创意",
       "skill_ids": [
         "anthropics-skills-academy-guide",
@@ -245,7 +245,7 @@
       "name": "Ui Ux Pro Max Skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/banner-design/SKILL.md",
       "kind": "skill",
-      "stars": 174906,
+      "stars": 175334,
       "category": "设计创意",
       "skill_ids": [
         "nextlevelbuilder-ui-ux-pro-max-skill-banner-design",
@@ -355,7 +355,7 @@
       "name": "Caveman",
       "url": "https://github.com/JuliusBrussee/caveman/blob/main/skills/cavecrew/SKILL.md",
       "kind": "skill",
-      "stars": 129259,
+      "stars": 129347,
       "category": "开发编程",
       "skill_ids": [
         "juliusbrussee-caveman-cavecrew",
@@ -389,7 +389,7 @@
       "name": "Agent Skills",
       "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md",
       "kind": "skill",
-      "stars": 127215,
+      "stars": 127314,
       "category": "测试调试",
       "skill_ids": [
         "addyosmani-agent-skills-accessibility-engineering",
@@ -427,7 +427,7 @@
       "name": "Claude Mem",
       "url": "https://github.com/thedotmack/claude-mem/blob/main/plugin/skills/2026/SKILL.md",
       "kind": "skill",
-      "stars": 124457,
+      "stars": 124492,
       "category": "设计创意",
       "skill_ids": [
         "thedotmack-claude-mem-2026",
@@ -480,12 +480,62 @@
       "summary_zh": "这套工具集围绕 Claude Code 的长期记忆与协作开发，覆盖代码库理解、任务执行、设计审查、健康监控和云同步，让 AI 工作更连贯高效。"
     },
     {
+      "id": "pingdotgg-t3code",
+      "repo": "pingdotgg/t3code",
+      "name": "T3code",
+      "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/effect/.agents/skills/ai-docs/SKILL.md",
+      "kind": "skill",
+      "stars": 116272,
+      "category": "测试调试",
+      "skill_ids": [
+        "pingdotgg-t3code-ai-docs",
+        "pingdotgg-t3code-alchemy-ai",
+        "pingdotgg-t3code-alchemy-domain",
+        "pingdotgg-t3code-alchemy-provider",
+        "pingdotgg-t3code-audit",
+        "pingdotgg-t3code-bundle-analysis",
+        "pingdotgg-t3code-changesets",
+        "pingdotgg-t3code-ci-maintenance",
+        "pingdotgg-t3code-contribution-triage",
+        "pingdotgg-t3code-dependency-maintenance",
+        "pingdotgg-t3code-effect-development",
+        "pingdotgg-t3code-grill-me",
+        "pingdotgg-t3code-harden",
+        "pingdotgg-t3code-ios-debugger-agent",
+        "pingdotgg-t3code-ios-simulator-browser",
+        "pingdotgg-t3code-jsdocs",
+        "pingdotgg-t3code-launch-video",
+        "pingdotgg-t3code-migration-guidance",
+        "pingdotgg-t3code-nitro-ui",
+        "pingdotgg-t3code-nitro-ui-native-code",
+        "pingdotgg-t3code-nitro-ui-performance",
+        "pingdotgg-t3code-nitro-ui-upgrade",
+        "pingdotgg-t3code-package-development",
+        "pingdotgg-t3code-performance-analysis",
+        "pingdotgg-t3code-port-base-ui-component",
+        "pingdotgg-t3code-pr-queue",
+        "pingdotgg-t3code-prepare-release",
+        "pingdotgg-t3code-pull-requests",
+        "pingdotgg-t3code-record-feature-clip",
+        "pingdotgg-t3code-release-blog",
+        "pingdotgg-t3code-release-overnight",
+        "pingdotgg-t3code-scratchpad",
+        "pingdotgg-t3code-t3-workflows",
+        "pingdotgg-t3code-test-development",
+        "pingdotgg-t3code-test-t3-app",
+        "pingdotgg-t3code-test-t3-mobile",
+        "pingdotgg-t3code-vendored-assets",
+        "pingdotgg-t3code-write-docs"
+      ],
+      "summary_zh": "面向 T3 Code 全栈开发，打通方案澄清、文档维护、代码试验与 Web/移动端调试测试，提升跨端研发效率和交付质量。"
+    },
+    {
       "id": "heygen-com-hyperframes",
       "repo": "heygen-com/hyperframes",
       "name": "Hyperframes",
       "url": "https://github.com/heygen-com/hyperframes/blob/main/skills/community/agent-wrapped/SKILL.md",
       "kind": "skill",
-      "stars": 115723,
+      "stars": 115991,
       "category": "自动化集成",
       "skill_ids": [
         "heygen-com-hyperframes-agent-wrapped",
@@ -545,62 +595,12 @@
       "summary_zh": "这是一套面向程序化视频制作的工作流合集，把动画、字幕、品牌素材、转场和多类视频模板整合起来，帮助快速产出可复用的高质量视频内容。"
     },
     {
-      "id": "pingdotgg-t3code",
-      "repo": "pingdotgg/t3code",
-      "name": "T3code",
-      "url": "https://github.com/pingdotgg/t3code/blob/main/.repos/effect/.agents/skills/ai-docs/SKILL.md",
-      "kind": "skill",
-      "stars": 115703,
-      "category": "测试调试",
-      "skill_ids": [
-        "pingdotgg-t3code-ai-docs",
-        "pingdotgg-t3code-alchemy-ai",
-        "pingdotgg-t3code-alchemy-domain",
-        "pingdotgg-t3code-alchemy-provider",
-        "pingdotgg-t3code-audit",
-        "pingdotgg-t3code-bundle-analysis",
-        "pingdotgg-t3code-changesets",
-        "pingdotgg-t3code-ci-maintenance",
-        "pingdotgg-t3code-contribution-triage",
-        "pingdotgg-t3code-dependency-maintenance",
-        "pingdotgg-t3code-effect-development",
-        "pingdotgg-t3code-grill-me",
-        "pingdotgg-t3code-harden",
-        "pingdotgg-t3code-ios-debugger-agent",
-        "pingdotgg-t3code-ios-simulator-browser",
-        "pingdotgg-t3code-jsdocs",
-        "pingdotgg-t3code-launch-video",
-        "pingdotgg-t3code-migration-guidance",
-        "pingdotgg-t3code-nitro-ui",
-        "pingdotgg-t3code-nitro-ui-native-code",
-        "pingdotgg-t3code-nitro-ui-performance",
-        "pingdotgg-t3code-nitro-ui-upgrade",
-        "pingdotgg-t3code-package-development",
-        "pingdotgg-t3code-performance-analysis",
-        "pingdotgg-t3code-port-base-ui-component",
-        "pingdotgg-t3code-pr-queue",
-        "pingdotgg-t3code-prepare-release",
-        "pingdotgg-t3code-pull-requests",
-        "pingdotgg-t3code-record-feature-clip",
-        "pingdotgg-t3code-release-blog",
-        "pingdotgg-t3code-release-overnight",
-        "pingdotgg-t3code-scratchpad",
-        "pingdotgg-t3code-t3-workflows",
-        "pingdotgg-t3code-test-development",
-        "pingdotgg-t3code-test-t3-app",
-        "pingdotgg-t3code-test-t3-mobile",
-        "pingdotgg-t3code-vendored-assets",
-        "pingdotgg-t3code-write-docs"
-      ],
-      "summary_zh": "面向 T3 Code 全栈开发，打通方案澄清、文档维护、代码试验与 Web/移动端调试测试，提升跨端研发效率和交付质量。"
-    },
-    {
       "id": "tt-a1i-archify",
       "repo": "tt-a1i/archify",
       "name": "Archify",
       "url": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
       "kind": "skill",
-      "stars": 115054,
+      "stars": 115205,
       "category": "通用其他",
       "skill_ids": [
         "tt-a1i-archify-archify",
@@ -613,34 +613,12 @@
       "summary_zh": "来自 tt-a1i/archify 的 6 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "egonex-ai-understand-anything",
-      "repo": "Egonex-AI/Understand-Anything",
-      "name": "Understand Anything",
-      "url": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md",
-      "kind": "skill",
-      "stars": 98112,
-      "category": "设计创意",
-      "skill_ids": [
-        "egonex-ai-understand-anything-understand",
-        "egonex-ai-understand-anything-understand-chat",
-        "egonex-ai-understand-anything-understand-dashboard",
-        "egonex-ai-understand-anything-understand-diff",
-        "egonex-ai-understand-anything-understand-domain",
-        "egonex-ai-understand-anything-understand-explain",
-        "egonex-ai-understand-anything-understand-figma",
-        "egonex-ai-understand-anything-understand-knowledge",
-        "egonex-ai-understand-anything-understand-onboard",
-        "egonex-ai-understand-anything-understand-publish"
-      ],
-      "summary_zh": "一套面向代码库与设计资料的智能理解工具，把架构、业务、变更和知识串成可视化图谱，方便问答、评估影响和新人上手。"
-    },
-    {
       "id": "lum1104-understand-anything",
       "repo": "Lum1104/Understand-Anything",
       "name": "Understand Anything",
       "url": "https://github.com/Lum1104/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md",
       "kind": "skill",
-      "stars": 98112,
+      "stars": 98181,
       "category": "设计创意",
       "skill_ids": [
         "lum1104-understand-anything-understand",
@@ -657,12 +635,34 @@
       "summary_zh": "面向复杂项目快速理解与协作，通过交互式知识图谱串联代码、设计和业务，辅助问答、变更分析、深度讲解与新人上手。"
     },
     {
+      "id": "egonex-ai-understand-anything",
+      "repo": "Egonex-AI/Understand-Anything",
+      "name": "Understand Anything",
+      "url": "https://github.com/Egonex-AI/Understand-Anything/blob/main/understand-anything-plugin/skills/understand/SKILL.md",
+      "kind": "skill",
+      "stars": 98180,
+      "category": "设计创意",
+      "skill_ids": [
+        "egonex-ai-understand-anything-understand",
+        "egonex-ai-understand-anything-understand-chat",
+        "egonex-ai-understand-anything-understand-dashboard",
+        "egonex-ai-understand-anything-understand-diff",
+        "egonex-ai-understand-anything-understand-domain",
+        "egonex-ai-understand-anything-understand-explain",
+        "egonex-ai-understand-anything-understand-figma",
+        "egonex-ai-understand-anything-understand-knowledge",
+        "egonex-ai-understand-anything-understand-onboard",
+        "egonex-ai-understand-anything-understand-publish"
+      ],
+      "summary_zh": "一套面向代码库与设计资料的智能理解工具，把架构、业务、变更和知识串成可视化图谱，方便问答、评估影响和新人上手。"
+    },
+    {
       "id": "cheaper-inference-omniroute",
       "repo": "cheaper-inference/OmniRoute",
       "name": "OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.57/tests/fixtures/devin-bridge/e2e-workspace/.claude/skills/bridge-proof/SKILL.md",
       "kind": "skill",
-      "stars": 97414,
+      "stars": 97541,
       "category": "通用其他",
       "skill_ids": [
         "cheaper-inference-omniroute-bridge-proof",
@@ -727,7 +727,7 @@
       "name": "OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage/blob/main/.agents/skills/3d-asset-generation/SKILL.md",
       "kind": "skill",
-      "stars": 91692,
+      "stars": 91792,
       "category": "通用其他",
       "skill_ids": [
         "openmontageinc-openmontage-3d-asset-generation",
@@ -799,7 +799,7 @@
       "name": "Career Ops",
       "url": "https://github.com/santifer/career-ops/blob/main/plugins/apify/skill.md",
       "kind": "skill",
-      "stars": 91386,
+      "stars": 91482,
       "category": "自动化集成",
       "skill_ids": [
         "santifer-career-ops-apify",
@@ -817,7 +817,7 @@
       "name": "Career Ops",
       "url": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/skill.md",
       "kind": "skill",
-      "stars": 91379,
+      "stars": 91480,
       "category": "通用其他",
       "skill_ids": [
         "career-ops-hq-career-ops-apify",
@@ -835,7 +835,7 @@
       "name": "Claude Flow",
       "url": "https://github.com/ruvnet/claude-flow/blob/main/.agents/skills/agent-adaptive-coordinator/SKILL.md",
       "kind": "skill",
-      "stars": 85563,
+      "stars": 85588,
       "category": "设计创意",
       "skill_ids": [
         "ruvnet-claude-flow-agent-adaptive-coordinator",
@@ -907,7 +907,7 @@
       "name": "Awesome Claude Skills",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/blob/master/composio-skills/-21risk-automation/SKILL.md",
       "kind": "skill",
-      "stars": 82429,
+      "stars": 82441,
       "category": "自动化集成",
       "skill_ids": [
         "composiohq-awesome-claude-skills-21risk-automation",
@@ -978,7 +978,7 @@
       "name": "Codegraph",
       "url": "https://github.com/colbymchenry/codegraph/blob/main/.claude/skills/add-lang/SKILL.md",
       "kind": "skill",
-      "stars": 81385,
+      "stars": 81411,
       "category": "开发编程",
       "skill_ids": [
         "colbymchenry-codegraph-add-lang",
@@ -992,7 +992,7 @@
       "name": "Claude Code Best Practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/agent-browser/SKILL.md",
       "kind": "skill",
-      "stars": 76718,
+      "stars": 76813,
       "category": "开发编程",
       "skill_ids": [
         "shanraisshan-claude-code-best-practice-agent-browser",
@@ -1013,7 +1013,7 @@
       "name": "Marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md",
       "kind": "skill",
-      "stars": 69122,
+      "stars": 69257,
       "category": "数据分析",
       "skill_ids": [
         "coreyhaines31-marketingskills-ab-testing",
@@ -1078,7 +1078,7 @@
       "name": "Academic Research Skills",
       "url": "https://github.com/Imbad0202/academic-research-skills/blob/main/academic-paper/SKILL.md",
       "kind": "skill",
-      "stars": 62051,
+      "stars": 62095,
       "category": "文档写作",
       "skill_ids": [
         "imbad0202-academic-research-skills-academic-paper",
@@ -1095,7 +1095,7 @@
       "name": "Herdr",
       "url": "https://github.com/herdrdev/herdr/blob/master/skills/herdr/SKILL.md",
       "kind": "skill",
-      "stars": 56757,
+      "stars": 56808,
       "category": "通用其他",
       "skill_ids": [
         "herdrdev-herdr-herdr",
@@ -1112,7 +1112,7 @@
       "name": "Magpie",
       "url": "https://github.com/yetone/magpie/blob/main/internal/library/testdata/skillcalls/mattpocock/skills/engineering/ask-matt/SKILL.md",
       "kind": "skill",
-      "stars": 53124,
+      "stars": 53266,
       "category": "通用其他",
       "skill_ids": [
         "yetone-magpie-ask-matt",
@@ -1446,7 +1446,7 @@
       "name": "Claude Howto",
       "url": "https://github.com/luongnv89/claude-howto/blob/main/zh/03-skills/blog-draft/SKILL.md",
       "kind": "skill",
-      "stars": 48174,
+      "stars": 48176,
       "category": "文档写作",
       "skill_ids": [
         "luongnv89-claude-howto-blog-draft",
@@ -1636,7 +1636,7 @@
       "name": "Reverse Skill",
       "url": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/api-security/SKILL.md",
       "kind": "skill",
-      "stars": 46974,
+      "stars": 46986,
       "category": "测试调试",
       "skill_ids": [
         "zhaoxuya520-reverse-skill-api-security",
@@ -1722,7 +1722,7 @@
       "name": "Sentry",
       "url": "https://github.com/getsentry/sentry/blob/master/.agents/skills/analytics/SKILL.md",
       "kind": "skill",
-      "stars": 46066,
+      "stars": 46073,
       "category": "数据分析",
       "skill_ids": [
         "getsentry-sentry-analytics",
@@ -1767,7 +1767,7 @@
       "name": "Claude Code Game Studios",
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/main/.claude/skills/adopt/SKILL.md",
       "kind": "skill",
-      "stars": 44924,
+      "stars": 44973,
       "category": "开发编程",
       "skill_ids": [
         "donchitos-claude-code-game-studios-adopt",
@@ -1843,7 +1843,7 @@
       "name": "Agents",
       "url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
       "kind": "skill",
-      "stars": 44223,
+      "stars": 44236,
       "category": "设计创意",
       "skill_ids": [
         "wshobson-agents-airflow-dag-patterns",
@@ -1921,7 +1921,7 @@
       "name": "Oh My Claudecode",
       "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/accounts/SKILL.md",
       "kind": "skill",
-      "stars": 41454,
+      "stars": 41462,
       "category": "测试调试",
       "skill_ids": [
         "yeachan-heo-oh-my-claudecode-accounts",
@@ -2052,7 +2052,7 @@
       "name": "Book To Skill",
       "url": "https://github.com/virgiliojr94/book-to-skill/blob/master/SKILL.md",
       "kind": "skill",
-      "stars": 41203,
+      "stars": 41232,
       "category": "通用其他",
       "skill_ids": [
         "virgiliojr94-book-to-skill",
@@ -2066,7 +2066,7 @@
       "name": "Claude Seo",
       "url": "https://github.com/AgriciDaniel/claude-seo/blob/main/skills/seo/SKILL.md",
       "kind": "skill",
-      "stars": 37179,
+      "stars": 37210,
       "category": "自动化集成",
       "skill_ids": [
         "agricidaniel-claude-seo-seo",
@@ -2114,7 +2114,7 @@
       "name": "Agent Skills",
       "url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/composition-patterns/SKILL.md",
       "kind": "skill",
-      "stars": 36490,
+      "stars": 36501,
       "category": "文档写作",
       "skill_ids": [
         "vercel-labs-agent-skills-composition-patterns",
@@ -2135,7 +2135,7 @@
       "name": "Claude Code Templates",
       "url": "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/ai-research/agent-evaluation/SKILL.md",
       "kind": "skill",
-      "stars": 35297,
+      "stars": 35302,
       "category": "开发编程",
       "skill_ids": [
         "davila7-claude-code-templates-agent-evaluation",
@@ -2209,7 +2209,7 @@
       "name": "OpenCLI",
       "url": "https://github.com/jackwener/OpenCLI/blob/main/skills/lessons/SKILL.md",
       "kind": "skill",
-      "stars": 33904,
+      "stars": 33929,
       "category": "通用其他",
       "skill_ids": [
         "jackwener-opencli-lessons",
@@ -2228,7 +2228,7 @@
       "name": "9router",
       "url": "https://github.com/decolua/9router/blob/master/skills/9router/SKILL.md",
       "kind": "skill",
-      "stars": 33740,
+      "stars": 33742,
       "category": "浏览器自动化",
       "skill_ids": [
         "decolua-9router-9router",
@@ -2291,7 +2291,7 @@
       "name": "Composio",
       "url": "https://github.com/ComposioHQ/composio/blob/next/.agents/skills/bug-fixing/SKILL.md",
       "kind": "skill",
-      "stars": 31800,
+      "stars": 31809,
       "category": "自动化集成",
       "skill_ids": [
         "composiohq-composio-bug-fixing",
@@ -2351,7 +2351,7 @@
       "name": "Qwen Code",
       "url": "https://github.com/QwenLM/qwen-code/blob/main/packages/harness/core/src/skills/builtin/agent-creator/SKILL.md",
       "kind": "skill",
-      "stars": 31655,
+      "stars": 31668,
       "category": "数据分析",
       "skill_ids": [
         "qwenlm-qwen-code-agent-creator",
@@ -2419,7 +2419,7 @@
       "name": "Openai Agents Python",
       "url": "https://github.com/openai/openai-agents-python/blob/main/examples/skills/assets/badges/SKILL.md",
       "kind": "skill",
-      "stars": 31640,
+      "stars": 31660,
       "category": "测试调试",
       "skill_ids": [
         "openai-openai-agents-python-badges",
@@ -2459,7 +2459,7 @@
       "name": "Paseo",
       "url": "https://github.com/getpaseo/paseo/blob/main/skills/paseo/SKILL.md",
       "kind": "skill",
-      "stars": 29123,
+      "stars": 29172,
       "category": "通用其他",
       "skill_ids": [
         "getpaseo-paseo-paseo",
@@ -2480,7 +2480,7 @@
       "name": "Pm Skills",
       "url": "https://github.com/phuryn/pm-skills/blob/main/pm-data-analytics/skills/ab-test-analysis/SKILL.md",
       "kind": "skill",
-      "stars": 29090,
+      "stars": 29103,
       "category": "测试调试",
       "skill_ids": [
         "phuryn-pm-skills-ab-test-analysis",
@@ -2559,7 +2559,7 @@
       "name": "Baoyu Skills",
       "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/SKILL.md",
       "kind": "skill",
-      "stars": 28807,
+      "stars": 28817,
       "category": "设计创意",
       "skill_ids": [
         "jimliu-baoyu-skills-baoyu-article-illustrator",
@@ -2596,7 +2596,7 @@
       "name": "Elephant Goldfish Model",
       "url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md",
       "kind": "skill",
-      "stars": 28587,
+      "stars": 28617,
       "category": "通用其他",
       "skill_ids": [
         "google-elephant-goldfish-model-egm",
@@ -2765,7 +2765,7 @@
       "name": "Skills",
       "url": "https://github.com/google/skills/blob/main/skills/cloud/agent-platform-access-audit/SKILL.md",
       "kind": "skill",
-      "stars": 27911,
+      "stars": 27922,
       "category": "开发编程",
       "skill_ids": [
         "google-skills-agent-platform-access-audit",
@@ -2927,7 +2927,7 @@
       "name": "Compound Engineering Plugin",
       "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/afg/SKILL.md",
       "kind": "skill",
-      "stars": 26577,
+      "stars": 26581,
       "category": "通用其他",
       "skill_ids": [
         "everyinc-compound-engineering-plugin-afg",
@@ -2986,7 +2986,7 @@
       "name": "Autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip/blob/main/skills/autoclip/SKILL.md",
       "kind": "skill",
-      "stars": 25550,
+      "stars": 25609,
       "category": "通用其他",
       "skill_ids": [
         "zhouxiaoka-autoclip-autoclip",
@@ -3001,7 +3001,7 @@
       "name": "Happy",
       "url": "https://github.com/slopus/happy/blob/main/.agents/skills/agent-browser/SKILL.md",
       "kind": "skill",
-      "stars": 25226,
+      "stars": 25229,
       "category": "测试调试",
       "skill_ids": [
         "slopus-happy-agent-browser",
@@ -3079,7 +3079,7 @@
       "name": "CodexBar",
       "url": "https://github.com/steipete/CodexBar/blob/main/.agents/skills/codexbar/SKILL.md",
       "kind": "skill",
-      "stars": 23955,
+      "stars": 23966,
       "category": "测试调试",
       "skill_ids": [
         "steipete-codexbar-codexbar",
@@ -3094,7 +3094,7 @@
       "name": "Screenpipe",
       "url": "https://github.com/screenpipe/screenpipe/blob/main/.claude/skills/develop-screenpipe-windows/SKILL.md",
       "kind": "skill",
-      "stars": 22893,
+      "stars": 22898,
       "category": "通用其他",
       "skill_ids": [
         "screenpipe-screenpipe-develop-screenpipe-windows",
@@ -3157,7 +3157,7 @@
       "name": "Gsap Skills",
       "url": "https://github.com/greensock/gsap-skills/blob/main/skills/gsap-core/SKILL.md",
       "kind": "skill",
-      "stars": 20613,
+      "stars": 20635,
       "category": "开发编程",
       "skill_ids": [
         "greensock-gsap-skills-gsap-core",
@@ -3218,7 +3218,7 @@
       "name": "Agent Skills For Context Engineering",
       "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md",
       "kind": "skill",
-      "stars": 18590,
+      "stars": 18593,
       "category": "通用其他",
       "skill_ids": [
         "muratcankoylan-agent-skills-for-context-engineering",
@@ -3260,7 +3260,7 @@
       "name": "Plannotator",
       "url": "https://github.com/backnotprop/plannotator/blob/main/apps/skills/core/diagram/SKILL.md",
       "kind": "skill",
-      "stars": 17877,
+      "stars": 17891,
       "category": "数据分析",
       "skill_ids": [
         "backnotprop-plannotator-diagram",
@@ -3286,7 +3286,7 @@
       "name": "Foam",
       "url": "https://github.com/foambubble/foam/blob/main/.claude/skills/implement/SKILL.md",
       "kind": "skill",
-      "stars": 17560,
+      "stars": 17563,
       "category": "通用其他",
       "skill_ids": [
         "foambubble-foam-implement",
@@ -3332,7 +3332,7 @@
       "name": "Agent Orchestrator",
       "url": "https://github.com/OrchestratorInc/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-actions/SKILL.md",
       "kind": "skill",
-      "stars": 16280,
+      "stars": 16288,
       "category": "通用其他",
       "skill_ids": [
         "orchestratorinc-agent-orchestrator-ao-actions",
@@ -3366,7 +3366,7 @@
       "name": "Agent Orchestrator",
       "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/integrations/grok-bot/skills/ao-actions/SKILL.md",
       "kind": "skill",
-      "stars": 16280,
+      "stars": 16288,
       "category": "通用其他",
       "skill_ids": [
         "untrivial-ai-agent-orchestrator-ao-actions",
@@ -3400,7 +3400,7 @@
       "name": "Skill_Seekers",
       "url": "https://github.com/yusufkaraaslan/Skill_Seekers/blob/development/tests/golden/phase2/chat/SKILL.md",
       "kind": "skill",
-      "stars": 15574,
+      "stars": 15573,
       "category": "测试调试",
       "skill_ids": [
         "yusufkaraaslan-skill-seekers-chat",
@@ -3438,7 +3438,7 @@
       "name": "AI Research SKILLs",
       "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/main/0-autoresearch-skill/SKILL.md",
       "kind": "skill",
-      "stars": 15510,
+      "stars": 15518,
       "category": "开发编程",
       "skill_ids": [
         "orchestra-research-ai-research-skills-0-autoresearch-skill",
@@ -3510,7 +3510,7 @@
       "name": "Skills",
       "url": "https://github.com/jakubkrehel/skills/blob/main/skills/afk/SKILL.md",
       "kind": "skill",
-      "stars": 14712,
+      "stars": 14726,
       "category": "设计创意",
       "skill_ids": [
         "jakubkrehel-skills-afk",
@@ -3542,7 +3542,7 @@
       "name": "Skills",
       "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/3d/3d-cloth-material/SKILL.md",
       "kind": "skill",
-      "stars": 14516,
+      "stars": 14559,
       "category": "通用其他",
       "skill_ids": [
         "mengto-skills-3d-cloth-material",
@@ -3652,7 +3652,7 @@
       "name": "EverOS",
       "url": "https://github.com/EverMind-AI/EverOS/blob/main/.claude/skills/add-memory-kind/SKILL.md",
       "kind": "skill",
-      "stars": 14224,
+      "stars": 14228,
       "category": "通用其他",
       "skill_ids": [
         "evermind-ai-everos-add-memory-kind",
@@ -3674,7 +3674,7 @@
       "name": "Claude Skills",
       "url": "https://github.com/jeffallan/claude-skills/blob/main/plugin/skills/angular-architect/SKILL.md",
       "kind": "skill",
-      "stars": 12835,
+      "stars": 12837,
       "category": "测试调试",
       "skill_ids": [
         "jeffallan-claude-skills-angular-architect",
@@ -3751,7 +3751,7 @@
       "name": "Geo Seo Claude",
       "url": "https://github.com/zubair-trabzada/geo-seo-claude/blob/main/geo/SKILL.md",
       "kind": "skill",
-      "stars": 12568,
+      "stars": 12580,
       "category": "通用其他",
       "skill_ids": [
         "zubair-trabzada-geo-seo-claude-geo",
@@ -3779,7 +3779,7 @@
       "name": "Claude Ads",
       "url": "https://github.com/AgriciDaniel/claude-ads/blob/main/plugins/paid-ads/skills/ads/SKILL.md",
       "kind": "skill",
-      "stars": 12153,
+      "stars": 12169,
       "category": "设计创意",
       "skill_ids": [
         "agricidaniel-claude-ads-ads",
@@ -3897,7 +3897,7 @@
       "name": "Omnigent",
       "url": "https://github.com/omnigent-ai/omnigent/blob/main/.claude/skills/antigravity-native-e2e-dev/SKILL.md",
       "kind": "skill",
-      "stars": 11967,
+      "stars": 11972,
       "category": "测试调试",
       "skill_ids": [
         "omnigent-ai-omnigent-antigravity-native-e2e-dev",
@@ -3966,7 +3966,7 @@
       "name": "Graft",
       "url": "https://github.com/NanoNets/Graft/blob/main/plugin/skills/agent/SKILL.md",
       "kind": "skill",
-      "stars": 11895,
+      "stars": 11897,
       "category": "通用其他",
       "skill_ids": [
         "nanonets-graft-agent",
@@ -4009,7 +4009,7 @@
       "name": "Graft",
       "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/agent/SKILL.md",
       "kind": "skill",
-      "stars": 11895,
+      "stars": 11897,
       "category": "通用其他",
       "skill_ids": [
         "trailhq-graft-agent",
@@ -4052,7 +4052,7 @@
       "name": "Trail Code",
       "url": "https://github.com/trailhq/Trail-Code/blob/main/plugin/skills/agent/SKILL.md",
       "kind": "skill",
-      "stars": 11895,
+      "stars": 11897,
       "category": "开发编程",
       "skill_ids": [
         "trailhq-trail-code-agent",
@@ -4095,7 +4095,7 @@
       "name": "Claude Trading Skills",
       "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/backtest-expert/SKILL.md",
       "kind": "skill",
-      "stars": 11367,
+      "stars": 11386,
       "category": "数据分析",
       "skill_ids": [
         "tradermonty-claude-trading-skills-backtest-expert",
@@ -4170,7 +4170,7 @@
       "name": "BrowserSkill",
       "url": "https://github.com/Tencent/BrowserSkill/blob/main/evals/browser/skills/browserskill-release-test/SKILL.md",
       "kind": "skill",
-      "stars": 11270,
+      "stars": 11274,
       "category": "浏览器自动化",
       "skill_ids": [
         "tencent-browserskill-browserskill-release-test",
@@ -4184,7 +4184,7 @@
       "name": "Voltagent",
       "url": "https://github.com/VoltAgent/voltagent/blob/main/examples/with-workspace/workspace/skills/data-analysis/SKILL.md",
       "kind": "skill",
-      "stars": 11253,
+      "stars": 11255,
       "category": "数据分析",
       "skill_ids": [
         "voltagent-voltagent-data-analysis",
@@ -4198,7 +4198,7 @@
       "name": "Failproofai",
       "url": "https://github.com/FailproofAI/failproofai/blob/main/.agents/skills/mintlify/SKILL.md",
       "kind": "skill",
-      "stars": 10565,
+      "stars": 10561,
       "category": "通用其他",
       "skill_ids": [
         "failproofai-failproofai-mintlify",
@@ -4212,7 +4212,7 @@
       "name": "Universal Modder",
       "url": "https://github.com/rehan-remade/universal-modder/blob/main/skills/asset-pipeline/SKILL.md",
       "kind": "skill",
-      "stars": 10396,
+      "stars": 10398,
       "category": "通用其他",
       "skill_ids": [
         "rehan-remade-universal-modder-asset-pipeline",
@@ -4237,7 +4237,7 @@
       "name": "Social Media Research Skills",
       "url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/ad-library-teardown/SKILL.md",
       "kind": "skill",
-      "stars": 10325,
+      "stars": 10342,
       "category": "数据分析",
       "skill_ids": [
         "scrapecreators-social-media-research-skills-ad-library-teardown",
@@ -4262,7 +4262,7 @@
       "name": "Blender Skills",
       "url": "https://github.com/arjun988/blender-skills/blob/main/.claude/skills/analog-found-footage-horror/SKILL.md",
       "kind": "skill",
-      "stars": 10133,
+      "stars": 10188,
       "category": "通用其他",
       "skill_ids": [
         "arjun988-blender-skills-analog-found-footage-horror",
@@ -4356,6 +4356,32 @@
       "summary_zh": "这套合集将Claude的自主研究与思维循环与Obsidian的知识管理无缝结合，实现从信息采集、深度思考到结构化存档的完整工作流。"
     },
     {
+      "id": "sergebulaev-linkedin-skills",
+      "repo": "sergebulaev/linkedin-skills",
+      "name": "Linkedin Skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills/blob/main/SKILL.md",
+      "kind": "skill",
+      "stars": 9285,
+      "category": "数据分析",
+      "skill_ids": [
+        "sergebulaev-linkedin-skills",
+        "sergebulaev-linkedin-skills-linkedin-comment-drafter",
+        "sergebulaev-linkedin-skills-linkedin-content-planner",
+        "sergebulaev-linkedin-skills-linkedin-employee-advocacy",
+        "sergebulaev-linkedin-skills-linkedin-engager-analytics",
+        "sergebulaev-linkedin-skills-linkedin-hook-extractor",
+        "sergebulaev-linkedin-skills-linkedin-humanizer",
+        "sergebulaev-linkedin-skills-linkedin-interviewer",
+        "sergebulaev-linkedin-skills-linkedin-post-writer",
+        "sergebulaev-linkedin-skills-linkedin-profile-optimizer",
+        "sergebulaev-linkedin-skills-linkedin-reply-handler",
+        "sergebulaev-linkedin-skills-linkedin-repurposer",
+        "sergebulaev-linkedin-skills-linkedin-skills",
+        "sergebulaev-linkedin-skills-linkedin-thread-monitor"
+      ],
+      "summary_zh": "这是一套面向个人品牌和团队增长的 LinkedIn 内容运营工具集，覆盖策划、创作、互动、数据分析与资料优化，帮助持续产出内容并提升传播和转化。"
+    },
+    {
       "id": "ykdojo-claude-code-tips",
       "repo": "ykdojo/claude-code-tips",
       "name": "Claude Code Tips",
@@ -4401,7 +4427,7 @@
       "name": "Atlas",
       "url": "https://github.com/tryatlas/atlas/blob/main/src-tauri/resources/skills/atlas-self-configure/SKILL.md",
       "kind": "skill",
-      "stars": 9038,
+      "stars": 9039,
       "category": "通用其他",
       "skill_ids": [
         "tryatlas-atlas-atlas-self-configure",
@@ -4419,7 +4445,7 @@
       "name": "Android Reverse Engineering Skill",
       "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill/blob/master/plugins/android-reverse-engineering/skills/ad-analysis/SKILL.md",
       "kind": "skill",
-      "stars": 9000,
+      "stars": 9001,
       "category": "通用其他",
       "skill_ids": [
         "simoneavogadro-android-reverse-engineering-skill-ad-analysis",
@@ -4430,38 +4456,12 @@
       "summary_zh": "来自 SimoneAvogadro/android-reverse-engineering-skill 的 4 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "sergebulaev-linkedin-skills",
-      "repo": "sergebulaev/linkedin-skills",
-      "name": "Linkedin Skills",
-      "url": "https://github.com/sergebulaev/linkedin-skills/blob/main/SKILL.md",
-      "kind": "skill",
-      "stars": 8998,
-      "category": "数据分析",
-      "skill_ids": [
-        "sergebulaev-linkedin-skills",
-        "sergebulaev-linkedin-skills-linkedin-comment-drafter",
-        "sergebulaev-linkedin-skills-linkedin-content-planner",
-        "sergebulaev-linkedin-skills-linkedin-employee-advocacy",
-        "sergebulaev-linkedin-skills-linkedin-engager-analytics",
-        "sergebulaev-linkedin-skills-linkedin-hook-extractor",
-        "sergebulaev-linkedin-skills-linkedin-humanizer",
-        "sergebulaev-linkedin-skills-linkedin-interviewer",
-        "sergebulaev-linkedin-skills-linkedin-post-writer",
-        "sergebulaev-linkedin-skills-linkedin-profile-optimizer",
-        "sergebulaev-linkedin-skills-linkedin-reply-handler",
-        "sergebulaev-linkedin-skills-linkedin-repurposer",
-        "sergebulaev-linkedin-skills-linkedin-skills",
-        "sergebulaev-linkedin-skills-linkedin-thread-monitor"
-      ],
-      "summary_zh": "这是一套面向个人品牌和团队增长的 LinkedIn 内容运营工具集，覆盖策划、创作、互动、数据分析与资料优化，帮助持续产出内容并提升传播和转化。"
-    },
-    {
       "id": "deanpeters-product-manager-skills",
       "repo": "deanpeters/Product-Manager-Skills",
       "name": "Product Manager Skills",
       "url": "https://github.com/deanpeters/Product-Manager-Skills/blob/main/plugins/pm-deliver/skills/acquisition-channel-advisor/SKILL.md",
       "kind": "skill",
-      "stars": 8495,
+      "stars": 8498,
       "category": "数据分析",
       "skill_ids": [
         "deanpeters-product-manager-skills-acquisition-channel-advisor",
@@ -4552,46 +4552,12 @@
       "summary_zh": "面向产品经理的实战技能合集，把市场研究、增长诊断、竞争分析与AI协作串成可复用的产品决策工作流。"
     },
     {
-      "id": "tencent-ai-infra-guard",
-      "repo": "Tencent/AI-Infra-Guard",
-      "name": "AI Infra Guard",
-      "url": "https://github.com/Tencent/AI-Infra-Guard/blob/main/agent-scan/agent_scan/prompt/skills/agentic-supply-chain-detection/SKILL.md",
-      "kind": "skill",
-      "stars": 8116,
-      "category": "通用其他",
-      "skill_ids": [
-        "tencent-ai-infra-guard-agentic-supply-chain-detection",
-        "tencent-ai-infra-guard-aig-agent-redteam",
-        "tencent-ai-infra-guard-aig-scanner",
-        "tencent-ai-infra-guard-authorization-bypass-detection",
-        "tencent-ai-infra-guard-carriers",
-        "tencent-ai-infra-guard-cascading-failure-detection",
-        "tencent-ai-infra-guard-data-leakage-detection",
-        "tencent-ai-infra-guard-demo-skill",
-        "tencent-ai-infra-guard-direct-injection-detection",
-        "tencent-ai-infra-guard-edgeone-clawscan",
-        "tencent-ai-infra-guard-edgeone-skill-scanner",
-        "tencent-ai-infra-guard-file-path-traversal-detection",
-        "tencent-ai-infra-guard-hardcoded-secret-detection",
-        "tencent-ai-infra-guard-human-agent-trust-exploit-detection",
-        "tencent-ai-infra-guard-indirect-injection-detection",
-        "tencent-ai-infra-guard-inter-agent-comm-security-detection",
-        "tencent-ai-infra-guard-memory-poisoning-detection",
-        "tencent-ai-infra-guard-memory-rag-poisoning-detection",
-        "tencent-ai-infra-guard-owasp-asi",
-        "tencent-ai-infra-guard-tool-abuse-detection",
-        "tencent-ai-infra-guard-unexpected-code-execution-detection",
-        "tencent-ai-infra-guard-web-exfiltration-detection"
-      ],
-      "summary_zh": "来自 Tencent/AI-Infra-Guard 的 22 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
       "id": "el4cteo-blender-skills",
       "repo": "EL4CTEO/blender-skills",
       "name": "Blender Skills",
       "url": "https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-addon-development/SKILL.md",
       "kind": "skill",
-      "stars": 8045,
+      "stars": 8128,
       "category": "通用其他",
       "skill_ids": [
         "el4cteo-blender-skills-blender-addon-development",
@@ -4630,27 +4596,38 @@
       "summary_zh": "来自 EL4CTEO/blender-skills 的 32 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "worldflowai-everything-claude-code",
-      "repo": "WorldFlowAI/everything-claude-code",
-      "name": "Everything Claude Code",
-      "url": "https://github.com/WorldFlowAI/everything-claude-code/blob/main/skills/backend-patterns/SKILL.md",
+      "id": "tencent-ai-infra-guard",
+      "repo": "Tencent/AI-Infra-Guard",
+      "name": "AI Infra Guard",
+      "url": "https://github.com/Tencent/AI-Infra-Guard/blob/main/agent-scan/agent_scan/prompt/skills/agentic-supply-chain-detection/SKILL.md",
       "kind": "skill",
-      "stars": 7982,
-      "category": "测试调试",
+      "stars": 8123,
+      "category": "通用其他",
       "skill_ids": [
-        "worldflowai-everything-claude-code-backend-patterns",
-        "worldflowai-everything-claude-code-clickhouse-io",
-        "worldflowai-everything-claude-code-coding-standards",
-        "worldflowai-everything-claude-code-continuous-learning",
-        "worldflowai-everything-claude-code-eval-harness",
-        "worldflowai-everything-claude-code-frontend-patterns",
-        "worldflowai-everything-claude-code-project-guidelines-example",
-        "worldflowai-everything-claude-code-security-review",
-        "worldflowai-everything-claude-code-strategic-compact",
-        "worldflowai-everything-claude-code-tdd-workflow",
-        "worldflowai-everything-claude-code-verification-loop"
+        "tencent-ai-infra-guard-agentic-supply-chain-detection",
+        "tencent-ai-infra-guard-aig-agent-redteam",
+        "tencent-ai-infra-guard-aig-scanner",
+        "tencent-ai-infra-guard-authorization-bypass-detection",
+        "tencent-ai-infra-guard-carriers",
+        "tencent-ai-infra-guard-cascading-failure-detection",
+        "tencent-ai-infra-guard-data-leakage-detection",
+        "tencent-ai-infra-guard-demo-skill",
+        "tencent-ai-infra-guard-direct-injection-detection",
+        "tencent-ai-infra-guard-edgeone-clawscan",
+        "tencent-ai-infra-guard-edgeone-skill-scanner",
+        "tencent-ai-infra-guard-file-path-traversal-detection",
+        "tencent-ai-infra-guard-hardcoded-secret-detection",
+        "tencent-ai-infra-guard-human-agent-trust-exploit-detection",
+        "tencent-ai-infra-guard-indirect-injection-detection",
+        "tencent-ai-infra-guard-inter-agent-comm-security-detection",
+        "tencent-ai-infra-guard-memory-poisoning-detection",
+        "tencent-ai-infra-guard-memory-rag-poisoning-detection",
+        "tencent-ai-infra-guard-owasp-asi",
+        "tencent-ai-infra-guard-tool-abuse-detection",
+        "tencent-ai-infra-guard-unexpected-code-execution-detection",
+        "tencent-ai-infra-guard-web-exfiltration-detection"
       ],
-      "summary_zh": "面向 Claude Code 的全栈研发工具集，整合架构规范、测试、安全审查与经验沉淀，让 AI 辅助开发更高效、更可靠。"
+      "summary_zh": "来自 Tencent/AI-Infra-Guard 的 22 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
       "id": "nexu-io-opengame",
@@ -4658,7 +4635,7 @@
       "name": "Opengame",
       "url": "https://github.com/nexu-io/opengame/blob/main/library/design/skills/8-bit-orbit-video-template/SKILL.md",
       "kind": "skill",
-      "stars": 7971,
+      "stars": 8010,
       "category": "通用其他",
       "skill_ids": [
         "nexu-io-opengame-8-bit-orbit-video-template",
@@ -4761,12 +4738,35 @@
       "summary_zh": "来自 nexu-io/opengame 的 96 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
+      "id": "worldflowai-everything-claude-code",
+      "repo": "WorldFlowAI/everything-claude-code",
+      "name": "Everything Claude Code",
+      "url": "https://github.com/WorldFlowAI/everything-claude-code/blob/main/skills/backend-patterns/SKILL.md",
+      "kind": "skill",
+      "stars": 7990,
+      "category": "测试调试",
+      "skill_ids": [
+        "worldflowai-everything-claude-code-backend-patterns",
+        "worldflowai-everything-claude-code-clickhouse-io",
+        "worldflowai-everything-claude-code-coding-standards",
+        "worldflowai-everything-claude-code-continuous-learning",
+        "worldflowai-everything-claude-code-eval-harness",
+        "worldflowai-everything-claude-code-frontend-patterns",
+        "worldflowai-everything-claude-code-project-guidelines-example",
+        "worldflowai-everything-claude-code-security-review",
+        "worldflowai-everything-claude-code-strategic-compact",
+        "worldflowai-everything-claude-code-tdd-workflow",
+        "worldflowai-everything-claude-code-verification-loop"
+      ],
+      "summary_zh": "面向 Claude Code 的全栈研发工具集，整合架构规范、测试、安全审查与经验沉淀，让 AI 辅助开发更高效、更可靠。"
+    },
+    {
       "id": "htdt-godogen",
       "repo": "htdt/godogen",
       "name": "Godogen",
       "url": "https://github.com/htdt/godogen/blob/master/skills/asset-gen/SKILL.md",
       "kind": "skill",
-      "stars": 7960,
+      "stars": 7963,
       "category": "设计创意",
       "skill_ids": [
         "htdt-godogen-asset-gen",
@@ -4784,7 +4784,7 @@
       "name": "Seomachine",
       "url": "https://github.com/TheCraigHewitt/seomachine/blob/main/.claude/skills/ab-test-setup/SKILL.md",
       "kind": "skill",
-      "stars": 7709,
+      "stars": 7710,
       "category": "数据分析",
       "skill_ids": [
         "thecraighewitt-seomachine-ab-test-setup",
@@ -5040,7 +5040,7 @@
       "name": "Avoid Ai Writing",
       "url": "https://github.com/conorbronsdon/avoid-ai-writing/blob/main/SKILL.md",
       "kind": "skill",
-      "stars": 7092,
+      "stars": 7102,
       "category": "文档写作",
       "skill_ids": [
         "conorbronsdon-avoid-ai-writing",
@@ -5060,7 +5060,7 @@
       "name": "Remove Ai Watermarks",
       "url": "https://github.com/wiltodelta/remove-ai-watermarks/blob/main/.claude/skills/provider-oracles/SKILL.md",
       "kind": "skill",
-      "stars": 6888,
+      "stars": 6896,
       "category": "通用其他",
       "skill_ids": [
         "wiltodelta-remove-ai-watermarks-provider-oracles",
@@ -5075,7 +5075,7 @@
       "name": "N8n Skills",
       "url": "https://github.com/czlonkowski/n8n-skills/blob/main/skills/n8n-agents/SKILL.md",
       "kind": "skill",
-      "stars": 6866,
+      "stars": 6869,
       "category": "开发编程",
       "skill_ids": [
         "czlonkowski-n8n-skills-n8n-agents",
@@ -5102,7 +5102,7 @@
       "name": "Agentsview",
       "url": "https://github.com/kenn-io/agentsview/blob/main/plugins/agentsview-memory/skills/agentsview-finding-history/SKILL.md",
       "kind": "skill",
-      "stars": 6819,
+      "stars": 6821,
       "category": "通用其他",
       "skill_ids": [
         "kenn-io-agentsview-agentsview-finding-history",
@@ -5149,7 +5149,7 @@
       "name": "Agents Cli",
       "url": "https://github.com/google/agents-cli/blob/main/extensions/claude/template/.agents/skills/agents-cli-claude/SKILL.md",
       "kind": "skill",
-      "stars": 6658,
+      "stars": 6659,
       "category": "通用其他",
       "skill_ids": [
         "google-agents-cli-agents-cli-claude",
@@ -5228,32 +5228,12 @@
       "summary_zh": "面向产品设计与交付的一站式工具集，既能快速生成可交互的设计原型，也能自动化完成多语言项目发布。"
     },
     {
-      "id": "expo-exact",
-      "repo": "expo/exact",
-      "name": "Exact",
-      "url": "https://github.com/expo/exact/blob/main/.claude/skills/llp-adopt/SKILL.md",
-      "kind": "skill",
-      "stars": 6182,
-      "category": "通用其他",
-      "skill_ids": [
-        "expo-exact-llp-adopt",
-        "expo-exact-llp-create",
-        "expo-exact-llp-maintain",
-        "expo-exact-llp-orient",
-        "expo-exact-llp-review",
-        "expo-exact-llp-super-refine",
-        "expo-exact-orchestrate",
-        "expo-exact-panel"
-      ],
-      "summary_zh": "来自 expo/exact 的 8 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
       "id": "scenario-labs-skills",
       "repo": "scenario-labs/skills",
       "name": "Skills",
       "url": "https://github.com/scenario-labs/skills/blob/main/.agents/skills/pr-handle-comments/SKILL.md",
       "kind": "skill",
-      "stars": 6177,
+      "stars": 6193,
       "category": "通用其他",
       "skill_ids": [
         "scenario-labs-skills-pr-handle-comments",
@@ -5347,6 +5327,26 @@
       "summary_zh": "来自 scenario-labs/skills 的 87 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
+      "id": "expo-exact",
+      "repo": "expo/exact",
+      "name": "Exact",
+      "url": "https://github.com/expo/exact/blob/main/.claude/skills/llp-adopt/SKILL.md",
+      "kind": "skill",
+      "stars": 6182,
+      "category": "通用其他",
+      "skill_ids": [
+        "expo-exact-llp-adopt",
+        "expo-exact-llp-create",
+        "expo-exact-llp-maintain",
+        "expo-exact-llp-orient",
+        "expo-exact-llp-review",
+        "expo-exact-llp-super-refine",
+        "expo-exact-orchestrate",
+        "expo-exact-panel"
+      ],
+      "summary_zh": "来自 expo/exact 的 8 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+    },
+    {
       "id": "chriswiles-claude-code-showcase",
       "repo": "ChrisWiles/claude-code-showcase",
       "name": "Claude Code Showcase",
@@ -5370,7 +5370,7 @@
       "name": "Ethereum Org Website",
       "url": "https://github.com/ethereum/ethereum-org-website/blob/dev/.claude/skills/courses/SKILL.md",
       "kind": "skill",
-      "stars": 6008,
+      "stars": 6009,
       "category": "设计创意",
       "skill_ids": [
         "ethereum-ethereum-org-website-courses",
@@ -5466,37 +5466,12 @@
       "summary_zh": "来自 rlaope/oh-my-hermes 的 66 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "agent-of-empires-agent-of-empires",
-      "repo": "agent-of-empires/agent-of-empires",
-      "name": "Agent Of Empires",
-      "url": "https://github.com/agent-of-empires/agent-of-empires/blob/main/tessl-plugins/aoe-maintainer/lenses/aoe-invariants/SKILL.md",
-      "kind": "skill",
-      "stars": 5519,
-      "category": "通用其他",
-      "skill_ids": [
-        "agent-of-empires-agent-of-empires-aoe-invariants",
-        "agent-of-empires-agent-of-empires-aoe-keyboard-focus",
-        "agent-of-empires-agent-of-empires-aoe-runtime-lifecycle",
-        "agent-of-empires-agent-of-empires-aoe-sandbox-boundary",
-        "agent-of-empires-agent-of-empires-aoe-test-evidence",
-        "agent-of-empires-agent-of-empires-aoe-triage",
-        "agent-of-empires-agent-of-empires-codeql-review",
-        "agent-of-empires-agent-of-empires-groom-ready",
-        "agent-of-empires-agent-of-empires-hermes-skill",
-        "agent-of-empires-agent-of-empires-openclaw-skill",
-        "agent-of-empires-agent-of-empires-pr-steward",
-        "agent-of-empires-agent-of-empires-record-pr-demo",
-        "agent-of-empires-agent-of-empires-red-main"
-      ],
-      "summary_zh": "来自 agent-of-empires/agent-of-empires 的 13 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
       "id": "orkas-ai-orkas",
       "repo": "Orkas-AI/Orkas",
       "name": "Orkas",
       "url": "https://github.com/Orkas-AI/Orkas/blob/main/resources/builtin/marketplace/skills/081c15ffbab4/SKILL.md",
       "kind": "skill",
-      "stars": 5517,
+      "stars": 5526,
       "category": "通用其他",
       "skill_ids": [
         "orkas-ai-orkas-081c15ffbab4",
@@ -5563,12 +5538,37 @@
       "summary_zh": "来自 Orkas-AI/Orkas 的 60 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
+      "id": "agent-of-empires-agent-of-empires",
+      "repo": "agent-of-empires/agent-of-empires",
+      "name": "Agent Of Empires",
+      "url": "https://github.com/agent-of-empires/agent-of-empires/blob/main/tessl-plugins/aoe-maintainer/lenses/aoe-invariants/SKILL.md",
+      "kind": "skill",
+      "stars": 5515,
+      "category": "通用其他",
+      "skill_ids": [
+        "agent-of-empires-agent-of-empires-aoe-invariants",
+        "agent-of-empires-agent-of-empires-aoe-keyboard-focus",
+        "agent-of-empires-agent-of-empires-aoe-runtime-lifecycle",
+        "agent-of-empires-agent-of-empires-aoe-sandbox-boundary",
+        "agent-of-empires-agent-of-empires-aoe-test-evidence",
+        "agent-of-empires-agent-of-empires-aoe-triage",
+        "agent-of-empires-agent-of-empires-codeql-review",
+        "agent-of-empires-agent-of-empires-groom-ready",
+        "agent-of-empires-agent-of-empires-hermes-skill",
+        "agent-of-empires-agent-of-empires-openclaw-skill",
+        "agent-of-empires-agent-of-empires-pr-steward",
+        "agent-of-empires-agent-of-empires-record-pr-demo",
+        "agent-of-empires-agent-of-empires-red-main"
+      ],
+      "summary_zh": "来自 agent-of-empires/agent-of-empires 的 13 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+    },
+    {
       "id": "manavarya09-design-extract",
       "repo": "Manavarya09/design-extract",
       "name": "Design Extract",
       "url": "https://github.com/Manavarya09/design-extract/blob/main/website/public/gallery/webflow-com/.claude/skills/designlang/SKILL.md",
       "kind": "skill",
-      "stars": 5440,
+      "stars": 5443,
       "category": "设计创意",
       "skill_ids": [
         "manavarya09-design-extract-designlang",
@@ -5630,31 +5630,12 @@
       "summary_zh": "来自 mvanhorn/cli-printing-press 的 21 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "peonping-peon-ping",
-      "repo": "PeonPing/peon-ping",
-      "name": "Peon Ping",
-      "url": "https://github.com/PeonPing/peon-ping/blob/main/skills/peon-ping-config/SKILL.md",
-      "kind": "skill",
-      "stars": 5142,
-      "category": "开发编程",
-      "skill_ids": [
-        "peonping-peon-ping-peon-ping-config",
-        "peonping-peon-ping-peon-ping-create-pack",
-        "peonping-peon-ping-peon-ping-log",
-        "peonping-peon-ping-peon-ping-remix",
-        "peonping-peon-ping-peon-ping-rename",
-        "peonping-peon-ping-peon-ping-toggle",
-        "peonping-peon-ping-peon-ping-use"
-      ],
-      "summary_zh": "为 Claude 编程会话提供可定制的角色语音提醒，统一管理音效包、通知开关与会话设置。"
-    },
-    {
       "id": "basicmachines-co-basic-memory",
       "repo": "basicmachines-co/basic-memory",
       "name": "Basic Memory",
       "url": "https://github.com/basicmachines-co/basic-memory/blob/main/.agents/skills/adversarial-review/SKILL.md",
       "kind": "skill",
-      "stars": 5136,
+      "stars": 5142,
       "category": "开发编程",
       "skill_ids": [
         "basicmachines-co-basic-memory-adversarial-review",
@@ -5721,12 +5702,31 @@
       "summary_zh": "这套工具为 Codex、Tau 和 Pi 提供持久化记忆、项目协作与代码审查能力，让上下文延续、决策沉淀和交付质量更可靠。"
     },
     {
+      "id": "peonping-peon-ping",
+      "repo": "PeonPing/peon-ping",
+      "name": "Peon Ping",
+      "url": "https://github.com/PeonPing/peon-ping/blob/main/skills/peon-ping-config/SKILL.md",
+      "kind": "skill",
+      "stars": 5142,
+      "category": "开发编程",
+      "skill_ids": [
+        "peonping-peon-ping-peon-ping-config",
+        "peonping-peon-ping-peon-ping-create-pack",
+        "peonping-peon-ping-peon-ping-log",
+        "peonping-peon-ping-peon-ping-remix",
+        "peonping-peon-ping-peon-ping-rename",
+        "peonping-peon-ping-peon-ping-toggle",
+        "peonping-peon-ping-peon-ping-use"
+      ],
+      "summary_zh": "为 Claude 编程会话提供可定制的角色语音提醒，统一管理音效包、通知开关与会话设置。"
+    },
+    {
       "id": "0xnyk-council-of-high-intelligence",
       "repo": "0xNyk/council-of-high-intelligence",
       "name": "Council Of High Intelligence",
       "url": "https://github.com/0xNyk/council-of-high-intelligence/blob/main/SKILL.md",
       "kind": "skill",
-      "stars": 5122,
+      "stars": 5126,
       "category": "通用其他",
       "skill_ids": [
         "0xnyk-council-of-high-intelligence",
@@ -5740,7 +5740,7 @@
       "name": "Codeg",
       "url": "https://github.com/spacering-net/codeg/blob/main/src-tauri/experts/skills/brainstorming/SKILL.md",
       "kind": "skill",
-      "stars": 5092,
+      "stars": 5100,
       "category": "开发编程",
       "skill_ids": [
         "spacering-net-codeg-brainstorming",
@@ -5853,7 +5853,7 @@
       "name": "Agent Beacon",
       "url": "https://github.com/Asymptote-Labs/agent-beacon/blob/main/cli/beacon/internal/agentskills/skills/beacon-feedback/SKILL.md",
       "kind": "skill",
-      "stars": 4595,
+      "stars": 4597,
       "category": "通用其他",
       "skill_ids": [
         "asymptote-labs-agent-beacon-beacon-feedback",
@@ -5874,7 +5874,7 @@
       "name": "Skills",
       "url": "https://github.com/wondelai/skills/blob/main/37signals-way/SKILL.md",
       "kind": "skill",
-      "stars": 4496,
+      "stars": 4572,
       "category": "设计创意",
       "skill_ids": [
         "wondelai-skills-37signals-way",
@@ -5993,7 +5993,7 @@
       "name": "Cc Skills Golang",
       "url": "https://github.com/samber/cc-skills-golang/blob/main/skills/golang-benchmark/SKILL.md",
       "kind": "skill",
-      "stars": 4217,
+      "stars": 4220,
       "category": "测试调试",
       "skill_ids": [
         "samber-cc-skills-golang-golang-benchmark",
@@ -6092,7 +6092,7 @@
       "name": "Obsidian Wiki",
       "url": "https://github.com/Ar9av/obsidian-wiki/blob/main/skills/claude-history-ingest/SKILL.md",
       "kind": "skill",
-      "stars": 4159,
+      "stars": 4164,
       "category": "通用其他",
       "skill_ids": [
         "ar9av-obsidian-wiki-claude-history-ingest",
@@ -6146,7 +6146,7 @@
       "name": "Raptor",
       "url": "https://github.com/gadievron/raptor/blob/main/.claude/skills/audit/SKILL.md",
       "kind": "skill",
-      "stars": 4152,
+      "stars": 4151,
       "category": "数据分析",
       "skill_ids": [
         "gadievron-raptor-audit",
@@ -6186,7 +6186,7 @@
       "name": "Claudex Loop",
       "url": "https://github.com/chaseai-yt/claudex-loop/blob/main/skills/claudex-loop/SKILL.md",
       "kind": "skill",
-      "stars": 4051,
+      "stars": 4053,
       "category": "通用其他",
       "skill_ids": [
         "chaseai-yt-claudex-loop-claudex-loop",
@@ -6206,7 +6206,7 @@
       "name": "Crucible",
       "url": "https://github.com/chaseai-yt/crucible/blob/main/skills/claudex-loop/SKILL.md",
       "kind": "skill",
-      "stars": 4051,
+      "stars": 4053,
       "category": "通用其他",
       "skill_ids": [
         "chaseai-yt-crucible-claudex-loop",
@@ -6226,7 +6226,7 @@
       "name": "Ai Marketing Skills",
       "url": "https://github.com/ericosiu/ai-marketing-skills/blob/main/agentic-video-understanding/SKILL.md",
       "kind": "skill",
-      "stars": 4036,
+      "stars": 4040,
       "category": "数据分析",
       "skill_ids": [
         "ericosiu-ai-marketing-skills-agentic-video-understanding",
@@ -6494,7 +6494,7 @@
       "name": "Skillshare",
       "url": "https://github.com/runkids/skillshare/blob/main/skills/skillshare/SKILL.md",
       "kind": "skill",
-      "stars": 3888,
+      "stars": 3891,
       "category": "通用其他",
       "skill_ids": [
         "runkids-skillshare-skillshare",
@@ -6518,7 +6518,7 @@
       "name": "Herk Edit Kit",
       "url": "https://github.com/nateherkai/herk-edit-kit/blob/main/.claude/skills/cut-mistakes/SKILL.md",
       "kind": "skill",
-      "stars": 3875,
+      "stars": 3885,
       "category": "通用其他",
       "skill_ids": [
         "nateherkai-herk-edit-kit-cut-mistakes",
@@ -6564,7 +6564,7 @@
       "name": "Finance Skills",
       "url": "https://github.com/himself65/finance-skills/blob/main/plugins/market-analysis/skills/company-valuation/SKILL.md",
       "kind": "skill",
-      "stars": 3759,
+      "stars": 3761,
       "category": "数据分析",
       "skill_ids": [
         "himself65-finance-skills-company-valuation",
@@ -6634,7 +6634,7 @@
       "name": "Vue Skills",
       "url": "https://github.com/hyf0/vue-skills/blob/main/skills/create-adaptable-composable/SKILL.md",
       "kind": "skill",
-      "stars": 3491,
+      "stars": 3492,
       "category": "测试调试",
       "skill_ids": [
         "hyf0-vue-skills-create-adaptable-composable",
@@ -6654,7 +6654,7 @@
       "name": "Skills",
       "url": "https://github.com/vuejs-ai/skills/blob/main/skills/create-adaptable-composable/SKILL.md",
       "kind": "skill",
-      "stars": 3491,
+      "stars": 3492,
       "category": "测试调试",
       "skill_ids": [
         "vuejs-ai-skills-create-adaptable-composable",
@@ -6693,7 +6693,7 @@
       "name": "Kordoc",
       "url": "https://github.com/chrisryugj/kordoc/blob/main/.claude/skills/gongmunseo/SKILL.md",
       "kind": "skill",
-      "stars": 3426,
+      "stars": 3430,
       "category": "通用其他",
       "skill_ids": [
         "chrisryugj-kordoc-gongmunseo",
@@ -6730,7 +6730,7 @@
       "name": "Ux Ui Agent Skills",
       "url": "https://github.com/plugin87/ux-ui-agent-skills/blob/main/.claude/skills/a11y-audit/SKILL.md",
       "kind": "skill",
-      "stars": 3380,
+      "stars": 3382,
       "category": "通用其他",
       "skill_ids": [
         "plugin87-ux-ui-agent-skills-a11y-audit",
@@ -6769,7 +6769,7 @@
       "name": "Web Quality Skills",
       "url": "https://github.com/addyosmani/web-quality-skills/blob/main/skills/accessibility/SKILL.md",
       "kind": "skill",
-      "stars": 3376,
+      "stars": 3378,
       "category": "通用其他",
       "skill_ids": [
         "addyosmani-web-quality-skills-accessibility",
@@ -6787,7 +6787,7 @@
       "name": "Comet",
       "url": "https://github.com/rpamis/comet/blob/master/eval/archives/grill-test-20261013/application/SKILL.md",
       "kind": "skill",
-      "stars": 3352,
+      "stars": 3349,
       "category": "设计创意",
       "skill_ids": [
         "rpamis-comet-application",
@@ -6863,7 +6863,7 @@
       "name": "Aaron Marketing Skills",
       "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills/blob/main/ad/activate/ad-account-auditor/SKILL.md",
       "kind": "skill",
-      "stars": 3330,
+      "stars": 3332,
       "category": "测试调试",
       "skill_ids": [
         "aaron-he-zhu-aaron-marketing-skills-ad-account-auditor",
@@ -6936,7 +6936,7 @@
       "name": "Vibe Coding Prompt Template",
       "url": "https://github.com/KhazP/vibe-coding-prompt-template/blob/main/workflow/skills/vibe-agents/SKILL.md",
       "kind": "skill",
-      "stars": 3322,
+      "stars": 3323,
       "category": "测试调试",
       "skill_ids": [
         "khazp-vibe-coding-prompt-template-vibe-agents",
@@ -6977,7 +6977,7 @@
       "name": "Agent Skills",
       "url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase/SKILL.md",
       "kind": "skill",
-      "stars": 3305,
+      "stars": 3307,
       "category": "设计创意",
       "skill_ids": [
         "supabase-agent-skills-supabase",
@@ -6991,7 +6991,7 @@
       "name": "Claude Blog",
       "url": "https://github.com/AgriciDaniel/claude-blog/blob/main/skills/blog/SKILL.md",
       "kind": "skill",
-      "stars": 3252,
+      "stars": 3255,
       "category": "文档写作",
       "skill_ids": [
         "agricidaniel-claude-blog-blog",
@@ -7036,7 +7036,7 @@
       "name": "Claude Code Video Toolkit",
       "url": "https://github.com/digitalsamba/claude-code-video-toolkit/blob/main/.claude/skills/acestep/SKILL.md",
       "kind": "skill",
-      "stars": 3205,
+      "stars": 3210,
       "category": "开发编程",
       "skill_ids": [
         "digitalsamba-claude-code-video-toolkit-acestep",
@@ -7067,7 +7067,7 @@
       "name": "Claudecode.Nvim",
       "url": "https://github.com/coder/claudecode.nvim/blob/main/.agents/skills/verify-claudecode-nvim/SKILL.md",
       "kind": "skill",
-      "stars": 3197,
+      "stars": 3196,
       "category": "开发编程",
       "skill_ids": [
         "coder-claudecode-nvim-verify-claudecode-nvim",
@@ -7085,7 +7085,7 @@
       "name": "Memsearch",
       "url": "https://github.com/zilliztech/memsearch/blob/main/plugins/pi/skills/memory-config/SKILL.md",
       "kind": "skill",
-      "stars": 3126,
+      "stars": 3130,
       "category": "通用其他",
       "skill_ids": [
         "zilliztech-memsearch-memory-config",
@@ -7228,6 +7228,72 @@
       "summary_zh": "面向复杂软件项目的 Claude Code 技能合集，把需求澄清、任务调度、研发规划、代码审查和知识沉淀串成一套 AI 工程工作流。"
     },
     {
+      "id": "lusor-ai-lusor",
+      "repo": "lusor-ai/lusor",
+      "name": "Lusor",
+      "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/abhibus/SKILL.md",
+      "kind": "skill",
+      "stars": 2992,
+      "category": "通用其他",
+      "skill_ids": [
+        "lusor-ai-lusor-abhibus",
+        "lusor-ai-lusor-airbnb-stay-finder",
+        "lusor-ai-lusor-amazon-price-compare",
+        "lusor-ai-lusor-android-files",
+        "lusor-ai-lusor-antennapod",
+        "lusor-ai-lusor-apple-clock",
+        "lusor-ai-lusor-apple-files",
+        "lusor-ai-lusor-apple-health",
+        "lusor-ai-lusor-apple-notes",
+        "lusor-ai-lusor-apple-reminders",
+        "lusor-ai-lusor-authenticated-purchase",
+        "lusor-ai-lusor-bookmyshow",
+        "lusor-ai-lusor-broccoli",
+        "lusor-ai-lusor-camera",
+        "lusor-ai-lusor-catima",
+        "lusor-ai-lusor-chatgpt",
+        "lusor-ai-lusor-duolingo",
+        "lusor-ai-lusor-fossify-calculator",
+        "lusor-ai-lusor-fossify-notes",
+        "lusor-ai-lusor-fossify-paint",
+        "lusor-ai-lusor-github-mobile",
+        "lusor-ai-lusor-google-calculator",
+        "lusor-ai-lusor-google-calendar",
+        "lusor-ai-lusor-google-clock",
+        "lusor-ai-lusor-google-contacts",
+        "lusor-ai-lusor-google-messages",
+        "lusor-ai-lusor-google-photos",
+        "lusor-ai-lusor-google-play-store",
+        "lusor-ai-lusor-grab",
+        "lusor-ai-lusor-imdb",
+        "lusor-ai-lusor-korail",
+        "lusor-ai-lusor-lusor",
+        "lusor-ai-lusor-lusor-phone",
+        "lusor-ai-lusor-markor",
+        "lusor-ai-lusor-mobile-app-qa",
+        "lusor-ai-lusor-mobile-qa-checkout",
+        "lusor-ai-lusor-notion",
+        "lusor-ai-lusor-osmand",
+        "lusor-ai-lusor-phone-account",
+        "lusor-ai-lusor-phone-app-data",
+        "lusor-ai-lusor-phone-controls",
+        "lusor-ai-lusor-phone-fleet",
+        "lusor-ai-lusor-phone-secure-references",
+        "lusor-ai-lusor-phone-setup",
+        "lusor-ai-lusor-phone-tasks",
+        "lusor-ai-lusor-rexphone",
+        "lusor-ai-lusor-shopee",
+        "lusor-ai-lusor-simple-calendar",
+        "lusor-ai-lusor-social-trend-to-mobile-action",
+        "lusor-ai-lusor-tasks",
+        "lusor-ai-lusor-telegram",
+        "lusor-ai-lusor-tiktok-video-research",
+        "lusor-ai-lusor-vlc-android",
+        "lusor-ai-lusor-yelp"
+      ],
+      "summary_zh": "来自 lusor-ai/lusor 的 54 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+    },
+    {
       "id": "felinics-memoh",
       "repo": "felinics/Memoh",
       "name": "Memoh",
@@ -7253,7 +7319,7 @@
       "name": "Agent Toolkit",
       "url": "https://github.com/softaworks/agent-toolkit/blob/main/skills/agent-md-refactor/SKILL.md",
       "kind": "skill",
-      "stars": 2816,
+      "stars": 2818,
       "category": "设计创意",
       "skill_ids": [
         "softaworks-agent-toolkit-agent-md-refactor",
@@ -7349,72 +7415,6 @@
       "summary_zh": "来自 stellarlinkco/myclaude 的 11 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "lusor-ai-lusor",
-      "repo": "lusor-ai/lusor",
-      "name": "Lusor",
-      "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/abhibus/SKILL.md",
-      "kind": "skill",
-      "stars": 2711,
-      "category": "通用其他",
-      "skill_ids": [
-        "lusor-ai-lusor-abhibus",
-        "lusor-ai-lusor-airbnb-stay-finder",
-        "lusor-ai-lusor-amazon-price-compare",
-        "lusor-ai-lusor-android-files",
-        "lusor-ai-lusor-antennapod",
-        "lusor-ai-lusor-apple-clock",
-        "lusor-ai-lusor-apple-files",
-        "lusor-ai-lusor-apple-health",
-        "lusor-ai-lusor-apple-notes",
-        "lusor-ai-lusor-apple-reminders",
-        "lusor-ai-lusor-authenticated-purchase",
-        "lusor-ai-lusor-bookmyshow",
-        "lusor-ai-lusor-broccoli",
-        "lusor-ai-lusor-camera",
-        "lusor-ai-lusor-catima",
-        "lusor-ai-lusor-chatgpt",
-        "lusor-ai-lusor-duolingo",
-        "lusor-ai-lusor-fossify-calculator",
-        "lusor-ai-lusor-fossify-notes",
-        "lusor-ai-lusor-fossify-paint",
-        "lusor-ai-lusor-github-mobile",
-        "lusor-ai-lusor-google-calculator",
-        "lusor-ai-lusor-google-calendar",
-        "lusor-ai-lusor-google-clock",
-        "lusor-ai-lusor-google-contacts",
-        "lusor-ai-lusor-google-messages",
-        "lusor-ai-lusor-google-photos",
-        "lusor-ai-lusor-google-play-store",
-        "lusor-ai-lusor-grab",
-        "lusor-ai-lusor-imdb",
-        "lusor-ai-lusor-korail",
-        "lusor-ai-lusor-lusor",
-        "lusor-ai-lusor-lusor-phone",
-        "lusor-ai-lusor-markor",
-        "lusor-ai-lusor-mobile-app-qa",
-        "lusor-ai-lusor-mobile-qa-checkout",
-        "lusor-ai-lusor-notion",
-        "lusor-ai-lusor-osmand",
-        "lusor-ai-lusor-phone-account",
-        "lusor-ai-lusor-phone-app-data",
-        "lusor-ai-lusor-phone-controls",
-        "lusor-ai-lusor-phone-fleet",
-        "lusor-ai-lusor-phone-secure-references",
-        "lusor-ai-lusor-phone-setup",
-        "lusor-ai-lusor-phone-tasks",
-        "lusor-ai-lusor-rexphone",
-        "lusor-ai-lusor-shopee",
-        "lusor-ai-lusor-simple-calendar",
-        "lusor-ai-lusor-social-trend-to-mobile-action",
-        "lusor-ai-lusor-tasks",
-        "lusor-ai-lusor-telegram",
-        "lusor-ai-lusor-tiktok-video-research",
-        "lusor-ai-lusor-vlc-android",
-        "lusor-ai-lusor-yelp"
-      ],
-      "summary_zh": "来自 lusor-ai/lusor 的 54 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
       "id": "drcathicks-learning-opportunities",
       "repo": "DrCatHicks/learning-opportunities",
       "name": "Learning Opportunities",
@@ -7429,12 +7429,26 @@
       "summary_zh": "在AI辅助编程时，这套工具能自动生成仓库专属导航，并据此提供交互式刻意练习，帮你边写代码边提升技能，避免盲目依赖AI。"
     },
     {
+      "id": "deusyu-translate-book",
+      "repo": "deusyu/translate-book",
+      "name": "Translate Book",
+      "url": "https://github.com/deusyu/translate-book/blob/main/SKILL.md",
+      "kind": "skill",
+      "stars": 2655,
+      "category": "文档写作",
+      "skill_ids": [
+        "deusyu-translate-book",
+        "deusyu-translate-book-translate-book-design"
+      ],
+      "summary_zh": "来自 deusyu/translate-book 的 2 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+    },
+    {
       "id": "redhat-et-ripwire",
       "repo": "redhat-et/ripwire",
       "name": "Ripwire",
       "url": "https://github.com/redhat-et/ripwire/blob/main/.claude/skills/emitting-output/SKILL.md",
       "kind": "skill",
-      "stars": 2654,
+      "stars": 2655,
       "category": "通用其他",
       "skill_ids": [
         "redhat-et-ripwire-emitting-output",
@@ -7460,26 +7474,12 @@
       "summary_zh": "来自 redhat-et/ripwire 的 19 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
-      "id": "deusyu-translate-book",
-      "repo": "deusyu/translate-book",
-      "name": "Translate Book",
-      "url": "https://github.com/deusyu/translate-book/blob/main/SKILL.md",
-      "kind": "skill",
-      "stars": 2648,
-      "category": "文档写作",
-      "skill_ids": [
-        "deusyu-translate-book",
-        "deusyu-translate-book-translate-book-design"
-      ],
-      "summary_zh": "来自 deusyu/translate-book 的 2 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
       "id": "nateherkai-roast-room",
       "repo": "nateherkai/roast-room",
       "name": "Roast Room",
       "url": "https://github.com/nateherkai/roast-room/blob/main/.claude/skills/newroaster/SKILL.md",
       "kind": "skill",
-      "stars": 2589,
+      "stars": 2590,
       "category": "通用其他",
       "skill_ids": [
         "nateherkai-roast-room-newroaster",
@@ -7493,7 +7493,7 @@
       "name": "Better Harness",
       "url": "https://github.com/QoderAI/better-harness/blob/main/.agents/skills/architecture-model-bootstrap/SKILL.md",
       "kind": "skill",
-      "stars": 2516,
+      "stars": 2517,
       "category": "开发编程",
       "skill_ids": [
         "qoderai-better-harness-architecture-model-bootstrap",
@@ -7533,7 +7533,7 @@
       "name": "Zeroshot",
       "url": "https://github.com/the-open-engine/zeroshot/blob/main/plugins/zeroshot-openai/skills/zeroshot/SKILL.md",
       "kind": "skill",
-      "stars": 2489,
+      "stars": 2492,
       "category": "通用其他",
       "skill_ids": [
         "the-open-engine-zeroshot-zeroshot",
@@ -7549,7 +7549,7 @@
       "name": "Aso Skills",
       "url": "https://github.com/appeeky/aso-skills/blob/main/plugin/skills/ab-test-store-listing/SKILL.md",
       "kind": "skill",
-      "stars": 2467,
+      "stars": 2470,
       "category": "通用其他",
       "skill_ids": [
         "appeeky-aso-skills-ab-test-store-listing",
@@ -7601,7 +7601,7 @@
       "name": "Aso Skills",
       "url": "https://github.com/Eronred/aso-skills/blob/main/plugin/skills/ab-test-store-listing/SKILL.md",
       "kind": "skill",
-      "stars": 2467,
+      "stars": 2470,
       "category": "数据分析",
       "skill_ids": [
         "eronred-aso-skills-ab-test-store-listing",
@@ -7653,7 +7653,7 @@
       "name": "Everyinfra Agent Plugins",
       "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/dlt-context/SKILL.md",
       "kind": "skill",
-      "stars": 2412,
+      "stars": 2447,
       "category": "通用其他",
       "skill_ids": [
         "everyinfra-everyinfra-agent-plugins-dlt-context",
@@ -7796,7 +7796,7 @@
       "name": "Claude Code Safety Net",
       "url": "https://github.com/kenryu42/claude-code-safety-net/blob/main/.agents/skills/babysit/SKILL.md",
       "kind": "skill",
-      "stars": 2315,
+      "stars": 2320,
       "category": "开发编程",
       "skill_ids": [
         "kenryu42-claude-code-safety-net-babysit",
@@ -7837,7 +7837,7 @@
       "name": "Skills",
       "url": "https://github.com/higgsfield-ai/skills/blob/main/higgsfield-brandkit/SKILL.md",
       "kind": "skill",
-      "stars": 2276,
+      "stars": 2278,
       "category": "设计创意",
       "skill_ids": [
         "higgsfield-ai-skills-higgsfield-brandkit",
@@ -7858,7 +7858,7 @@
       "name": "Medical Research Skills",
       "url": "https://github.com/aipoch/medical-research-skills/blob/main/awesome-med-research-skills/Academic Writing/arxiv-preflight/SKILL.md",
       "kind": "skill",
-      "stars": 2178,
+      "stars": 2179,
       "category": "文档写作",
       "skill_ids": [
         "aipoch-medical-research-skills-arxiv-preflight",
@@ -8075,7 +8075,7 @@
       "name": "Rust Skills",
       "url": "https://github.com/actionbook/rust-skills/blob/main/skills/coding-guidelines/SKILL.md",
       "kind": "skill",
-      "stars": 1907,
+      "stars": 1908,
       "category": "开发编程",
       "skill_ids": [
         "actionbook-rust-skills-coding-guidelines",
@@ -8125,7 +8125,7 @@
       "name": "Pg Aiguide",
       "url": "https://github.com/timescale/pg-aiguide/blob/main/skills/design-postgis-tables/SKILL.md",
       "kind": "skill",
-      "stars": 1900,
+      "stars": 1901,
       "category": "设计创意",
       "skill_ids": [
         "timescale-pg-aiguide-design-postgis-tables",
@@ -8174,7 +8174,7 @@
       "name": "Cc Thinking Skills",
       "url": "https://github.com/tjboudreaux/cc-thinking-skills/blob/main/skills/thinking-bounded-rationality/SKILL.md",
       "kind": "skill",
-      "stars": 1844,
+      "stars": 1846,
       "category": "数据分析",
       "skill_ids": [
         "tjboudreaux-cc-thinking-skills-thinking-bounded-rationality",
@@ -8291,7 +8291,7 @@
       "name": "Arcads Claude Code Mrpaidsocial",
       "url": "https://github.com/mrpaidsocial/arcads-claude-code-mrpaidsocial/blob/main/skills/arcads-external-api/prompting/analyze-video/SKILL.md",
       "kind": "skill",
-      "stars": 1728,
+      "stars": 1729,
       "category": "开发编程",
       "skill_ids": [
         "mrpaidsocial-arcads-claude-code-mrpaidsocial-analyze-video",
@@ -8312,7 +8312,7 @@
       "name": "Brooks Lint",
       "url": "https://github.com/hyhmrright/brooks-lint/blob/main/skills/brooks-audit/SKILL.md",
       "kind": "skill",
-      "stars": 1630,
+      "stars": 1632,
       "category": "测试调试",
       "skill_ids": [
         "hyhmrright-brooks-lint-brooks-audit",
@@ -8350,7 +8350,7 @@
       "name": "COG Second Brain",
       "url": "https://github.com/huytieu/COG-second-brain/blob/main/.claude/skills/auto-research/SKILL.md",
       "kind": "skill",
-      "stars": 1627,
+      "stars": 1628,
       "category": "通用其他",
       "skill_ids": [
         "huytieu-cog-second-brain-auto-research",
@@ -8684,7 +8684,7 @@
       "name": "Claude Skills",
       "url": "https://github.com/borghei/Claude-Skills/blob/main/data-analytics/analytics-engineer/SKILL.md",
       "kind": "skill",
-      "stars": 1437,
+      "stars": 1440,
       "category": "数据分析",
       "skill_ids": [
         "borghei-claude-skills-analytics-engineer",
@@ -8914,7 +8914,7 @@
       "name": "Getspecstory",
       "url": "https://github.com/specstoryai/getspecstory/blob/dev/lore/SKILL.md",
       "kind": "skill",
-      "stars": 1403,
+      "stars": 1404,
       "category": "开发编程",
       "skill_ids": [
         "specstoryai-getspecstory-lore",
@@ -8949,7 +8949,7 @@
       "name": "Skills",
       "url": "https://github.com/pashov/skills/blob/main/fizz/SKILL.md",
       "kind": "skill",
-      "stars": 1368,
+      "stars": 1371,
       "category": "通用其他",
       "skill_ids": [
         "pashov-skills-fizz",
@@ -8981,7 +8981,7 @@
       "name": "Dotnet Skills",
       "url": "https://github.com/Aaronontheweb/dotnet-skills/blob/master/skills/akka-aspire-configuration/SKILL.md",
       "kind": "skill",
-      "stars": 1311,
+      "stars": 1312,
       "category": "测试调试",
       "skill_ids": [
         "aaronontheweb-dotnet-skills-akka-aspire-configuration",
@@ -9034,7 +9034,7 @@
       "name": "Claude Code Log",
       "url": "https://github.com/daaain/claude-code-log/blob/main/.claude/skills/foldyard/SKILL.md",
       "kind": "skill",
-      "stars": 1293,
+      "stars": 1294,
       "category": "开发编程",
       "skill_ids": [
         "daaain-claude-code-log-foldyard",
@@ -9406,7 +9406,7 @@
       "name": "Awesome Legal Skills",
       "url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/plugins/droit-etrangers-social-el-ouertani-faouzi/skills/accords-bilateraux/SKILL.md",
       "kind": "skill",
-      "stars": 1055,
+      "stars": 1058,
       "category": "通用其他",
       "skill_ids": [
         "lawve-ai-awesome-legal-skills-accords-bilateraux",
@@ -9572,7 +9572,7 @@
       "name": "Unbrowse",
       "url": "https://github.com/unbrowse-ai/unbrowse/blob/main/unbrowse-browser/skills/agent-browser/SKILL.md",
       "kind": "skill",
-      "stars": 1013,
+      "stars": 1015,
       "category": "通用其他",
       "skill_ids": [
         "unbrowse-ai-unbrowse-agent-browser",
@@ -10104,7 +10104,7 @@
       "name": "Claude Ai Music Skills",
       "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills/blob/main/skills/about/SKILL.md",
       "kind": "skill",
-      "stars": 812,
+      "stars": 813,
       "category": "自动化集成",
       "skill_ids": [
         "bitwize-music-studio-claude-ai-music-skills-about",
@@ -10191,19 +10191,33 @@
       "summary_zh": "一套面向多智能体协作的分层自治工具集，整合递归调度、持久记忆、实时通信与知识管理，让节点能持续学习并高效协同。"
     },
     {
-      "id": "storybloq-storybloq",
-      "repo": "Storybloq/storybloq",
-      "name": "Storybloq",
-      "url": "https://github.com/Storybloq/storybloq/blob/main/src/skill/SKILL.md",
+      "id": "galleonlabs-hypergrok-trading-desk",
+      "repo": "galleonlabs/hypergrok-trading-desk",
+      "name": "Hypergrok Trading Desk",
+      "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-execution-protocol/SKILL.md",
       "kind": "skill",
       "stars": 797,
       "category": "通用其他",
       "skill_ids": [
-        "storybloq-storybloq-skill",
-        "storybloq-storybloq-story",
-        "storybloq-storybloq-storybloq"
+        "galleonlabs-hypergrok-trading-desk-desk-execution-protocol",
+        "galleonlabs-hypergrok-trading-desk-desk-incident-response",
+        "galleonlabs-hypergrok-trading-desk-desk-monitoring",
+        "galleonlabs-hypergrok-trading-desk-desk-operating-model",
+        "galleonlabs-hypergrok-trading-desk-desk-post-trade-review",
+        "galleonlabs-hypergrok-trading-desk-desk-risk-limits",
+        "galleonlabs-hypergrok-trading-desk-desk-strategy-lab",
+        "galleonlabs-hypergrok-trading-desk-desk-trade-lifecycle",
+        "galleonlabs-hypergrok-trading-desk-hypergrok-bootstrap",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-account",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-advanced",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-api-reference",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-market-data",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-orders",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-positions",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-setup",
+        "galleonlabs-hypergrok-trading-desk-hyperliquid-websocket"
       ],
-      "summary_zh": "来自 Storybloq/storybloq 的 3 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+      "summary_zh": "来自 galleonlabs/hypergrok-trading-desk 的 17 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
       "id": "aeonfun-aeon",
@@ -10367,33 +10381,19 @@
       "summary_zh": "一套面向 Claude Code 的开发自动化工具集，贯通代码质量、安全检查、测试与文档维护，让交付更规范可靠。"
     },
     {
-      "id": "galleonlabs-hypergrok-trading-desk",
-      "repo": "galleonlabs/hypergrok-trading-desk",
-      "name": "Hypergrok Trading Desk",
-      "url": "https://github.com/galleonlabs/hypergrok-trading-desk/blob/main/skills/desk-execution-protocol/SKILL.md",
+      "id": "storybloq-storybloq",
+      "repo": "Storybloq/storybloq",
+      "name": "Storybloq",
+      "url": "https://github.com/Storybloq/storybloq/blob/main/src/skill/SKILL.md",
       "kind": "skill",
-      "stars": 795,
+      "stars": 796,
       "category": "通用其他",
       "skill_ids": [
-        "galleonlabs-hypergrok-trading-desk-desk-execution-protocol",
-        "galleonlabs-hypergrok-trading-desk-desk-incident-response",
-        "galleonlabs-hypergrok-trading-desk-desk-monitoring",
-        "galleonlabs-hypergrok-trading-desk-desk-operating-model",
-        "galleonlabs-hypergrok-trading-desk-desk-post-trade-review",
-        "galleonlabs-hypergrok-trading-desk-desk-risk-limits",
-        "galleonlabs-hypergrok-trading-desk-desk-strategy-lab",
-        "galleonlabs-hypergrok-trading-desk-desk-trade-lifecycle",
-        "galleonlabs-hypergrok-trading-desk-hypergrok-bootstrap",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-account",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-advanced",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-api-reference",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-market-data",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-orders",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-positions",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-setup",
-        "galleonlabs-hypergrok-trading-desk-hyperliquid-websocket"
+        "storybloq-storybloq-skill",
+        "storybloq-storybloq-story",
+        "storybloq-storybloq-storybloq"
       ],
-      "summary_zh": "来自 galleonlabs/hypergrok-trading-desk 的 17 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+      "summary_zh": "来自 Storybloq/storybloq 的 3 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
       "id": "mocasus-unprompted",
@@ -10474,7 +10474,7 @@
       "name": "Swarmclaw",
       "url": "https://github.com/swarmclawai/swarmclaw/blob/main/skills/coding-agent/SKILL.md",
       "kind": "skill",
-      "stars": 734,
+      "stars": 735,
       "category": "开发编程",
       "skill_ids": [
         "swarmclawai-swarmclaw-coding-agent",
@@ -10497,7 +10497,7 @@
       "name": "Nuxt Skills",
       "url": "https://github.com/onmax/nuxt-skills/blob/main/skills/arkenv/SKILL.md",
       "kind": "skill",
-      "stars": 730,
+      "stars": 731,
       "category": "开发编程",
       "skill_ids": [
         "onmax-nuxt-skills-arkenv",
@@ -10549,7 +10549,7 @@
       "name": "Platform Design Skills",
       "url": "https://github.com/ehmo/platform-design-skills/blob/main/skills/android/SKILL.md",
       "kind": "skill",
-      "stars": 728,
+      "stars": 729,
       "category": "设计创意",
       "skill_ids": [
         "ehmo-platform-design-skills-android",
@@ -10907,7 +10907,7 @@
       "name": "Story Skills",
       "url": "https://github.com/danjdewhurst/story-skills/blob/main/skills/adaptation/SKILL.md",
       "kind": "skill",
-      "stars": 601,
+      "stars": 602,
       "category": "通用其他",
       "skill_ids": [
         "danjdewhurst-story-skills-adaptation",
@@ -10944,7 +10944,7 @@
       "name": "Kinetograph",
       "url": "https://github.com/0xS4N4TG/kinetograph/blob/main/packages/cli/skills/kinetograph/SKILL.md",
       "kind": "skill",
-      "stars": 595,
+      "stars": 596,
       "category": "通用其他",
       "skill_ids": [
         "0xs4n4tg-kinetograph-kinetograph",
@@ -11499,7 +11499,7 @@
       "name": "Framefields",
       "url": "https://github.com/gatewai-dev/framefields/blob/main/plugins/framefields/skills/framefields/SKILL.md",
       "kind": "skill",
-      "stars": 536,
+      "stars": 537,
       "category": "通用其他",
       "skill_ids": [
         "gatewai-dev-framefields-framefields",
@@ -11925,7 +11925,7 @@
       "name": "Genai Prices",
       "url": "https://github.com/pydantic/genai-prices/blob/main/.claude/skills/add-price-model/SKILL.md",
       "kind": "skill",
-      "stars": 444,
+      "stars": 446,
       "category": "数据分析",
       "skill_ids": [
         "pydantic-genai-prices-add-price-model",
@@ -11973,7 +11973,7 @@
       "name": "Loom",
       "url": "https://github.com/ClickHouse/loom/blob/main/integrations/codex-plugin/skills/improve-loom-for-my-repo/SKILL.md",
       "kind": "skill",
-      "stars": 408,
+      "stars": 409,
       "category": "通用其他",
       "skill_ids": [
         "clickhouse-loom-improve-loom-for-my-repo",
@@ -12053,7 +12053,7 @@
       "name": "Webrouter",
       "url": "https://github.com/Nimbleway/webrouter/blob/main/.claude/skills/running-webrouter-benchmarks/SKILL.md",
       "kind": "skill",
-      "stars": 386,
+      "stars": 387,
       "category": "通用其他",
       "skill_ids": [
         "nimbleway-webrouter-running-webrouter-benchmarks",
@@ -12136,7 +12136,7 @@
       "name": "Research Agent Skills",
       "url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/13c-metabolic-flux/SKILL.md",
       "kind": "skill",
-      "stars": 344,
+      "stars": 348,
       "category": "通用其他",
       "skill_ids": [
         "kalarislabs-research-agent-skills-13c-metabolic-flux",
@@ -12289,7 +12289,7 @@
       "name": "Claude Ready",
       "url": "https://github.com/shifulegend/claude-ready/blob/main/skills/claude-ready/SKILL.md",
       "kind": "skill",
-      "stars": 318,
+      "stars": 319,
       "category": "通用其他",
       "skill_ids": [
         "shifulegend-claude-ready-claude-ready",
@@ -12953,6 +12953,25 @@
       "summary_zh": "面向 Redis 应用开发与 AI 集成，提供从数据建模、连接集群到搜索缓存、安全监控的一站式实践指导。"
     },
     {
+      "id": "serhiikorniienko-bullshit-detector",
+      "repo": "SerhiiKorniienko/bullshit-detector",
+      "name": "Bullshit Detector",
+      "url": "https://github.com/SerhiiKorniienko/bullshit-detector/blob/main/skills/analysis/bullshit-detector/SKILL.md",
+      "kind": "skill",
+      "stars": 172,
+      "category": "浏览器自动化",
+      "skill_ids": [
+        "serhiikorniienko-bullshit-detector-bullshit-detector",
+        "serhiikorniienko-bullshit-detector-coverage-check",
+        "serhiikorniienko-bullshit-detector-explain",
+        "serhiikorniienko-bullshit-detector-fetch-content",
+        "serhiikorniienko-bullshit-detector-report-card",
+        "serhiikorniienko-bullshit-detector-share",
+        "serhiikorniienko-bullshit-detector-summarize"
+      ],
+      "summary_zh": "面向新闻与网络内容核查，一站式抓取、拆解论点、追溯独立信源并评估炒作，最终生成易读报告和分享文案。"
+    },
+    {
       "id": "uipath-coder-eval",
       "repo": "UiPath/coder_eval",
       "name": "Coder_eval",
@@ -12970,25 +12989,6 @@
         "uipath-coder-eval-task"
       ],
       "summary_zh": "来自 UiPath/coder_eval 的 7 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
-      "id": "serhiikorniienko-bullshit-detector",
-      "repo": "SerhiiKorniienko/bullshit-detector",
-      "name": "Bullshit Detector",
-      "url": "https://github.com/SerhiiKorniienko/bullshit-detector/blob/main/skills/analysis/bullshit-detector/SKILL.md",
-      "kind": "skill",
-      "stars": 170,
-      "category": "浏览器自动化",
-      "skill_ids": [
-        "serhiikorniienko-bullshit-detector-bullshit-detector",
-        "serhiikorniienko-bullshit-detector-coverage-check",
-        "serhiikorniienko-bullshit-detector-explain",
-        "serhiikorniienko-bullshit-detector-fetch-content",
-        "serhiikorniienko-bullshit-detector-report-card",
-        "serhiikorniienko-bullshit-detector-share",
-        "serhiikorniienko-bullshit-detector-summarize"
-      ],
-      "summary_zh": "面向新闻与网络内容核查，一站式抓取、拆解论点、追溯独立信源并评估炒作，最终生成易读报告和分享文案。"
     },
     {
       "id": "talkstream-ru-text",
@@ -13230,7 +13230,7 @@
       "name": "Social Media Agent Skills",
       "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/ad-library-teardown/SKILL.md",
       "kind": "skill",
-      "stars": 147,
+      "stars": 148,
       "category": "浏览器自动化",
       "skill_ids": [
         "scrapeatlas-social-media-agent-skills-ad-library-teardown",
@@ -13286,6 +13286,20 @@
       "summary_zh": "来自 tronghieu/agent-skills 的 20 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
+      "id": "jordan-gibbs-prosode",
+      "repo": "jordan-gibbs/prosode",
+      "name": "Prosode",
+      "url": "https://github.com/jordan-gibbs/prosode/blob/main/SKILL.md",
+      "kind": "skill",
+      "stars": 137,
+      "category": "通用其他",
+      "skill_ids": [
+        "jordan-gibbs-prosode",
+        "jordan-gibbs-prosode-prosode"
+      ],
+      "summary_zh": "来自 jordan-gibbs/prosode 的 2 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+    },
+    {
       "id": "metcalfsolutions-satori",
       "repo": "MetcalfSolutions/Satori",
       "name": "Satori",
@@ -13299,20 +13313,6 @@
         "metcalfsolutions-satori-satori"
       ],
       "summary_zh": "来自 MetcalfSolutions/Satori 的 3 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
-      "id": "jordan-gibbs-prosode",
-      "repo": "jordan-gibbs/prosode",
-      "name": "Prosode",
-      "url": "https://github.com/jordan-gibbs/prosode/blob/main/SKILL.md",
-      "kind": "skill",
-      "stars": 136,
-      "category": "通用其他",
-      "skill_ids": [
-        "jordan-gibbs-prosode",
-        "jordan-gibbs-prosode-prosode"
-      ],
-      "summary_zh": "来自 jordan-gibbs/prosode 的 2 个相关技能合集，适合按同一主题成组浏览和按需安装。"
     },
     {
       "id": "ollygarden-opentelemetry-agent-skills",
@@ -13716,81 +13716,12 @@
       "summary_zh": "这套合集专为AI编程助手打造，整合了文档处理、网页自动化、代码调试与前端设计等实操能力，让AI突破纯对话限制，变身能独立搞定排错、写界面和处理办公文件的全能干活工具。"
     },
     {
-      "id": "spartan-stratos-spartan-ai-toolkit",
-      "repo": "spartan-stratos/spartan-ai-toolkit",
-      "name": "Spartan Ai Toolkit",
-      "url": "https://github.com/spartan-stratos/spartan-ai-toolkit/blob/master/toolkit/skills/api-endpoint-creator/SKILL.md",
-      "kind": "skill",
-      "stars": 114,
-      "category": "测试调试",
-      "skill_ids": [
-        "spartan-stratos-spartan-ai-toolkit-api-endpoint-creator",
-        "spartan-stratos-spartan-ai-toolkit-article-writing",
-        "spartan-stratos-spartan-ai-toolkit-backend-api-design",
-        "spartan-stratos-spartan-ai-toolkit-brainstorm",
-        "spartan-stratos-spartan-ai-toolkit-browser-qa",
-        "spartan-stratos-spartan-ai-toolkit-ci-cd-patterns",
-        "spartan-stratos-spartan-ai-toolkit-competitive-teardown",
-        "spartan-stratos-spartan-ai-toolkit-content-engine",
-        "spartan-stratos-spartan-ai-toolkit-database-patterns",
-        "spartan-stratos-spartan-ai-toolkit-database-table-creator",
-        "spartan-stratos-spartan-ai-toolkit-deep-research",
-        "spartan-stratos-spartan-ai-toolkit-design-intelligence",
-        "spartan-stratos-spartan-ai-toolkit-design-workflow",
-        "spartan-stratos-spartan-ai-toolkit-idea-validation",
-        "spartan-stratos-spartan-ai-toolkit-investor-materials",
-        "spartan-stratos-spartan-ai-toolkit-investor-outreach",
-        "spartan-stratos-spartan-ai-toolkit-js-security-audit",
-        "spartan-stratos-spartan-ai-toolkit-kotlin-best-practices",
-        "spartan-stratos-spartan-ai-toolkit-market-research",
-        "spartan-stratos-spartan-ai-toolkit-ops-investigate-alert",
-        "spartan-stratos-spartan-ai-toolkit-ops-oncall-log",
-        "spartan-stratos-spartan-ai-toolkit-python-api-endpoint-creator",
-        "spartan-stratos-spartan-ai-toolkit-python-best-practices",
-        "spartan-stratos-spartan-ai-toolkit-python-testing-strategies",
-        "spartan-stratos-spartan-ai-toolkit-security-checklist",
-        "spartan-stratos-spartan-ai-toolkit-service-debugging",
-        "spartan-stratos-spartan-ai-toolkit-startup-pipeline",
-        "spartan-stratos-spartan-ai-toolkit-terraform-best-practices",
-        "spartan-stratos-spartan-ai-toolkit-terraform-module-creator",
-        "spartan-stratos-spartan-ai-toolkit-terraform-review",
-        "spartan-stratos-spartan-ai-toolkit-terraform-security-audit",
-        "spartan-stratos-spartan-ai-toolkit-terraform-service-scaffold",
-        "spartan-stratos-spartan-ai-toolkit-testing-strategies",
-        "spartan-stratos-spartan-ai-toolkit-ui-ux-pro-max",
-        "spartan-stratos-spartan-ai-toolkit-web-to-prd"
-      ],
-      "summary_zh": "专为全栈开发者与创业者打造的AI工具集，一站式打通从产品构思、代码开发、测试部署到内容营销的完整链路，帮你高效搞定项目从0到1的落地。"
-    },
-    {
-      "id": "soba-labs-langchain-agent-skills",
-      "repo": "soba-labs/langchain-agent-skills",
-      "name": "Langchain Agent Skills",
-      "url": "https://github.com/soba-labs/langchain-agent-skills/blob/main/skills/deepagents-planning-todos/SKILL.md",
-      "kind": "skill",
-      "stars": 108,
-      "category": "通用其他",
-      "skill_ids": [
-        "soba-labs-langchain-agent-skills-deepagents-planning-todos",
-        "soba-labs-langchain-agent-skills-deepagents-setup-configuration",
-        "soba-labs-langchain-agent-skills-langgraph-agent-patterns",
-        "soba-labs-langchain-agent-skills-langgraph-error-handling",
-        "soba-labs-langchain-agent-skills-langgraph-project-setup",
-        "soba-labs-langchain-agent-skills-langgraph-state-management",
-        "soba-labs-langchain-agent-skills-langgraph-testing-evaluation",
-        "soba-labs-langchain-agent-skills-langsmith-deployment",
-        "soba-labs-langchain-agent-skills-langsmith-trace-analyzer",
-        "soba-labs-langchain-agent-skills-skill-creator"
-      ],
-      "summary_zh": "来自 soba-labs/langchain-agent-skills 的 10 个相关技能合集，适合按同一主题成组浏览和按需安装。"
-    },
-    {
       "id": "alterlab-ieu-alterlab-academic-skills",
       "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
       "name": "AlterLab Academic Skills",
       "url": "https://github.com/AlterLab-IEU/AlterLab-Academic-Skills/blob/main/skills/bioinformatics/alterlab-alphafold/SKILL.md",
       "kind": "skill",
-      "stars": 107,
+      "stars": 108,
       "category": "数据分析",
       "skill_ids": [
         "alterlab-ieu-alterlab-academic-skills-alterlab-alphafold",
@@ -13856,6 +13787,75 @@
         "alterlab-ieu-alterlab-academic-skills-harness-canary"
       ],
       "summary_zh": "面向生命科学研究的一站式工具合集，串联序列、结构、组学与数据库分析，让生物信息学任务从数据获取到预测解读更高效。"
+    },
+    {
+      "id": "soba-labs-langchain-agent-skills",
+      "repo": "soba-labs/langchain-agent-skills",
+      "name": "Langchain Agent Skills",
+      "url": "https://github.com/soba-labs/langchain-agent-skills/blob/main/skills/deepagents-planning-todos/SKILL.md",
+      "kind": "skill",
+      "stars": 108,
+      "category": "通用其他",
+      "skill_ids": [
+        "soba-labs-langchain-agent-skills-deepagents-planning-todos",
+        "soba-labs-langchain-agent-skills-deepagents-setup-configuration",
+        "soba-labs-langchain-agent-skills-langgraph-agent-patterns",
+        "soba-labs-langchain-agent-skills-langgraph-error-handling",
+        "soba-labs-langchain-agent-skills-langgraph-project-setup",
+        "soba-labs-langchain-agent-skills-langgraph-state-management",
+        "soba-labs-langchain-agent-skills-langgraph-testing-evaluation",
+        "soba-labs-langchain-agent-skills-langsmith-deployment",
+        "soba-labs-langchain-agent-skills-langsmith-trace-analyzer",
+        "soba-labs-langchain-agent-skills-skill-creator"
+      ],
+      "summary_zh": "来自 soba-labs/langchain-agent-skills 的 10 个相关技能合集，适合按同一主题成组浏览和按需安装。"
+    },
+    {
+      "id": "spartan-stratos-spartan-ai-toolkit",
+      "repo": "spartan-stratos/spartan-ai-toolkit",
+      "name": "Spartan Ai Toolkit",
+      "url": "https://github.com/spartan-stratos/spartan-ai-toolkit/blob/master/toolkit/skills/api-endpoint-creator/SKILL.md",
+      "kind": "skill",
+      "stars": 107,
+      "category": "测试调试",
+      "skill_ids": [
+        "spartan-stratos-spartan-ai-toolkit-api-endpoint-creator",
+        "spartan-stratos-spartan-ai-toolkit-article-writing",
+        "spartan-stratos-spartan-ai-toolkit-backend-api-design",
+        "spartan-stratos-spartan-ai-toolkit-brainstorm",
+        "spartan-stratos-spartan-ai-toolkit-browser-qa",
+        "spartan-stratos-spartan-ai-toolkit-ci-cd-patterns",
+        "spartan-stratos-spartan-ai-toolkit-competitive-teardown",
+        "spartan-stratos-spartan-ai-toolkit-content-engine",
+        "spartan-stratos-spartan-ai-toolkit-database-patterns",
+        "spartan-stratos-spartan-ai-toolkit-database-table-creator",
+        "spartan-stratos-spartan-ai-toolkit-deep-research",
+        "spartan-stratos-spartan-ai-toolkit-design-intelligence",
+        "spartan-stratos-spartan-ai-toolkit-design-workflow",
+        "spartan-stratos-spartan-ai-toolkit-idea-validation",
+        "spartan-stratos-spartan-ai-toolkit-investor-materials",
+        "spartan-stratos-spartan-ai-toolkit-investor-outreach",
+        "spartan-stratos-spartan-ai-toolkit-js-security-audit",
+        "spartan-stratos-spartan-ai-toolkit-kotlin-best-practices",
+        "spartan-stratos-spartan-ai-toolkit-market-research",
+        "spartan-stratos-spartan-ai-toolkit-ops-investigate-alert",
+        "spartan-stratos-spartan-ai-toolkit-ops-oncall-log",
+        "spartan-stratos-spartan-ai-toolkit-python-api-endpoint-creator",
+        "spartan-stratos-spartan-ai-toolkit-python-best-practices",
+        "spartan-stratos-spartan-ai-toolkit-python-testing-strategies",
+        "spartan-stratos-spartan-ai-toolkit-security-checklist",
+        "spartan-stratos-spartan-ai-toolkit-service-debugging",
+        "spartan-stratos-spartan-ai-toolkit-startup-pipeline",
+        "spartan-stratos-spartan-ai-toolkit-terraform-best-practices",
+        "spartan-stratos-spartan-ai-toolkit-terraform-module-creator",
+        "spartan-stratos-spartan-ai-toolkit-terraform-review",
+        "spartan-stratos-spartan-ai-toolkit-terraform-security-audit",
+        "spartan-stratos-spartan-ai-toolkit-terraform-service-scaffold",
+        "spartan-stratos-spartan-ai-toolkit-testing-strategies",
+        "spartan-stratos-spartan-ai-toolkit-ui-ux-pro-max",
+        "spartan-stratos-spartan-ai-toolkit-web-to-prd"
+      ],
+      "summary_zh": "专为全栈开发者与创业者打造的AI工具集，一站式打通从产品构思、代码开发、测试部署到内容营销的完整链路，帮你高效搞定项目从0到1的落地。"
     },
     {
       "id": "openshift-rosa",
@@ -14451,7 +14451,7 @@
       "name": "Qa",
       "url": "https://github.com/testland/qa/blob/main/plugins/qa-accessibility/skills/a11y-violation-gate/SKILL.md",
       "kind": "skill",
-      "stars": 71,
+      "stars": 72,
       "category": "测试调试",
       "skill_ids": [
         "testland-qa-a11y-violation-gate",
@@ -14576,7 +14576,7 @@
       "name": "Evident Charts",
       "url": "https://github.com/rhiever/evident-charts/blob/main/editions/claude-directory/SKILL.md",
       "kind": "skill",
-      "stars": 69,
+      "stars": 70,
       "category": "数据分析",
       "skill_ids": [
         "rhiever-evident-charts-claude-directory",

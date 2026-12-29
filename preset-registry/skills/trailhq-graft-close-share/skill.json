@@ -1,7 +1,7 @@
 {
   "id": "trailhq-graft-close-share",
   "name": "close-share",
-  "description": "Close a shared session. Its page stops showing it and nobody can write to it there again.",
+  "description": "Close a shared session. Its page stops showing it and nobody can open it again, also one that ended and could still be read.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/trailhq/Graft/blob/main/plugin/skills/close-share/SKILL.md",
     "path": "plugin/skills/close-share/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-29T02:53:18.505Z",
-    "stars": 11895,
+    "discovered_at": "2026-12-29T11:49:24.989Z",
+    "stars": 11897,
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T01:57:38Z",
+    "pushed_at": "2026-12-29T10:06:14Z",
     "license": "MIT"
   }
 }
