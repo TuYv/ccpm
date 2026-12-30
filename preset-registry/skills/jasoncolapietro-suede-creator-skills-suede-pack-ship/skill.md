@@ -34,6 +34,22 @@ issues. The command checks registration and compares files at the repository roo
 and under `skills/` with the current directory receipt and active updates. A new
 root file can change the evidence even when every skill description is identical.
 
+The check also compares all five README graphics and the pack map alt text
+with fresh output from the catalog. It lists each stale or missing graphic
+without writing files. A correct headline can hide missing squares, outdated
+specialty counts or omitted skills. Run `node scripts/build-readme-art.mjs`
+to refresh just the artwork and alt text. The prepare phase runs it too.
+Review both hero sizes, the pack map, the routing diagram and the grade
+illustration. Confirm each specialty’s tiles fit its panel.
+
+The check starts all 12 MCP profiles offline, including the artist and consumer
+aliases. Compare each profile's list and direct skill lookups with its bundle
+or specialty. Check specialty and lane counts against the visible skills and
+omit empty groups. Match the full Codex and Claude Code commands to the installer.
+For a narrower Codex install, include exactly the folders in that profile.
+Inspect the reported profile, tool and skill before editing the catalog or server.
+Never execute an install command during this check.
+
 Check both first-install steps on every skill page against the installer.
 The Codex copy button must register the marketplace before adding the plugin.
 The catalog version, date and three latest entries come from the homepage.

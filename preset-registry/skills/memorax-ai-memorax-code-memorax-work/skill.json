@@ -1,0 +1,25 @@
+{
+  "id": "memorax-ai-memorax-code-memorax-work",
+  "name": "memorax-work",
+  "description": "Save a project decision or retrieve prior project knowledge with MemoraX Work when the user explicitly requests it. Requires the MemoraX Code CLI.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "memorax-ai",
+  "install_path": ".claude/skills/memorax-work/SKILL.md",
+  "source": {
+    "repo": "memorax-ai/memorax-code",
+    "url": "https://github.com/memorax-ai/memorax-code/blob/main/skills/memorax-work/SKILL.md",
+    "path": "skills/memorax-work/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-30T17:14:02.389Z",
+    "stars": 2184,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-30T14:41:31Z",
+    "license": "MIT"
+  }
+}

@@ -29,7 +29,7 @@ Not for:
 openclips edit-video-file --input clip.mp4 --do compress --size "10 MB"
 ```
 
-When `openclips` is not found, or does not know `edit-video-file` because it is older, put `uvx --from 'openclips-core>=0.21.0'` before the line.
+When `openclips` is not found, or does not know `edit-video-file` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

@@ -1,0 +1,25 @@
+{
+  "id": "orwa-mahmoud-nightshift-sync-to-repo",
+  "name": "sync-to-repo",
+  "description": "Copy chosen Nightshift records, by default the decisions people approved, into the team's repository for teammates who do not use Nightshift, by the project's own instructions; only when the person asks, and only after their yes.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "orwa-mahmoud",
+  "install_path": ".claude/skills/sync-to-repo/SKILL.md",
+  "source": {
+    "repo": "orwa-mahmoud/nightshift",
+    "url": "https://github.com/orwa-mahmoud/nightshift/blob/main/plugins/nightshift/skills/sync-to-repo/SKILL.md",
+    "path": "plugins/nightshift/skills/sync-to-repo/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-30T17:12:47.118Z",
+    "stars": 366,
+    "language": "Rust",
+    "pushed_at": "2026-12-30T15:25:52Z",
+    "license": "MIT"
+  }
+}

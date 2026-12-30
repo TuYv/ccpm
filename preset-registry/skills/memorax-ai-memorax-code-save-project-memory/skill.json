@@ -1,0 +1,25 @@
+{
+  "id": "memorax-ai-memorax-code-save-project-memory",
+  "name": "save-project-memory",
+  "description": "用户明确要求记住当前项目的一条确定决定或偏好，供后续任务复用时，保存到 MemoraX。讨论、引用、总结、草稿、只在本次使用或禁止保存时不写入。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "memorax-ai",
+  "install_path": ".claude/skills/save-project-memory/SKILL.md",
+  "source": {
+    "repo": "memorax-ai/memorax-code",
+    "url": "https://github.com/memorax-ai/memorax-code/blob/main/plugins/codex/memorax-work/skills/save-project-memory/SKILL.md",
+    "path": "plugins/codex/memorax-work/skills/save-project-memory/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-30T17:14:01.788Z",
+    "stars": 2184,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-30T14:41:31Z",
+    "license": "MIT"
+  }
+}

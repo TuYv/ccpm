@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-plan-devex-review",
   "name": "plan-devex-review",
-  "description": "Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)",
+  "description": "Fixes a plan so that developers can use the result: API, CLI, SDK, docs. Use for: developer experience review, dx plan review. (gstack)",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "2.0.0",
+  "version": "3.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/plan-devex-review/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/plan-devex-review/SKILL.md",
     "path": "plan-devex-review/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-30T08:18:21.978Z",
-    "stars": 146461,
+    "discovered_at": "2026-12-30T16:26:29.108Z",
+    "stars": 146528,
     "language": "TypeScript",
-    "pushed_at": "2026-12-30T08:08:11Z",
+    "pushed_at": "2026-12-30T16:24:32Z",
     "license": "MIT"
   }
 }

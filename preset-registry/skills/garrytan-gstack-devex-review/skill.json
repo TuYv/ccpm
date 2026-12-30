@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-devex-review",
   "name": "devex-review",
-  "description": "Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)",
+  "description": "Follows a tool's docs as a newcomer in an empty folder and reports what breaks. Use for: live dx audit, test developer experience. (gstack)",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/devex-review/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md",
     "path": "devex-review/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-30T08:18:17.517Z",
-    "stars": 146461,
+    "discovered_at": "2026-12-30T16:26:25.042Z",
+    "stars": 146528,
     "language": "TypeScript",
-    "pushed_at": "2026-12-30T08:08:11Z",
+    "pushed_at": "2026-12-30T16:24:32Z",
     "license": "MIT"
   }
 }

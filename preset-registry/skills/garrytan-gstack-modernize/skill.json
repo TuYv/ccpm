@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-modernize",
   "name": "modernize",
-  "description": "Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack)",
+  "description": "Is an old pull request still worth landing? Use for: modernize this pr, rebase this old pr. (gstack)",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/modernize/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/modernize/SKILL.md",
     "path": "modernize/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-30T08:18:20.568Z",
-    "stars": 146461,
+    "discovered_at": "2026-12-30T16:26:27.872Z",
+    "stars": 146528,
     "language": "TypeScript",
-    "pushed_at": "2026-12-30T08:08:11Z",
+    "pushed_at": "2026-12-30T16:24:32Z",
     "license": "MIT"
   }
 }

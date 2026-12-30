@@ -43,7 +43,7 @@ openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --where ser
 
 When this computer cannot run the free way, the first command shows this price by itself and waits. It never pays without a yes. It needs macOS 11 or newer, Windows on an x64 processor, or Linux with glibc 2.28 or newer, with Python 3.12 to 3.14.
 
-When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.21.0'` before the line.
+When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

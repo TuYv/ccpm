@@ -1,0 +1,25 @@
+{
+  "id": "untrivial-ai-agent-orchestrator-mobile-dev",
+  "name": "mobile-dev",
+  "description": "Builds, tests and records changes to the Expo iOS/Android phone app, then shows the person before any pull request. Use from the start of any task that changes, fixes, investigates or debugs what someone sees or feels on a phone, such as screens, wording, labels, notifications, gestures, crashes or slowness. Covers edits under packages/mobile, shared packages or daemon routes the phone uses, and running the app on a simulator, emulator or connected phone.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "Untrivial-ai",
+  "install_path": ".claude/skills/mobile-dev/SKILL.md",
+  "source": {
+    "repo": "Untrivial-ai/agent-orchestrator",
+    "url": "https://github.com/Untrivial-ai/agent-orchestrator/blob/main/.claude/skills/mobile-dev/SKILL.md",
+    "path": ".claude/skills/mobile-dev/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-30T16:27:04.628Z",
+    "stars": 16328,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-30T16:26:47Z",
+    "license": "Apache-2.0"
+  }
+}

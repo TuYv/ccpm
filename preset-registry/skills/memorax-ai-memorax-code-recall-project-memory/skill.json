@@ -1,0 +1,25 @@
+{
+  "id": "memorax-ai-memorax-code-recall-project-memory",
+  "name": "recall-project-memory",
+  "description": "用户追问本项目上次的决定、沿用已有约定或需要接着之前的工作时，查找已保存到 MemoraX 的项目记录。仅凭当前材料就能完成、通用问题、引用改写或禁止外查时跳过。用户明确要求连接 MemoraX 账号时只引导本机配置。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "memorax-ai",
+  "install_path": ".claude/skills/recall-project-memory/SKILL.md",
+  "source": {
+    "repo": "memorax-ai/memorax-code",
+    "url": "https://github.com/memorax-ai/memorax-code/blob/main/plugins/codex/memorax-work/skills/recall-project-memory/SKILL.md",
+    "path": "plugins/codex/memorax-work/skills/recall-project-memory/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-30T17:14:01.620Z",
+    "stars": 2184,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-30T14:41:31Z",
+    "license": "MIT"
+  }
+}

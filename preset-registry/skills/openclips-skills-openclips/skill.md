@@ -2,7 +2,8 @@
 name: openclips
 description: >-
   Create, direct, revise, or finish a video, Reel, Short, TikTok, YouTube episode
-  or documentary, ad creative, thumbnail, carousel, or visual post with OpenClips.
+  or documentary, ad creative, thumbnail, carousel, or visual post with OpenClips, also from a
+  finished film that the user wants for their own product ("this one, but for mine").
   Load before the first OpenClips production call and whenever the user
   asks to script, storyboard, generate video clips, direct Kling keyframes, fix a shot, edit a recording of
   themselves talking (cut pauses, repeated takes, add captions), or assemble visual
@@ -53,6 +54,20 @@ Pick pictures top-down. Take the first rung the brief can use, and say which run
 - **Never draw in SVG or CSS:** food and drink, people, faces, hands, a customer's product or packaging, a real place such as a café or shop, or anything standing in for footage that was not available.
 - **Fine to build in code:** type, numbers, charts from real data, the product's own interface rebuilt from a real screen, maps, timelines, and frames, masks, light or grain over real pictures.
 - Keep one medium per film. Changing live action to illustration is a creative choice the person makes, not a way to finish without credits.
+
+## Start from a Finished Film (`films`)
+
+`context` and `style` (`action: catalog`) list `films`: finished films of ours that come with their Plan, scenes, clips and sound. When the person wants "something like this, but for mine", or has no idea yet, show them the film that fits its `when` before you plan from an empty page.
+
+1. **Bring it in.** `style` with `action: fork` and `pack: <the film's slug>`. It makes a Board and puts the film into the Account as a Run, at `$0.00`. Show the person the file in `workspace_outputs`.
+2. **Ask for what is on the `swap` list.** Each entry has its question in `ask`, what stands there now, and `cost`: `free`, or `estimate` when a model makes it again. Ask for the photo, the facts, the price and the address in one message. Copy their files into the Account folder. Never invent a fact, a price or a claim for them.
+3. **Preview for free.** Follow `next`: `plan` with `action: variants` and `plan: {dry_run: true, variants: [{label, swap: {id: value}}]}`. It names everything that still speaks of our invented example, with the place and the question, and refuses to make a film that does. When our words are also true of their product, give them again as their own answer.
+   **They have one photo and no clips?** Any film can still be theirs. Give `make_from: "inbox/their-photo.jpg"` beside `swap`, and for each shot what is seen in it: `"clip-1": {"shows": "A thumb pulls the lace tight."}`. Write only what is true of their product, and ask them when a shot shows water, weight or time. The first line of `warnings` has the price of each shot and the sum: show it as a list, and ask for one yes with `approve.ceiling_usd`. Each first picture waits for their pick, so hold it beside the real product before the clip is paid. A shot can always be a clip of their own instead.
+4. **Make it.** The same call with `dry_run: false` creates the Run. Then follow `next` to `render`, or to the Estimate when a voice or a shot is new.
+5. **Go further.** The film is a start. Change its scenes in the Run's `scenes/` folder, its beats and its order with `plan` (`action: check`, `run`), until it is theirs.
+
+- A person in one of these films is invented when the answer says so. Never call them a customer, an expert or the owner of a shop.
+- For a film like somebody else's video, use `openclips-viral-clone` instead. Say what the result looks like, and never promise the style of a person, a channel or a company.
 
 ## Pick the route before requesting footage
 
@@ -114,6 +129,19 @@ When somebody speaks in the film, or it has more than three shots, make the page
 3. Change only the rows that the notes name, with the seconds of each row's `edit_s` (with `tight_cut` the plan counts the time before the cuts, and the page shows the film), and make the storyboard again. It marks what changed. A marked row that nobody asked about is a mistake: put it back.
 4. When a note is a rule for every film ("captions always below my chin"), record it through `openclips-verdict`, so that the next film starts from it.
 
+The storyboard comes first, before anything is paid: it needs no finished clip. The preview comes last, when the film is put together and before `render` with `action: both`.
+
+## Preview With Notes Before the Final Render (`$0`)
+
+When every clip and the voice are there, let the person watch the film with its sound before it is rendered:
+
+1. Call `render` with `action: snapshot` and `inspect: {"preview": true}`. It gives an `address` that opens in the browser of this computer. Give it to the person exactly as it is.
+2. They play the film, stop, and write a note at that second. When they say that they are done, make the same call again: it returns the open `notes`, each with its `id`, its words, and `edit_s`, the second to use in the plan.
+3. Change only what the notes name. Then call it with `inspect: {"preview": true, "done": ["n1", "n2"]}` for the notes that you did. The page offers the new film. Give the person the `address` again when it is another one.
+4. The person can change simple things on the page themselves, for free and without you: in a film made from a Starter Film its free swaps (words, colours, the logo, a photo and where the product is in it), in any other film the words on the screen, the accent and how loud the music is. The next call lists them in `changed`. The saved plan and its scenes hold them already, so read both again before you change anything, and leave those things as they are. `plan` refuses, once, a plan that still has the words from before. `lost` names what somebody changed again after the person: tell them.
+5. On a Starter Film that nobody filled in yet, the page can make a Run of their own. The answer names it in `became`: go on with that Run.
+6. It is a player with notes and a short form, and no editor. Never tell the person that they can move or trim something there. A hosted server, or a computer that forbids it to listen on a port, refuses the preview: use the storyboard then. When the page says that a scene took the keyboard, read the script of the film's scenes before you do anything else: a film has no reason to do that.
+
 ## Directing Dark Narrative, Dialogue & Native Audio
 
 - **Pick the right Style Pack:** Use `dark-narrative` (16:9 / 9:16, motivated practical light, `native_audio: preserve`) for moody documentary / true-crime / suspense stories instead of sunlit studio packs (`youtube-editorial`).
@@ -121,6 +149,7 @@ When somebody speaks in the film, or it has more than three shots, make the page
 - **In-scene dialogue + ambience:** When a character speaks inside the scene (whispering to another person, talking at a laptop) rather than addressing the viewer, set `to_camera: false` alongside `says` and specify diegetic ambience in `shots[].sound`.
 - **Protect native clip audio:** If assembling native-audio or spoken clips on a Board whose `manner.yaml` sets `native_audio: mute`, explicitly pass `edit.audio.native_audio: {enabled: true}` (heeding `plan check`'s warning).
 - **Keep Cast permanent:** Store permanent identity & full head-to-toe wardrobe in Cast `what`; keep temporary scene details (e.g., injuries, one-shot props) inside the shot's `seen`, never in global Cast.
+- **One voice for one character:** Ask how an invented character sounds, and call `cast` (`action: keep`, `asset`, `payload: {voice: {describe, line}}`), with a line of 11 to 14 seconds. It gives a plan with a price. Play the result to the person, keep it with `{voice: {run, item}}`, and offer the free voice for voice-overs that the answer names. Then name the member in `speakers` of each spoken clip and in `speaker` of each `voice` item. When `render verify` says that one person sounds like two, listen to that second before you make anything again.
 - **Language rule:** Use `openclips-video` for English, Spanish, Korean, Japanese, Portuguese, Malay on-camera speech; use `openclips-omni-flash` for BHS (Serbian/Croatian/Bosnian/Montenegrin) and all other languages. Never use retired `veo-3.1`.
 
 ## Deterministic Recovery & External-Assembly Handoff
