@@ -607,6 +607,19 @@ A short gag is a turn: **normal → problem → reaction → effort → fix → 
 Rules of thumb: a beat lands 0.1–0.5 s *after* a cut, not on it; one idea per shot; cut to the screen whenever
 the screen changes; keep expressions on screen at least 0.5 s; vary shot type between neighbours.
 
+Make the cause readable. A reviewer who saw only sheets of frames, with no sound, could not tell the cause or the punchline in
+three of nine short gags. Those shots were restaged, but not reviewed again. Show the cause before a line explains it. If
+something moves between two similar supports, give them different materials and keep its outline clear. Put an absurd line
+in the same breath as the polite one and leave the silence after it. Split a caption so the second half of the joke appears
+on its beat. These are editorial readings, with no audience figures behind them.
+
+A camera that repeats the subject's own movement can hide it. Look at a few frames in a row and check that the picture changes
+before a long render. A prop that will be cut should be one whole mesh until the blade arrives: two touching halves showed a
+seam that gave the joke away. Each was seen once.
+
+In a script, keep moving parts in their own list when you make them. One found them as the last few children of an object,
+trim was added later, and the wrong parts moved.
+
 When the video has narration, take the times from the voice: a `voice` block and `cue:` times (above), one beat
 on the word it illustrates.
 

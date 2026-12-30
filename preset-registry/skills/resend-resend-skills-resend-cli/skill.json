@@ -1,7 +1,7 @@
 {
   "id": "resend-resend-skills-resend-cli",
   "name": "resend-cli",
-  "description": "> Operate the Resend platform from the terminal — send emails (including React Email .tsx templates via --react-email), manage domains, contacts, broadcasts, templates, webhooks, API keys, logs, automations, and events via the `resend` CLI. Use when the user wants to run Resend commands in the shell, scripts, or CI/CD pipelines, or send/preview React Email templates. Always load this skill before running `resend` commands — it contains the non-interactive flag contract and gotchas that prevent s",
+  "description": "> Load when the user wants to use Resend from the shell, scripts, or CI/CD, and before you run any `resend` command. It covers sending emails and React Email templates, and managing domains, contacts, broadcasts, webhooks, and API keys.",
   "category": "文档写作",
   "compatible_tools": [
     "claude",
@@ -16,11 +16,10 @@
     "url": "https://github.com/resend/resend-skills/blob/main/skills/resend-cli/SKILL.md",
     "path": "skills/resend-cli/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-30T17:09:59.689Z",
+    "discovered_at": "2026-12-30T23:09:35.354Z",
     "stars": 229,
     "language": "JavaScript",
-    "pushed_at": "2026-12-29T12:31:17Z",
+    "pushed_at": "2026-12-30T21:41:51Z",
     "license": "MIT"
-  },
-  "summary_zh": "这是Resend的命令行工具，能让你在终端、脚本或CI/CD流水线中发邮件（支持React模板）并管理各项配置，轻松实现邮件服务的自动化与集成。"
+  }
 }

@@ -102,6 +102,10 @@ ffmpeg -i input.mp4 -filter_complex "[0:v]setpts=2.0*PTS[v];[0:a]atempo=0.5[a]" 
 ffmpeg -i input.mp4 -filter:v "setpts=0.5*PTS" -an output.mp4
 ```
 
+A half-speed replay cut from the middle of a clip can end on the wrong repeated frame. Take one source frame more than you show,
+then trim it off at the end. For frames 60 to 131 shown twice each at 30 fps:
+`trim=start_frame=60:end_frame=133,settb=1/30,setpts=2*N,fps=30,trim=end_frame=144`. Look at the last frames. Other speeds were not tried.
+
 ### Concatenate Videos
 
 ```bash

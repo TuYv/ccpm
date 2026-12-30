@@ -58,6 +58,9 @@ python3 review_page.py story.json review.html      # one file, opens in any brow
   approval only when they say so in words. If they can't be reached, carry on as provisional.
 - **You draft, check and point out faults.** Show before and after text, not a description of the change.
 - **You don't pass your own work.** Your score finds weak spots. It is never proof (`evidence.md`).
+- **A second model can check a cut** if the brief lists what can be made today, sets a limit ("at most three real problems, each with
+  one cheap fix") and comes with a sheet of frames in order. On one film it found three real faults. It sees only the frames, so
+  it can't judge movement or sound, and it never counts as a viewer.
 
 ## Habits
 
