@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-ai-search-visibility",
+  "name": "ai-search-visibility",
+  "description": "Check how a brand appears and gets cited across mobile AI search engines on a real Android or iPhone browser, returning structured JSON with status, mention flag, rank, cited URLs, and mentioned brands.",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/ai-search-visibility/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/kits/ai-search-visibility/SKILL.md",
+    "path": "kits/ai-search-visibility/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-30T08:55:38.315Z",
+    "stars": 3139,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-30T06:31:55Z",
+    "license": "MIT"
+  }
+}

@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-landing-report",
   "name": "landing-report",
-  "description": "Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack)",
+  "description": "Shows who has claimed which version number: open pull requests, your other checkouts and tags, what collides, and which is free. Use for: landing... (gstack)",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "0.1.0",
+  "version": "1.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/landing-report/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/landing-report/SKILL.md",
     "path": "landing-report/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-30T01:01:24.372Z",
-    "stars": 146411,
+    "discovered_at": "2026-12-30T08:18:19.937Z",
+    "stars": 146461,
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T23:45:28Z",
+    "pushed_at": "2026-12-30T08:08:11Z",
     "license": "MIT"
   }
 }

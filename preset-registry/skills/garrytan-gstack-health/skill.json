@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-health",
   "name": "health",
-  "description": "Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use for: code health check. (gstack)",
+  "description": "Code quality dashboard: runs the project's type, lint, test and dead-code checks, finds what they leave out, and gives a 0-10 score over time. (gstack)",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/health/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/health/SKILL.md",
     "path": "health/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-30T01:01:23.231Z",
-    "stars": 146411,
+    "discovered_at": "2026-12-30T08:18:18.856Z",
+    "stars": 146461,
     "language": "TypeScript",
-    "pushed_at": "2026-12-29T23:45:28Z",
+    "pushed_at": "2026-12-30T08:08:11Z",
     "license": "MIT"
   }
 }

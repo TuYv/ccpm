@@ -34,6 +34,16 @@ issues. The command checks registration and compares files at the repository roo
 and under `skills/` with the current directory receipt and active updates. A new
 root file can change the evidence even when every skill description is identical.
 
+Check both first-install steps on every skill page against the installer.
+The Codex copy button must register the marketplace before adding the plugin.
+The catalog version, date and three latest entries come from the homepage.
+Run `npm run build:shiplog` when they differ and check the full history link.
+
+Compare each directory sitemap date with the page’s declared `dateModified`.
+The check reports the URL and both dates. Review the page, then run
+`node scripts/generate-sitemap.mjs` if its declaration is correct. Dates
+derived from Git retain their merge grace period.
+
 Check the version report even when the inventory matches. It compares the
 working tree with the last change to `VERSION` on the first-parent history of
 `origin/main`. A warning lists skills added, updated or removed while plugin
@@ -82,8 +92,12 @@ intake. Preserve the reviewed commit in history when merging.
 Run `node scripts/pack-ship.mjs preview suede-pack-ship`, replacing the example
 slug with the affected skills, separated by spaces. The helper builds the
 production Skills site, serves it over loopback HTTP and checks the homepage,
-catalog and selected pages at 390 and 1280 pixels. Inspect the resulting PNGs
-for clipped text, incorrect links and misplaced content. A local file URL
+catalog, installer and selected pages at 320, 390 and 1280 pixels. It checks
+the catalog commands, each installer tab and the command boxes on skill
+pages after fonts and layout settle. It clicks both copy buttons and checks
+the copied commands in an isolated browser. Run `node scripts/pack-ship.mjs
+preview --all` to cover every skill page as CI does. Inspect the PNGs for
+clipped text, incorrect links and misplaced content. A local file URL
 can silently drop the theme. Never use one as visual evidence.
 
 Run `node scripts/pack-ship.mjs check`, `git diff --check origin/main...HEAD` and
