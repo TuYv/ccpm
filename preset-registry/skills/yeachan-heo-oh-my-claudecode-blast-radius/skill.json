@@ -1,8 +1,8 @@
 {
   "id": "yeachan-heo-oh-my-claudecode-blast-radius",
   "name": "blast-radius",
-  "description": "Find what a change could break beyond the diff. Test safety facts, pinned dependencies, timing and format consumers with real code. Separate confirmed risks, checked-cleared cases, and unverified claims.",
-  "category": "测试调试",
+  "description": "Find what real code a change could break beyond the diff: pinned deps, timing, format consumers.",
+  "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
@@ -16,10 +16,10 @@
     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/blast-radius/SKILL.md",
     "path": "skills/blast-radius/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-29T19:14:34.780Z",
+    "discovered_at": "2026-12-30T01:01:46.972Z",
     "stars": 41468,
     "language": "JavaScript",
-    "pushed_at": "2026-12-29T18:54:49Z",
+    "pushed_at": "2026-12-30T00:57:50Z",
     "license": null
   }
 }
