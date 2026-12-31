@@ -55,6 +55,8 @@ Pick pictures top-down. Take the first rung the brief can use, and say which run
 - **Fine to build in code:** type, numbers, charts from real data, the product's own interface rebuilt from a real screen, maps, timelines, and frames, masks, light or grain over real pictures.
 - Keep one medium per film. Changing live action to illustration is a creative choice the person makes, not a way to finish without credits.
 
+**The brand, once.** Before the first film ask for the website and call `account` (`action: scout`, `sub_action: brand_crawl`). Show the picture and take one yes. Never ask for logo, colours or type of an **Account** that has `brand` in `context`: each new **Board** has them, and a film has what its answer names in `brand.on_it`.
+
 ## Start from a Finished Film (`films`)
 
 `context` and `style` (`action: catalog`) list `films`: finished films of ours that come with their Plan, scenes, clips and sound. When the person wants "something like this, but for mine", or has no idea yet, show them the film that fits its `when` before you plan from an empty page.
@@ -138,9 +140,16 @@ When every clip and the voice are there, let the person watch the film with its 
 1. Call `render` with `action: snapshot` and `inspect: {"preview": true}`. It gives an `address` that opens in the browser of this computer. Give it to the person exactly as it is.
 2. They play the film, stop, and write a note at that second. When they say that they are done, make the same call again: it returns the open `notes`, each with its `id`, its words, and `edit_s`, the second to use in the plan.
 3. Change only what the notes name. Then call it with `inspect: {"preview": true, "done": ["n1", "n2"]}` for the notes that you did. The page offers the new film. Give the person the `address` again when it is another one.
-4. The person can change simple things on the page themselves, for free and without you: in a film made from a Starter Film its free swaps (words, colours, the logo, a photo and where the product is in it), in any other film the words on the screen, the accent and how loud the music is. The next call lists them in `changed`. The saved plan and its scenes hold them already, so read both again before you change anything, and leave those things as they are. `plan` refuses, once, a plan that still has the words from before. `lost` names what somebody changed again after the person: tell them.
-5. On a Starter Film that nobody filled in yet, the page can make a Run of their own. The answer names it in `became`: go on with that Run.
-6. It is a player with notes and a short form, and no editor. Never tell the person that they can move or trim something there. A hosted server, or a computer that forbids it to listen on a port, refuses the preview: use the storyboard then. When the page says that a scene took the keyboard, read the script of the film's scenes before you do anything else: a film has no reason to do that.
+4. The person can change simple things on the page themselves, for free and without you: in a Starter Film its free swaps (words, colours, the logo, a photo and where the product is in it), in any other film the words on the screen and the accent, and in both how loud the music is and how long each scene lasts (`edit.longer`). A click on words in the picture opens their field. The next call lists them in `changed`. The saved plan and its scenes hold them already, so read both again before you change anything, and leave those things as they are. `plan` refuses, once, a plan that still has the words from before. `lost` names what somebody changed again after the person: tell them.
+5. Open a Starter Film for them right after `style` (`action: fork`). With their first change it becomes a Run of their own, also when they filled in only a part. The answer names it in `became`: go on with that Run. What still speaks of our example stands in `warnings`: ask for it, write what the voice says into that Run's own plan, and show the price. `render` (`action: build`) refuses the finished film until nothing of ours is left.
+6. It is a player with notes and a short form, and no editor. Never tell the person that they can move or cut something there. A hosted server, or a computer that forbids it to listen on a port, refuses the preview: use the storyboard then. When the page says that a scene took the keyboard, read the script of the film's scenes before you do anything else: a film has no reason to do that.
+
+## Take a Film Along
+
+`render` with `action: export` puts a finished film into one folder that works without OpenClips: the film, the page that it was drawn from with its scenes, fonts, pictures and sound, and a README that says how to open it in a browser and how to draw it again with the open engine. It costs `$0.00` and sends nothing. Offer it when somebody wants to keep the source, or to give the film to a developer.
+
+- A file under a licence, or somebody else's, stays here. `warnings` names it, and you tell the person. The film itself still shows it.
+- For each file in `yours`, ask whose it is before the folder goes to anybody else. Nobody whose consent is missing or was withdrawn goes along.
 
 ## Directing Dark Narrative, Dialogue & Native Audio
 

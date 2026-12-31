@@ -50,7 +50,7 @@ One yes covers every step, up to the sum that was shown: the picture that shows 
 
 When this computer cannot run the free way, the first command shows this price by itself and waits. It never pays without a yes. It needs 8 GB of memory, and macOS 14 or newer on Apple silicon, Windows on an x64 processor, or Linux with glibc 2.28 or newer, with Python 3.12 to 3.14.
 
-When `openclips` is not found, or does not know `remove-background` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
+When `openclips` is not found, or does not know `remove-background` because it is older, put `uvx --from 'openclips-core>=0.25.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

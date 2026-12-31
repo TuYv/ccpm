@@ -29,7 +29,7 @@ Not for:
 openclips resize-video-for-every-format --input clip.mp4 --formats "9:16, 1:1, 4:5"
 ```
 
-When `openclips` is not found, or does not know `resize-video-for-every-format` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
+When `openclips` is not found, or does not know `resize-video-for-every-format` because it is older, put `uvx --from 'openclips-core>=0.25.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

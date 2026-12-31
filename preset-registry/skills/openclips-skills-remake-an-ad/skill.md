@@ -50,7 +50,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips remake-an-ad --input lamp-ad.mp4 --photos pot.jpg --looks "..." --promise "..." --brand "Hearth & Iron" --theirs "..." --shots "..." --words "..." --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `remake-an-ad` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
+When `openclips` is not found, or does not know `remake-an-ad` because it is older, put `uvx --from 'openclips-core>=0.25.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

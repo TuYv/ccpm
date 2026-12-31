@@ -1,7 +1,7 @@
 {
   "id": "openagentsinc-openagents-desktop-ship-verify",
   "name": "desktop-ship-verify",
-  "description": ">- Use when building, packaging, shipping, or verifying changes to Psionic Code Desktop (apps/psionic-desktop/ Coalesce Pure-GPU), Psionic Code Mobile (apps/psionic-mobile/), OpenAgents Web (apps/web/), or shared packages (packages/@openagentsinc/*).",
+  "description": ">- Use when building, packaging, shipping, or verifying changes to OpenAgents Desktop (apps/desktop/ Electron + StyleX), OpenAgents Mobile (apps/mobile/ Nitro UI), OpenAgents Web (apps/web/), or shared packages (packages/@openagentsinc/*).",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/OpenAgentsInc/openagents/blob/main/.agents/skills/desktop-ship-verify/SKILL.md",
     "path": ".agents/skills/desktop-ship-verify/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-31T11:12:03.060Z",
+    "discovered_at": "2026-12-31T19:07:10.143Z",
     "stars": 519,
     "language": "TypeScript",
-    "pushed_at": "2026-12-31T05:55:37Z",
+    "pushed_at": "2026-12-31T19:07:05Z",
     "license": null
   }
 }

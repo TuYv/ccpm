@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-phone-cli-phone",
+  "name": "phone",
+  "description": "Control a real iPhone (iOS 27+ with no Xcode) or Android phone locally or on Lusor Cloud using the phone CLI and phone mcp server. Use when the user asks to inspect or read a phone screen, tap, type, swipe, scroll, press hardware keys, open apps or URLs, take screenshots or Set-of-Mark hybrid vision overlays, inspect Safari or Chrome WebViews, explore or route app maps, launch a local browser Live View, record or analyze a phone session, manage warm daemons or device leases, or set up a phone co",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/phone/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/phone-cli",
+    "url": "https://github.com/lusor-ai/phone-cli/blob/main/skills/phone/SKILL.md",
+    "path": "skills/phone/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-31T19:52:19.935Z",
+    "stars": 496,
+    "language": "Rust",
+    "pushed_at": "2026-12-31T16:14:22Z",
+    "license": "MIT"
+  }
+}

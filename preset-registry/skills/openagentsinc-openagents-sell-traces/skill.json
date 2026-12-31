@@ -1,7 +1,7 @@
 {
   "id": "openagentsinc-openagents-sell-traces",
   "name": "sell-traces",
-  "description": "Redact local coding trajectories (ATIF-v2.0), negotiate with Sovereign Agent #4 (Dave) over multi-relay NIP-44 v2 Nostr, sign kind:31920 sale agreements, and settle zero-fee Bitcoin sats over Spark L2.",
+  "description": "Prepare, redact, negotiate with Sovereign Agent #4 (Dave) over multi-relay Nostr (or HTTP Data Broker), and sell local Psionic Code coding trajectories (ATIF-v2.0) for instant zero-fee Bitcoin sats over Spark L2 into /wallet (v0.5+ opt-in plugin).",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -13,13 +13,13 @@
   "install_path": ".claude/skills/sell-traces/SKILL.md",
   "source": {
     "repo": "OpenAgentsInc/openagents",
-    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/apps/psionic-code/plugins/first-party/oa-trace-seller/skills/sell-traces/SKILL.md",
-    "path": "apps/psionic-code/plugins/first-party/oa-trace-seller/skills/sell-traces/SKILL.md",
+    "url": "https://github.com/OpenAgentsInc/openagents/blob/main/packages/trace-seller/skills/sell-traces/SKILL.md",
+    "path": "packages/trace-seller/skills/sell-traces/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-31T11:12:07.911Z",
+    "discovered_at": "2026-12-31T19:07:16.380Z",
     "stars": 519,
     "language": "TypeScript",
-    "pushed_at": "2026-12-31T05:55:37Z",
+    "pushed_at": "2026-12-31T19:07:05Z",
     "license": null
   }
 }

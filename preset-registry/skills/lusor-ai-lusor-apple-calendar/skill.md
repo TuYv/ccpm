@@ -1,17 +1,17 @@
 ---
 name: apple-calendar
-description: Add one event to Apple Calendar on iPhone, timed or all day, and prove it saved exactly once. Use when the task asks to create or schedule an event on a date, or to check whether a day already has one.
-keywords: [calendar, apple calendar, ios, event, all day, repeat, schedule, duplicate]
+description: Create, search, edit or check one Apple Calendar event on iPhone (timed or all day); verify the exact event and avoid duplicates or unintended changes.
+keywords: [calendar, apple calendar, ios, event, all day, repeat, schedule, duplicate, search, edit, discard]
 platform: ios
 bundle_id: com.apple.mobilecal
 author: rohitsux
 ---
 
-# Add one event to Apple Calendar
+# Create or edit one event in Apple Calendar
 
 Use only for an explicit request about a calendar event. You need a title and a date, and a timed event also needs a start time; ask if any is missing. Calendar data is private, so report only the event you were asked about, never other entries. Never fill `Location or Video Call` or add an invitee, because that can send mail. Stop for a shared or subscribed calendar, an account change, or any request to delete.
 
-If a permission prompt covers the app, stop and ask the user which answer they want. A cold start shows a notification prompt and then a location prompt, and the app reads as `com.apple.springboard` until both are answered. The answers sit in a different order in each prompt, so match the one the user chose by its label, never by its position.
+If a permission prompt covers the app, stop and ask the user which answer they want. A cold start can show a What’s New sheet and contacts, location or notification prompts in varying order, and the app can read as `com.apple.springboard` until the permission prompts are answered. The answers sit in a different order in each prompt, so match the one the user chose by its label, never by its position.
 
 ## Target ids, not refs
 
@@ -33,9 +33,9 @@ Use the stable ids instead. On the day, month and year views: `add-plus-button`,
 2. Always set the date, and set it before the title so the title's `Clear text` button cannot shift it. The editor's own default date comes from where the month view happens to be scrolled, not from the day you selected, so never keep it. Tap the date button in `start-date-picker-cell`, taking the first of the two identical date labels. Move with `Next Month` or `Previous Month`, then tap the full day label such as `Monday, 11 January`. The view behind the editor carries the same day labels: the one in the picker has no value, while the one in the month view behind it carries an event count as its value. Take the one with no value and confirm the month heading first.
 3. Collapse the date grid by tapping that same date button again. While it is open the time button is gone from the tree and the rows below it cannot be tapped.
 4. For an all day event, tap `all-day-switch` and check it reads `1`. Both date rows lose their time button and the control renames to `Date Picker`.
-5. For a timed event, tap the start time button, then set each wheel by typing its value, the hour, then the minutes, then `AM` or `PM`. Typing a wheel is reliable; swiping one is not. Ends follows Starts and keeps the gap, so touch it only when a different length was asked for. A narrow space sits before `AM` and `PM`, so normalize whitespace before comparing a time.
+5. For a timed event, tap the start time button, then set each wheel by typing its value, the hour, then the minutes, then `AM` or `PM` if present. Typing a wheel is reliable; swiping one is not. Ends follows Starts and keeps the gap, so touch it only when a different length was asked for. A narrow space sits before `AM` and `PM`, so normalize whitespace before comparing a time.
 6. To repeat, collapse any open picker, tap `repeat-cell`, then tap the option by its id. The collapsed row and the open list both show `Never`, so a label match there is ambiguous. Check that `repeat-cell` now reads the option you chose.
-7. Type the title into `title-field` last, addressing it by that id rather than a ref. Done stays disabled until a title exists, so it becoming enabled confirms the title landed.
+7. Type the title into `title-field` last, addressing it by that id rather than a ref. Done can become enabled after a date change even before a title exists; explicitly read the title value instead of using Done as proof.
 8. Read back the title, date, time and repeat value, then tap `add-button` once.
 
 ## Verify
@@ -44,3 +44,14 @@ Use the stable ids instead. On the day, month and year views: `add-plus-button`,
 2. Open the month view, read the target day's count, then open that day and confirm exactly one event with the requested title and time, and `All day` where that was asked. For a repeat, check the count on the next two matching days too.
 3. An event low in the hour grid sits under the bottom toolbar, and a tap aimed at its middle lands on the toolbar and reports success while doing nothing. The same happens to a month cell scrolled part way off the top. An id does not help here, because the tap still goes to the middle of the element it found, so scroll the target clear of both edges and only then tap it.
 4. A reported success means the tap was sent, not that the app acted. Read fresh state after every transition and confirm the change before moving on. On `stale_ref`, use the returned screen and its current `ref` and `seq`; the status bar clock alone changes `seq` once a minute, so a screen that looks identical can still refuse a ref.
+
+## iOS 27.3 localized controls and editing
+
+Observed on an iPhone 18 Pro Max simulator with a local calendar; do not assume the same layout on physical phones. The date in the editor may be `31.12.2026`, and the day view may use 24-hour times. Match the actual visible format. Use a fresh snapshot with each ref and its matching `seq`.
+
+- The day strip behind the editor and the open Starts picker may both expose the same date label. For cross-month selection, find the day after the Starts picker and its month header in the current tree, not the earlier background day. A bare text selector can return `ambiguous_match`. Verify the new Starts and Ends dates before the next step.
+- A labelled All-day switch can wrap a second, unlabelled switch. A tap on the labelled parent can succeed without changing its value. If the parent is `0` and the immediately nested switch also reads `0`, target the inner switch using a current ref and seq; verify both values become `1` and time buttons disappear. Do not keep tapping the parent.
+- Search opens over the day view. Focus the Search field and type the specific title. Select the exact result in the search list, not the background day event. In event details verify title, Date and Time before choosing Edit. For an explicitly requested edit to an existing event, clear and replace the Title field, read the new value and select Done only after verifying the rest of the event stays the same. Ask before changes to shared calendars, invitees, recurring series or deletion.
+- The details sheet and search overlay can expose `Close` and `close` at the same time; bare text matching is case-insensitive and may be ambiguous. Use the current ref for the details sheet Close (next to Edit), then dismiss the search overlay.
+- After renaming, the search list can retain the old title or return No Results for the new title even while event details show the new title. The day accessibility tree can expose the updated event twice, even though the screenshot has one event. Do not create a second event or assume duplicates. Dismiss search, navigate up to month view, read the day count, reopen the date and verify the exact updated event. A fresh month count and event details are stronger proof than stale search results.
+- To discard an accidental or explicitly cancelled edit, inspect again after typing: the Close button becomes Cancel. Tap Cancel, then Discard Changes only if the user wanted to discard the edit. The editor can still appear for an immediate snapshot after dismissal; take a new snapshot until details stabilize, and verify the previously saved title/date. Never tap Done to exit a cancelled edit.

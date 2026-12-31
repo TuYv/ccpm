@@ -1,0 +1,25 @@
+{
+  "id": "kokonut-labs-kokonutui-install-component",
+  "name": "install-kokonutui-component",
+  "description": "Find and install a KokonutUI React component into a project using the shadcn CLI, and read its source and documentation.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "kokonut-labs",
+  "install_path": ".claude/skills/install-component/SKILL.md",
+  "source": {
+    "repo": "kokonut-labs/kokonutui",
+    "url": "https://github.com/kokonut-labs/kokonutui/blob/main/public/.well-known/agent-skills/install-component/SKILL.md",
+    "path": "public/.well-known/agent-skills/install-component/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-31T19:52:18.857Z",
+    "stars": 2554,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-31T11:24:00Z",
+    "license": "MIT"
+  }
+}

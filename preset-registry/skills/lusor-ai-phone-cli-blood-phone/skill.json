@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-phone-cli-blood-phone",
+  "name": "blood-phone",
+  "description": "Control local Android (adb), zero-Xcode iOS 27+ iPhone (companion helper), and loopback iPhone (WebDriverAgent) devices with the pure-Blood blood-phone CLI and built-in stdio MCP server.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/blood-phone/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/phone-cli",
+    "url": "https://github.com/lusor-ai/phone-cli/blob/main/experimental/phone-cli-blood/skills/blood-phone/SKILL.md",
+    "path": "experimental/phone-cli-blood/skills/blood-phone/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2026-12-31T19:52:19.565Z",
+    "stars": 496,
+    "language": "Rust",
+    "pushed_at": "2026-12-31T16:14:22Z",
+    "license": "MIT"
+  }
+}

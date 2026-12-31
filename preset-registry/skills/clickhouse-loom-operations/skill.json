@@ -1,7 +1,7 @@
 {
   "id": "clickhouse-loom-operations",
   "name": "operations",
-  "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+  "description": "The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.",
   "category": "开发编程",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/ClickHouse/loom/blob/main/docs/reference/operations/skill.md",
     "path": "docs/reference/operations/skill.md",
     "branch": "main",
-    "discovered_at": "2026-12-31T11:50:01.641Z",
+    "discovered_at": "2026-12-31T19:48:13.578Z",
     "stars": 414,
     "language": "Python",
-    "pushed_at": "2026-12-31T11:49:58Z",
+    "pushed_at": "2026-12-31T19:47:43Z",
     "license": "Apache-2.0"
   }
 }
