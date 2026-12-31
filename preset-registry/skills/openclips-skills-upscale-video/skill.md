@@ -29,13 +29,13 @@ Either way, show the price that comes back and wait for the person's yes. A wish
 openclips upscale-video --input clip.mp4 --size 4k
 ```
 
-This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end:
+This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end, and their meaning in brackets when they say more than yes, as in `da, ali bez muzike (yes, do it)`:
 
 ```bash
 openclips upscale-video --input clip.mp4 --size 4k --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `upscale-video` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
+When `openclips` is not found, or does not know `upscale-video` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

@@ -40,7 +40,7 @@ To make it good:
 openclips remove-background --input photo.jpg --where service --subject "the black handbag with its handle"
 ```
 
-This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words at its end:
+This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words at its end, and their meaning in brackets when they say more than yes, as in `da, ali bez muzike (yes, do it)`:
 
 ```bash
 openclips remove-background --input photo.jpg --where service --subject "the black handbag with its handle" --approve <estimate> --said "<the person's own words>"
@@ -50,7 +50,7 @@ One yes covers every step, up to the sum that was shown: the picture that shows 
 
 When this computer cannot run the free way, the first command shows this price by itself and waits. It never pays without a yes. It needs 8 GB of memory, and macOS 14 or newer on Apple silicon, Windows on an x64 processor, or Linux with glibc 2.28 or newer, with Python 3.12 to 3.14.
 
-When `openclips` is not found, or does not know `remove-background` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
+When `openclips` is not found, or does not know `remove-background` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

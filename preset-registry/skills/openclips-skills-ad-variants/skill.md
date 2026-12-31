@@ -48,13 +48,13 @@ One yes covers every step, up to the sum that was shown: the first frame of open
 openclips ad-variants --input bakery.mp4 --until 3.5 --sound new --shots "A bread knife presses into the dark crust, the crust cracks and steam rises. / A hand takes the last round loaf from an empty wooden shelf." --promise "the loaf is whole or freshly cut, with a dark open crust" --words "Hear that? / Last one."
 ```
 
-This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end:
+This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end, and their meaning in brackets when they say more than yes, as in `da, ali bez muzike (yes, do it)`:
 
 ```bash
 openclips ad-variants --input bakery.mp4 --until 3.5 --sound new --shots "A bread knife presses into the dark crust, the crust cracks and steam rises. / A hand takes the last round loaf from an empty wooden shelf." --promise "the loaf is whole or freshly cut, with a dark open crust" --words "Hear that? / Last one." --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `ad-variants` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
+When `openclips` is not found, or does not know `ad-variants` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

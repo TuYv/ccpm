@@ -34,13 +34,13 @@ One yes covers every step, up to the sum that was shown: the photo in its new li
 openclips talking-head-from-photo --input anna.jpg --script "Hi, I am Anna. We bake every morning at five." --voice woman --language en --shape 9:16
 ```
 
-This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end:
+This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end, and their meaning in brackets when they say more than yes, as in `da, ali bez muzike (yes, do it)`:
 
 ```bash
 openclips talking-head-from-photo --input anna.jpg --script "Hi, I am Anna. We bake every morning at five." --voice woman --language en --shape 9:16 --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `talking-head-from-photo` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
+When `openclips` is not found, or does not know `talking-head-from-photo` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

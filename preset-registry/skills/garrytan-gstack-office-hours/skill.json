@@ -1,14 +1,14 @@
 {
   "id": "garrytan-gstack-office-hours",
   "name": "office-hours",
-  "description": "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)",
+  "description": "YC Office Hours: finds what an idea stands or falls on, and says go or what to change. Use for: is this worth building, help me think through. (gstack)",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
     "codex",
     "gemini"
   ],
-  "version": "2.0.0",
+  "version": "3.0.0",
   "author": "garrytan",
   "install_path": ".claude/skills/office-hours/SKILL.md",
   "source": {
@@ -16,10 +16,10 @@
     "url": "https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md",
     "path": "office-hours/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-31T03:03:52.105Z",
-    "stars": 146600,
+    "discovered_at": "2026-12-31T11:10:15.014Z",
+    "stars": 146642,
     "language": "TypeScript",
-    "pushed_at": "2026-12-30T21:07:41Z",
+    "pushed_at": "2026-12-31T10:45:55Z",
     "license": "MIT"
   }
 }

@@ -94,7 +94,7 @@ Never ask users to add `BYTEPLUS_API_KEY` or multiple vendor keys.
 
 ## Spend & Approval Conduct (Mandatory)
 
-The tool enforces this, not the agent's goodwill: a paid call without a server-issued **Estimate** digest is refused by the tool and spends nothing, and an **Account** `budget_ceiling` caps the total.
+The tool enforces this, not the agent's goodwill: a paid call without a server-issued **Estimate** digest is refused by the tool and spends nothing, and an **Account** `budget_ceiling` caps the total: what the **Account** has paid and holds, with the new **Estimate**. `context` shows what is left of it (`budget`), and names in `unsure` what may have been billed without an answer: ask the person to look at the provider's list, then `job` (`action: settle`). Raise it only when the person says so. An **Agent Tool** (`openclips <tool>`) belongs to no **Account**, so no ceiling counts it, and each of its **Estimate**s needs a yes.
 
 1. **Validate first without orphan runs:** Use `plan` (`action: check`, `dry_run: true`) while iterating drafts so you do not mint orphan `r_*` Runs; run without `dry_run` once ready to commit. Reuse already-generated approved clips/audio across child Runs or hook variants at `$0.00` via `reuse_from` (`plan` `action: variants`).
 2. **Present one clear Approval Card before spending:** Always show:
@@ -106,7 +106,7 @@ The tool enforces this, not the agent's goodwill: a paid call without a server-i
    - A clear choice: *"Approve just Wave 1 (`$X.XX`), or approve the full plan (`$Y.YY`) once via `approve.ceiling_usd` (creative picks still pause for your visual choice without extra spend prompts, and it covers later changes that stay under it, with the same providers and no new file)?"*
 3. **Hardest take first, and keep it.** When the clips come to more than a few dollars, or a person, a label or a hand on the product has to be right, offer to buy the hardest clip alone first. Keep it in the Plan as it is: an unchanged item is never paid twice.
 4. **Never quote from memory.** A price in chat before `plan` (`action: check`) is a guess: say that you will read it, then read it.
-5. **Honest `approve.said`:** Pass ONLY the person's explicit affirmative words from the current turn *after* seeing the quote. Never pass casual commands (`"novi v4"`) or negative phrases (`"no"`, `"ne"`). When `next` carries forward a previously approved ceiling, explicitly state what is starting and for how much, and what changed in the Plan since that yes.
+5. **Honest `approve.said`:** Pass ONLY the person's explicit affirmative words from the current turn *after* seeing the quote. Never pass casual commands (`"novi v4"`) or negative phrases (`"no"`, `"ne"`). Only words that say yes pay: a condition ("yes if it is under $2"), a wish for the free way or a look first is no yes, so do that or ask for a plain one. A sum in their words is a limit: when the **Estimate** is higher, tell them both numbers and ask again. When their yes holds more than a plain yes, or is in a rarer language, add its meaning in brackets at the first call: `"da, ali bez muzike (yes, do it)"`. A sum that they name holds for all waves together. When `next` carries forward a previously approved ceiling, explicitly state what is starting and for how much, and what changed in the Plan since that yes.
 
 ## Resolution Honesty
 <!-- remove-when: native-draft-finalize -->

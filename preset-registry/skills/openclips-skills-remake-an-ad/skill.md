@@ -44,13 +44,13 @@ One yes covers every step, up to the sum that was shown: frame 1, frame 2, frame
 openclips remake-an-ad --input lamp-ad.mp4 --photos pot.jpg --looks "A low black pot with two side handles. Its lid is flat and has no knob." --promise "the lid closes tight and the stew stays hot" --brand "Hearth & Iron" --line "Cast iron for slow food" --theirs "Pike No. 2 / See the pothole." --shots "Extreme close-up: chopped onions fall into hot butter in the open pot. / closer middle / Seen from above, a wooden spoon turns dark pieces of beef in the pot. / Two hands lower the flat lid onto the pot. / The closed pot stands alone on a laid table." --words "Start at four. / = / Forget it. / = / -"
 ```
 
-This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end:
+This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words in the open place at its end, and their meaning in brackets when they say more than yes, as in `da, ali bez muzike (yes, do it)`:
 
 ```bash
 openclips remake-an-ad --input lamp-ad.mp4 --photos pot.jpg --looks "..." --promise "..." --brand "Hearth & Iron" --theirs "..." --shots "..." --words "..." --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `remake-an-ad` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
+When `openclips` is not found, or does not know `remake-an-ad` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|

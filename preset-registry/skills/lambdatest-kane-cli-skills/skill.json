@@ -1,7 +1,7 @@
 {
   "id": "lambdatest-kane-cli-skills",
   "name": "kane-cli",
-  "description": "End-to-end (E2E) tests, regression checks, and smoke tests with KaneCLI. Use after changing a web or mobile app to verify the feature works, or when the user asks for a check in a real browser or mobile app: navigation, clicks, forms, UI checks, screenshots, deploy verification. Generate E2E tests from a PRD, spec, or description via the assurance commands (use-cases, acceptance criteria, scenarios, runnable _test.md tests); never hand-write Kane test cases. Run on desktop web (Chrome by default",
+  "description": "End-to-end (E2E) tests, regression checks, and smoke tests with KaneCLI. Use when the user asks for a check in a real browser or mobile app (navigation, clicks, forms, UI checks, screenshots, deploy verification), or to verify a changed user flow when they named no other tool. Not for tests they want in Playwright, Cypress, Selenium or unit-test tools. Generate E2E tests from a PRD, spec, or description via the assurance commands (use-cases, acceptance criteria, scenarios, runnable _test.md test",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/LambdaTest/kane-cli/blob/main/skill-installer/skills/SKILL.md",
     "path": "skill-installer/skills/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-12-31T03:17:15.829Z",
+    "discovered_at": "2026-12-31T11:49:58.716Z",
     "stars": 275,
     "language": "JavaScript",
-    "pushed_at": "2026-12-29T19:26:00Z",
+    "pushed_at": "2026-12-31T11:28:11Z",
     "license": "Apache-2.0"
   }
 }

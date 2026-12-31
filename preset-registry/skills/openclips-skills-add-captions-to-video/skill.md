@@ -35,7 +35,7 @@ openclips add-captions-to-video --input clip.mp4 --names "OpenClips"
 openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --where service
 ```
 
-This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words at its end:
+This shows the price and pays nothing. No file leaves the computer. After the person's yes, run the line in `next.command`, with the person's own words at its end, and their meaning in brackets when they say more than yes, as in `da, ali bez muzike (yes, do it)`:
 
 ```bash
 openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --where service --approve <estimate> --said "<the person's own words>"
@@ -43,7 +43,7 @@ openclips add-captions-to-video --input clip.mp4 --names "OpenClips" --where ser
 
 When this computer cannot run the free way, the first command shows this price by itself and waits. It never pays without a yes. It needs macOS 11 or newer, Windows on an x64 processor, or Linux with glibc 2.28 or newer, with Python 3.12 to 3.14.
 
-When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.22.0'` before the line.
+When `openclips` is not found, or does not know `add-captions-to-video` because it is older, put `uvx --from 'openclips-core>=0.24.0'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
