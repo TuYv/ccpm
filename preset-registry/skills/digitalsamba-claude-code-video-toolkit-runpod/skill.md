@@ -7,7 +7,7 @@ description: Cloud GPU processing via RunPod serverless. Use when setting up Run
 
 Run open-source AI models on cloud GPUs via RunPod serverless. Pay-per-second, no minimums.
 
-For persistent Blender use [the Pod workflow](../../../docs/blender-cloud-studio.md). It uses the v2 catalog,
+To draw a finished Blender film use [one command](../../../docs/cloud-render.md). For persistent Blender use [the Pod workflow](../../../docs/blender-cloud-studio.md). It uses the v2 catalog,
 a dedicated Pod, SSH and a scheduled stop. Serverless endpoint rates and idle settings below do not apply.
 Get explicit approval of the budget and asset upload first. The Pod renders Cycles only and refuses movie textures and
 files above the scene's folder: read
