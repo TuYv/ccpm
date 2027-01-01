@@ -1,6 +1,6 @@
 ---
 name: apple-calendar
-description: Create, search, edit or check one Apple Calendar event on iPhone (timed or all day); verify the exact event and avoid duplicates or unintended changes.
+description: Create, search, edit or check one Apple Calendar event on iPhone (timed or all day), inspect dates and calendars; verify the exact result and avoid duplicates or unintended changes.
 keywords: [calendar, apple calendar, ios, event, all day, repeat, schedule, duplicate, search, edit, discard]
 platform: ios
 bundle_id: com.apple.mobilecal
@@ -9,7 +9,7 @@ author: rohitsux
 
 # Create or edit one event in Apple Calendar
 
-Use only for an explicit request about a calendar event. You need a title and a date, and a timed event also needs a start time; ask if any is missing. Calendar data is private, so report only the event you were asked about, never other entries. Never fill `Location or Video Call` or add an invitee, because that can send mail. Stop for a shared or subscribed calendar, an account change, or any request to delete.
+Use only for an explicit request about a calendar event, date or calendar list. For writing an event, you need a title and a date, and a timed event also needs a start time; ask if any is missing. Calendar data is private, so report only the event you were asked about, never other entries. Never fill `Location or Video Call` or add an invitee, because that can send mail. Stop for a shared or subscribed calendar, an account change, or any request to delete.
 
 If a permission prompt covers the app, stop and ask the user which answer they want. A cold start can show a What’s New sheet and contacts, location or notification prompts in varying order, and the app can read as `com.apple.springboard` until the permission prompts are answered. The answers sit in a different order in each prompt, so match the one the user chose by its label, never by its position.
 
@@ -55,3 +55,13 @@ Observed on an iPhone 18 Pro Max simulator with a local calendar; do not assume 
 - The details sheet and search overlay can expose `Close` and `close` at the same time; bare text matching is case-insensitive and may be ambiguous. Use the current ref for the details sheet Close (next to Edit), then dismiss the search overlay.
 - After renaming, the search list can retain the old title or return No Results for the new title even while event details show the new title. The day accessibility tree can expose the updated event twice, even though the screenshot has one event. Do not create a second event or assume duplicates. Dismiss search, navigate up to month view, read the day count, reopen the date and verify the exact updated event. A fresh month count and event details are stronger proof than stale search results.
 - To discard an accidental or explicitly cancelled edit, inspect again after typing: the Close button becomes Cancel. Tap Cancel, then Discard Changes only if the user wanted to discard the edit. The editor can still appear for an immediate snapshot after dismissal; take a new snapshot until details stabilize, and verify the previously saved title/date. Never tap Done to exit a cancelled edit.
+
+## iOS 27.3 read-only navigation and search recovery
+
+Observed on an iPhone 18 Pro simulator running iOS 27.3, Calendar 1.0, using phone-cli 0.7.7 over WebDriverAgent. Keep the existing permission gates above.
+
+- After the user answers a permission prompt, read a fresh tree. Calendar can briefly return before another system prompt appears. A stale ref for a day or toolbar button may then be rejected because the foreground app changed to `com.apple.springboard`. Do not retry the old ref; inspect the new alert, ask before any additional permission decision, and reselect the original target only after Calendar returns.
+- To inspect a visible day, match the full weekday and date in the day strip. The selected day can have role `view` rather than `button` and exposes `selected: true`. Verify that state after changing dates. Use `today-button` to return to today only if today is not already selected; tapping it unnecessarily can animate the hour grid and change refs even when the date stays the same. On `stale_ref`, get a fresh snapshot, find the same semantic target by id or unique label and pass the new seq.
+- For read-only search, use the visible `Search` toolbar button if its resource id is missing. The overlay can initially show unfiltered results and background day events. A focused `SearchField` may use role `search`; verify its value after typing. Count only an exact visible title in the results list, not a background `event-shown:` button. In this simulator, the search field appeared after the overlay transition and the result list refreshed after typing.
+- When a search-only task is finished, use the overlay button labeled lowercase `close` from the current snapshot. Do not look only for `Cancel` or `Back`. Verify that the search field and overlay have disappeared and the main `today-button` is available before starting another task.
+- For a read-only calendar-list request, tap `calendars-button` and find the requested calendar in an actual list cell, not in a background event label. The public test calendar appeared as `India Holidays, Subscribed` in a distinct cell. Do not toggle checkmarks, add calendars, or modify subscriptions or sharing. The list dismisses via `done-button` labeled lowercase `close`; after dismissal verify the list cell is absent and the main toolbar is available.

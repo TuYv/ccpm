@@ -1,0 +1,25 @@
+{
+  "id": "jimliu-baoyu-design-story-desk",
+  "name": "story-desk",
+  "description": "Make a story desk, a synthetic type for the e2e tests. A desk shows one doc of the person's, to write in.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "JimLiu",
+  "install_path": ".claude/skills/story-desk/SKILL.md",
+  "source": {
+    "repo": "JimLiu/baoyu-design",
+    "url": "https://github.com/JimLiu/baoyu-design/blob/main/e2e/fixtures/story-desk/SKILL.md",
+    "path": "e2e/fixtures/story-desk/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T09:14:27.428Z",
+    "stars": 2384,
+    "language": "TypeScript",
+    "pushed_at": "2027-01-01T07:59:50Z",
+    "license": "Apache-2.0"
+  }
+}
