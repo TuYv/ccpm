@@ -1,34 +1,32 @@
 ---
 name: prosode
-description: Use when the user asks to write, draft, reply to, or polish human-facing text (emails, Slack replies, PR reviews, X posts, newsletters, launch notes, or essays) in their real writing style, or to train/update a Prosode V2 voice model and Cloud Voice Playbook.
+description: Use when the user asks to write, draft, reply to, or polish human-facing text (emails, Slack replies, PR reviews, X posts, newsletters, technical articles, or essays) in their real writing style, or to train/upgrade a Prosode writing-style LoRA (Standard 9B + Pro 35B Thinking) and Cloud Style Playbook.
 ---
 
-# Prosode V2 Writing-Style Skill
+# Prosode Writing-Style Skill (`v0.6.0`)
 
-Prosode V2 pairs two layers per model: (1) a **100% pure-user pre-RLHF LoRA** (`prosode_v2_pure_user` on `Qwen/Qwen3.5-9B-Base`, **zero generic default-tone dilution**, 30% shuffled bullet-order synthesis, adaptive step budget, ~45-60s GPU training) and (2) a **Cloud Voice Playbook** (auto-distilled post anatomy, verbatim exemplars, and persistent `custom_rules` that survive Gen-2+ retrains).
+Prosode pairs two layers under ONE slug: (1) a **100% pure-user LoRA prose renderer** (**Standard 9B** `Qwen/Qwen3.5-9B-Base`, `$3/$10` per 1M tokens, fast daily emails/posts + **Prosode Pro 35B Thinking** `Qwen/Qwen3.5-35B-A3B` FP8, `$6/$20` per 1M tokens, for 250-1,000+ word essays and deep rewrites; 1st Standard 9B style free + `$3` starter credits; every `$10` extra style trains BOTH Standard + Pro + 1 free Gen-2 retrain; existing pre-launch styles upgrade to Pro free via `enable_pro_voice`), and (2) an auto-distilled **Cloud Style Playbook** (`get_voice_playbook`, `update_voice_playbook`) that survives Gen-2+ retrains, backed by multilingual NLI verification (`cross-encoder/nli-deberta-v3-small` for EN; `MoritzLaurer/mDeBERTa-v3-base-mnli-xnli` for FR/DE/ES/JA/multilingual).
 
 ## When to call Prosode
 
 Reach for the Prosode MCP tools whenever:
-- The user wants an email, Slack reply, customer response, PR comment, social post, or essay written in their own writing style instead of generic chat-model prose.
-- The user wants to train a new single-format writing-style model, update its Cloud Voice Playbook, or retrain it from their edits.
+- The user wants an email, Slack reply, customer response, PR comment, social post, technical article, or essay written in their own writing style instead of generic chat-model prose.
+- The user wants to train a new single-format writing style, enable Prosode Pro 35B (`enable_pro_voice`), update a Cloud Style Playbook, or retrain from their saved edits.
 
-Prosode only drafts and manages writing-style models and playbooks inside the user's workspace. It never sends emails or publishes posts externally.
+Prosode only drafts and manages writing styles and playbooks inside the user's workspace. It never sends emails or publishes posts externally.
 
-## Recommended V2 Workflow
+## Recommended Workflow
 
-1. **Check workspace state first:** Call `get_account_status` and `list_voices` (read-only) to inspect existing ready models, `playbook_summary`, and free-voice availability.
-2. **Onboard & keep formats strictly separate per voice:** Before calling `train_voice`, ask 2-3 quick setup questions (channel/purpose, automated vs. manual workflow, recurring structure & hard taboos). Never mix 20-word X replies with standalone X posts, or Reddit comments with long essays. Aim for 30 to 150 real human-written samples (minimum 20 clean samples) from a single format. Run `preview_cleanroom` once, then `train_voice(..., interview_context=..., custom_rules=...)`, and poll `get_voice_status` every 20-30s until `status === "ready"`.
-3. **Load Cloud Voice Playbook & draft with the 5 Universal Pre-RLHF Guardrails:**
-   - Call `get_voice_playbook(model=<slug>)` before drafting so your bullets follow the author's exact post anatomy, custom rules, and recommended parameters.
-   - **Choppy 5-12 word telegraphic fragments in `notes`:** Never pass pre-written polished full sentences (which cause verbatim echoing). Pass `source_text` only for explicit 1-to-1 translation of an existing draft.
-   - **Explicit subject on every bullet:** Name `I`, `you`, `they`, `@handle`, or the exact person/company on every bullet so POV never flips.
-   - **Define unfamiliar names/jargon in `glossary`:** Example: `{"Pangram": "an AI text detector"}`.
-   - **Pass `return_candidates: 2+` (4 for non-English) and inspect `faithfulness.issues` / `dropped_bullets` before showing the user:** If candidate #1 drops a bullet or drifts, pick a clean alternate candidate or patch with `revise_in_voice`.
-   - If the response returns `warming: true`, retry every 15 seconds until the inference engine finishes cold start (~60-150s cold; ~2-5s warm).
-4. **Targeted edits with `revise_in_voice` (zero AI rewriting):**
-   - For 1-4 word factual/pronoun/punctuation fixes: `revise_in_voice(mode="atomic", replacements=[{find, replace}])` ($0, instant).
-   - To remove an unwanted sentence: `revise_in_voice(mode="delete_sentences", delete_sentence_indices=[...])` or `delete_sentences=[...]` ($0, instant).
-   - For paragraph-level fixes: `revise_in_voice(mode="reroll_span", paragraph_index=..., replacement_facts=...)` with positive factual bullets only (never chat instructions like "make it shorter").
-   - Never rewrite Prosode output with a chat LLM, which overwrites the pre-RLHF token distribution.
-5. **Save edits & Playbook rules for Gen-2+ retraining:** Whenever the user edits or approves a draft, call `save_voice_edit(..., playbook_rule=...)` or update structural rules directly via `update_voice_playbook` (`PATCH /v1/voices/:id/playbook`). Saved edits get 2x weight and custom rules survive zero-downtime `retrain_voice` (1 free Generation-2 polish retrain per voice; poll until `voice.generation === target_generation`).
+1. **Check workspace state first:** Call `get_account_status` and `list_voices` (read-only) to inspect existing ready styles, `playbook_summary`, free-style availability, and credit balance.
+2. **Onboard & keep formats strictly separate:** Before calling `train_voice`, ask 2-3 quick setup questions (channel/purpose, automated vs. manual workflow, recurring structure & hard taboos). Never mix 20-word X replies with standalone X posts, or Reddit comments with long essays. Collect 30 to 150 real human-written samples (minimum 20 clean samples) from a single format, run `preview_cleanroom` once, then `train_voice(..., interview_context=..., custom_rules=...)`, and poll `get_voice_status` every 20-30s until `status === "ready"` (~50s on GPU / ~2 min end-to-end). Call `enable_pro_voice(voice_id=<slug>)` on any ready Standard style to add Pro 35B with zero downtime on Standard 9B (poll until `pro_ready === true`).
+3. **Load Playbook, lock framing & draft (`draft_in_voice`):**
+   - Call `get_voice_playbook(model=<slug>)` before drafting so your factual `notes` follow the author's real post anatomy, custom rules, and `recommended_params`.
+   - **Naked choppy 5-12 word telegraphic `notes`:** Keep `target_words` ~1.0x-1.4x total note words on Standard 9B. Strip meta-intros/outros (`"Note:"`, `"Here's the thing:"`), unprompted colons/semicolons, and AI contrast templates (`"It's not X, it's Y"`). Pass `source_text` only for explicit 1-to-1 translation of an existing draft.
+   - **Explicit framing locks & guardrails:** Use `tier` (`'standard'|'pro'`), `person` (`'auto'|'I'|'we'|'none'`), `audience` (`'auto'|'public'|'direct'|'team'` or readership string), `tense` (`'auto'|'past'|'present'|'future'`), `goal` (<=200 chars), `register` (`'auto'|'casual'|'plain'|'technical'|'formal'`), `no_anecdotes`, `strict`, `sentence_audit`, `protected_spans`, `banned_strings`, `avoid`, and `glossary` for unfamiliar names/jargon. Include an explicit subject (`I`, `you`, `they`, `@handle`, or exact name) on every bullet.
+   - **Long-form markdown:** Keep markdown tables, fenced code blocks, and headings verbatim in your orchestrator; route only prose sections to `draft_in_voice`, passing `return_candidates: 2-4` (4 for non-English) on a single call instead of parallel duplicate retries.
+   - **Cold-start warming:** If `warming: true`, retry every 15 seconds (Standard 9B ~30-55s cold, up to 180s on fallback, ~2-5s warm; Pro 35B ~3-5 min cold, ~3-10s warm).
+4. **Pre-Delivery Editorial QA (`revise_in_voice`):**
+   - Inspect every sentence against the facts plus `faithfulness.issues`, `warnings`, `sentence_audit`, and `unsupported_sentences` (never blindly trust `zero_hallucination: true`).
+   - **`mode="atomic"` / `delete_sentences` (`1ms`, `$0`, supports batch `drafts`):** Encouraged for 1-4 word micro-patches (POV `we/our -> I/my`, audience `your -> the/my`, tense, exact facts, punctuation) AND deleting leftover AI slop, meta-intros/outros, or zero-substance filler (`replace: ""` or `delete_sentences`) unless it is a direct quirk of the writer's style.
+   - **`mode="reroll_span"` / `"reroll_full"`:** Required whenever authoring new full clauses or full sentences (never write new clauses/sentences with the calling frontier LLM). Pass `target_span` or `paragraph_index` + positive `replacement_facts` only (never chat instructions like `"make it shorter"`).
+5. **Save edits & Playbook rules for Gen-2+ retraining:** Call `save_voice_edit(..., playbook_rule=...)` or `update_voice_playbook` (`PATCH /v1/voices/:id/playbook`). Saved edits get 2x weight and custom rules survive zero-downtime `retrain_voice` (1 free Gen-2 retrain per style; poll until `voice.generation === target_generation`).

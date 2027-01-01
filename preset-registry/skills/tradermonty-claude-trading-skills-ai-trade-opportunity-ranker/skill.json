@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-ai-trade-opportunity-ranker",
+  "name": "ai-trade-opportunity-ranker",
+  "description": "Prioritize intraday charts for human review by strategy from a Trade Radar snapshot or pre-screened shortlist. Compare VCP breakouts, rebounds, momentum and pullbacks. Replay recorded judgments offline or explicitly opt in to TypeSafe Jev.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/ai-trade-opportunity-ranker/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/ai-trade-opportunity-ranker/SKILL.md",
+    "path": "plugins/backtesting/skills/ai-trade-opportunity-ranker/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T01:27:22.948Z",
+    "stars": 11522,
+    "language": "Python",
+    "pushed_at": "2027-01-01T00:06:02Z",
+    "license": "MIT"
+  }
+}

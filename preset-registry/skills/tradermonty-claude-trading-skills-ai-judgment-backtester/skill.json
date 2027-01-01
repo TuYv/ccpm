@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-ai-judgment-backtester",
+  "name": "ai-judgment-backtester",
+  "description": "Compare recorded AI judgments with the original rules and a feature-only ranking after costs. Use for paired intraday replay, five-slot selection, delayed entries, order flow comparisons or estimating the incremental contribution of Jev.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/ai-judgment-backtester/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/ai-judgment-backtester/SKILL.md",
+    "path": "plugins/backtesting/skills/ai-judgment-backtester/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T01:27:22.815Z",
+    "stars": 11522,
+    "language": "Python",
+    "pushed_at": "2027-01-01T00:06:02Z",
+    "license": "MIT"
+  }
+}

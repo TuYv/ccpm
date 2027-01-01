@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-apple-messages",
+  "name": "apple-messages",
+  "description": "Draft a message in the right Apple Messages conversation on iPhone, replace or clear a draft, attach or remove a photo, and hide or show alerts. Use when the task involves iMessage or SMS threads, so text never lands in the wrong conversation and nothing is sent without approval.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/apple-messages/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/apple-messages/SKILL.md",
+    "path": "skills-unverified/apple-messages/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T01:37:48.795Z",
+    "stars": 3310,
+    "language": "TypeScript",
+    "pushed_at": "2027-01-01T01:30:16Z",
+    "license": "MIT"
+  }
+}
