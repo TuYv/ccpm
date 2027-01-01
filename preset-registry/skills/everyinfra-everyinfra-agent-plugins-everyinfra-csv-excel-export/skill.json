@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-csv-excel-export",
+  "name": "everyinfra-csv-excel-export",
+  "description": "当用户要求把多页搜索结果、评论清单、竞品价格表或账号作品导出为本地 CSV/Excel/JSON 文件时使用。配合 EveryInfra MCP 分页与单 Key 预算控制，清楚汇报导出条数与实扣 USD 金额。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-csv-excel-export/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/skillhub/skills/everyinfra-csv-excel-export/SKILL.md",
+    "path": "skillhub/skills/everyinfra-csv-excel-export/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:51:53.756Z",
+    "stars": 2610,
+    "language": "Python",
+    "pushed_at": "2027-01-01T17:41:28Z",
+    "license": "Apache-2.0"
+  }
+}

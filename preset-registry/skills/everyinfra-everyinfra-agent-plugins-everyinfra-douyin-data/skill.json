@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-douyin-data",
+  "name": "everyinfra-douyin-data",
+  "description": "当用户需要查询抖音短视频搜索、爆款视频评论、达人主页与作品列表、抖音热点榜单及竞品对标分析时使用。通过 EveryInfra 原厂直连 MCP，纯 USD 按次计费，同步调用失败不收费。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-douyin-data/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/skillhub/skills/everyinfra-douyin-data/SKILL.md",
+    "path": "skillhub/skills/everyinfra-douyin-data/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:51:54.011Z",
+    "stars": 2610,
+    "language": "Python",
+    "pushed_at": "2027-01-01T17:41:28Z",
+    "license": "Apache-2.0"
+  }
+}

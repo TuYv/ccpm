@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-xiaohongshu-data",
+  "name": "everyinfra-xiaohongshu-data",
+  "description": "当用户提到小红书、RedNote、种草笔记搜索、爆款评论分析、博主主页与作品采集时使用。调用 EveryInfra 原厂小红书接口，纯 USD 按次计费、同步调用失败不收费、零 QPS 提速卡。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-xiaohongshu-data/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/skillhub/skills/everyinfra-xiaohongshu-data/SKILL.md",
+    "path": "skillhub/skills/everyinfra-xiaohongshu-data/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:51:54.702Z",
+    "stars": 2610,
+    "language": "Python",
+    "pushed_at": "2027-01-01T17:41:28Z",
+    "license": "Apache-2.0"
+  }
+}

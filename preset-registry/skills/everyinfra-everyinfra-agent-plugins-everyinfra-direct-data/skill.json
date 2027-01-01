@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-direct-data",
+  "name": "everyinfra-direct-data",
+  "description": "当用户需要查询小红书、抖音、淘宝、京东、1688、B站、微博、知乎、TikTok、Amazon 等 184 个平台的公开结构化数据时使用。通过 EveryInfra 大陆直连 MCP 先查能力目录再调用，纯 USD 原厂价且同步调用失败不收费。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-direct-data/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/skillhub/skills/everyinfra-direct-data/SKILL.md",
+    "path": "skillhub/skills/everyinfra-direct-data/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:51:53.891Z",
+    "stars": 2610,
+    "language": "Python",
+    "pushed_at": "2027-01-01T17:41:28Z",
+    "license": "Apache-2.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-bilibili-weibo-zhihu",
+  "name": "everyinfra-bilibili-weibo-zhihu",
+  "description": "当用户需要抓取 B站视频与评论、微博热搜与舆论反馈、知乎高赞问答与行业讨论做舆情监控或内容选题时使用。通过 EveryInfra 原厂 MCP 统一调用，同步调用失败不收费。",
+  "category": "浏览器自动化",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-bilibili-weibo-zhihu/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/skillhub/skills/everyinfra-bilibili-weibo-zhihu/SKILL.md",
+    "path": "skillhub/skills/everyinfra-bilibili-weibo-zhihu/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:51:53.455Z",
+    "stars": 2610,
+    "language": "Python",
+    "pushed_at": "2027-01-01T17:41:28Z",
+    "license": "Apache-2.0"
+  }
+}

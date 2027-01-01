@@ -1,0 +1,25 @@
+{
+  "id": "lusor-ai-lusor-aosp-files",
+  "name": "aosp-files",
+  "description": "Check the source and destination of same-named files in AOSP Downloads, recover from search history, and stop before a copy conflict.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "lusor-ai",
+  "install_path": ".claude/skills/aosp-files/SKILL.md",
+  "source": {
+    "repo": "lusor-ai/lusor",
+    "url": "https://github.com/lusor-ai/lusor/blob/main/skills-unverified/aosp-files/SKILL.md",
+    "path": "skills-unverified/aosp-files/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:50:38.658Z",
+    "stars": 3398,
+    "language": "TypeScript",
+    "pushed_at": "2027-01-01T16:35:23Z",
+    "license": "MIT"
+  }
+}

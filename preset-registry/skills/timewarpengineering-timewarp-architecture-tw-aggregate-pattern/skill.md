@@ -351,6 +351,13 @@ Aggregation is `Restrict`. A plain
 association is not ownership: required emits `NoAction`, optional emits `ClientNoAction`.
 A typed id with no line is not a foreign key. Strict ownership failures are TWE022.
 
+`Organization` as a tenant boundary is `tw-tenancy` (task 729). The tenant owner is an
+«ApplicationRoot». A workspace is a different type aggregated by it. Business rows that opt in
+are aggregated by the organization. An optional workspace link is a plain association whose
+workspace end is many, so the foreign key is not a unique `WithOne`. The folder protocol is
+not the isolation key.
+why: task 729
+
 The generated shape, the PostgreSQL outcomes, the owner-trigger install, Financial, and the deferrals are in
 [references/ownership-and-deletion.md](references/ownership-and-deletion.md).
 why: task 724. The trigger install is review round 2 M6.
@@ -381,6 +388,10 @@ Npgsql stays host-only.
   `WithDataVolume` state across runs.
 - **Actors / outbox** are earned exceptions (Orleans grain-per-entity-ID over the same EF
   store for high-contention single-writer ids), not the default.
+- **Job and schedule rows** are not `IAggregateRoot`. They live on the one `PostgresDbContext`.
+  The in-process worker is the consumer. There is no second context and no broker. The rules
+  are `tw-background-jobs`.
+  why: task 728 (2027-01-01).
 
 ## Add an aggregate — walkthrough
 

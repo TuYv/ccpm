@@ -1,0 +1,25 @@
+{
+  "id": "timewarpengineering-timewarp-architecture-tw-tenancy",
+  "name": "tw-tenancy",
+  "description": "Opt-in multi-tenancy for a generated TimeWarp.Architecture app. Organizations, workspaces, membership, tenant isolation, request resolution, per-tenant brand composition, and cross-tenant grants. Use when adding a tenant, an organization, a workspace, a membership, a tenant filter, row-level security, a tenant brand, or a cross-tenant grant. Accepted design from task 729. The template has no tenancy symbol until task 729-001.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TimeWarpEngineering",
+  "install_path": ".claude/skills/tw-tenancy/SKILL.md",
+  "source": {
+    "repo": "TimeWarpEngineering/timewarp-architecture",
+    "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-tenancy/SKILL.md",
+    "path": "skills/tw-tenancy/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2027-01-01T17:06:05.798Z",
+    "stars": 55,
+    "language": "C#",
+    "pushed_at": "2027-01-01T17:05:30Z",
+    "license": "Unlicense"
+  }
+}

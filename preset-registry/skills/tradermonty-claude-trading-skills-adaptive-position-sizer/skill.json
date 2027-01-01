@@ -1,0 +1,25 @@
+{
+  "id": "tradermonty-claude-trading-skills-adaptive-position-sizer",
+  "name": "adaptive-position-sizer",
+  "description": "Test whether sizing trades by predicted net R improves a frozen strategy after costs. Use for offline walk-forward comparisons of fixed risk, a simple rule and Ridge sizing with portfolio caps, matched risk and a final holdout.",
+  "category": "测试调试",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "tradermonty",
+  "install_path": ".claude/skills/adaptive-position-sizer/SKILL.md",
+  "source": {
+    "repo": "tradermonty/claude-trading-skills",
+    "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/adaptive-position-sizer/SKILL.md",
+    "path": "plugins/backtesting/skills/adaptive-position-sizer/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:11:26.066Z",
+    "stars": 11542,
+    "language": "Python",
+    "pushed_at": "2027-01-01T16:58:21Z",
+    "license": "MIT"
+  }
+}

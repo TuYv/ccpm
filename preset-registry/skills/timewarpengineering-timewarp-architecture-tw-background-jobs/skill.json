@@ -1,0 +1,25 @@
+{
+  "id": "timewarpengineering-timewarp-architecture-tw-background-jobs",
+  "name": "tw-background-jobs",
+  "description": "**TIMEWARP SKILL** — Postgres-backed durable jobs, recurring schedules, and named locks on the one PostgresDbContext. No broker, no session advisory lock, no five-minute empty poll. Invoke before adding a background worker, a cron schedule, an outbox consumer, or a cross-replica lock. WHEN: background job, job queue, FOR UPDATE SKIP LOCKED, recurring schedule, cron, distributed lock, advisory lock, pg_try_advisory_xact_lock, dead letter, worker lease.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TimeWarpEngineering",
+  "install_path": ".claude/skills/tw-background-jobs/SKILL.md",
+  "source": {
+    "repo": "TimeWarpEngineering/timewarp-architecture",
+    "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-background-jobs/SKILL.md",
+    "path": "skills/tw-background-jobs/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2027-01-01T17:06:03.226Z",
+    "stars": 55,
+    "language": "C#",
+    "pushed_at": "2027-01-01T17:05:30Z",
+    "license": "Unlicense"
+  }
+}

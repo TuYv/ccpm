@@ -3,8 +3,6 @@ name: github-mobile
 description: Read-only triage of one public GitHub Mobile repository on iPhone. Inspect open PRs and issues, cite visible checks and reviews, and recommend next actions.
 keywords: [github, repository, pull request, issue, checks, review, triage]
 platform: ios
-author: bnjmnprto
-app_package: com.github.stormbreaker.prod
 bundle_id: com.github.stormbreaker.prod
 ---
 

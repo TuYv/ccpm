@@ -1,0 +1,25 @@
+{
+  "id": "everyinfra-everyinfra-agent-plugins-everyinfra-ai-search",
+  "name": "everyinfra-ai-search",
+  "description": "当用户需要实时网页检索、新闻/学术/社区讨论搜寻、读取指定网页正文或按指令爬取公开站点页面时使用。直连 https://api-cn.everyinfra.com/mcp，按次纯 USD 计费，同步调用失败不收费。",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "1.0.0",
+  "author": "everyinfra",
+  "install_path": ".claude/skills/everyinfra-ai-search/SKILL.md",
+  "source": {
+    "repo": "everyinfra/everyinfra-agent-plugins",
+    "url": "https://github.com/everyinfra/everyinfra-agent-plugins/blob/main/skillhub/skills/everyinfra-ai-search/SKILL.md",
+    "path": "skillhub/skills/everyinfra-ai-search/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-01T17:51:53.282Z",
+    "stars": 2610,
+    "language": "Python",
+    "pushed_at": "2027-01-01T17:41:28Z",
+    "license": "Apache-2.0"
+  }
+}
