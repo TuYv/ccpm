@@ -95,9 +95,10 @@ phone wda start [--simulator] [--port 8100]
 phone wda status
 phone wda stop
 
-# Read the current UI tree with monotonic seq and e0..eN refs (-i interactive, --read tree|hybrid, --som, --screenshot)
+# Read the current UI tree with monotonic seq and e0..eN refs (-i interactive, --diff, --read tree|hybrid, --som, --screenshot)
 phone snapshot
 phone snapshot -i
+phone snapshot --diff
 phone snapshot -i --read hybrid --som --som-out ./som.png
 phone snapshot -i --screenshot ./screen.png
 phone snapshot -i --screenshot --base64 --json
@@ -147,9 +148,11 @@ phone scroll up
 # Core keys: home, back, enter, backspace, tab, escape, up, down, left, right, recent, search, volume-up, volume-down, power
 # TV / D-pad / media keys: dpad_up, dpad_down, dpad_left, dpad_right, dpad_center (select, ok), menu, play_pause, media_play, media_pause, media_next, media_prev, rewind, fast_forward, channel_up, channel_down, mute, captions, guide, info
 # Watch / Wear OS keys: stem_primary (crown, watch_button), stem_1, stem_2, stem_3, sleep, wakeup
+# Android 13+ chords: ctrl, shift, or alt plus a key, such as ctrl+a, ctrl+v, ctrl+shift+z
 phone press home
 phone press back
 phone press enter
+phone press ctrl+a
 phone press dpad_right
 phone press dpad_center
 phone press stem_primary

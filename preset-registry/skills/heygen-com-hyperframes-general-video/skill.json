@@ -1,7 +1,7 @@
 {
   "id": "heygen-com-hyperframes-general-video",
   "name": "general-video",
-  "description": "> Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or multi-scene pieces, brand and sizzle reels, montages, static loops, static title cards, footage remixes, and freeform builds. Use motion-graphics instead for a short unnarrated motion-first unit, including an animated title. Route fresh creation through hyperframes before using this skill.",
+  "description": "Make or edit any video with HyperFrames. Hands over to the hyperframes skill.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -13,14 +13,13 @@
   "install_path": ".claude/skills/general-video/SKILL.md",
   "source": {
     "repo": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes/blob/main/skills/general-video/SKILL.md",
-    "path": "skills/general-video/SKILL.md",
+    "url": "https://github.com/heygen-com/hyperframes/blob/main/skills/handover/general-video/SKILL.md",
+    "path": "skills/handover/general-video/SKILL.md",
     "branch": "main",
-    "discovered_at": "2026-10-21T18:08:28.596Z",
-    "stars": 69056,
+    "discovered_at": "2027-01-02T03:45:49.464Z",
+    "stars": 118308,
     "language": "TypeScript",
-    "pushed_at": "2026-10-21T18:07:25Z",
+    "pushed_at": "2027-01-02T03:44:23Z",
     "license": "Apache-2.0"
-  },
-  "summary_zh": "用于自由创作或编辑 HyperFrames 视频，适合没有专用工作流的长篇、多场景及品牌混剪项目。"
+  }
 }

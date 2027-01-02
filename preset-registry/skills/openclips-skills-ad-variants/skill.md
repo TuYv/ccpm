@@ -54,7 +54,7 @@ This shows the price and pays nothing. No file leaves the computer. After the pe
 openclips ad-variants --input bakery.mp4 --until 3.5 --sound new --shots "A bread knife presses into the dark crust, the crust cracks and steam rises. / A hand takes the last round loaf from an empty wooden shelf." --promise "the loaf is whole or freshly cut, with a dark open crust" --words "Hear that? / Last one." --approve <estimate> --said "<the person's own words>"
 ```
 
-When `openclips` is not found, or does not know `ad-variants` because it is older, put `uvx --from 'openclips-core>=0.25.0'` before the line.
+When `openclips` is not found, or does not know `ad-variants` because it is older, put `uvx --from 'openclips-core>=0.25.2'` before the line.
 
 | Option | Values | What it does |
 |---|---|---|
