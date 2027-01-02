@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-openclips-3d-to-video",
+  "name": "openclips-3d-to-video",
+  "description": ">- Turn a Three.js scene, 3D render, turntable frames, .glb model, Blender render, or 2D floor plan into a finished AI video or deterministic 3D animation with OpenClips. Use when the user asks to convert 3D scenes to real video, animate a .glb or Three.js turntable, build a 2D-to-3D architectural cutaway video, or render deterministic 3D motion graphics with upfront credit quotes.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/openclips-3d-to-video/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/openclips-3d-to-video/SKILL.md",
+    "path": "plugins/openclips/skills/openclips-3d-to-video/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-02T12:33:32.768Z",
+    "stars": 75,
+    "language": "Python",
+    "pushed_at": "2027-01-02T04:15:21Z",
+    "license": "MIT"
+  }
+}

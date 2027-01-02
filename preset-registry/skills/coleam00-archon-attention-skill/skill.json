@@ -1,7 +1,7 @@
 {
   "id": "coleam00-archon-attention-skill",
   "name": "archon-attention",
-  "description": "Work an Archon install's attention over MCP. List the open items, work each one (read it, claim it, answer it, or release it when you will not answer), then wait for changes with the list's cursor. Use when you are connected to an Archon install's /mcp server.",
+  "description": "Work an Archon install's attention over MCP. List the open items, work each one (read it, claim it, answer it, or release it when you will not answer), then wait for changes with the list's cursor. Order work on an issue or pull request, follow it, and check the install's health. Use when you are connected to an Archon install's /mcp server.",
   "category": "测试调试",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/coleam00/Archon/blob/dev/packages/core/src/operations/attention-skill/SKILL.md",
     "path": "packages/core/src/operations/attention-skill/SKILL.md",
     "branch": "dev",
-    "discovered_at": "2027-01-02T03:48:50.061Z",
-    "stars": 24260,
+    "discovered_at": "2027-01-02T11:49:25.393Z",
+    "stars": 24263,
     "language": "TypeScript",
-    "pushed_at": "2027-01-02T03:41:55Z",
+    "pushed_at": "2027-01-02T08:18:51Z",
     "license": "MIT"
   }
 }

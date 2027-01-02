@@ -1,0 +1,25 @@
+{
+  "id": "openclips-skills-openclips-compare-models",
+  "name": "openclips-compare-models",
+  "description": ">- Compare live AI video, image, presenter, voice, and audio models on OpenClips and quote exact credits before rendering. Use when the user asks which video or image model to pick, wants a side-by-side cost and capability comparison, asks how many credits a clip or image will cost, or wants to check live OpenClips catalog pricing before generating.",
+  "category": "开发编程",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "openclips",
+  "install_path": ".claude/skills/openclips-compare-models/SKILL.md",
+  "source": {
+    "repo": "openclips/skills",
+    "url": "https://github.com/openclips/skills/blob/main/plugins/openclips/skills/openclips-compare-models/SKILL.md",
+    "path": "plugins/openclips/skills/openclips-compare-models/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-02T12:33:32.898Z",
+    "stars": 75,
+    "language": "Python",
+    "pushed_at": "2027-01-02T04:15:21Z",
+    "license": "MIT"
+  }
+}

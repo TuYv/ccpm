@@ -1,0 +1,25 @@
+{
+  "id": "timewarpengineering-timewarp-architecture-tw-audit-trail",
+  "name": "tw-audit-trail",
+  "description": "**TIMEWARP SKILL** — durable business audit trail for a generated app. Who changed a record, on whose behalf, when, and which version, in the same transaction as the change. Logs, metrics, and the job table are not this trail. Invoke before adding history, an audit log, a before/after record, or attribution on a write. WHEN: audit trail, audit log, who changed, on behalf of, historical change, authorization audit, admin.audit.read.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "TimeWarpEngineering",
+  "install_path": ".claude/skills/tw-audit-trail/SKILL.md",
+  "source": {
+    "repo": "TimeWarpEngineering/timewarp-architecture",
+    "url": "https://github.com/TimeWarpEngineering/timewarp-architecture/blob/master/skills/tw-audit-trail/SKILL.md",
+    "path": "skills/tw-audit-trail/SKILL.md",
+    "branch": "master",
+    "discovered_at": "2027-01-02T11:48:41.039Z",
+    "stars": 55,
+    "language": "C#",
+    "pushed_at": "2027-01-02T11:16:53Z",
+    "license": "Unlicense"
+  }
+}

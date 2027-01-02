@@ -1,0 +1,25 @@
+{
+  "id": "sonilo-ai-skills-generate-image",
+  "name": "generate-image",
+  "description": "Make a new image with Sonilo from a text description, or change and combine pictures the user already has, using models such as Seedream, FLUX 3 and GPT Image 2. Use when the user asks Sonilo for a picture, product shot, poster, thumbnail, or a first frame for a video. For a moving clip, use generate-video. Needs the hosted Sonilo MCP server. Each image is a paid call.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "sonilo-ai",
+  "install_path": ".claude/skills/generate-image/SKILL.md",
+  "source": {
+    "repo": "sonilo-ai/skills",
+    "url": "https://github.com/sonilo-ai/skills/blob/main/generate-image/SKILL.md",
+    "path": "generate-image/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-02T12:39:27.693Z",
+    "stars": 120,
+    "language": "Python",
+    "pushed_at": "2027-01-02T08:30:11Z",
+    "license": "MIT"
+  }
+}

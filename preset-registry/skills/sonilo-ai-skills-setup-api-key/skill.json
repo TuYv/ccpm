@@ -1,7 +1,7 @@
 {
   "id": "sonilo-ai-skills-setup-api-key",
   "name": "setup-api-key",
-  "description": "Guides users through connecting to Sonilo — signing in with `sonilo login` (OAuth, no key), the remote OAuth plugin for Claude Code or Muse Code, or an API key for CI and headless use. Use when the user needs to configure Sonilo, wants to sign in or connect their Sonilo account, when Sonilo tools are missing, or when a call fails because no key or credential is available. First checks what already works, and only runs full setup when needed.",
+  "description": "Guides users through connecting to Sonilo — signing in with `sonilo login` (OAuth, no key), the hosted OAuth server that also runs video, image and language models, or an API key for CI and headless use. Use when the user needs to configure Sonilo, wants to sign in or connect their Sonilo account, when Sonilo tools are missing, or when a call fails because no key or credential is available. First checks what already works, and only runs full setup when needed.",
   "category": "浏览器自动化",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/sonilo-ai/skills/blob/main/setup-api-key/SKILL.md",
     "path": "setup-api-key/SKILL.md",
     "branch": "main",
-    "discovered_at": "2027-01-02T04:37:53.079Z",
+    "discovered_at": "2027-01-02T12:39:28.293Z",
     "stars": 120,
     "language": "Python",
-    "pushed_at": "2027-01-02T00:50:08Z",
+    "pushed_at": "2027-01-02T08:30:11Z",
     "license": "MIT"
   }
 }

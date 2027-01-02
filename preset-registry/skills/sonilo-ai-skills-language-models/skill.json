@@ -1,0 +1,25 @@
+{
+  "id": "sonilo-ai-skills-language-models",
+  "name": "language-models",
+  "description": "Use large language models through Sonilo - Kimi, DeepSeek, GLM, Qwen, MiniMax, Hy and GPT - with one API key and balance. Use when the user asks Sonilo or a named other model a question (\"ask Kimi to review this\", \"what does DeepSeek say\"), or wants to call a language model from their own code, or run Claude Code or Codex on one, through the Sonilo API. Not for ordinary questions the assistant can answer itself. Each call is paid per token.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "sonilo-ai",
+  "install_path": ".claude/skills/language-models/SKILL.md",
+  "source": {
+    "repo": "sonilo-ai/skills",
+    "url": "https://github.com/sonilo-ai/skills/blob/main/language-models/SKILL.md",
+    "path": "language-models/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-02T12:39:27.978Z",
+    "stars": 120,
+    "language": "Python",
+    "pushed_at": "2027-01-02T08:30:11Z",
+    "license": "MIT"
+  }
+}

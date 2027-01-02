@@ -1,7 +1,7 @@
 {
   "id": "sonilo-ai-skills-task-recovery",
   "name": "task-recovery",
-  "description": "Recover the result of a timed-out Sonilo generation call using its task_id. Use whenever text_to_sfx, video_to_sfx, video_to_video_music, video_to_video_sfx, video_to_sound, video_to_video_sound, audio_ducking, dubbing, proofread, analyze_video, or video_to_music(preserve_speech=true) times out or its call was interrupted — the generation already ran (and was already charged) and its result is still retrievable.",
+  "description": "Recover the result of a timed-out Sonilo generation call using its task_id. Use whenever text_to_sfx, video_to_sfx, video_to_video_music, video_to_video_sfx, video_to_sound, video_to_video_sound, audio_ducking, dubbing, proofread, analyze_video, video_to_music(preserve_speech=true), generate_video, generate_image, or chat times out or its call was interrupted — the generation already ran (and was already charged) and its result is still retrievable.",
   "category": "设计创意",
   "compatible_tools": [
     "claude",
@@ -16,10 +16,10 @@
     "url": "https://github.com/sonilo-ai/skills/blob/main/task-recovery/SKILL.md",
     "path": "task-recovery/SKILL.md",
     "branch": "main",
-    "discovered_at": "2027-01-02T04:37:53.202Z",
+    "discovered_at": "2027-01-02T12:39:28.425Z",
     "stars": 120,
     "language": "Python",
-    "pushed_at": "2027-01-02T00:50:08Z",
+    "pushed_at": "2027-01-02T08:30:11Z",
     "license": "MIT"
   }
 }

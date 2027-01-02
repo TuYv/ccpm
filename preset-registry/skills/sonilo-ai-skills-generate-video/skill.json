@@ -1,0 +1,25 @@
+{
+  "id": "sonilo-ai-skills-generate-video",
+  "name": "generate-video",
+  "description": "Make a new video with Sonilo from a text description, a starting picture, or reference pictures, using models such as Seedance and MiniMax H3. Use when the user asks for a video that does not exist yet, or wants a photo or product picture turned into a moving clip. Not for adding sound to a video the user already has - for that use video-to-music, video-to-sfx or video-to-sound. Needs the hosted Sonilo MCP server. Each video is a paid job, so confirm the model and length first.",
+  "category": "设计创意",
+  "compatible_tools": [
+    "claude",
+    "codex",
+    "gemini"
+  ],
+  "version": "",
+  "author": "sonilo-ai",
+  "install_path": ".claude/skills/generate-video/SKILL.md",
+  "source": {
+    "repo": "sonilo-ai/skills",
+    "url": "https://github.com/sonilo-ai/skills/blob/main/generate-video/SKILL.md",
+    "path": "generate-video/SKILL.md",
+    "branch": "main",
+    "discovered_at": "2027-01-02T12:39:27.844Z",
+    "stars": 120,
+    "language": "Python",
+    "pushed_at": "2027-01-02T08:30:11Z",
+    "license": "MIT"
+  }
+}

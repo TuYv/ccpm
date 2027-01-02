@@ -33,9 +33,17 @@ again or validate the current clean merge and pass its verified Git tree
 OID via `--validated-merge-tree OID` with the authorized admin route.
 
 Append `--execute` only after validation and confirmation of scope. Each
-invocation checks live state, linear signed-off history, scope (at most 10
+invocation checks live state, signed-off history, scope (at most 10
 files and 500 net added lines), review evidence, threads and readiness.
 Stop on failure and verify any uncertain write before retrying.
+
+Keep ordinary PR history linear. When a release needs to restore stable
+ancestry, existing self-merge delegation also covers a signed two-parent
+reconciliation with no file changes. Pass the freshly validated merge tree
+as above. The first parent must be the main fork point and the second the
+live stable tip. Preserve the released parent with the same merge command.
+Do not rebase or squash that PR. The entry point verifies historical GitHub
+merges under the DCO workflow rule and checks both refs before writing.
 
 For other repositories, qualify each named PR under its own policy. A direct
 maintainer request to self-merge (`自合并`) may select admin bypass only
