@@ -154,8 +154,9 @@ phone press dpad_right
 phone press dpad_center
 phone press stem_primary
 
-# Open an app identifier, app name, or URL
+# Open an app identifier, app name, or URL (clock, phone, maps, mail, and calculator work on iPhone and on local Android)
 phone open com.apple.Preferences
+phone open clock
 phone open https://example.com
 
 # Capture a PNG screenshot (path or --base64 stdout)
@@ -251,6 +252,10 @@ When `stale_ref` or `StaleRefError` happens:
 1. Read the fresh screen returned with the error, or run `phone snapshot` to get a new `seq` and updated `e0..eN` refs.
 2. Pick the updated ref for only the single step that failed.
 3. Retry only that failed step with the fresh ref and `seq`. Never replay earlier steps that already succeeded.
+
+## Recovering from screen_off
+
+On Android, `phone snapshot`, `phone read`, and selector taps fail with `screen_off` when the display has gone to sleep and the screen cannot be read. Taps, swipes, and typing sent to a dark screen do nothing, so treat any step since your last successful read as not done. Run `phone press wakeup`, unlock the phone if a lock screen shows, run `phone snapshot`, and redo only the steps the fresh screen shows are missing.
 
 ## Safety boundaries
 
